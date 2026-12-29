@@ -966,7 +966,7 @@
       ],
       "distinction": "Iron Chef America",
       "source": "https://www.foodnetwork.com/shows/iron-chef-america",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1064,7 +1064,7 @@
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1088,7 +1088,7 @@
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1124,7 +1124,7 @@
       ],
       "distinction": "Fine dining chef and TOC judge",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1136,7 +1136,7 @@
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1148,7 +1148,7 @@
       ],
       "distinction": "Chef and TOC judge",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     }
   ],
@@ -1691,6 +1691,76 @@
       "city": "Aberdeen Township",
       "state": "NJ",
       "source": "https://www.thelovelylita.com/about"
+    },
+    {
+      "id": "amalfi",
+      "name": "Amalfi by Bobby Flay",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay"
+    },
+    {
+      "id": "brasserie-b",
+      "name": "Brasserie B by Bobby Flay",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay"
+    },
+    {
+      "id": "morimoto-asia",
+      "name": "Morimoto Asia",
+      "city": "Lake Buena Vista",
+      "state": "FL",
+      "source": "https://www.morimotoasia.com/about/"
+    },
+    {
+      "id": "red-rooster",
+      "name": "Red Rooster Harlem",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.redroosterharlem.com/"
+    },
+    {
+      "id": "le-bernardin",
+      "name": "Le Bernardin",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.ericripert.com/bio"
+    },
+    {
+      "id": "osteria-mozza",
+      "name": "Osteria Mozza",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://www.osteriamozza.com/team-member/the-silent-partner/"
+    },
+    {
+      "id": "bourbon-steak-sf",
+      "name": "Bourbon Steak",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.bourbonsteak.com/location/san-francisco/"
+    },
+    {
+      "id": "barbuto",
+      "name": "Barbuto",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.barbutonyc.com/team-member/jonathan-waxman/"
+    },
+    {
+      "id": "barbuto-brooklyn",
+      "name": "Barbuto Brooklyn",
+      "city": "Brooklyn",
+      "state": "NY",
+      "source": "https://www.barbutonyc.com/team-member/jonathan-waxman/"
+    },
+    {
+      "id": "gwen",
+      "name": "Gwen",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://www.curtisstone.com/"
     }
   ],
   "affiliations": [
@@ -2491,6 +2561,106 @@
       "source": "https://www.thelovelylita.com/about",
       "status": "listed",
       "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "bobby",
+      "venue_id": "amalfi",
+      "role": "Chef concept",
+      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
+      "status": "review",
+      "note": "Chef or network biography establishes concept history; verify current venue operation.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "bobby",
+      "venue_id": "brasserie-b",
+      "role": "Chef concept",
+      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
+      "status": "review",
+      "note": "Chef or network biography establishes concept history; verify current venue operation.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "morimoto",
+      "venue_id": "morimoto-asia",
+      "role": "Culinary partner",
+      "source": "https://www.morimotoasia.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "marcus",
+      "venue_id": "red-rooster",
+      "role": "Chef concept",
+      "source": "https://www.redroosterharlem.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "eric-ripert",
+      "venue_id": "le-bernardin",
+      "role": "Chef / co-owner",
+      "source": "https://www.ericripert.com/bio",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "nancy",
+      "venue_id": "osteria-mozza",
+      "role": "Chef / co-owner",
+      "source": "https://www.osteriamozza.com/team-member/the-silent-partner/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "michael-mina",
+      "venue_id": "bourbon-steak-sf",
+      "role": "Chef concept",
+      "source": "https://www.bourbonsteak.com/location/san-francisco/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jonathan",
+      "venue_id": "barbuto",
+      "role": "Chef / owner",
+      "source": "https://www.barbutonyc.com/team-member/jonathan-waxman/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jonathan",
+      "venue_id": "barbuto-brooklyn",
+      "role": "Chef / owner",
+      "source": "https://www.barbutonyc.com/team-member/jonathan-waxman/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "curtis",
+      "venue_id": "gwen",
+      "role": "Chef concept",
+      "source": "https://www.curtisstone.com/",
+      "status": "review",
+      "note": "Chef or network biography establishes concept history; verify current venue operation.",
       "event_date": "",
       "reviewed_on": "2026-12-29"
     }

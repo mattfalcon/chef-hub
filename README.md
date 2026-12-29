@@ -24,7 +24,7 @@ Status: listed (a cited source describes an affiliation, not guaranteed on-site 
 - 25 additional profiles; restaurant research remains pending for some.
 - City filters, destination browsing, sorting, reset and review dates.
 - CSV-first build; no hardcoded list in the builder.
-- No paid services, tracking scripts, external image dependencies or accounts. Interactive map is future work.
+- No paid services, tracking scripts or accounts. Version 0.3 uses attributed external images only on selected profiles. Interactive map is future work.
 
 Research public professional affiliations. Prefer official restaurant and chef sites, and official network pages for competition achievements. Preserve former affiliations; do not infer physical presence. Verify role and operating status separately.
 
