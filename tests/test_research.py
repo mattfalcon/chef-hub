@@ -29,6 +29,7 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(self.review.reached, 0)
 
     def test_new_venue_and_escaped_html(self):
+        self.review.directory_pages.add(self.url)
         self.review.inspect(self.url, """
           <h1>Welcome to our restaurants in New Orleans.</h1>
           <script type="application/ld+json">{"@graph":[
@@ -71,6 +72,22 @@ class ResearchTests(unittest.TestCase):
         self.assertIn("Possible closure", self.kinds())
         self.assertTrue(any(row["subject"] == "Matt Peters" and row["kind"] == "Find venue"
                             for row in self.review.tasks.values()))
+
+    def test_roundup_does_not_transfer_unrelated_closure_or_ownership(self):
+        url = "https://nola.eater.com/maps/restaurant-roundup"
+        self.review.sources[url].add("Emeril Lagasse / The Café by Emeril")
+        self.review.inspect(url, """
+            <p>The Café by Emeril opens. Elsewhere, Upperline closed for good in 2021.</p>
+            <script type="application/ld+json">[{"@type":"Restaurant","name":"Upperline"},
+            {"@type":"Restaurant","name":"Another Business"}]</script>""")
+        self.assertEqual(self.kinds(), [])
+        self.assertEqual(self.review.reached, 1)
+
+    def test_shared_site_does_not_flag_an_existing_sibling_branch(self):
+        self.review.source_venues[self.url].add("barbuto")
+        self.review.candidate({"name":"Barbuto Brooklyn", "address":{
+            "streetAddress":"60 Furman", "addressLocality":"Brooklyn"}}, self.url, "Barbuto")
+        self.assertEqual(self.kinds(), [])
 
     def test_staleness(self):
         self.review.age({"reviewed_on":"2026-10-01", "source":self.url}, "Fresh", "Address")

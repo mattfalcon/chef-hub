@@ -166,7 +166,10 @@ class Review:
         self.chefs = {r["id"]: r for r in read("chefs")}
         self.venues = {r["id"]: r for r in read("venues")}
         self.addresses = {r["venue_id"]: r for r in read("locations")}
+        self.directory_pages = {r["source"] for records in (self.chefs, self.venues, self.addresses)
+                                for r in records.values()}
         self.names = {normalize(v["name"]) for v in self.venues.values()}
+        self.branches = {(normalize(v["name"]), normalize(v["city"])) for v in self.venues.values()}
         self.cities = {normalize(v["city"]) for v in self.venues.values()}
         self.source_venues = defaultdict(set)
         self.feeds = {url: city for city, url in FEEDS.items()}
@@ -240,6 +243,9 @@ class Review:
         address = address if isinstance(address, dict) else {}
         city = normalize(str(address.get("addressLocality", "")))
         street = str(address.get("streetAddress", ""))
+        if (key, city) in self.branches and not any(
+                normalize(self.venues[k]["name"]) == key for k in self.source_venues[url]):
+            return
         # Restaurant sites often append a local branch name, hotel or chef credit.
         # Check the address first so a second branch can still surface as a lead.
         matches = [k for k in self.source_venues[url] if
@@ -271,11 +277,17 @@ class Review:
                 text = page.text
                 if CHALLENGE.search(text[:200]) or len(text) < 35:
                     raise ValueError("No readable page or access challenge")
-                match = CLOSURE.search(text)
-                if match:
-                    self.flag(1, "Possible closure", subject, "Page mentions “" + match[0] + "”. Check which branch.", url)
-                for candidate in restaurants(page.schemas):
-                    self.candidate(candidate, url, subject)
+                entries = list(restaurants(page.schemas))
+                # Editorial lists provide leads, but one restaurant's news or ownership
+                # cannot be projected onto the other businesses in the same article.
+                roundup = "/maps/" in urlsplit(url).path or (
+                    len(entries) > 1 and url not in self.directory_pages)
+                if not roundup:
+                    match = CLOSURE.search(text)
+                    if match:
+                        self.flag(1, "Possible closure", subject, "Page mentions “" + match[0] + "”. Check which branch.", url)
+                    for candidate in entries:
+                        self.candidate(candidate, url, subject)
             self.reached += 1
         except Exception as exc:
             self.flag(3, "Source unavailable", subject, str(exc)[:160], url)
