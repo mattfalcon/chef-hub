@@ -1,10 +1,1726 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chef Hub — Follow the talent</title><style>
 :root{--ink:#252a23;--muted:#676c62;--paper:#f7f4ed;--green:#233a2e;--line:#dedbd1;--gold:#c7a46d}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,sans-serif}a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}header{background:var(--green);color:#f9f5eb;padding:20px max(5vw,20px) 42px}nav{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid #ffffff26;padding-bottom:20px}.brand{font: bold 25px Georgia,serif;letter-spacing:-1px}.eyebrow{text-transform:uppercase;letter-spacing:2.5px;font-size:10px;font-weight:700;color:#c4a773}.hero{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end;padding-top:36px;max-width:1200px;margin:auto}h1,h2,h3,p{margin:0}h1{font:normal clamp(40px,7vw,82px)/.98 Georgia,serif;letter-spacing:-2px;max-width:700px;margin:12px 0 18px}.hero p{color:#d7ded5;max-width:610px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:18px 0}.stats div{border-left:1px solid #ffffff40;padding-left:14px}.stats strong{display:block;font:30px Georgia,serif}.stats small{font-size:11px;color:#d7ded5}main{max-width:1320px;margin:auto;padding:26px max(4vw,16px) 45px}.update{display:flex;gap:14px;align-items:center;border-bottom:1px solid var(--line);padding:0 0 21px}.update .stamp{flex:none;color:#8b502d;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px}.update p{font-size:14px}.update a{color:#704e30}.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:25px 0 12px}.search{flex:1;min-width:200px}input,select{padding:11px 12px;border:1px solid var(--line);border-radius:7px;background:#fffdf9;color:var(--ink);width:100%}select{width:auto;max-width:100%}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.tabs button,.switch button{border:1px solid var(--line);border-radius:30px;background:transparent;padding:8px 13px;color:var(--ink);font-size:13px}.tabs button[aria-pressed=true],.switch button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}.results{display:flex;justify-content:space-between;align-items:center;margin:24px 0 14px;gap:10px}.results h2{font:normal 29px Georgia,serif}.results span{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:14px}.card{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);background:#fffdf9;border-radius:9px;padding:19px;min-width:0}.cardtop{display:flex;align-items:flex-start;gap:12px}.monogram{display:grid;place-items:center;width:50px;height:50px;flex:none;background:#e4e9db;color:var(--green);font:22px Georgia,serif;border-radius:50%}.card h3{font:normal 23px/1.1 Georgia,serif}.cardtop .sub{font-size:12px;color:var(--muted);margin-top:5px}.cardtop>div:nth-child(2){flex:1}.save{border:0;background:transparent;color:#777;font-size:22px;padding:0 3px;line-height:1}.save[aria-pressed=true]{color:#8b502d}.chips{display:flex;flex-wrap:wrap;gap:5px}.chip{background:#eeeae0;color:#53594b;border-radius:3px;padding:3px 7px;font-size:10px;font-weight:700}.chip.champ{background:#e7ddc7;color:#5c471f}.venues{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:9px}.venue{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:start}.venue strong{font-size:14px}.meta{font-size:12px;color:var(--muted)}.source{font-size:12px;color:#385d46;text-decoration:underline;text-underline-offset:2px}.status{font-size:10px;text-transform:uppercase;font-weight:700;letter-spacing:.4px;color:#536747}.status.former,.status.review,.status.planned{color:#98603b}.note{font-size:12px;color:var(--muted)}details{font-size:12px;color:var(--muted)}summary{cursor:pointer}.cardfooter{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}.empty{padding:40px;text-align:center;border:1px dashed var(--line);color:var(--muted);grid-column:1/-1}footer{padding:20px max(4vw,16px);border-top:1px solid var(--line);color:var(--muted);font-size:12px;max-width:1320px;margin:auto}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #b27f35;outline-offset:3px}@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:25px;gap:7px}.stats{padding:5px 0}.stats strong{font-size:26px}.bar select{flex:1}.update{align-items:flex-start}.grid{grid-template-columns:1fr}.results h2{font-size:25px}}
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite Top Chef alumni, Tournament of Champions contenders and culinary icons.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main><section class="update"><span class="stamp">2026 update</span><p>Mei Lin stepped away from 88 Club and Daybird in April. Both are now shown as former affiliations, not places to find her. <a href="https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip" target="_blank" rel="noopener">Read source ↗</a></p></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, cities…" aria-label="Search directory"></div><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button></div></div><section class="grid" id="cards"></section></main><footer>Seed review: December 28, 2026. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites are stored only in this browser when supported.</footer><script id="data" type="application/json">{"as_of": "2026-12-28", "chefs": [{"id": "bryan", "name": "Bryan Voltaggio", "tags": ["Top Chef alum", "TOC champion"], "distinction": "TOC VII champion · Top Chef finalist", "source": "https://press.wbd.com/us/media-release/food-networks-tournament-champions-crowns-new-winner", "note": "", "featured": true}, {"id": "michael", "name": "Michael Voltaggio", "tags": ["Top Chef winner", "TOC alum"], "distinction": "Top Chef S6 winner", "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers", "note": "", "featured": true}, {"id": "mei", "name": "Mei Lin", "tags": ["Top Chef winner", "TOC champion"], "distinction": "Top Chef S12 · TOC IV winner", "source": "https://www.meihlin.com/about", "note": "Left both prior restaurant partnerships in April 2026; no new permanent venue established in this review.", "featured": true}, {"id": "casey", "name": "Casey Thompson", "tags": ["Top Chef alum", "TOC alum"], "distinction": "Top Chef fan favorite", "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/", "note": "", "featured": true}, {"id": "brooke", "name": "Brooke Williamson", "tags": ["Top Chef winner", "TOC champion"], "distinction": "Top Chef S14 · TOC I winner", "source": "https://www.chefbrookewilliamson.com/bio", "note": "", "featured": true}, {"id": "maneet", "name": "Maneet Chauhan", "tags": ["TOC champion"], "distinction": "TOC II & V winner", "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027", "note": "", "featured": true}, {"id": "tiffani", "name": "Tiffani Faison", "tags": ["Top Chef alum", "TOC champion"], "distinction": "TOC III winner", "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027", "note": "", "featured": true}, {"id": "antonia", "name": "Antonia Lofaso", "tags": ["Top Chef alum", "TOC champion"], "distinction": "TOC VI winner", "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027", "note": "", "featured": true}, {"id": "stephanie", "name": "Stephanie Izard", "tags": ["Top Chef winner", "TOC alum"], "distinction": "Top Chef S4 · Iron Chef Gauntlet winner", "source": "https://stephanieizard.com/about/", "note": "", "featured": false}, {"id": "richard", "name": "Richard Blais", "tags": ["Top Chef winner"], "distinction": "Top Chef S8 winner", "source": "https://www.richardblais.net/", "note": "", "featured": false}, {"id": "melissa", "name": "Melissa King", "tags": ["Top Chef winner"], "distinction": "Top Chef S17 winner", "source": "https://www.chefmelissaking.com/", "note": "No permanent restaurant identified from the reviewed sources.", "featured": false}, {"id": "kevin", "name": "Kevin Gillespie", "tags": ["Top Chef alum"], "distinction": "Top Chef S6 fan favorite", "source": "https://www.bravotv.com/people/kevin-gillespie", "note": "", "featured": false}, {"id": "gordon", "name": "Gordon Ramsay", "tags": ["Culinary icon"], "distinction": "International restaurant group", "source": "https://www.gordonramsayrestaurants.com/en/us/about", "note": "", "featured": false}, {"id": "thomas", "name": "Thomas Keller", "tags": ["Culinary icon"], "distinction": "Fine dining restaurateur", "source": "https://thomaskeller.com/biography/", "note": "", "featured": false}, {"id": "grant", "name": "Grant Achatz", "tags": ["Culinary icon"], "distinction": "Modernist fine dining", "source": "https://www.alinearestaurant.com/", "note": "", "featured": false}, {"id": "daniel", "name": "Daniel Boulud", "tags": ["Culinary icon"], "distinction": "International fine dining group", "source": "https://www.danielboulud.com/team", "note": "", "featured": false}, {"id": "buddha", "name": "Buddha Lo", "tags": ["Top Chef winner"], "distinction": "Top Chef S19 & S20 winner", "source": "https://husony.com/our-team/", "note": "", "featured": false}, {"id": "kristen", "name": "Kristen Kish", "tags": ["Top Chef winner"], "distinction": "Top Chef S10 winner & host", "source": "https://www.bravotv.com/people/kristen-kish", "note": "", "featured": false}, {"id": "rhoda", "name": "Rhoda Magbitang", "tags": ["Top Chef winner"], "distinction": "Top Chef S23 winner", "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/", "note": "", "featured": false}, {"id": "tristen", "name": "Tristen Epps", "tags": ["Top Chef winner"], "distinction": "Top Chef S22 winner", "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-22-winner-revealed-details", "note": "Buboy is an announced concept; opening not verified here.", "featured": false}, {"id": "sara", "name": "Sara Bradley", "tags": ["Top Chef alum", "TOC alum"], "distinction": "Top Chef and TOC finalist", "source": "https://freighthousefood.com/about-freight-house/", "note": "", "featured": false}, {"id": "evelyn", "name": "Evelyn García", "tags": ["Top Chef alum"], "distinction": "Top Chef finalist · 2026 Beard award", "source": "https://www.houston.org/news/houston-chefs-bring-home-two-james-beard-awards/", "note": "", "featured": false}, {"id": "shota", "name": "Shota Nakajima", "tags": ["Top Chef alum", "TOC alum"], "distinction": "Top Chef S18 fan favorite", "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/", "note": "Taku ended its run in 2025 according to the festival biography; future venue to research.", "featured": false}, {"id": "britt", "name": "Britt Rescigno", "tags": ["TOC alum"], "distinction": "Recurring TOC semifinalist", "source": "https://www.foodnetwork.com/profiles/talent/britt-rescigno/bio", "note": "", "featured": false}, {"id": "karen", "name": "Karen Akunowicz", "tags": ["Top Chef alum", "TOC alum"], "distinction": "James Beard winner", "source": "https://www.foxandtheknife.com/chef-karen", "note": "", "featured": false}, {"id": "eric", "name": "Eric Adjepong", "tags": ["Top Chef alum"], "distinction": "Top Chef finalist", "source": "https://www.elminarestaurant.com/about", "note": "", "featured": false}, {"id": "dale", "name": "Dale Talde", "tags": ["Top Chef alum", "TOC alum"], "distinction": "Top Chef alum · restaurateur", "source": "https://www.daletalde.com/bio", "note": "", "featured": false}, {"id": "jet", "name": "Jet Tila", "tags": ["TOC alum"], "distinction": "Food Network mainstay", "source": "https://www.foodnetwork.com/profiles/talent/jet-tila", "note": "", "featured": false}, {"id": "amanda", "name": "Amanda Freitag", "tags": ["TOC alum"], "distinction": "Chopped judge · TOC contender", "source": "https://www.foodnetwork.com/shows/tournament-of-champions/meet-the-chefs-competing-in-tournament-of-champions-season-six", "note": "Restaurant and event research pending.", "featured": false}, {"id": "tobias", "name": "Tobias Dorzon", "tags": ["TOC alum"], "distinction": "TOC contender · restaurateur", "source": "https://www.foodnetwork.com/shows/tournament-of-champions/meet-the-chefs-competing-in-tournament-of-champions-season-six", "note": "Current restaurant affiliation research pending.", "featured": false}, {"id": "claudette", "name": "Claudette Zepeda", "tags": ["Top Chef alum", "TOC alum"], "distinction": "James Beard semifinalist", "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii", "note": "Current restaurant affiliation research pending.", "featured": false}], "venues": [{"id": "wye", "name": "Wye Oak Tavern", "city": "Frederick", "state": "MD", "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers"}, {"id": "steak", "name": "Voltaggio Brothers Steak House", "city": "Oxon Hill", "state": "MD", "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN"}, {"id": "88", "name": "88 Club", "city": "Beverly Hills", "state": "CA", "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip"}, {"id": "daybird", "name": "Daybird", "city": "Los Angeles", "state": "CA", "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip"}, {"id": "duchess", "name": "Duchess", "city": "Fort Worth", "state": "TX", "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/"}, {"id": "playa", "name": "Playa Provisions", "city": "Playa del Rey", "state": "CA", "source": "https://www.playaprovisions.com/contactinfo"}, {"id": "chauhan", "name": "Chauhan Ale & Masala House", "city": "Nashville", "state": "TN", "source": "https://www.chauhannashville.com/about"}, {"id": "sweet", "name": "Sweet Cheeks Q", "city": "Boston", "state": "MA", "source": "https://www.tiffanifaison.com/about"}, {"id": "fool", "name": "Fool’s Errand", "city": "Boston", "state": "MA", "source": "https://www.tiffanifaison.com/about"}, {"id": "scopa", "name": "Scopa Italian Roots", "city": "Venice", "state": "CA", "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"}, {"id": "black", "name": "Black Market Liquor Bar", "city": "Studio City", "state": "CA", "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"}, {"id": "dama", "name": "DAMA", "city": "Los Angeles", "state": "CA", "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"}, {"id": "goat", "name": "Girl & the Goat", "city": "Chicago", "state": "IL", "source": "https://www.bokagrp.com/stephanie-izard"}, {"id": "goatla", "name": "Girl & the Goat", "city": "Los Angeles", "state": "CA", "source": "https://www.bokagrp.com/stephanie-izard"}, {"id": "little", "name": "Little Goat Diner", "city": "Chicago", "state": "IL", "source": "https://www.bokagrp.com/stephanie-izard"}, {"id": "duck", "name": "Duck Duck Goat", "city": "Chicago", "state": "IL", "source": "https://www.bokagrp.com/stephanie-izard"}, {"id": "cab", "name": "Cabra", "city": "Chicago", "state": "IL", "source": "https://www.bokagrp.com/stephanie-izard"}, {"id": "valley", "name": "Valley Goat", "city": "Sunnyvale", "state": "CA", "source": "https://www.bokagrp.com/stephanie-izard"}, {"id": "ember", "name": "Ember & Rye", "city": "Carlsbad", "state": "CA", "source": "https://www.richardblais.net/"}, {"id": "flamingo", "name": "Four Flamingos", "city": "Orlando", "state": "FL", "source": "https://www.richardblais.net/"}, {"id": "kestrel", "name": "Kestrel", "city": "Indian Wells", "state": "CA", "source": "https://www.richardblais.net/"}, {"id": "gun", "name": "Gunshow", "city": "Atlanta", "state": "GA", "source": "https://gunshowatl.com/atlanta-glenwood-park-gunshow-about"}, {"id": "hell", "name": "Hell’s Kitchen", "city": "Las Vegas", "state": "NV", "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"}, {"id": "burger", "name": "Gordon Ramsay Burger", "city": "Chicago", "state": "IL", "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"}, {"id": "lake", "name": "Gordon Ramsay Steak", "city": "Lake Charles", "state": "LA", "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"}, {"id": "laundry", "name": "The French Laundry", "city": "Yountville", "state": "CA", "source": "https://thomaskeller.com/biography/"}, {"id": "perse", "name": "Per Se", "city": "New York", "state": "NY", "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/"}, {"id": "alinea", "name": "Alinea", "city": "Chicago", "state": "IL", "source": "https://www.alinearestaurant.com/"}, {"id": "danielny", "name": "DANIEL", "city": "New York", "state": "NY", "source": "https://www.danielboulud.com/restaurants"}, {"id": "pavillon", "name": "Le Pavillon", "city": "New York", "state": "NY", "source": "https://www.danielboulud.com/restaurants"}, {"id": "tete", "name": "La Tête d’Or", "city": "New York", "state": "NY", "source": "https://www.danielboulud.com/restaurants"}, {"id": "huso", "name": "Huso", "city": "New York", "state": "NY", "source": "https://husony.com/our-team/"}, {"id": "arlo", "name": "Arlo Grey", "city": "Austin", "state": "TX", "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/"}, {"id": "canoe", "name": "CanoeHouse", "city": "Kohala Coast", "state": "HI", "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/"}, {"id": "buboy", "name": "Buboy", "city": "Houston", "state": "TX", "source": "https://www.oneelevate.com/culinary/tristen-epps"}, {"id": "freight", "name": "Freight House", "city": "Paducah", "state": "KY", "source": "https://freighthousefood.com/about-freight-house/"}, {"id": "jun", "name": "Jūn", "city": "Houston", "state": "TX", "source": "https://www.chefevelyngarcia.com/about"}, {"id": "taku", "name": "Taku", "city": "Seattle", "state": "WA", "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/"}, {"id": "fiamma", "name": "Fiamma", "city": "Ketchum", "state": "ID", "source": "https://fiammasunvalley.com/"}, {"id": "fox", "name": "Fox & the Knife", "city": "Boston", "state": "MA", "source": "https://www.foxandtheknife.com/chef-karen"}, {"id": "volpe", "name": "Bar Volpe", "city": "Boston", "state": "MA", "source": "https://www.karenakunowicz.com/about"}, {"id": "elmina", "name": "Elmina", "city": "Washington", "state": "DC", "source": "https://www.elminarestaurant.com/about"}, {"id": "goose", "name": "Goosefeather", "city": "Tarrytown", "state": "NY", "source": "https://www.goosefeatherny.com/about"}, {"id": "dragon", "name": "Dragon Tiger Noodle Co.", "city": "Las Vegas", "state": "NV", "source": "https://sobewff.org/personality/tila-jet/"}], "affiliations": [{"chef_id": "bryan", "venue_id": "wye", "role": "Executive chef", "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "michael", "venue_id": "wye", "role": "Culinary collaborator", "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "bryan", "venue_id": "steak", "role": "Restaurant venture", "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "michael", "venue_id": "steak", "role": "Restaurant venture", "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "mei", "venue_id": "88", "role": "Former partner", "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip", "status": "former", "note": "Departed April 2026; concept later replaced by Tiger Tiger.", "event_date": "2026-04", "reviewed_on": "2026-12-28"}, {"chef_id": "mei", "venue_id": "daybird", "role": "Former partner", "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip", "status": "former", "note": "Departed April 2026.", "event_date": "2026-04", "reviewed_on": "2026-12-28"}, {"chef_id": "casey", "venue_id": "duchess", "role": "Consulting chef", "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "brooke", "venue_id": "playa", "role": "Co-executive chef / owner", "source": "https://www.playaprovisions.com/contactinfo", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "maneet", "venue_id": "chauhan", "role": "Co-owner / executive chef", "source": "https://www.chauhannashville.com/about", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "tiffani", "venue_id": "sweet", "role": "Restaurant group", "source": "https://www.tiffanifaison.com/about", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "tiffani", "venue_id": "fool", "role": "Restaurant group", "source": "https://www.tiffanifaison.com/about", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "antonia", "venue_id": "scopa", "role": "Owner / executive chef", "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "antonia", "venue_id": "black", "role": "Owner / executive chef", "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "antonia", "venue_id": "dama", "role": "Owner / executive chef", "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "stephanie", "venue_id": "goat", "role": "Chef partner", "source": "https://www.bokagrp.com/stephanie-izard", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "stephanie", "venue_id": "goatla", "role": "Chef partner", "source": "https://www.bokagrp.com/stephanie-izard", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "stephanie", "venue_id": "little", "role": "Chef partner", "source": "https://www.bokagrp.com/stephanie-izard", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "stephanie", "venue_id": "duck", "role": "Chef partner", "source": "https://www.bokagrp.com/stephanie-izard", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "stephanie", "venue_id": "cab", "role": "Chef partner", "source": "https://www.bokagrp.com/stephanie-izard", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "stephanie", "venue_id": "valley", "role": "Chef partner", "source": "https://www.bokagrp.com/stephanie-izard", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "richard", "venue_id": "ember", "role": "Culinary concept", "source": "https://www.richardblais.net/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "richard", "venue_id": "flamingo", "role": "Culinary concept", "source": "https://www.richardblais.net/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "richard", "venue_id": "kestrel", "role": "Culinary concept", "source": "https://www.richardblais.net/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "kevin", "venue_id": "gun", "role": "Founder", "source": "https://gunshowatl.com/atlanta-glenwood-park-gunshow-about", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "gordon", "venue_id": "hell", "role": "Brand affiliation", "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "gordon", "venue_id": "burger", "role": "Brand affiliation", "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "gordon", "venue_id": "lake", "role": "Brand affiliation", "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "thomas", "venue_id": "laundry", "role": "Chef proprietor", "source": "https://thomaskeller.com/biography/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "thomas", "venue_id": "perse", "role": "Chef proprietor", "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "grant", "venue_id": "alinea", "role": "Chef / founder", "source": "https://www.alinearestaurant.com/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "daniel", "venue_id": "danielny", "role": "Chef / restaurant group", "source": "https://www.danielboulud.com/restaurants", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "daniel", "venue_id": "pavillon", "role": "Chef / restaurant group", "source": "https://www.danielboulud.com/restaurants", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "daniel", "venue_id": "tete", "role": "Chef / restaurant group", "source": "https://www.danielboulud.com/restaurants", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "buddha", "venue_id": "huso", "role": "Executive chef / co-owner", "source": "https://husony.com/our-team/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "kristen", "venue_id": "arlo", "role": "Chef partner", "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/", "status": "listed", "note": "Alejandro Munoz is listed as executive chef.", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "rhoda", "venue_id": "canoe", "role": "Executive chef (June 2026 announcement)", "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/", "status": "review", "note": "Dated appointment evidence; reconfirm current role.", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "tristen", "venue_id": "buboy", "role": "Announced concept", "source": "https://www.oneelevate.com/culinary/tristen-epps", "status": "planned", "note": "Opening not verified.", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "sara", "venue_id": "freight", "role": "Owner / operator", "source": "https://freighthousefood.com/about-freight-house/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "evelyn", "venue_id": "jun", "role": "Chef / co-owner", "source": "https://www.chefevelyngarcia.com/about", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "shota", "venue_id": "taku", "role": "Former operator", "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/", "status": "former", "note": "Operated through 2025 according to festival bio.", "event_date": "2025", "reviewed_on": "2026-12-28"}, {"chef_id": "britt", "venue_id": "fiamma", "role": "Co-founder", "source": "https://fiammasunvalley.com/", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "karen", "venue_id": "fox", "role": "Chef / owner", "source": "https://www.foxandtheknife.com/chef-karen", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "karen", "venue_id": "volpe", "role": "Chef / owner", "source": "https://www.karenakunowicz.com/about", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "eric", "venue_id": "elmina", "role": "Culinary founder", "source": "https://www.elminarestaurant.com/about", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "dale", "venue_id": "goose", "role": "Culinary partner", "source": "https://www.goosefeatherny.com/about", "status": "listed", "note": "", "event_date": "", "reviewed_on": "2026-12-28"}, {"chef_id": "jet", "venue_id": "dragon", "role": "Managing partner", "source": "https://sobewff.org/personality/tila-jet/", "status": "review", "note": "Confirm individual branch and current operation.", "event_date": "", "reviewed_on": "2026-12-28"}]}</script><script>
+
+header{background:radial-gradient(ellipse at 84% 10%,#47634e 0,transparent 55%),#20372b;padding-bottom:50px}nav{max-width:1200px;margin:auto}.hero{padding-top:48px}.brand{font-size:29px}.stats strong{color:#f2e2bd}.update{padding:15px 18px;background:#eee9dc;border:1px solid #e4dac8;border-radius:8px;margin-bottom:24px}.discover{margin:26px 0 20px}.discover h2{font:normal 26px Georgia,serif;margin-bottom:4px}.discover p{font-size:13px;color:var(--muted);margin-bottom:12px}.destinations{display:flex;gap:8px;flex-wrap:wrap}.destinations button{border:1px solid #d7d9cd;background:#fffdf9;border-radius:6px;padding:10px 14px;text-align:left;color:var(--green);font-weight:650}.destinations button small{display:block;font-size:11px;color:var(--muted);font-weight:400}.destinations button[aria-pressed=true]{background:var(--green);color:white}.destinations button[aria-pressed=true] small{color:#f4eadd}.card{box-shadow:0 3px 12px #263c2b09;border-radius:12px;padding:22px}.cardtop{align-items:center}.monogram{border-radius:12px;width:62px;height:62px;font-size:26px;background:linear-gradient(145deg,#e1e8d8,#cdd8c3)}.chip{border-radius:20px;padding:4px 9px}.venue{padding:7px 0;border-bottom:1px dotted #e4e1d6}.venue:last-child{border:0}.research{border-left:3px solid #b69c72;padding:9px 12px;background:#f5f1e8}.clear{border:1px solid var(--line);padding:10px 14px;border-radius:7px;background:transparent;color:var(--green)}.version{font-size:10px;color:#c4a773;margin-left:7px;letter-spacing:1px}@media(max-width:720px){header{padding-bottom:30px}.hero{padding-top:27px}.card{padding:17px}.destinations button{flex:1 0 28%;padding:8px}}
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.2</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite Top Chef alumni, Tournament of Champions contenders and culinary icons.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main><section class="update"><span class="stamp">2026 update</span><p>Mei Lin stepped away from 88 Club and Daybird in April. Both are now shown as former affiliations, not places to find her. <a href="https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip" target="_blank" rel="noopener">Read source ↗</a></p></section><section class="discover"><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, cities…" aria-label="Search directory"></div><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button></div></div><section class="grid" id="cards"></section></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites are stored only in this browser when supported.</footer><script id="data" type="application/json">{
+  "as_of": "2026-12-29",
+  "chefs": [
+    {
+      "id": "bryan",
+      "name": "Bryan Voltaggio",
+      "tags": [
+        "Top Chef alum",
+        "TOC champion"
+      ],
+      "distinction": "TOC VII champion · Top Chef finalist",
+      "source": "https://press.wbd.com/us/media-release/food-networks-tournament-champions-crowns-new-winner",
+      "note": "",
+      "featured": true
+    },
+    {
+      "id": "michael",
+      "name": "Michael Voltaggio",
+      "tags": [
+        "Top Chef winner",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef S6 winner",
+      "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers",
+      "note": "",
+      "featured": true
+    },
+    {
+      "id": "mei",
+      "name": "Mei Lin",
+      "tags": [
+        "Top Chef winner",
+        "TOC champion"
+      ],
+      "distinction": "Top Chef S12 · TOC IV winner",
+      "source": "https://www.meihlin.com/about",
+      "note": "Left both prior restaurant partnerships in April 2026; no new permanent venue established in this review.",
+      "featured": true
+    },
+    {
+      "id": "casey",
+      "name": "Casey Thompson",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef fan favorite",
+      "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/",
+      "note": "",
+      "featured": true
+    },
+    {
+      "id": "brooke",
+      "name": "Brooke Williamson",
+      "tags": [
+        "Top Chef winner",
+        "TOC champion"
+      ],
+      "distinction": "Top Chef S14 · TOC I winner",
+      "source": "https://www.chefbrookewilliamson.com/bio",
+      "note": "",
+      "featured": true
+    },
+    {
+      "id": "maneet",
+      "name": "Maneet Chauhan",
+      "tags": [
+        "TOC champion"
+      ],
+      "distinction": "TOC II & V winner",
+      "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027",
+      "note": "",
+      "featured": true
+    },
+    {
+      "id": "tiffani",
+      "name": "Tiffani Faison",
+      "tags": [
+        "Top Chef alum",
+        "TOC champion"
+      ],
+      "distinction": "TOC III winner",
+      "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027",
+      "note": "",
+      "featured": true
+    },
+    {
+      "id": "antonia",
+      "name": "Antonia Lofaso",
+      "tags": [
+        "Top Chef alum",
+        "TOC champion"
+      ],
+      "distinction": "TOC VI winner",
+      "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027",
+      "note": "",
+      "featured": true
+    },
+    {
+      "id": "stephanie",
+      "name": "Stephanie Izard",
+      "tags": [
+        "Top Chef winner",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef S4 · Iron Chef Gauntlet winner",
+      "source": "https://stephanieizard.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "richard",
+      "name": "Richard Blais",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S8 winner",
+      "source": "https://www.richardblais.net/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "melissa",
+      "name": "Melissa King",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S17 winner",
+      "source": "https://www.chefmelissaking.com/",
+      "note": "No permanent restaurant identified from the reviewed sources.",
+      "featured": false
+    },
+    {
+      "id": "kevin",
+      "name": "Kevin Gillespie",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef S6 fan favorite",
+      "source": "https://www.bravotv.com/people/kevin-gillespie",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "gordon",
+      "name": "Gordon Ramsay",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "International restaurant group",
+      "source": "https://www.gordonramsayrestaurants.com/en/us/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "thomas",
+      "name": "Thomas Keller",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Fine dining restaurateur",
+      "source": "https://thomaskeller.com/biography/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "grant",
+      "name": "Grant Achatz",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Modernist fine dining",
+      "source": "https://www.alinearestaurant.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel Boulud",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "International fine dining group",
+      "source": "https://www.danielboulud.com/team",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "buddha",
+      "name": "Buddha Lo",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S19 & S20 winner",
+      "source": "https://husony.com/our-team/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kristen",
+      "name": "Kristen Kish",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S10 winner & host",
+      "source": "https://www.bravotv.com/people/kristen-kish",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "rhoda",
+      "name": "Rhoda Magbitang",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S23 winner",
+      "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tristen",
+      "name": "Tristen Epps",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S22 winner",
+      "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-22-winner-revealed-details",
+      "note": "Buboy is an announced concept; opening not verified here.",
+      "featured": false
+    },
+    {
+      "id": "sara",
+      "name": "Sara Bradley",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef and TOC finalist",
+      "source": "https://freighthousefood.com/about-freight-house/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "evelyn",
+      "name": "Evelyn García",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef finalist · 2026 Beard award",
+      "source": "https://www.houston.org/news/houston-chefs-bring-home-two-james-beard-awards/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "shota",
+      "name": "Shota Nakajima",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef S18 fan favorite",
+      "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/",
+      "note": "Taku ended its run in 2025 according to the festival biography; future venue to research.",
+      "featured": false
+    },
+    {
+      "id": "britt",
+      "name": "Britt Rescigno",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Recurring TOC semifinalist",
+      "source": "https://www.foodnetwork.com/profiles/talent/britt-rescigno/bio",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "karen",
+      "name": "Karen Akunowicz",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "James Beard winner",
+      "source": "https://www.foxandtheknife.com/chef-karen",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "eric",
+      "name": "Eric Adjepong",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef finalist",
+      "source": "https://www.elminarestaurant.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "dale",
+      "name": "Dale Talde",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef alum · restaurateur",
+      "source": "https://www.daletalde.com/bio",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jet",
+      "name": "Jet Tila",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Food Network mainstay",
+      "source": "https://www.foodnetwork.com/profiles/talent/jet-tila",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "amanda",
+      "name": "Amanda Freitag",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Chopped judge · TOC contender",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/meet-the-chefs-competing-in-tournament-of-champions-season-six",
+      "note": "Restaurant and event research pending.",
+      "featured": false
+    },
+    {
+      "id": "tobias",
+      "name": "Tobias Dorzon",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "TOC contender · restaurateur",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/meet-the-chefs-competing-in-tournament-of-champions-season-six",
+      "note": "Current restaurant affiliation research pending.",
+      "featured": false
+    },
+    {
+      "id": "claudette",
+      "name": "Claudette Zepeda",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "James Beard semifinalist",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Current restaurant affiliation research pending.",
+      "featured": false
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Barnard Clark",
+      "tags": [
+        "Top Chef winner",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef S16 winner",
+      "source": "https://chefkbc.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "hosea",
+      "name": "Hosea Rosenberg",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S5 winner",
+      "source": "https://www.blackbelly.com/restaurant",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "nicholas",
+      "name": "Nicholas Elmi",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S11 winner",
+      "source": "https://www.larkpa.com/about",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "joe-flamm",
+      "name": "Joe Flamm",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S15 winner",
+      "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jeremy",
+      "name": "Jeremy Ford",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S13 winner",
+      "source": "https://www.stubbornseed.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "danny",
+      "name": "Danny Garcia",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S21 winner",
+      "source": "https://www.bravotv.com/the-daily-dish/who-got-eliminated-top-chef-season-21",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "dan-jacobs",
+      "name": "Dan Jacobs",
+      "tags": [
+        "Top Chef alum",
+        "TOC qualifier"
+      ],
+      "distinction": "Top Chef finalist",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tim-love",
+      "name": "Tim Love",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Restaurateur and Iron Chef competitor",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kevin-lee",
+      "name": "Kevin Lee",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Food Network competition winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos Anthony",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Cutthroat Kitchen winner",
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "brian-malarkey",
+      "name": "Brian Malarkey",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef finalist",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "david-viana",
+      "name": "David Viana",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Chef and restaurateur",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "viet",
+      "name": "Viet Pham",
+      "tags": [
+        "TOC qualifier"
+      ],
+      "distinction": "Iron Chef America competitor",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "marcel",
+      "name": "Marcel Vigneron",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "24 in 24 inaugural winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "shirley",
+      "name": "Shirley Chung",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "House of Knives winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "nini",
+      "name": "Nini Nguyen",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Chef and cookbook author",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "joe-sasto",
+      "name": "Joe Sasto",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Television competition veteran",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "lee-anne",
+      "name": "Lee Anne Wong",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Chef and culinary producer",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "rocco",
+      "name": "Rocco DiSpirito",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Television chef and author",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "alex",
+      "name": "Alex Guarnaschelli",
+      "tags": [
+        "TOC alum",
+        "Culinary icon"
+      ],
+      "distinction": "The Next Iron Chef winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jose",
+      "name": "Jose Garces",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Iron Chef and restaurateur",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "marc",
+      "name": "Marc Murphy",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Chopped judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "chris-cosentino",
+      "name": "Chris Cosentino",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Chef and competition veteran",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "jonathon",
+      "name": "Jonathon Sawyer",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "24 in 24 S2 winner",
+      "source": "https://chefjonathonsawyer.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "ashleigh",
+      "name": "Ashleigh Shanti",
+      "tags": [
+        "TOC qualifier"
+      ],
+      "distinction": "James Beard media award recipient",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    }
+  ],
+  "venues": [
+    {
+      "id": "wye",
+      "name": "Wye Oak Tavern",
+      "city": "Frederick",
+      "state": "MD",
+      "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers"
+    },
+    {
+      "id": "steak",
+      "name": "Voltaggio Brothers Steak House",
+      "city": "Oxon Hill",
+      "state": "MD",
+      "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN"
+    },
+    {
+      "id": "88",
+      "name": "88 Club",
+      "city": "Beverly Hills",
+      "state": "CA",
+      "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip"
+    },
+    {
+      "id": "daybird",
+      "name": "Daybird",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip"
+    },
+    {
+      "id": "duchess",
+      "name": "Duchess",
+      "city": "Fort Worth",
+      "state": "TX",
+      "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/"
+    },
+    {
+      "id": "playa",
+      "name": "Playa Provisions",
+      "city": "Playa del Rey",
+      "state": "CA",
+      "source": "https://www.playaprovisions.com/contactinfo"
+    },
+    {
+      "id": "chauhan",
+      "name": "Chauhan Ale & Masala House",
+      "city": "Nashville",
+      "state": "TN",
+      "source": "https://www.chauhannashville.com/about"
+    },
+    {
+      "id": "sweet",
+      "name": "Sweet Cheeks Q",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.tiffanifaison.com/about"
+    },
+    {
+      "id": "fool",
+      "name": "Fool’s Errand",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.tiffanifaison.com/about"
+    },
+    {
+      "id": "scopa",
+      "name": "Scopa Italian Roots",
+      "city": "Venice",
+      "state": "CA",
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"
+    },
+    {
+      "id": "black",
+      "name": "Black Market Liquor Bar",
+      "city": "Studio City",
+      "state": "CA",
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"
+    },
+    {
+      "id": "dama",
+      "name": "DAMA",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"
+    },
+    {
+      "id": "goat",
+      "name": "Girl & the Goat",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.bokagrp.com/stephanie-izard"
+    },
+    {
+      "id": "goatla",
+      "name": "Girl & the Goat",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://www.bokagrp.com/stephanie-izard"
+    },
+    {
+      "id": "little",
+      "name": "Little Goat Diner",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.bokagrp.com/stephanie-izard"
+    },
+    {
+      "id": "duck",
+      "name": "Duck Duck Goat",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.bokagrp.com/stephanie-izard"
+    },
+    {
+      "id": "cab",
+      "name": "Cabra",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.bokagrp.com/stephanie-izard"
+    },
+    {
+      "id": "valley",
+      "name": "Valley Goat",
+      "city": "Sunnyvale",
+      "state": "CA",
+      "source": "https://www.bokagrp.com/stephanie-izard"
+    },
+    {
+      "id": "ember",
+      "name": "Ember & Rye",
+      "city": "Carlsbad",
+      "state": "CA",
+      "source": "https://www.richardblais.net/"
+    },
+    {
+      "id": "flamingo",
+      "name": "Four Flamingos",
+      "city": "Orlando",
+      "state": "FL",
+      "source": "https://www.richardblais.net/"
+    },
+    {
+      "id": "kestrel",
+      "name": "Kestrel",
+      "city": "Indian Wells",
+      "state": "CA",
+      "source": "https://www.richardblais.net/"
+    },
+    {
+      "id": "gun",
+      "name": "Gunshow",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://gunshowatl.com/atlanta-glenwood-park-gunshow-about"
+    },
+    {
+      "id": "hell",
+      "name": "Hell’s Kitchen",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"
+    },
+    {
+      "id": "burger",
+      "name": "Gordon Ramsay Burger",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"
+    },
+    {
+      "id": "lake",
+      "name": "Gordon Ramsay Steak",
+      "city": "Lake Charles",
+      "state": "LA",
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"
+    },
+    {
+      "id": "laundry",
+      "name": "The French Laundry",
+      "city": "Yountville",
+      "state": "CA",
+      "source": "https://thomaskeller.com/biography/"
+    },
+    {
+      "id": "perse",
+      "name": "Per Se",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/"
+    },
+    {
+      "id": "alinea",
+      "name": "Alinea",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.alinearestaurant.com/"
+    },
+    {
+      "id": "danielny",
+      "name": "DANIEL",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.danielboulud.com/restaurants"
+    },
+    {
+      "id": "pavillon",
+      "name": "Le Pavillon",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.danielboulud.com/restaurants"
+    },
+    {
+      "id": "tete",
+      "name": "La Tête d’Or",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.danielboulud.com/restaurants"
+    },
+    {
+      "id": "huso",
+      "name": "Huso",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://husony.com/our-team/"
+    },
+    {
+      "id": "arlo",
+      "name": "Arlo Grey",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/"
+    },
+    {
+      "id": "canoe",
+      "name": "CanoeHouse",
+      "city": "Kohala Coast",
+      "state": "HI",
+      "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/"
+    },
+    {
+      "id": "buboy",
+      "name": "Buboy",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.oneelevate.com/culinary/tristen-epps"
+    },
+    {
+      "id": "freight",
+      "name": "Freight House",
+      "city": "Paducah",
+      "state": "KY",
+      "source": "https://freighthousefood.com/about-freight-house/"
+    },
+    {
+      "id": "jun",
+      "name": "Jūn",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.chefevelyngarcia.com/about"
+    },
+    {
+      "id": "taku",
+      "name": "Taku",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/"
+    },
+    {
+      "id": "fiamma",
+      "name": "Fiamma",
+      "city": "Ketchum",
+      "state": "ID",
+      "source": "https://fiammasunvalley.com/"
+    },
+    {
+      "id": "fox",
+      "name": "Fox & the Knife",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.foxandtheknife.com/chef-karen"
+    },
+    {
+      "id": "volpe",
+      "name": "Bar Volpe",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.karenakunowicz.com/about"
+    },
+    {
+      "id": "elmina",
+      "name": "Elmina",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.elminarestaurant.com/about"
+    },
+    {
+      "id": "goose",
+      "name": "Goosefeather",
+      "city": "Tarrytown",
+      "state": "NY",
+      "source": "https://www.goosefeatherny.com/about"
+    },
+    {
+      "id": "dragon",
+      "name": "Dragon Tiger Noodle Co.",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://sobewff.org/personality/tila-jet/"
+    },
+    {
+      "id": "kbc",
+      "name": "KBC",
+      "city": "Dothan",
+      "state": "AL",
+      "source": "https://www.eatkbc.com/"
+    },
+    {
+      "id": "blackbelly",
+      "name": "Blackbelly",
+      "city": "Boulder",
+      "state": "CO",
+      "source": "https://www.blackbelly.com/restaurant"
+    },
+    {
+      "id": "morso",
+      "name": "Morso",
+      "city": "Boulder",
+      "state": "CO",
+      "source": "https://www.morsoboulder.com/about"
+    },
+    {
+      "id": "laurel",
+      "name": "Laurel",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.larkpa.com/about"
+    },
+    {
+      "id": "rose-mary",
+      "name": "Rose Mary",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/"
+    },
+    {
+      "id": "stubborn-miami",
+      "name": "Stubborn Seed",
+      "city": "Miami Beach",
+      "state": "FL",
+      "source": "https://www.stubbornseed.com/about"
+    },
+    {
+      "id": "stubborn-vegas",
+      "name": "Stubborn Seed",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.stubbornseed.com/about"
+    },
+    {
+      "id": "dandan",
+      "name": "DanDan",
+      "city": "Milwaukee",
+      "state": "WI",
+      "source": "https://www.chefdanjacobs.com/about"
+    },
+    {
+      "id": "esterev",
+      "name": "EsterEv",
+      "city": "Milwaukee",
+      "state": "WI",
+      "source": "https://www.chefdanjacobs.com/about"
+    },
+    {
+      "id": "lonesome-fw",
+      "name": "Lonesome Dove Western Bistro",
+      "city": "Fort Worth",
+      "state": "TX",
+      "source": "https://www.lonesomedovefortworth.com/"
+    },
+    {
+      "id": "lonesome-austin",
+      "name": "Lonesome Dove Western Bistro",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.lonesomedovefortworth.com/"
+    },
+    {
+      "id": "maht",
+      "name": "MAHT",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "source": "https://www.mahtokc.com/about"
+    },
+    {
+      "id": "hawkeye",
+      "name": "Hawkeye & Huckleberry Lounge",
+      "city": "Bend",
+      "state": "OR",
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story"
+    },
+    {
+      "id": "heirloom",
+      "name": "Heirloom Kitchen",
+      "city": "Old Bridge",
+      "state": "NJ",
+      "source": "https://www.heirloomkitchen.com/about/"
+    },
+    {
+      "id": "prettybird-slc",
+      "name": "Pretty Bird",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "source": "https://prettybirdchicken.com/"
+    },
+    {
+      "id": "butter",
+      "name": "Butter Midtown",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.butterrestaurant.com/"
+    },
+    {
+      "id": "kindling",
+      "name": "Kindling",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.kindlingchicago.com/about/"
+    }
+  ],
+  "affiliations": [
+    {
+      "chef_id": "bryan",
+      "venue_id": "wye",
+      "role": "Executive chef",
+      "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "michael",
+      "venue_id": "wye",
+      "role": "Culinary collaborator",
+      "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "bryan",
+      "venue_id": "steak",
+      "role": "Restaurant venture",
+      "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "michael",
+      "venue_id": "steak",
+      "role": "Restaurant venture",
+      "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "mei",
+      "venue_id": "88",
+      "role": "Former partner",
+      "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip",
+      "status": "former",
+      "note": "Departed April 2026; concept later replaced by Tiger Tiger.",
+      "event_date": "2026-04",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "mei",
+      "venue_id": "daybird",
+      "role": "Former partner",
+      "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip",
+      "status": "former",
+      "note": "Departed April 2026.",
+      "event_date": "2026-04",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "casey",
+      "venue_id": "duchess",
+      "role": "Consulting chef",
+      "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "brooke",
+      "venue_id": "playa",
+      "role": "Co-executive chef / owner",
+      "source": "https://www.playaprovisions.com/contactinfo",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "maneet",
+      "venue_id": "chauhan",
+      "role": "Co-owner / executive chef",
+      "source": "https://www.chauhannashville.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "tiffani",
+      "venue_id": "sweet",
+      "role": "Restaurant group",
+      "source": "https://www.tiffanifaison.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "tiffani",
+      "venue_id": "fool",
+      "role": "Restaurant group",
+      "source": "https://www.tiffanifaison.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "antonia",
+      "venue_id": "scopa",
+      "role": "Owner / executive chef",
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "antonia",
+      "venue_id": "black",
+      "role": "Owner / executive chef",
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "antonia",
+      "venue_id": "dama",
+      "role": "Owner / executive chef",
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "stephanie",
+      "venue_id": "goat",
+      "role": "Chef partner",
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "stephanie",
+      "venue_id": "goatla",
+      "role": "Chef partner",
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "stephanie",
+      "venue_id": "little",
+      "role": "Chef partner",
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "stephanie",
+      "venue_id": "duck",
+      "role": "Chef partner",
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "stephanie",
+      "venue_id": "cab",
+      "role": "Chef partner",
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "stephanie",
+      "venue_id": "valley",
+      "role": "Chef partner",
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "richard",
+      "venue_id": "ember",
+      "role": "Culinary concept",
+      "source": "https://www.richardblais.net/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "richard",
+      "venue_id": "flamingo",
+      "role": "Culinary concept",
+      "source": "https://www.richardblais.net/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "richard",
+      "venue_id": "kestrel",
+      "role": "Culinary concept",
+      "source": "https://www.richardblais.net/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "kevin",
+      "venue_id": "gun",
+      "role": "Founder",
+      "source": "https://gunshowatl.com/atlanta-glenwood-park-gunshow-about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "gordon",
+      "venue_id": "hell",
+      "role": "Brand affiliation",
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "gordon",
+      "venue_id": "burger",
+      "role": "Brand affiliation",
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "gordon",
+      "venue_id": "lake",
+      "role": "Brand affiliation",
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "thomas",
+      "venue_id": "laundry",
+      "role": "Chef proprietor",
+      "source": "https://thomaskeller.com/biography/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "thomas",
+      "venue_id": "perse",
+      "role": "Chef proprietor",
+      "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "grant",
+      "venue_id": "alinea",
+      "role": "Chef / founder",
+      "source": "https://www.alinearestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "daniel",
+      "venue_id": "danielny",
+      "role": "Chef / restaurant group",
+      "source": "https://www.danielboulud.com/restaurants",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "daniel",
+      "venue_id": "pavillon",
+      "role": "Chef / restaurant group",
+      "source": "https://www.danielboulud.com/restaurants",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "daniel",
+      "venue_id": "tete",
+      "role": "Chef / restaurant group",
+      "source": "https://www.danielboulud.com/restaurants",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "buddha",
+      "venue_id": "huso",
+      "role": "Executive chef / co-owner",
+      "source": "https://husony.com/our-team/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "kristen",
+      "venue_id": "arlo",
+      "role": "Chef partner",
+      "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
+      "status": "listed",
+      "note": "Alejandro Munoz is listed as executive chef.",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "rhoda",
+      "venue_id": "canoe",
+      "role": "Executive chef (June 2026 announcement)",
+      "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/",
+      "status": "review",
+      "note": "Dated appointment evidence; reconfirm current role.",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "tristen",
+      "venue_id": "buboy",
+      "role": "Announced concept",
+      "source": "https://www.oneelevate.com/culinary/tristen-epps",
+      "status": "planned",
+      "note": "Opening not verified.",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "sara",
+      "venue_id": "freight",
+      "role": "Owner / operator",
+      "source": "https://freighthousefood.com/about-freight-house/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "evelyn",
+      "venue_id": "jun",
+      "role": "Chef / co-owner",
+      "source": "https://www.chefevelyngarcia.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "shota",
+      "venue_id": "taku",
+      "role": "Former operator",
+      "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/",
+      "status": "former",
+      "note": "Operated through 2025 according to festival bio.",
+      "event_date": "2025",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "britt",
+      "venue_id": "fiamma",
+      "role": "Co-founder",
+      "source": "https://fiammasunvalley.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "karen",
+      "venue_id": "fox",
+      "role": "Chef / owner",
+      "source": "https://www.foxandtheknife.com/chef-karen",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "karen",
+      "venue_id": "volpe",
+      "role": "Chef / owner",
+      "source": "https://www.karenakunowicz.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "eric",
+      "venue_id": "elmina",
+      "role": "Culinary founder",
+      "source": "https://www.elminarestaurant.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "dale",
+      "venue_id": "goose",
+      "role": "Culinary partner",
+      "source": "https://www.goosefeatherny.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "jet",
+      "venue_id": "dragon",
+      "role": "Managing partner",
+      "source": "https://sobewff.org/personality/tila-jet/",
+      "status": "review",
+      "note": "Confirm individual branch and current operation.",
+      "event_date": "",
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "kelsey",
+      "venue_id": "kbc",
+      "role": "Chef / proprietor",
+      "source": "https://www.eatkbc.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hosea",
+      "venue_id": "blackbelly",
+      "role": "Founder / chef",
+      "source": "https://www.blackbelly.com/restaurant",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hosea",
+      "venue_id": "morso",
+      "role": "Executive chef / owner",
+      "source": "https://www.morsoboulder.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "nicholas",
+      "venue_id": "laurel",
+      "role": "Chef / owner",
+      "source": "https://www.larkpa.com/about",
+      "status": "review",
+      "note": "Group biography lists ownership; verify current operating status.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "joe-flamm",
+      "venue_id": "rose-mary",
+      "role": "Chef / owner",
+      "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jeremy",
+      "venue_id": "stubborn-miami",
+      "role": "Chef concept",
+      "source": "https://www.stubbornseed.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jeremy",
+      "venue_id": "stubborn-vegas",
+      "role": "Chef concept",
+      "source": "https://www.stubbornseed.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "dan-jacobs",
+      "venue_id": "dandan",
+      "role": "Chef / co-owner",
+      "source": "https://www.chefdanjacobs.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "dan-jacobs",
+      "venue_id": "esterev",
+      "role": "Chef / co-owner",
+      "source": "https://www.chefdanjacobs.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tim-love",
+      "venue_id": "lonesome-fw",
+      "role": "Founder / chef",
+      "source": "https://www.lonesomedovefortworth.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tim-love",
+      "venue_id": "lonesome-austin",
+      "role": "Founder / chef",
+      "source": "https://www.lonesomedovefortworth.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "kevin-lee",
+      "venue_id": "maht",
+      "role": "Chef concept",
+      "source": "https://www.mahtokc.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "carlos",
+      "venue_id": "hawkeye",
+      "role": "Executive chef / partner",
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "brian-malarkey",
+      "venue_id": "hawkeye",
+      "role": "Owner",
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "david-viana",
+      "venue_id": "heirloom",
+      "role": "Executive chef / partner",
+      "source": "https://www.heirloomkitchen.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "viet",
+      "venue_id": "prettybird-slc",
+      "role": "Founder / chef",
+      "source": "https://prettybirdchicken.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "alex",
+      "venue_id": "butter",
+      "role": "Executive chef",
+      "source": "https://www.butterrestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jonathon",
+      "venue_id": "kindling",
+      "role": "Chef / partner",
+      "source": "https://www.kindlingchicago.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    }
+  ]
+}</script><script>
 const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef alum','TOC champion','TOC alum','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>t.startsWith('TOC')):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const location=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC chefs':t==='TOC champion'?'TOC champions':t==='Top Chef winner'?'Top Chef winners':t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+location(v)+' USA'),'Directions');const chips=c=>c.tags.map(t=>`<span class="chip ${t.includes('champion')||t.includes('winner')?'champ':''}">${esc(t)}</span>`).join('');
-function render(){const q=$('q').value.trim().toLowerCase(),st=$('state').value,stat=$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return [c.name,c.distinction,c.tags.join(' '),v.name,v.city,v.state,a.role].join(' ').toLowerCase().includes(q)};let selected=d.chefs.filter(matchesCat).map(c=>({c,a:allLinks(c).filter(a=>filterLink(a)&&searchText(c,a)),all:allLinks(c)})).filter(({c,a,all})=>a.length||(!st&&['all','review'].includes(stat)&&(!all.some(x=>x.status==='listed'||x.status==='review'||x.status==='planned'))&&[c.name,c.distinction,c.note,c.tags.join(' ')].join(' ').toLowerCase().includes(q)));selected.sort((a,b)=>Number(b.c.featured)-Number(a.c.featured)||a.c.name.localeCompare(b.c.name));
+function render(){document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=$('q').value.trim().toLowerCase(),st=$('state').value,city=$('city').value,stat=$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(!city||location(v)===city)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return [c.name,c.distinction,c.tags.join(' '),v.name,v.city,v.state,a.role].join(' ').toLowerCase().includes(q)};let selected=d.chefs.filter(matchesCat).map(c=>({c,a:allLinks(c).filter(a=>filterLink(a)&&searchText(c,a)),all:allLinks(c)})).filter(({c,a,all})=>a.length||(!st&&!city&&['all','review'].includes(stat)&&(!all.some(x=>x.status==='listed'||x.status==='review'||x.status==='planned'))&&[c.name,c.distinction,c.note,c.tags.join(' ')].join(' ').toLowerCase().includes(q)));const sort=$('sort').value;selected.sort((a,b)=>(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
 $('tabs').innerHTML=categories.map(t=>`<button data-cat="${esc(t)}" aria-pressed="${category===t}">${esc(label(t))}</button>`).join('');$('heading').textContent=view==='chefs'?'Explore the chefs':'Explore the venues';$('chefView').setAttribute('aria-pressed',view==='chefs');$('venueView').setAttribute('aria-pressed',view==='venues');let out=[];
-if(view==='chefs'){out=selected.map(({c,a,all})=>{const current=a.filter(x=>x.status!=='former'),former=a.filter(x=>x.status==='former');const venueRow=x=>{const v=venues.get(x.venue_id);return `<div class="venue"><div><strong>${esc(v.name)}</strong><div class="meta">${esc(location(v))} · ${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div><div>${link(x.source,'Source')} ${x.status==='listed'?mapLink(v):''}</div></div>`};return `<article class="card"><div class="cardtop"><div class="monogram" aria-hidden="true">${esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''))}</div><div><h3>${esc(c.name)}</h3><div class="sub">${esc(c.distinction)}</div></div><button class="save" data-save="${esc(c.id)}" aria-label="${saved.has(c.id)?'Remove':'Save'} ${esc(c.name)}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'♥':'♡'}</button></div><div class="chips">${chips(c)}</div><div class="venues">${current.map(venueRow).join('')||'<p class="note">No matching current venue in this seed.</p>'}${former.length?`<details ${stat==='former'?'open':''}><summary>${former.length} former affiliation${former.length===1?'':'s'}</summary>${former.map(venueRow).join('')}</details>`:''}</div>${c.note?`<p class="note">${esc(c.note)}</p>`:''}<div class="cardfooter">${link(c.source,'Chef source')}<span class="meta">Seed review 12/28/26</span></div></article>`});$('count').textContent=`${out.length} chefs`;}
-else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3><div class="meta">${esc(location(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong>${esc(c.name)}</strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?mapLink(v):''}</div></article>`});$('count').textContent=`${out.length} venues`;}
+if(view==='chefs'){out=selected.map(({c,a,all})=>{const current=a.filter(x=>x.status!=='former'),former=a.filter(x=>x.status==='former');const venueRow=x=>{const v=venues.get(x.venue_id);return `<div class="venue"><div><strong>${esc(v.name)}</strong><div class="meta">${esc(location(v))} · ${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div><div>${link(x.source,'Source')} ${x.status==='listed'?mapLink(v):''}</div></div>`};return `<article class="card"><div class="cardtop"><div class="monogram" aria-hidden="true">${esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''))}</div><div><h3>${esc(c.name)}</h3><div class="sub">${esc(c.distinction)}</div></div><button class="save" data-save="${esc(c.id)}" aria-label="${saved.has(c.id)?'Remove':'Save'} ${esc(c.name)}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'♥':'♡'}</button></div><div class="chips">${chips(c)}</div><div class="venues">${current.map(venueRow).join('')||'<p class="note">No matching current venue in this seed.</p>'}${former.length?`<details ${stat==='former'?'open':''}><summary>${former.length} former affiliation${former.length===1?'':'s'}</summary>${former.map(venueRow).join('')}</details>`:''}</div>${c.note?`<p class="note research">${esc(c.note)}</p>`:''}<div class="cardfooter">${link(c.source,'Chef source')}<span class="meta">${a.length} matching affiliation${a.length===1?'':'s'}</span></div></article>`});$('count').textContent=`${out.length} chefs`;}
+else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3><div class="meta">${esc(location(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong>${esc(c.name)}</strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?mapLink(v):''}</div></article>`});$('count').textContent=`${out.length} venues`;}
 $('cards').innerHTML=out.join('')||'<div class="empty">No matches. Try a different search or filter.</div>'}
-$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort().forEach(st=>$('state').add(new Option(st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('q').addEventListener('input',render);$('state').addEventListener('change',render);$('status').addEventListener('change',render);$('chefView').onclick=()=>{view='chefs';render()};$('venueView').onclick=()=>{view='venues';render()};render();</script></body></html>
+$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort().forEach(st=>$('state').add(new Option(st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(location))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=location(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',render);$('clear').onclick=()=>{$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';view='chefs';render()};$('chefView').onclick=()=>{view='chefs';render()};$('venueView').onclick=()=>{view='venues';render()};render();</script></body></html>

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "chefs": [
     {
       "id": "bryan",
@@ -354,6 +354,291 @@
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "Current restaurant affiliation research pending.",
       "featured": false
+    },
+    {
+      "id": "kelsey",
+      "name": "Kelsey Barnard Clark",
+      "tags": [
+        "Top Chef winner",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef S16 winner",
+      "source": "https://chefkbc.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "hosea",
+      "name": "Hosea Rosenberg",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S5 winner",
+      "source": "https://www.blackbelly.com/restaurant",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "nicholas",
+      "name": "Nicholas Elmi",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S11 winner",
+      "source": "https://www.larkpa.com/about",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "joe-flamm",
+      "name": "Joe Flamm",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S15 winner",
+      "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jeremy",
+      "name": "Jeremy Ford",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S13 winner",
+      "source": "https://www.stubbornseed.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "danny",
+      "name": "Danny Garcia",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S21 winner",
+      "source": "https://www.bravotv.com/the-daily-dish/who-got-eliminated-top-chef-season-21",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "dan-jacobs",
+      "name": "Dan Jacobs",
+      "tags": [
+        "Top Chef alum",
+        "TOC qualifier"
+      ],
+      "distinction": "Top Chef finalist",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tim-love",
+      "name": "Tim Love",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Restaurateur and Iron Chef competitor",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kevin-lee",
+      "name": "Kevin Lee",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Food Network competition winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos Anthony",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Cutthroat Kitchen winner",
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "brian-malarkey",
+      "name": "Brian Malarkey",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef finalist",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "david-viana",
+      "name": "David Viana",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Chef and restaurateur",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "viet",
+      "name": "Viet Pham",
+      "tags": [
+        "TOC qualifier"
+      ],
+      "distinction": "Iron Chef America competitor",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "marcel",
+      "name": "Marcel Vigneron",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "24 in 24 inaugural winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "shirley",
+      "name": "Shirley Chung",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "House of Knives winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "nini",
+      "name": "Nini Nguyen",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Chef and cookbook author",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "joe-sasto",
+      "name": "Joe Sasto",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Television competition veteran",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "lee-anne",
+      "name": "Lee Anne Wong",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Chef and culinary producer",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "rocco",
+      "name": "Rocco DiSpirito",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Television chef and author",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "alex",
+      "name": "Alex Guarnaschelli",
+      "tags": [
+        "TOC alum",
+        "Culinary icon"
+      ],
+      "distinction": "The Next Iron Chef winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jose",
+      "name": "Jose Garces",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Iron Chef and restaurateur",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "marc",
+      "name": "Marc Murphy",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Chopped judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "chris-cosentino",
+      "name": "Chris Cosentino",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Chef and competition veteran",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
+    },
+    {
+      "id": "jonathon",
+      "name": "Jonathon Sawyer",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "24 in 24 S2 winner",
+      "source": "https://chefjonathonsawyer.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "ashleigh",
+      "name": "Ashleigh Shanti",
+      "tags": [
+        "TOC qualifier"
+      ],
+      "distinction": "James Beard media award recipient",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "featured": false
     }
   ],
   "venues": [
@@ -664,6 +949,125 @@
       "city": "Las Vegas",
       "state": "NV",
       "source": "https://sobewff.org/personality/tila-jet/"
+    },
+    {
+      "id": "kbc",
+      "name": "KBC",
+      "city": "Dothan",
+      "state": "AL",
+      "source": "https://www.eatkbc.com/"
+    },
+    {
+      "id": "blackbelly",
+      "name": "Blackbelly",
+      "city": "Boulder",
+      "state": "CO",
+      "source": "https://www.blackbelly.com/restaurant"
+    },
+    {
+      "id": "morso",
+      "name": "Morso",
+      "city": "Boulder",
+      "state": "CO",
+      "source": "https://www.morsoboulder.com/about"
+    },
+    {
+      "id": "laurel",
+      "name": "Laurel",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.larkpa.com/about"
+    },
+    {
+      "id": "rose-mary",
+      "name": "Rose Mary",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/"
+    },
+    {
+      "id": "stubborn-miami",
+      "name": "Stubborn Seed",
+      "city": "Miami Beach",
+      "state": "FL",
+      "source": "https://www.stubbornseed.com/about"
+    },
+    {
+      "id": "stubborn-vegas",
+      "name": "Stubborn Seed",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.stubbornseed.com/about"
+    },
+    {
+      "id": "dandan",
+      "name": "DanDan",
+      "city": "Milwaukee",
+      "state": "WI",
+      "source": "https://www.chefdanjacobs.com/about"
+    },
+    {
+      "id": "esterev",
+      "name": "EsterEv",
+      "city": "Milwaukee",
+      "state": "WI",
+      "source": "https://www.chefdanjacobs.com/about"
+    },
+    {
+      "id": "lonesome-fw",
+      "name": "Lonesome Dove Western Bistro",
+      "city": "Fort Worth",
+      "state": "TX",
+      "source": "https://www.lonesomedovefortworth.com/"
+    },
+    {
+      "id": "lonesome-austin",
+      "name": "Lonesome Dove Western Bistro",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.lonesomedovefortworth.com/"
+    },
+    {
+      "id": "maht",
+      "name": "MAHT",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "source": "https://www.mahtokc.com/about"
+    },
+    {
+      "id": "hawkeye",
+      "name": "Hawkeye & Huckleberry Lounge",
+      "city": "Bend",
+      "state": "OR",
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story"
+    },
+    {
+      "id": "heirloom",
+      "name": "Heirloom Kitchen",
+      "city": "Old Bridge",
+      "state": "NJ",
+      "source": "https://www.heirloomkitchen.com/about/"
+    },
+    {
+      "id": "prettybird-slc",
+      "name": "Pretty Bird",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "source": "https://prettybirdchicken.com/"
+    },
+    {
+      "id": "butter",
+      "name": "Butter Midtown",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.butterrestaurant.com/"
+    },
+    {
+      "id": "kindling",
+      "name": "Kindling",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.kindlingchicago.com/about/"
     }
   ],
   "affiliations": [
@@ -1126,6 +1530,186 @@
       "note": "Confirm individual branch and current operation.",
       "event_date": "",
       "reviewed_on": "2026-12-28"
+    },
+    {
+      "chef_id": "kelsey",
+      "venue_id": "kbc",
+      "role": "Chef / proprietor",
+      "source": "https://www.eatkbc.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hosea",
+      "venue_id": "blackbelly",
+      "role": "Founder / chef",
+      "source": "https://www.blackbelly.com/restaurant",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hosea",
+      "venue_id": "morso",
+      "role": "Executive chef / owner",
+      "source": "https://www.morsoboulder.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "nicholas",
+      "venue_id": "laurel",
+      "role": "Chef / owner",
+      "source": "https://www.larkpa.com/about",
+      "status": "review",
+      "note": "Group biography lists ownership; verify current operating status.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "joe-flamm",
+      "venue_id": "rose-mary",
+      "role": "Chef / owner",
+      "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jeremy",
+      "venue_id": "stubborn-miami",
+      "role": "Chef concept",
+      "source": "https://www.stubbornseed.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jeremy",
+      "venue_id": "stubborn-vegas",
+      "role": "Chef concept",
+      "source": "https://www.stubbornseed.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "dan-jacobs",
+      "venue_id": "dandan",
+      "role": "Chef / co-owner",
+      "source": "https://www.chefdanjacobs.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "dan-jacobs",
+      "venue_id": "esterev",
+      "role": "Chef / co-owner",
+      "source": "https://www.chefdanjacobs.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tim-love",
+      "venue_id": "lonesome-fw",
+      "role": "Founder / chef",
+      "source": "https://www.lonesomedovefortworth.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tim-love",
+      "venue_id": "lonesome-austin",
+      "role": "Founder / chef",
+      "source": "https://www.lonesomedovefortworth.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "kevin-lee",
+      "venue_id": "maht",
+      "role": "Chef concept",
+      "source": "https://www.mahtokc.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "carlos",
+      "venue_id": "hawkeye",
+      "role": "Executive chef / partner",
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "brian-malarkey",
+      "venue_id": "hawkeye",
+      "role": "Owner",
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "david-viana",
+      "venue_id": "heirloom",
+      "role": "Executive chef / partner",
+      "source": "https://www.heirloomkitchen.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "viet",
+      "venue_id": "prettybird-slc",
+      "role": "Founder / chef",
+      "source": "https://prettybirdchicken.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "alex",
+      "venue_id": "butter",
+      "role": "Executive chef",
+      "source": "https://www.butterrestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jonathon",
+      "venue_id": "kindling",
+      "role": "Chef / partner",
+      "source": "https://www.kindlingchicago.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
     }
   ]
 }
