@@ -24,6 +24,19 @@ function appearances(events, profile=false) {
       ${link(e.source,e.date.length === 10?'Details & tickets':'Check dates')}</li>`;
   }).join('');
 }
+// With no listed kitchen, point diners to an organizer instead of inventing a map location.
+function cardEvent(id, events) {
+  const matches = events.filter(event => event.chef_ids.includes(id));
+  // Surface ongoing local pop-ups ahead of one-off trips.
+  const event = matches.find(e => !e.date) || matches[0];
+  if (!event) return '';
+  return `<div class="chef-event">
+    <span class="event-label">Event · ${dateLabel(event.date)}</span>
+    <strong>${esc(event.title)}</strong>
+    <div class="meta">${esc(event.location)}</div>
+    ${link(event.source,event.date.length === 10 ? 'Event details' : 'Check dates')}
+  </div>`;
+}
 function profileUpdates(id) {
   const events = liveEvents().filter(e => e.chef_ids.includes(id));
   const news = d.news.filter(n => n.chef_ids.includes(id));
@@ -75,6 +88,7 @@ function profileUpdates(id) {
     if(document.hidden) return;
     if(liveEvents().length !== eventCount) {
       fill();
+      if(view==='chefs') render();
       if(!$('profile').hidden) showProfile();
       return;
     }

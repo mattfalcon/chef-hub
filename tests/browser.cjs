@@ -85,6 +85,14 @@ async function check(page) {
   assert.equal(await page.getAttribute('#headlines .current a', 'href'), data.news[0].source);
   await page.click('#schedule summary');
   const upcoming = await page.evaluate(() => liveEvents());
+  const eventCards = await page.locator('.chef-card:has(.chef-event)').evaluateAll(nodes =>
+    nodes.map(card => [card.querySelector('.save').dataset.save, card.querySelector('.chef-event a').href]));
+  const expectedEvents = data.chefs.filter(c => !listed.some(a => a.chef_id === c.id))
+    .map(c => {
+      const events = upcoming.filter(e => e.chef_ids.includes(c.id));
+      return [c.id, (events.find(e => !e.date) || events[0])?.source];
+    }).filter(([,source]) => source);
+  assert.deepEqual(eventCards.sort(), expectedEvents.sort());
   assert.deepEqual(await page.locator('#appearances li > a').evaluateAll(a => a.map(n => n.href)),
     upcoming.map(e => e.source));
   assert.deepEqual(await page.evaluate(() => liveEvents(new Date('2099-01-01')).map(e => e.date)),
@@ -95,6 +103,12 @@ async function check(page) {
       liveEvents(new Date(t)).some(e => e.date === '2027-02' && e.chef_ids.includes('mei')))
   ]), ['Through Feb 2027', true, false]);
   await page.click('#schedule summary');
+  await page.fill('#q','South Carolina');
+  assert.ok((await names()).includes('Michael Mina'));
+  await page.selectOption('#status','listed');
+  assert.ok(!(await names()).includes('Adam Sobel'));
+  assert.equal(await page.locator('.chef-event').count(),0);
+  await page.click('#clear');
   await page.fill('#q', '420 E 20th');
   assert.deepEqual((await names()).sort(), ['Evelyn García','Henry Lu']);
   assert.equal(await page.locator('#cards .award').count(), 2);

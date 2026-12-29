@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.9 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.10 (development).
 
 ## Run locally
 
@@ -115,9 +115,15 @@ The [December review](research/2026-12-29.md) covers the 19 profiles still lacki
 - Use `YYYY-MM` only for an ongoing pop-up with a known final month and no exact end date. The site displays “Through” and hides it when the next month begins in the venue’s time zone.
 - Eight additional Flickr photos bring coverage to 50 profiles. Preserve the original title, photographer, photo page, license link and crop notice in `data/meta.json`. Run the online portrait check after each addition.
 
-## v0.9 development
+## v0.9
 
 - The [review of 18 profiles](research/2026-12-29-v09.md) adds San Diego as a destination, seven past affiliations, four events and five photos. 100 chefs now have a source-listed venue.
 - Chef cards share grid rows for headers, badges, venue details, links, expandable listings and footers. Keep inline size containment on the header wrapper so the card can inherit row sizes from the directory grid.
 - Extra affiliations expand in place. A text search or a single matching chef opens additional current results automatically. Former affiliations keep their own control.
 - Preserve the full frame, author credit and license link in both placements for the GFDL photograph.
+
+## v0.10 development
+
+- [Research notes](research/2026-12-29-v010.md) cover all 17 outstanding profiles. New pins for Sorelle in Charleston and Red Rooster Overtown in Miami show only the source-listed chefs.
+- When a chef lacks a source-listed restaurant, the unfiltered card can show a verified event. Recurring local bookings take priority. Profiles retain the full schedule. Event links never create restaurant pins.
+- Five more photos bring the total to 60. CC BY-ND photos must keep their full frame on cards and profiles. Preserve the original credit, source, title, and license URL. The online photo test checks for cropping and transformations.

@@ -453,6 +453,51 @@
       "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
       "changes": "Original photograph, shown in full.",
       "title": "Eric ripert 5213048.jpg"
+    },
+    "marcel": {
+      "url": "https://live.staticflickr.com/7029/6843316165_36dd9275fa_z.jpg",
+      "source": "https://www.flickr.com/photos/54036389@N04/6843316165/",
+      "credit": "Tara Griffith / TEDxSantaMonica",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Marcel Vigneron at TEDxSantaMonica. Shown in full, unmodified.",
+      "title": "DSC_0241"
+    },
+    "jonathan": {
+      "url": "https://live.staticflickr.com/4120/4884042606_2148696e8b_z.jpg",
+      "source": "https://www.flickr.com/photos/34704744@N00/4884042606/",
+      "credit": "Slippy Slappy",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Jonathan Waxman, center, at Meatopia 2010. Shown in full, unmodified.",
+      "title": "Jonathan Waxman"
+    },
+    "kevin": {
+      "url": "https://live.staticflickr.com/3525/4003880722_01ac00871e_z.jpg",
+      "source": "https://www.flickr.com/photos/70176840@N00/4003880722/",
+      "credit": "citymama",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Kevin Gillespie, second from left, at Woodfire Grill. Shown in full, unmodified.",
+      "title": "The Clever Girls with Kevin Gillespie"
+    },
+    "scott": {
+      "url": "https://live.staticflickr.com/4124/5030039525_f43ef5ebd2_z.jpg",
+      "source": "https://www.flickr.com/photos/49869980@N07/5030039525/",
+      "credit": "The Cosmopolitan of Las Vegas",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Scott Conant, seated at left, at the American Wine & Food Festival. Shown in full, unmodified.",
+      "title": "American Wine & Food Festival: Interview with Chef Scott Contant inside The Cosmopolitan Slice"
+    },
+    "aaron-may": {
+      "url": "https://live.staticflickr.com/5166/5224407691_0df1bfdaf0_z.jpg",
+      "source": "https://www.flickr.com/photos/29009620@N07/5224407691/",
+      "credit": "Nick Bastian",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Aaron May. Shown in full, unmodified.",
+      "title": "Chef Aaron May likes his Vitamin T"
     }
   }
 }

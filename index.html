@@ -16,7 +16,13 @@ body.on-profile .hero{display:none}
 .monogram[data-portrait="philip-tessier"] img{object-position:center top}
 .monogram[data-portrait="adam-sobel"] img{object-position:right center}
 .monogram img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.monogram[data-portrait="eric-ripert"] img{object-fit:contain}
+.monogram.full-frame,.profile-portrait.full-frame img{border-radius:0}
+.monogram.full-frame img{object-fit:contain;background:var(--paper);transform:none}
+.chef-event{display:grid;gap:5px;line-height:1.4}
+.chef-event .event-label{color:#87622b;font-size:10px;letter-spacing:.45px;text-transform:uppercase;font-weight:700}
+.chef-event strong{font-size:14px}
+.chef-event .source{justify-self:start}
+.additional .chef-event{border-top:1px dotted var(--line);padding-top:9px;margin-top:6px}
 .monogram[data-portrait="tiffany-derry"] img{object-position:left center;transform:scale(1.85);transform-origin:44% 39%}
 .monogram[data-portrait="amanda"] img{object-position:right center;transform:scale(1.7);transform-origin:33% 14%}
 .monogram[data-portrait="marc"] img{object-position:left center;transform:scale(1.7);transform-origin:20% 4%}
@@ -212,7 +218,7 @@ body.on-profile .hero{display:none}
  .map-venue .links{gap:8px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.9</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.10</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
@@ -592,7 +598,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Top Chef S18 fan favorite",
       "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/",
-      "note": "Taku closed in 2025. Check the events section for guest appearances.",
+      "note": "Taku closed in 2025.",
       "featured": false
     },
     {
@@ -1125,7 +1131,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Chef and hospitality entrepreneur",
       "source": "https://www.chefadamsobel.com/about",
-      "note": "Sobel founded Aether Group. A specific restaurant affiliation is still under review.",
+      "note": "Sobel founded Aether Group.",
       "featured": false
     },
     {
@@ -4170,6 +4176,101 @@ THIS SOFTWARE.
       "city": "Los Angeles",
       "state": "CA",
       "source": "https://la.eater.com/2018/9/5/17819240/morning-briefing-restaurant-news-los-angeles-monsieur-marcel-santa-monica"
+    },
+    {
+      "id": "sorelle",
+      "name": "Sorelle",
+      "city": "Charleston",
+      "state": "SC",
+      "source": "https://www.sorellecharleston.com/location/visit-us/",
+      "location": {
+        "address": "88 Broad St, Charleston, SC 29401",
+        "source": "https://www.sorellecharleston.com/location/visit-us/",
+        "latitude": 32.776453,
+        "longitude": -79.931587,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "rooster-overtown",
+      "name": "Red Rooster Overtown",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://www.redroosterovertown.com/about/",
+      "location": {
+        "address": "920 NW 2nd Ave, Miami, FL 33136",
+        "source": "https://www.redroosterovertown.com/about/",
+        "latitude": 25.782918,
+        "longitude": -80.198084,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "kobo",
+      "name": "Kōbo Pizza",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://www.capitolhillseattle.com/2024/10/chef-shotas-capitol-hill-pizza-pop-up-kobo-ending-two-year-run-on-e-pike/"
+    },
+    {
+      "id": "wolf",
+      "name": "Wolf",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://la.eater.com/2019/3/4/18249180/top-chef-marcel-vigneron-closed-melrose-wolf-news"
+    },
+    {
+      "id": "beefsteak-la",
+      "name": "Beefsteak",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://la.eater.com/2019/3/4/18249180/top-chef-marcel-vigneron-closed-melrose-wolf-news"
+    },
+    {
+      "id": "ten-hope",
+      "name": "Ten Hope",
+      "city": "Brooklyn",
+      "state": "NY",
+      "source": "https://greenpointers.com/2023/10/24/williamsburgs-ten-hope-closed-new-restaurant-to-take-over-space/"
+    },
+    {
+      "id": "coquette",
+      "name": "Coquette",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://www.bravotv.com/people/nini-nguyen"
+    },
+    {
+      "id": "eleven-madison",
+      "name": "Eleven Madison Park",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.bravotv.com/people/nini-nguyen"
+    },
+    {
+      "id": "comedor",
+      "name": "Comedor",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://austin.eater.com/2020/12/16/22177215/austin-restaurant-comedor-executive-chef-gabe-erales-departs"
+    },
+    {
+      "id": "crown-shy",
+      "name": "Crown Shy",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.onlygoods.nyc/about"
+    },
+    {
+      "id": "saga-nyc",
+      "name": "Saga",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.onlygoods.nyc/about"
     }
   ],
   "affiliations": [
@@ -5852,6 +5953,146 @@ THIS SOFTWARE.
       "note": "Sasto left the Beverly Center restaurant in 2018.",
       "event_date": "2018",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "michael-mina",
+      "venue_id": "sorelle",
+      "role": "Chef-partner",
+      "source": "https://www.sorellecharleston.com/private-dining/",
+      "status": "listed",
+      "note": "The private dining brochure lists Mina as chef-partner and Nick Dugan as executive chef on page 3.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "adam-sobel",
+      "venue_id": "sorelle",
+      "role": "Opening partner / menu development",
+      "source": "https://thelocalpalate.com/articles/sorelle-charleston-menu/",
+      "status": "review",
+      "note": "Sobel helped develop the opening menu with Nick Dugan. The restaurant’s current brochure does not confirm an ongoing role.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "marcus",
+      "venue_id": "rooster-overtown",
+      "role": "Chef",
+      "source": "https://www.redroosterovertown.com/about/",
+      "status": "listed",
+      "note": "Miami’s Overtown location is separate from Red Rooster Harlem.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tristen",
+      "venue_id": "rooster-overtown",
+      "role": "Executive chef",
+      "source": "https://www.redroosterovertown.com/tristen-epps/",
+      "status": "former",
+      "note": "Epps later returned for a guest dinner series in 2025.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "shota",
+      "venue_id": "kobo",
+      "role": "Chef / operator",
+      "source": "https://www.capitolhillseattle.com/2024/10/chef-shotas-capitol-hill-pizza-pop-up-kobo-ending-two-year-run-on-e-pike/",
+      "status": "former",
+      "note": "The pop-up at Redhook Brewlab ended in October 2024.",
+      "event_date": "2024-10",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "marcel",
+      "venue_id": "wolf",
+      "role": "Chef / owner",
+      "source": "https://la.eater.com/2019/3/4/18249180/top-chef-marcel-vigneron-closed-melrose-wolf-news",
+      "status": "former",
+      "note": "The Melrose location closed in February 2019.",
+      "event_date": "2019-02",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "marcel",
+      "venue_id": "beefsteak-la",
+      "role": "Chef / owner",
+      "source": "https://la.eater.com/2019/3/4/18249180/top-chef-marcel-vigneron-closed-melrose-wolf-news",
+      "status": "former",
+      "note": "The Melrose location closed in February 2019.",
+      "event_date": "2019-02",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "harold",
+      "venue_id": "ten-hope",
+      "role": "Consulting chef",
+      "source": "https://ny.eater.com/2019/10/17/20919043/ten-hope-open-menu-harold-dieterle-williamsburg",
+      "status": "former",
+      "note": "Dieterle developed the opening menu. The Williamsburg restaurant has closed.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "nini",
+      "venue_id": "coquette",
+      "role": "Pastry cook",
+      "source": "https://www.bravotv.com/people/nini-nguyen",
+      "status": "former",
+      "note": "An early role in New Orleans.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "nini",
+      "venue_id": "eleven-madison",
+      "role": "Pastry cook",
+      "source": "https://www.bravotv.com/people/nini-nguyen",
+      "status": "former",
+      "note": "An early role in New York.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "gabe",
+      "venue_id": "comedor",
+      "role": "Opening executive chef",
+      "source": "https://austin.eater.com/2020/12/16/22177215/austin-restaurant-comedor-executive-chef-gabe-erales-departs",
+      "status": "former",
+      "note": "Erales left Comedor in 2020.",
+      "event_date": "2020",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "danny",
+      "venue_id": "crown-shy",
+      "role": "Opening executive sous chef",
+      "source": "https://www.onlygoods.nyc/about",
+      "status": "former",
+      "note": "Part of the opening team under Jamal James Kent.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "danny",
+      "venue_id": "saga-nyc",
+      "role": "Opening executive sous chef",
+      "source": "https://www.onlygoods.nyc/about",
+      "status": "former",
+      "note": "Part of the opening team under Jamal James Kent.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "danny",
+      "venue_id": "laundry",
+      "role": "Kitchen team",
+      "source": "https://www.onlygoods.nyc/about",
+      "status": "former",
+      "note": "Garcia cooked here before returning to New York.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
     }
   ],
   "portraits": {
@@ -6307,6 +6548,51 @@ THIS SOFTWARE.
       "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
       "changes": "Original photograph, shown in full.",
       "title": "Eric ripert 5213048.jpg"
+    },
+    "marcel": {
+      "url": "https://live.staticflickr.com/7029/6843316165_36dd9275fa_z.jpg",
+      "source": "https://www.flickr.com/photos/54036389@N04/6843316165/",
+      "credit": "Tara Griffith / TEDxSantaMonica",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Marcel Vigneron at TEDxSantaMonica. Shown in full, unmodified.",
+      "title": "DSC_0241"
+    },
+    "jonathan": {
+      "url": "https://live.staticflickr.com/4120/4884042606_2148696e8b_z.jpg",
+      "source": "https://www.flickr.com/photos/34704744@N00/4884042606/",
+      "credit": "Slippy Slappy",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Jonathan Waxman, center, at Meatopia 2010. Shown in full, unmodified.",
+      "title": "Jonathan Waxman"
+    },
+    "kevin": {
+      "url": "https://live.staticflickr.com/3525/4003880722_01ac00871e_z.jpg",
+      "source": "https://www.flickr.com/photos/70176840@N00/4003880722/",
+      "credit": "citymama",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Kevin Gillespie, second from left, at Woodfire Grill. Shown in full, unmodified.",
+      "title": "The Clever Girls with Kevin Gillespie"
+    },
+    "scott": {
+      "url": "https://live.staticflickr.com/4124/5030039525_f43ef5ebd2_z.jpg",
+      "source": "https://www.flickr.com/photos/49869980@N07/5030039525/",
+      "credit": "The Cosmopolitan of Las Vegas",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Scott Conant, seated at left, at the American Wine & Food Festival. Shown in full, unmodified.",
+      "title": "American Wine & Food Festival: Interview with Chef Scott Contant inside The Cosmopolitan Slice"
+    },
+    "aaron-may": {
+      "url": "https://live.staticflickr.com/5166/5224407691_0df1bfdaf0_z.jpg",
+      "source": "https://www.flickr.com/photos/29009620@N07/5224407691/",
+      "credit": "Nick Bastian",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Aaron May. Shown in full, unmodified.",
+      "title": "Chef Aaron May likes his Vitamin T"
     }
   },
   "destinations": {
@@ -6557,6 +6843,10 @@ THIS SOFTWARE.
     "San Diego, CA": [
       100.72,
       395.36
+    ],
+    "Charleston, SC": [
+      800.31,
+      413.88
     ]
   },
   "news": [
@@ -6611,6 +6901,23 @@ THIS SOFTWARE.
       "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-the-american-south-for-2026"
     },
     {
+      "date": "2026-10-20",
+      "chef_ids": [
+        "shota",
+        "jet",
+        "kevin-lee",
+        "dale",
+        "maneet",
+        "scott",
+        "rocco",
+        "antonia",
+        "marc",
+        "amanda"
+      ],
+      "headline": "Mohegan Sun announces its January festival lineup, including Shota Nakajima at Asian Market and Maneet Chauhan at the Dine Around.",
+      "source": "https://newsroom.mohegansun.com/2026/10/20/andrew-zimmern-scott-conant-maneet-chauhan-more-headline-sun-wine-food-fest-2027-at-mohegan-sun/"
+    },
+    {
       "date": "2026-09-15",
       "chef_ids": [
         "mei"
@@ -6662,6 +6969,35 @@ THIS SOFTWARE.
       "location": "The Ritz-Carlton Beach, Grand Cayman · 7 pm EST",
       "source": "https://www.caymancookout.com/exploreevents",
       "timezone": "America/Cayman"
+    },
+    {
+      "date": "2027-01-22",
+      "chef_ids": [
+        "shota",
+        "jet",
+        "kevin-lee",
+        "dale"
+      ],
+      "title": "Asian Market with Shota Nakajima, Jet Tila, Kevin Lee and Dale Talde",
+      "location": "Mohegan Sun · Earth Ballroom, Uncasville, CT · 6–9 pm ET · 21+",
+      "source": "https://mohegansun.com/events-and-promotions/schedule-of-events/swff-suntory-presents-asian-market-0122.html",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-01-23",
+      "chef_ids": [
+        "maneet",
+        "jet",
+        "scott",
+        "rocco",
+        "antonia",
+        "marc",
+        "amanda"
+      ],
+      "title": "Celebrity Chef Dine Around with Maneet Chauhan, Scott Conant and more",
+      "location": "Mohegan Sun · Uncas Ballroom, Uncasville, CT · 8–10:30 pm ET · 21+",
+      "source": "https://mohegansun.com/events-and-promotions/schedule-of-events/swff-celebrity-chef-dine-around-0123.html",
+      "timezone": "America/New_York"
     },
     {
       "date": "2027-01-28",
@@ -6871,6 +7207,16 @@ THIS SOFTWARE.
       "timezone": "America/Los_Angeles"
     },
     {
+      "date": "2027-10-10",
+      "chef_ids": [
+        "elizabeth"
+      ],
+      "title": "Elizabeth Falkner’s culinary cycling tour begins in Piedmont",
+      "location": "Piedmont, Italy · October 10–16",
+      "source": "https://www.tourissimo.travel/chef-tours/piedmont",
+      "timezone": "Europe/Rome"
+    },
+    {
       "date": "",
       "chef_ids": [
         "marc"
@@ -6907,6 +7253,7 @@ const awards = row => (row.awards || []).map(a =>
   `<a class="award" href="${esc(a.source)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span>${esc(a.award)} · ${a.year} ↗</a>`).join('');
 const awardText = row => (row.awards || []).map(a => a.award+' '+a.year).join(' ');
 const flickrPhoto = p => p.source.startsWith('https://www.flickr.com/');
+const fullFrame = p => p.license === 'GFDL 1.2' || p.license.startsWith('CC BY-ND ') ? ' full-frame' : '';
 const originalPhoto = p => `href="${esc(p.source)}" target="_blank" rel="noopener noreferrer"`;
 // The creator of this GFDL photo requests credit and a license link wherever it appears.
 function cardCredit(p) {
@@ -6918,7 +7265,7 @@ function portrait(c, p, initials) {
   if (!p) return `<figure class="profile-portrait">${fallback}</figure>`;
   const image = `<img src="${esc(p.url)}" alt="${esc(c.name)}" referrerpolicy="no-referrer">`;
   const photo = flickrPhoto(p) ? `<a ${originalPhoto(p)} aria-label="View ${esc(c.name)} photo on Flickr">${image}</a>` : image;
-  return `<figure class="profile-portrait">${photo}${fallback}<figcaption>
+  return `<figure class="profile-portrait${fullFrame(p)}">${photo}${fallback}<figcaption>
     Photo by ${esc(p.credit)} · ${link(p.source,p.title || 'Original file')} · ${link(p.license_url,p.license)} · ${esc(p.changes)}
     </figcaption></figure>`;
 }
@@ -6929,7 +7276,7 @@ function avatar(c) {
   const toSource = flickrPhoto(p);
   const target = toSource ? originalPhoto(p) : `href="#chef/${esc(c.id)}"`;
   const credit = esc([c.name,p.title,'Photo by '+p.credit,p.license,toSource?'View on Flickr':'Open profile for credits'].filter(Boolean).join(' · '));
-  return `<a class="monogram" data-portrait="${esc(c.id)}" ${target} aria-label="${credit}" title="${credit}">${initials}<img loading="lazy" src="${esc(p.url)}" referrerpolicy="no-referrer" alt=""></a>`;
+  return `<a class="monogram${fullFrame(p)}" data-portrait="${esc(c.id)}" ${target} aria-label="${credit}" title="${credit}">${initials}<img loading="lazy" src="${esc(p.url)}" referrerpolicy="no-referrer" alt=""></a>`;
 }
 $('cards').addEventListener('error', e => {
   if (e.target.tagName !== 'IMG') return;
@@ -6941,7 +7288,7 @@ $('cards').addEventListener('error', e => {
   avatar.replaceWith(placeholder);
 },true);
 const chips=c=>c.tags.map(t=>`<span class="chip ${t.includes('champion')||t.includes('winner')?'champ':''}">${esc(t)}</span>`).join('') + awards(c);
-const stateNames = {AL:'Alabama',AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',NC:'North Carolina',NJ:'New Jersey',NV:'Nevada',NY:'New York',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',WA:'Washington',WI:'Wisconsin'};
+const stateNames = {AL:'Alabama',AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',NC:'North Carolina',NJ:'New Jersey',NV:'Nevada',NY:'New York',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',SC:'South Carolina',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',WA:'Washington',WI:'Wisconsin'};
 const chefAliases={'philip-tessier':'Phillip Tessler Philip Tessler Phillip Tessier', 'matt-peters':'Mathew Peters','chris-morgan':'Christopher Morgan'};
 const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culinary-cup-cast-chefs-cbs/';
 const searchKey=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('’',"'").toLowerCase();
@@ -6972,6 +7319,19 @@ function appearances(events, profile=false) {
       <div>${esc(e.location)}</div>${profile?'':`<small>${people.join(' · ')}</small>`}</div>
       ${link(e.source,e.date.length === 10?'Details & tickets':'Check dates')}</li>`;
   }).join('');
+}
+// With no listed kitchen, point diners to an organizer instead of inventing a map location.
+function cardEvent(id, events) {
+  const matches = events.filter(event => event.chef_ids.includes(id));
+  // Surface ongoing local pop-ups ahead of one-off trips.
+  const event = matches.find(e => !e.date) || matches[0];
+  if (!event) return '';
+  return `<div class="chef-event">
+    <span class="event-label">Event · ${dateLabel(event.date)}</span>
+    <strong>${esc(event.title)}</strong>
+    <div class="meta">${esc(event.location)}</div>
+    ${link(event.source,event.date.length === 10 ? 'Event details' : 'Check dates')}
+  </div>`;
 }
 function profileUpdates(id) {
   const events = liveEvents().filter(e => e.chef_ids.includes(id));
@@ -7024,6 +7384,7 @@ function profileUpdates(id) {
     if(document.hidden) return;
     if(liveEvents().length !== eventCount) {
       fill();
+      if(view==='chefs') render();
       if(!$('profile').hidden) showProfile();
       return;
     }
@@ -7278,7 +7639,9 @@ if(view==='chefs'){
     <summary>${rows.length} ${label} affiliation${rows.length===1?'':'s'}</summary>
     ${rows.map(venueRow).join('')}
   </details>` : '';
-  out=selected.map(({c,a})=>{
+  const events=stat==='all' && !st && !city ? liveEvents() : [];
+  out=selected.map(({c,a,all})=>{
+    const appearance=all.some(x=>x.status==='listed') ? '' : cardEvent(c.id,events);
     const [first,...more]=a.filter(x=>x.status!=='former');
     const former=a.filter(x=>x.status==='former');
     const research=c.note?`<p class="note research">${esc(c.note)}</p>`:'';
@@ -7291,11 +7654,12 @@ if(view==='chefs'){
       </div></div>
       <div class="chips">${chips(c)}</div>
       <div class="venues">
-        ${first ? venueRow(first) : `<div class="no-venue">${research || '<p class="note">No current venue matches these filters.</p>'}</div>`}
+        ${first ? venueRow(first) : `<div class="no-venue">${appearance || research || '<p class="note">No current venue matches these filters.</p>'}</div>`}
         <div class="additional">
+          ${first?appearance:''}
           ${group(more,'more',!!q || selected.length===1)}
           ${group(former,'former',stat==='former')}
-          ${first?research:''}${cardCredit(d.portraits[c.id])}
+          ${first&&!appearance?research:''}${cardCredit(d.portraits[c.id])}
         </div>
       </div>
       <div class="cardfooter"><a class="source" href="#chef/${esc(c.id)}">View profile →</a>
