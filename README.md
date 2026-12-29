@@ -13,6 +13,18 @@ python3 -m http.server 8000
 
 Open http://localhost:8000/ or index.html directly. GitHub Pages serves main. Develop on dev and review pull requests before merging.
 
+## Browser checks
+
+Run `python3 build.py` first. These optional checks use Node.js, Playwright and Chromium. The site and builder remain dependency-free.
+
+```sh
+npm install --prefix .cache/qa --no-save playwright@1.61.1
+.cache/qa/node_modules/.bin/playwright install chromium
+NODE_PATH=.cache/qa/node_modules node tests/browser.cjs
+```
+
+The test opens the generated file in a fresh browser. To check a served build against the same local dataset, append its URL, for example `http://localhost:8000/`. It checks page startup, filters, favorites, responsive layouts, every profile and the affiliation links. It blocks Wikimedia images to test the initials fallback. Check actual photo availability separately. The tests compare link targets with the directory data and do not verify restaurant operations.
+
 ## Data contract
 
 The authoritative files are data/chefs.csv, data/venues.csv and data/affiliations.csv. data/meta.json holds the dataset revision date. Edit these files, then run build.py to regenerate directory.json and index.html. Never edit the generated files directly. Build validates IDs, foreign keys, uniqueness, status, review dates and HTTPS source links.
