@@ -256,6 +256,86 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "geoffrey": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/10.12.12GeoffreyZakarianByLuigiNovi1.jpg/330px-10.12.12GeoffreyZakarianByLuigiNovi1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:10.12.12GeoffreyZakarianByLuigiNovi1.jpg",
+      "credit": "Luigi Novi",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "aaron-sanchez": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Aar%C3%B3n_Sanchez_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aar%C3%B3n_Sanchez_(cropped).jpg",
+      "credit": "Krista",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "dominique": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dominique_Crenn_2013.jpg/330px-Dominique_Crenn_2013.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dominique_Crenn_2013.jpg",
+      "credit": "City Foodsters",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "ej-lagasse": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/E.J._Lagasse.jpg/330px-E.J._Lagasse.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:E.J._Lagasse.jpg",
+      "credit": "The Emeril Group",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "edward": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Edward_Lee_%28cropped%29_%28cropped%29.jpg/330px-Edward_Lee_%28cropped%29_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Edward_Lee_(cropped)_(cropped).jpg",
+      "credit": "Zachariah Chou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "evelyn": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/EvelynGarcia.jpg/330px-EvelynGarcia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:EvelynGarcia.jpg",
+      "credit": "Concuelo06",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "richard": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Richard_Blais.JPG/330px-Richard_Blais.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Richard_Blais.JPG",
+      "credit": "Godofbiscuits",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "symon": {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6f/MSymon_Oct2008.jpg/330px-MSymon_Oct2008.jpg",
+      "source": "https://en.wikipedia.org/wiki/File:MSymon_Oct2008.jpg",
+      "credit": "Rook543",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "jonathon": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Chef_Sawyer.jpg/330px-Chef_Sawyer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Sawyer.jpg",
+      "credit": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "sara": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chef_Sara_Bradley_%2B_Freight_House-3.jpg/330px-Chef_Sara_Bradley_%2B_Freight_House-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Sara_Bradley_%2B_Freight_House-3.jpg",
+      "credit": "Eshammonds",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
     }
   }
 }

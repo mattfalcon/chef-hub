@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.6 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.7 (development).
 
 ## Run locally
 
@@ -23,7 +23,7 @@ npm install --prefix .cache/qa --no-save playwright@1.61.1
 NODE_PATH=.cache/qa/node_modules node tests/browser.cjs
 ```
 
-The test opens the generated file in a fresh browser. To check a served build against the same local dataset, append its URL, for example `http://localhost:8000/`. It checks page startup, filters, favorites, responsive layouts, every profile and the affiliation links. It blocks Wikimedia images to test the initials fallback and substitutes a local response for the street map iframe to check each marker without repeated tile requests. Check actual photo availability separately. The tests compare link targets with the directory data and do not verify restaurant operations.
+The test opens the generated file in a fresh browser. To check a served build against the same local dataset, append its URL, for example `http://localhost:8000/`. It checks page startup, filters, favorites, responsive layouts, every profile and the affiliation links. It blocks Wikimedia images to test the initials fallback and substitutes a local response for the street map iframe to check each marker without repeated tile requests. Run the optional online check with `NODE_PATH=.cache/qa/node_modules node tests/portraits.cjs` to load each real photo and verify its profile credits and license links. The tests compare link targets with the directory data and do not verify restaurant operations.
 
 ## Data contract
 
@@ -103,3 +103,7 @@ The read-only GitHub Actions workflow runs on development pushes that change the
 - The scanner queues possible events from matching news feeds and dated event metadata on source pages. It also checks upcoming event pages for changes. Check dates, participants, availability and ticket restrictions on the organizer’s site before editing the CSV. The review queue never automatically feeds the ticker.
 - In `data/awards.csv`, name one recipient per row and cite the year and award category. Use a separate row for each joint winner. Michelin stars attach to the exact restaurant. Include wins only. Coverage is selective.
 - For portraits, check identity, creator, attribution requirements and permission to reuse. Keep file and license links in `data/meta.json` and note the square crop on cards. The card links to the profile with full credits. Unavailable photos fall back to initials.
+
+## v0.7 directory research
+
+The [December review](research/2026-12-29.md) covers the 19 profiles still lacking a source-listed venue. Distinguish original concept contributors from on-site chefs. Check the event listings for rotating dinners and private studios.
