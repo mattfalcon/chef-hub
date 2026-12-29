@@ -175,8 +175,11 @@ class Review:
         self.cities = {normalize(v["city"]) for v in self.venues.values()}
         self.source_venues = defaultdict(set)
         self.feeds = {url: city for city, url in FEEDS.items()}
-        self.events = {r["source"]: r for r in read("events")
-                       if not r["date"] or date.fromisoformat(r["date"]) >= today}
+        self.events = defaultdict(list)
+        for event in read("events"):
+            value = event["date"]
+            if not value or value >= today.isoformat()[:len(value)]:
+                self.events[event["source"]].append(event)
         self.checked = 0
         self.reached = 0
 
@@ -214,8 +217,8 @@ class Review:
             self.sources[chef["source"]].add(chef["name"])
             if chef["id"] not in listed:
                 self.flag(3, "Find venue", chef["name"], "No source-listed venue.", chef["source"])
-        for url, event in self.events.items():
-            self.sources[url].add(event["title"])
+        for url, events in self.events.items():
+            self.sources[url].update(event["title"] for event in events)
         for url, area in self.feeds.items():
             self.sources[url].add(area + " news")
 
@@ -243,15 +246,17 @@ class Review:
                       ", ".join(sorted(set(matches))) or area, " ".join(title.split()[:15]), href)
 
     def event_leads(self, page, url, subject):
-        published = self.events.get(url)
+        published = self.events.get(url, [])
         if published and re.search(r"\b(cancelled|canceled|postponed|rescheduled)\b", page.text, re.I):
-            self.flag(1, "Check event change", published["title"], "Verify date with organizer.", url)
+            for row in published:
+                self.flag(1, "Check event change", row["title"], "Verify date with organizer.", url)
         for event in named_items(page.schemas, ("Event", "FoodEvent", "Festival")):
             try:
                 day = date.fromisoformat(str(event.get("startDate"))[:10])
             except ValueError:
                 continue
-            if day < self.today or (published and published["date"] == str(day)):
+            if day < self.today or any(r["date"] == str(day) and
+                                     normalize(r["title"]) == normalize(event["name"]) for r in published):
                 continue
             if str(event.get("eventStatus", "")).endswith("EventCancelled"):
                 continue

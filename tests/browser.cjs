@@ -16,6 +16,7 @@ async function check(page) {
   page.setDefaultTimeout(4000);
   // Keep the check offline and exercise the broken-image fallback.
   await page.route('https://*.wikimedia.org/**', route => route.abort());
+  await page.route('https://live.staticflickr.com/**', route => route.abort());
   // Verify the requested marker without loading external maps for every restaurant.
   await page.route('https://www.openstreetmap.org/export/embed.html*', route =>
     route.fulfill({contentType:'text/html', body:'<p>Street map</p>'}));
@@ -54,6 +55,11 @@ async function check(page) {
     upcoming.map(e => e.source));
   assert.deepEqual(await page.evaluate(() => liveEvents(new Date('2099-01-01')).map(e => e.date)),
     data.events.filter(e => !e.date).map(e => e.date));
+  assert.deepEqual(await page.evaluate(() => [
+    dateLabel('2027-02'),
+    ...['2027-03-01T07:59:00Z','2027-03-01T08:00:00Z'].map(t =>
+      liveEvents(new Date(t)).some(e => e.date === '2027-02' && e.chef_ids.includes('mei')))
+  ]), ['Through Feb 2027', true, false]);
   await page.click('#schedule summary');
   await page.fill('#q', '420 E 20th');
   assert.deepEqual((await names()).sort(), ['Evelyn García','Henry Lu']);

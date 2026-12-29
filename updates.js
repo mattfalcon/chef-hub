@@ -8,15 +8,20 @@ const calendarDate = (value, zone) => {
   return ['year','month','day'].map(k => parts.find(p => p.type === k).value).join('-');
 };
 const liveEvents = (now = new Date()) => d.events.filter(e =>
-  !e.date || e.date >= calendarDate(now,e.timezone));
-const dateLabel = date => date ? new Date(date+'T12:00:00').toLocaleDateString('en-US',
-  {month:'short',day:'numeric',year:'numeric'}) : 'Recurring';
+  !e.date || e.date >= calendarDate(now,e.timezone).slice(0,e.date.length));
+function dateLabel(date) {
+  if (!date) return 'Recurring';
+  if (date.length === 7) return 'Through ' + new Date(date+'-01T12:00:00')
+    .toLocaleDateString('en-US',{month:'short',year:'numeric'});
+  return new Date(date+'T12:00:00').toLocaleDateString('en-US',
+    {month:'short',day:'numeric',year:'numeric'});
+}
 function appearances(events, profile=false) {
   return events.map(e => {
     const people = e.chef_ids.map(id => `<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`);
     return `<li><b>${dateLabel(e.date)}</b><div><strong>${esc(e.title)}</strong>
       <div>${esc(e.location)}</div>${profile?'':`<small>${people.join(' · ')}</small>`}</div>
-      ${link(e.source,e.date?'Details & tickets':'Check dates')}</li>`;
+      ${link(e.source,e.date.length === 10?'Details & tickets':'Check dates')}</li>`;
   }).join('');
 }
 function profileUpdates(id) {
