@@ -633,11 +633,522 @@
       "id": "ashleigh",
       "name": "Ashleigh Shanti",
       "tags": [
+        "Top Chef alum",
         "TOC qualifier"
       ],
       "distinction": "James Beard media award recipient",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "harold",
+      "name": "Harold Dieterle",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S1 winner",
+      "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "ilan",
+      "name": "Ilan Hall",
+      "tags": [
+        "Top Chef winner",
+        "TOC alum"
+      ],
+      "distinction": "Top Chef S2 winner",
+      "source": "https://ramenhood.com/chef",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "hung",
+      "name": "Hung Huynh",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S3 winner",
+      "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "paul",
+      "name": "Paul Qui",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S9 winner",
+      "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "gabe",
+      "name": "Gabe Erales",
+      "tags": [
+        "Top Chef winner"
+      ],
+      "distinction": "Top Chef S18 winner",
+      "source": "https://www.gabeerales.com/about",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "tiffany-derry",
+      "name": "Tiffany Derry",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Restaurateur and television chef",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "phillip",
+      "name": "Phillip Frankland Lee",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Scratch Restaurants co-founder",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "einat",
+      "name": "Einat Admony",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Restaurateur and Chopped champion",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "crista",
+      "name": "Crista Luedtke",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Guy’s Grocery Games champion",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kenny",
+      "name": "Kenny Gilbert",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "TOC VII competitor",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/tournament-of-champion-vii-episodic-updates",
+      "note": "Public professional projects include restaurant development; individual restaurant affiliations pending.",
+      "featured": false
+    },
+    {
+      "id": "adam-greenberg",
+      "name": "Adam Greenberg",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Chopped competition veteran",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "adam-sobel",
+      "name": "Adam Sobel",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Chef and hospitality entrepreneur",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "kaleena",
+      "name": "Kaleena Bliss",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Chopped: Casino Royale winner",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "christian",
+      "name": "Christian Petroni",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Food Network competitor",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "timothy",
+      "name": "Timothy Hollingsworth",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Competition chef and restaurateur",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "darnell",
+      "name": "Darnell Ferguson",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Food Network competitor",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "madison",
+      "name": "Madison Cowan",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Food Network competitor",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "elizabeth",
+      "name": "Elizabeth Falkner",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Competition chef",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "leah",
+      "name": "Leah Cohen",
+      "tags": [
+        "Top Chef alum",
+        "TOC alum"
+      ],
+      "distinction": "Chef and restaurateur",
+      "source": "https://www.chefleahcohen.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "aaron-may",
+      "name": "Aaron May",
+      "tags": [
+        "TOC alum"
+      ],
+      "distinction": "Food Network competitor",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "aaron-sanchez",
+      "name": "Aarón Sánchez",
+      "tags": [
+        "TOC alum",
+        "Culinary icon"
+      ],
+      "distinction": "TOC VII competitor and Chopped judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/tournament-of-champion-vii-episodic-updates",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "gregory",
+      "name": "Gregory Gourdet",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Two-time Top Chef finalist",
+      "source": "https://www.bravotv.com/people/gregory-gourdet",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "sheldon",
+      "name": "Sheldon Simeon",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Two-time Top Chef fan favorite",
+      "source": "https://www.bravotv.com/top-chef/season-14/blogs/sheldon-simeon/fan-favorite-sheldon-simeon-reflects-on-top-chef-season-14",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "fabio",
+      "name": "Fabio Viviani",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef S5 fan favorite",
+      "source": "https://www.bravotv.com/people/fabio-viviani",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "carla",
+      "name": "Carla Hall",
+      "tags": [
+        "Top Chef alum",
+        "TOC judge"
+      ],
+      "distinction": "Top Chef All-Stars fan favorite",
+      "source": "https://www.bravotv.com/the-daily-dish/richard-grabs-top-chef-title-but-carla-crowned-fan-favorite",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "edward",
+      "name": "Edward Lee",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "James Beard writing award winner",
+      "source": "https://www.bravotv.com/people/edward-lee",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "bobby",
+      "name": "Bobby Flay",
+      "tags": [
+        "Iron Chef",
+        "Culinary icon"
+      ],
+      "distinction": "Iron Chef and television host",
+      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
+      "note": "Official network biography lists several restaurant concepts; individual locations will be checked separately.",
+      "featured": false
+    },
+    {
+      "id": "symon",
+      "name": "Michael Symon",
+      "tags": [
+        "Iron Chef",
+        "Culinary icon"
+      ],
+      "distinction": "The Next Iron Chef S1 winner",
+      "source": "https://www.foodnetwork.com/profiles/talent/michael-symon",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "morimoto",
+      "name": "Masaharu Morimoto",
+      "tags": [
+        "Iron Chef",
+        "Culinary icon"
+      ],
+      "distinction": "Iron Chef America",
+      "source": "https://www.foodnetwork.com/shows/iron-chef-america",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "cat",
+      "name": "Cat Cora",
+      "tags": [
+        "Iron Chef",
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Iron Chef America",
+      "source": "https://www.foodnetwork.com/shows/iron-chef-america",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "geoffrey",
+      "name": "Geoffrey Zakarian",
+      "tags": [
+        "Iron Chef",
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Iron Chef America",
+      "source": "https://www.foodnetwork.com/shows/iron-chef-america",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "forgione",
+      "name": "Marc Forgione",
+      "tags": [
+        "Iron Chef",
+        "Culinary icon"
+      ],
+      "distinction": "The Next Iron Chef winner",
+      "source": "https://www.marcforgione.com/ourstory/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "dominique",
+      "name": "Dominique Crenn",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Michelin-recognized fine dining chef",
+      "source": "https://www.ateliercrenn.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "curtis",
+      "name": "Curtis Stone",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Television chef and TOC judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "david-chang",
+      "name": "David Chang",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Restaurateur and TOC judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "ken",
+      "name": "Ken Oringer",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Restaurateur and TOC judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Samuelsson",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Television chef and TOC judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "michelle",
+      "name": "Michelle Bernstein",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Chef and TOC judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "nancy",
+      "name": "Nancy Silverton",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Restaurateur and TOC judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "scott",
+      "name": "Scott Conant",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Television chef and TOC judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "susan",
+      "name": "Susan Feniger",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Restaurateur and TOC judge",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "eric-ripert",
+      "name": "Eric Ripert",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Fine dining chef and TOC judge",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "michael-mina",
+      "name": "Michael Mina",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Restaurateur and TOC judge",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "featured": false
+    },
+    {
+      "id": "jonathan",
+      "name": "Jonathan Waxman",
+      "tags": [
+        "TOC judge",
+        "Culinary icon"
+      ],
+      "distinction": "Chef and TOC judge",
+      "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
+      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
       "featured": false
     }
   ],
@@ -1068,6 +1579,118 @@
       "city": "Chicago",
       "state": "IL",
       "source": "https://www.kindlingchicago.com/about/"
+    },
+    {
+      "id": "ramen-hood",
+      "name": "Ramen Hood",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://ramenhood.com/chef"
+    },
+    {
+      "id": "roots-table",
+      "name": "Roots Southern Table",
+      "city": "Farmers Branch",
+      "state": "TX",
+      "source": "https://www.rootssoutherntable.com/"
+    },
+    {
+      "id": "radici-fb",
+      "name": "Radici Wood-Fired Grill",
+      "city": "Farmers Branch",
+      "state": "TX",
+      "source": "https://www.radiciwoodfiredgrill.com/farmers-branch"
+    },
+    {
+      "id": "scratch-austin",
+      "name": "Sushi by Scratch Restaurants",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.sushibyscratchrestaurants.com/austin"
+    },
+    {
+      "id": "scratch-cedar-creek",
+      "name": "Sushi by Scratch Restaurants",
+      "city": "Cedar Creek",
+      "state": "TX",
+      "source": "https://www.sushibyscratchrestaurants.com/cedarcreek"
+    },
+    {
+      "id": "balaboosta",
+      "name": "Balaboosta",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.balaboostanyc.com/"
+    },
+    {
+      "id": "boon",
+      "name": "boon eat + drink",
+      "city": "Guerneville",
+      "state": "CA",
+      "source": "https://eatatboon.com/"
+    },
+    {
+      "id": "sparrow",
+      "name": "Sparrow Pizza Bar",
+      "city": "West Hartford",
+      "state": "CT",
+      "source": "https://www.sparrowpizzabar.com/the-chef"
+    },
+    {
+      "id": "pig-khao",
+      "name": "Pig & Khao",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.pigandkhao.com/chef-leah-cohen"
+    },
+    {
+      "id": "kann",
+      "name": "kann",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://kannrestaurant.com/"
+    },
+    {
+      "id": "tinroof",
+      "name": "Tin Roof",
+      "city": "Kahului",
+      "state": "HI",
+      "source": "https://www.tinroofmaui.com/"
+    },
+    {
+      "id": "610-magnolia",
+      "name": "610 Magnolia",
+      "city": "Louisville",
+      "state": "KY",
+      "source": "https://610magnolia.com/"
+    },
+    {
+      "id": "forgione-ny",
+      "name": "Forgione",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.marcforgione.com/location/marc-forgione/"
+    },
+    {
+      "id": "atelier-crenn",
+      "name": "Atelier Crenn",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.ateliercrenn.com/"
+    },
+    {
+      "id": "good-hot-fish",
+      "name": "Good Hot Fish",
+      "city": "Asheville",
+      "state": "NC",
+      "source": "https://www.goodhotfish.com/"
+    },
+    {
+      "id": "lita",
+      "name": "Lita",
+      "city": "Aberdeen Township",
+      "state": "NJ",
+      "source": "https://www.thelovelylita.com/about"
     }
   ],
   "affiliations": [
@@ -1710,6 +2333,192 @@
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "ilan",
+      "venue_id": "ramen-hood",
+      "role": "Co-founder",
+      "source": "https://ramenhood.com/chef",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tiffany-derry",
+      "venue_id": "roots-table",
+      "role": "Co-founder",
+      "source": "https://www.rootssoutherntable.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tiffany-derry",
+      "venue_id": "radici-fb",
+      "role": "Chef / concept co-founder",
+      "source": "https://www.radiciwoodfiredgrill.com/farmers-branch",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "phillip",
+      "venue_id": "scratch-austin",
+      "role": "Group co-founder",
+      "source": "https://www.sushibyscratchrestaurants.com/faq",
+      "status": "listed",
+      "note": "Group affiliation, not an on-site chef assignment.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "phillip",
+      "venue_id": "scratch-cedar-creek",
+      "role": "Group co-founder",
+      "source": "https://www.sushibyscratchrestaurants.com/faq",
+      "status": "listed",
+      "note": "Group affiliation, not an on-site chef assignment.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "einat",
+      "venue_id": "balaboosta",
+      "role": "Chef / owner",
+      "source": "https://www.chefeinat.com/about-me",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "crista",
+      "venue_id": "boon",
+      "role": "Chef / owner",
+      "source": "https://eatatboon.com/chef-crista-luedtke/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "adam-greenberg",
+      "venue_id": "sparrow",
+      "role": "Chef / partner",
+      "source": "https://www.sparrowpizzabar.com/the-chef",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "leah",
+      "venue_id": "pig-khao",
+      "role": "Chef / owner",
+      "source": "https://www.pigandkhao.com/chef-leah-cohen",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "gregory",
+      "venue_id": "kann",
+      "role": "Chef / founder",
+      "source": "https://kannrestaurant.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "sheldon",
+      "venue_id": "tinroof",
+      "role": "Co-owner",
+      "source": "https://www.tinroofmaui.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "edward",
+      "venue_id": "610-magnolia",
+      "role": "Chef / owner",
+      "source": "https://610magnolia.com/",
+      "status": "listed",
+      "note": "Jeff Potter is listed as executive chef.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "forgione",
+      "venue_id": "forgione-ny",
+      "role": "Chef / founder",
+      "source": "https://www.marcforgione.com/ourstory/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "dominique",
+      "venue_id": "atelier-crenn",
+      "role": "Chef / owner",
+      "source": "https://www.ateliercrenn.com/blog/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "ashleigh",
+      "venue_id": "good-hot-fish",
+      "role": "Chef concept",
+      "source": "https://guide.michelin.com/en/north-carolina/asheville_2147494/restaurant/good-hot-fish",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "david-viana",
+      "venue_id": "lita",
+      "role": "Executive chef",
+      "source": "https://www.thelovelylita.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
     }
-  ]
+  ],
+  "portraits": {
+    "gordon": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Chef_Gordon_Ramsay.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Gordon_Ramsay.jpg",
+      "credit": "jo-marshall (Jo-h)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Displayed with proportional sizing; no file modification."
+    },
+    "thomas": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chef_Thomas_Keller_(4202807186).jpg/330px-Chef_Thomas_Keller_(4202807186).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Thomas_Keller_(4202807186).jpg",
+      "credit": "Arnold Gatilao",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Wikimedia thumbnail; no further modification."
+    },
+    "carla": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress%2C_Washington%2C_D.C._in_August_2026_%28cropped%29.jpg/500px-Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress%2C_Washington%2C_D.C._in_August_2026_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress,_Washington,_D.C._in_August_2026_(cropped).jpg",
+      "credit": "Shawn Miller / Library of Congress",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia cropped version and thumbnail; no further modification."
+    }
+  }
 }

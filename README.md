@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.2 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.3 (development).
 
 ## Run locally
 
@@ -24,6 +24,13 @@ Status: listed (a cited source describes an affiliation, not guaranteed on-site 
 - 25 additional profiles; restaurant research remains pending for some.
 - City filters, destination browsing, sorting, reset and review dates.
 - CSV-first build; no hardcoded list in the builder.
-- No paid services, tracking scripts, external image dependencies or accounts. Portraits and interactive map are future work; use appropriately licensed images.
+- No paid services, tracking scripts, external image dependencies or accounts. Interactive map is future work.
 
 Research public professional affiliations. Prefer official restaurant and chef sites, and official network pages for competition achievements. Preserve former affiliations; do not infer physical presence. Verify role and operating status separately.
+
+## v0.3
+
+- 100 curated profiles, with distinct TOC competitor, qualifier and judge filters and Iron Chef category.
+- Deep-linked chef profiles (`#chef/<id>`) with source-listed, former, planned and review-required affiliations, save controls and source links.
+- Initial three Wikimedia Commons images with file, creator, license and modification credits in data/meta.json. Other profiles retain initials until suitable licensed photos are verified. Photos are externally hosted with a graceful fallback; no endorsement is implied.
+- New profiles without verified restaurant associations remain research-pending; old seed associations are not all reverified.

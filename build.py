@@ -41,7 +41,14 @@ def main():
         require(url.scheme == "https" and bool(url.netloc), "Invalid source URL")
     meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
     date.fromisoformat(meta["as_of"])
-    d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations)
+    portraits = meta.get("portraits", {})
+    for chef_id, photo in portraits.items():
+        require(chef_id in ci, "Unknown portrait chef")
+        for key in ("url", "source", "license_url"):
+            u = urlparse(photo[key])
+            require(u.scheme == "https" and bool(u.netloc), "Invalid portrait URL")
+        require(all(photo.get(k) for k in ("credit", "license", "changes")), "Missing portrait attribution")
+    d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations, portraits=portraits)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     require(template.count("__CHEF_DATA__") == 1, "Expected exactly one data placeholder")
