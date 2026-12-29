@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.4 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.5 (development).
 
 ## Run locally
 
@@ -47,7 +47,7 @@ Research public professional affiliations. Prefer official restaurant and chef s
 - Initial three Wikimedia Commons images with file, creator, license and modification credits in data/meta.json. Other profiles retain initials until suitable licensed photos are verified. Photos are externally hosted with a graceful fallback; no endorsement is implied.
 - New profiles without verified restaurant associations remain research-pending; old seed associations are not all reverified.
 
-## v0.4 map preview
+## v0.4 map
 
 Open `index.html#map` or choose **Explore map**. The map counts each venue with a matching listed affiliation once, even if multiple chefs share it. Choose a numbered marker to browse its destinations, or use the keyboard-accessible list. Zooming separates nearby markers. Drag, swipe or focus the map and use the arrow keys to pan. Search, location, category and saved filters work on the map. Historical, planned and review-only records remain available in the directory.
 
@@ -71,3 +71,27 @@ Add a row to `data/locations.csv` for each researched venue. Use the existing ve
 - `street` is an estimated street position from the [Census geocoder](https://geocoding.geo.census.gov/geocoder/). Reject mismatched street names or branches.
 
 The builder rejects unknown or duplicate venue IDs and checks source URLs, dates, precision labels and proximity to the destination. A listed venue without a location row keeps its city marker and a name-based maps search. Other statuses do not receive street pins or directions. The overview counts venues once, including restaurants shared by several chefs.
+
+
+## v0.5 research and coverage
+
+The America’s Culinary Cup filter includes selected competitors from the [season 1 cast](https://www.thewrap.com/creative-content/tv-shows/americas-culinary-cup-cast-chefs-cbs/). [Finale reporting](https://parade.com/news/who-won-americas-culinary-cup-season-1-winner-spoilers) identifies the finalists. Full state names work in search. Use Houston and The Woodlands for the Houston area, or Louisiana for New Orleans, Monroe and the Lake Charles area. The New Orleans overview marker uses the 70130 Census ZIP area to place it near downtown.
+
+### Source review
+
+Run these commands with Python 3.10+ from the project root. No account, model or API key is needed.
+
+```sh
+python3 -m unittest discover -s tests
+python3 research.py --offline
+python3 research.py
+```
+
+The offline audit writes to `.cache/offline/`. The online run writes a collapsible `.cache/research/review.html` and a machine-readable `.cache/research/queue.json`. Each run replaces the previous report. The report is separate from the static site.
+
+- The audit flags missing listed venues, pending affiliations, missing addresses, approximate pins and reviews at least 90 days old. The review date stays unchanged until a person verifies the record.
+- The online scan checks public chef, active affiliation, venue and address sources. It checks robots.txt first, limits requests per host and skips blocked sites. It examines visible text for closure signals and restaurant metadata for new names or changed addresses.
+- Eater feeds for Houston, New Orleans, Austin, Chicago and national news supply leads. The scanner searches for directory names and regional opening or closing headlines. It does not follow article links automatically. A mention may refer to another person, venue or branch. Feed history is limited, and sites that require JavaScript may be missed.
+- A reviewer should open the evidence, confirm the chef's role and branch, look for newer contradictory reports, and edit the canonical CSVs only after verification. Treat network failures as access issues. Keep past relationships as former and unconfirmed openings as planned. Run the builder and browser checks before publishing.
+
+The read-only GitHub Actions workflow runs on development pushes that change the scanner or workflow. It also supports manual dispatch and a monthly run at 11:17 UTC on the first day once the workflow reaches the default branch. Download the source-review artifact from the run to view the queue. No workflow step writes to the repository or publishes to Pages.

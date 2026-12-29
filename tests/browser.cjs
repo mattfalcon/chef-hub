@@ -45,7 +45,7 @@ async function check(page) {
   await page.click('#clear');
   console.log('Directory, totals, venue grouping, status filters and responsive widths passed.');
 
-  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'Iron Chef', 'Top Chef winner', 'Top Chef alum', 'Culinary icon']) {
+  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'America’s Culinary Cup', 'Iron Chef', 'Top Chef winner', 'Top Chef alum', 'Culinary icon']) {
     await page.click('[data-cat="' + tag + '"]');
     const expected = data.chefs.filter(c => c.tags.includes(tag) ||
       (tag === 'TOC alum' && c.tags.includes('TOC champion')) ||
@@ -59,6 +59,17 @@ async function check(page) {
   await page.selectOption('#sort', 'venues');
   const counts = await cards.evaluateAll(nodes => nodes.map(n => n.querySelectorAll('.venue').length));
   assert.deepEqual(counts, [...counts].sort((a, b) => b - a));
+  await page.click('[data-cat="America’s Culinary Cup"]');
+  for (const name of ['Matt Peters', 'Philip Tessier', 'Chris Morgan', 'Beverly Kim']) {
+    assert.ok((await names()).includes(name), name);
+  }
+  await page.fill('#q', 'Phillip Tessler');
+  assert.deepEqual(await names(), ['Philip Tessier']);
+  await page.click('#clear');
+  await page.fill('#q', 'Louisiana');
+  assert.ok((await names()).includes('Nina Compton'));
+  assert.ok((await names()).includes('Cory Bahr'));
+  await page.click('#clear');
   await page.fill('#q', 'aaron sanchez');
   assert.deepEqual(await names(), ['Aarón Sánchez']);
   await page.fill('#q', 'no_such_chef');
@@ -157,6 +168,13 @@ async function check(page) {
     assert.equal(sidebar, Number(await pin.textContent()));
     await page.click('.place-back');
   }
+  for (const term of ['Houston', 'Louisiana']) {
+    await page.fill('#q', term);
+    assert.ok(await pinCount() >= 8);
+  }
+  await page.fill('#q', 'Matt Peters');
+  assert.equal(await pinCount(), 0);
+  await page.click('#clear');
   const groups = await page.locator('.pin').count();
   await page.click('#zoomIn');
   assert.ok(await page.locator('.pin').count() > groups);
