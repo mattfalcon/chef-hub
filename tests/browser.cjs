@@ -97,6 +97,13 @@ async function check(page) {
   await page.fill('#q', 'Louisiana');
   assert.ok((await names()).includes('Nina Compton'));
   assert.ok((await names()).includes('Cory Bahr'));
+  await page.fill('#q', 'Arizona');
+  assert.ok((await names()).includes('Aaron May'));
+  await page.fill('#q', 'Dragon Tiger Noodle');
+  assert.deepEqual(await names(), ['Jet Tila']);
+  assert.equal(await page.locator('#cards .venue').count(), 3);
+  await page.fill('#q', 'Gate D9');
+  assert.deepEqual(await names(), ['Cat Cora']);
   await page.click('#clear');
   await page.fill('#q', 'aaron sanchez');
   assert.deepEqual(await names(), ['Aarón Sánchez']);
