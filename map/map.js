@@ -6,6 +6,61 @@ const restaurantMap = (() => {
   const total = list => list.reduce((sum, p) => sum + p.entries.length, 0);
   const quantity = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
   const city = p => p.name.split(',')[0];
+  const street = $('street');
+  const precision = {venue:'Venue pin', property:'Property pin', street:'Estimated street location'};
+  let pinned;
+
+  function closePin() {
+    if (!pinned) return;
+    const previous = pinned;
+    pinned = null;
+    street.replaceChildren();
+    street.hidden = true;
+    viewport.inert = false;
+    const current = panel.querySelector('[aria-current]');
+    if (current) {
+      current.removeAttribute('aria-current');
+      current.textContent = 'Show pin';
+    }
+    if (location.hash === '#map/' + previous.id) {
+      history.replaceState(null, '', '#map');
+      document.title = 'Restaurant map — Chef Hub';
+    }
+  }
+
+  function showPin(venue) {
+    if (pinned === venue) return true;
+    const place = places.find(p => p.entries.some(e => e.venue === venue));
+    if (!place) return false;
+    select([place], false);
+    pinned = venue;
+    const point = venue.location;
+    const {latitude:lat, longitude:lon} = point;
+    const dy = point.precision === 'venue' ? .0018 : .003;
+    const dx = dy * 1.45 / Math.cos(lat * Math.PI / 180);
+    const params = new URLSearchParams({
+      bbox: [lon-dx,lat-dy,lon+dx,lat+dy].join(','),
+      layer: 'mapnik', marker: [lat,lon].join(',')
+    });
+    const url = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=18/${lat}/${lon}`;
+    street.innerHTML = `<div class="street-head">
+      <a href="#map" class="place-back">← US map</a>
+      <h3>${esc(venue.name)}</h3><p>${esc(point.address)}</p>
+      <div class="pin-meta"><strong>${precision[point.precision]}</strong> ${mapLink(venue)} ${link(url,'Open map')}</div>
+      </div><iframe title="${esc('Street map for '+venue.name)}" src="https://www.openstreetmap.org/export/embed.html?${esc(params)}"></iframe>`;
+    street.hidden = false;
+    viewport.inert = true;
+    const current = [...panel.querySelectorAll('.pin-link')].find(a => a.hash === location.hash);
+    if (current) {
+      current.setAttribute('aria-current', 'location');
+      current.textContent = 'On map';
+      const article = current.closest('article');
+      panel.firstElementChild.scrollTop = article.offsetTop - panel.querySelector('.place-head').offsetHeight;
+    }
+    street.querySelector('.place-back').focus({preventScroll:true});
+
+    return true;
+  }
 
   function highlight() {
     for (const pin of pins.children) {
@@ -71,11 +126,16 @@ const restaurantMap = (() => {
   function venueHTML({venue, rows}) {
     const chefsHere = rows.map(({c}) =>
       `<a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a>`).join(' &amp; ');
-    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${chefsHere}
-      <div class="links">${link(venue.source, 'Venue source')} ${mapLink(venue)}</div></article>`;
+    const point = venue.location;
+    const details = point ? `<p class="meta">${esc(point.address)}</p>
+      <details><summary>Location sources</summary>Checked ${esc(point.reviewed_on)} · ${precision[point.precision]}<br>
+      ${link(point.source,'Address')}${point.source !== point.pin_source ? ' · '+link(point.pin_source,'Coordinates') : ''}</details>` : '';
+    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${chefsHere}${details}
+      <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')}</div></article>`;
   }
 
   function select(list, focus = true) {
+    if (focus) closePin();
     active = list;
     const current = list.length ? list : places;
     const single = current.length === 1;
@@ -134,6 +194,7 @@ const restaurantMap = (() => {
   viewport.addEventListener('lostpointercapture', () => { drag = null; });
 
   function update(byVenue) {
+    closePin();
     const grouped = new Map();
     for (const [id, rows] of byVenue) {
       const venue = venues.get(id), name = cityLabel(venue);
@@ -147,5 +208,5 @@ const restaurantMap = (() => {
     select([], false);
     zoom(0);
   }
-  return {update};
+  return {update, showPin, closePin, route: () => pinned ? '#map/'+pinned.id : '#map'};
 })();

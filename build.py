@@ -1,7 +1,7 @@
 """Build Chef Hub from canonical CSVs; standard library only."""
 import csv
 import json
-from math import radians, sin, cos, sqrt
+from math import radians, sin, cos, sqrt, hypot
 from pathlib import Path
 from urllib.parse import urlparse
 from datetime import date
@@ -62,6 +62,32 @@ def map_points(venues, affiliations):
     require(required <= points.keys(), f"Missing destinations: {sorted(required - points.keys())}")
     return points
 
+def attach_locations(venues, affiliations, points, as_of):
+    """Only attach reviewed locations to venues with a listed affiliation."""
+    locations = read("locations")
+    unique(locations, "venue_id")
+    by_id = {v["id"]: v for v in venues}
+    listed = {a["venue_id"] for a in affiliations if a["status"] == "listed"}
+    for row in locations:
+        key = row.pop("venue_id")
+        require(key in by_id, f"Unknown location: {key}")
+        venue = by_id[key]
+        for field in ("source", "pin_source"):
+            url = urlparse(row[field])
+            require(url.scheme == "https" and url.hostname, f"Invalid {field}: {key}")
+        require(row["address"].strip() and venue["state"] in row["address"].split(),
+                f"Missing address or wrong state: {key}")
+        require(row["precision"] in {"venue", "street", "property"}, f"Invalid precision: {key}")
+        require(date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
+                f"Location reviewed after dataset revision: {key}")
+        row["latitude"], row["longitude"] = float(row["latitude"]), float(row["longitude"])
+        x, y = project({**venue, **row})
+        if key in listed:
+            # Flag swapped coordinates and accidental matches to a different branch.
+            cx, cy = points[f"{venue['city']}, {venue['state']}"]
+            require(hypot(x - cx, y - cy) < 10, f"Pin far from destination: {key}")
+            venue["location"] = row
+
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
     for c in chefs:
@@ -89,8 +115,10 @@ def main():
             u = urlparse(photo[key])
             require(u.scheme == "https" and bool(u.netloc), "Invalid portrait URL")
         require(all(photo.get(k) for k in ("credit", "license", "changes")), "Missing portrait attribution")
+    points = map_points(venues, affiliations)
+    attach_locations(venues, affiliations, points, meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
-             portraits=portraits, destinations=map_points(venues, affiliations))
+             portraits=portraits, destinations=points)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     for name in ("map.css", "map.js", "states.svg", "LICENSE-us-atlas.txt"):
