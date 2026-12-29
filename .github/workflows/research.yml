@@ -1,0 +1,50 @@
+name: Chef Hub source review
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 1 * *'
+  push:
+    branches: [dev]
+    paths:
+      - research.py
+      - .github/workflows/research.yml
+
+permissions:
+  contents: read
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Verify builder and research checks
+        run: |
+          python3 -m unittest discover -s tests
+          python3 build.py
+          git diff --exit-code -- index.html data/directory.json
+      - name: Prepare review queue
+        run: |
+          python3 research.py
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          from collections import Counter
+          import json
+          with open('.cache/research/queue.json') as f:
+              report = json.load(f)
+          print(f"Read {report['readable']} of {report['checked']} public sources.")
+          for kind, count in Counter(r['kind'] for r in report['items']).items():
+              print(f"- {kind} ({count})")
+          print("\nDownload the source-review artifact to review leads. No directory edits were made.")
+          PY
+      - name: Save report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: source-review
+          path: |
+            .cache/research/review.html
+            .cache/research/queue.json
+          include-hidden-files: true
+          retention-days: 40

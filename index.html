@@ -128,8 +128,8 @@ body.on-profile .hero{display:none}
  .map-venue .links{gap:8px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.4</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite Top Chef alumni, Tournament of Champions contenders and culinary icons.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update"><span class="stamp">2026 update</span><p>Mei Lin stepped away from 88 Club and Daybird in April. Both are now shown as former affiliations, not places to find her. <a href="https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip" target="_blank" rel="noopener">Read source ↗</a></p></section><section class="discover"><a href="#map" class="open-map">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, cities…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city tabs">Filters</button><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button></div></div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.5</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update"><span class="stamp">2026 update</span><p>Mei Lin stepped away from 88 Club and Daybird in April. Both are now shown as former affiliations, not places to find her. <a href="https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip" target="_blank" rel="noopener">Read source ↗</a></p></section><section class="discover"><a href="#map" class="open-map">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city tabs">Filters</button><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button></div></div>
 <section id="mapPanel" hidden aria-label="Restaurant map">
  <div class="atlas">
   <section id="street" aria-label="Street map" hidden></section>
@@ -403,7 +403,8 @@ THIS SOFTWARE.
       "id": "buddha",
       "name": "Buddha Lo",
       "tags": [
-        "Top Chef winner"
+        "Top Chef winner",
+        "America’s Culinary Cup"
       ],
       "distinction": "Top Chef S19 & S20 winner",
       "source": "https://husony.com/our-team/",
@@ -1362,6 +1363,183 @@ THIS SOFTWARE.
       ],
       "distinction": "Chef and TOC judge",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "matt-peters",
+      "name": "Matt Peters",
+      "tags": [
+        "America’s Culinary Cup"
+      ],
+      "distinction": "Culinary Cup finalist · Bocuse d’Or gold medalist",
+      "source": "https://chefmattpeters.com/",
+      "note": "His Austin lounge Prélude closed. No new permanent venue has been confirmed.",
+      "featured": false
+    },
+    {
+      "id": "philip-tessier",
+      "name": "Philip Tessier",
+      "tags": [
+        "America’s Culinary Cup"
+      ],
+      "distinction": "Bocuse d’Or silver medalist · Napa Valley chef",
+      "source": "https://under-study.com/team/philip-tessier/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "chris-morgan",
+      "name": "Chris Morgan",
+      "tags": [
+        "America’s Culinary Cup"
+      ],
+      "distinction": "Culinary Cup finalist · Joon co-owner",
+      "source": "https://tasteofnova.com/talent/chris-morgan/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "beverly-kim",
+      "name": "Beverly Kim",
+      "tags": [
+        "Top Chef alum",
+        "America’s Culinary Cup"
+      ],
+      "distinction": "Top Chef Texas · Chicago chef and restaurateur",
+      "source": "https://www.bravotv.com/people/beverly-kim",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "cara-stadler",
+      "name": "Cara Stadler",
+      "tags": [
+        "America’s Culinary Cup"
+      ],
+      "distinction": "America’s Culinary Cup season 1 winner",
+      "source": "https://www.pressherald.com/2026/05/14/maine-chef-wins-1m-grand-prize-on-cooking-competition-show-2/",
+      "note": "Her former Maine restaurants are closed. A new public dining location has yet to be confirmed.",
+      "featured": false
+    },
+    {
+      "id": "christine-ha",
+      "name": "Christine Ha",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef season 3 winner · The Blind Goat",
+      "source": "https://www.theblindgoat.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "hugo-ortega",
+      "name": "Hugo Ortega",
+      "tags": [
+        "Restaurateur"
+      ],
+      "distinction": "James Beard Award winner · Regional Mexican cooking",
+      "source": "https://www.hugosrestaurant.net/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "justin-yu",
+      "name": "Justin Yu",
+      "tags": [
+        "Restaurateur"
+      ],
+      "distinction": "Chef and owner of Theodore Rex",
+      "source": "https://trexhouston.com/team/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "aaron-bludorn",
+      "name": "Aaron Bludorn",
+      "tags": [
+        "Restaurateur"
+      ],
+      "distinction": "Houston chef · French and Gulf Coast cooking",
+      "source": "https://www.bludornrestaurant.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "nina-compton",
+      "name": "Nina Compton",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef New Orleans runner-up",
+      "source": "https://www.bravotv.com/people/nina-compton?page=0",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "isaac-toups",
+      "name": "Isaac Toups",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef season 13 finalist · Cajun cooking",
+      "source": "https://www.bravotv.com/top-chef/season-14/blogs/5-things-you-need-to-know-about-top-chefs-isaac-toups",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "emeril",
+      "name": "Emeril Lagasse",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Chef and owner of Emeril’s in New Orleans",
+      "source": "https://emerilsrestaurant.com/the-team/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "ej-lagasse",
+      "name": "E.J. Lagasse",
+      "tags": [
+        "Restaurateur"
+      ],
+      "distinction": "Chef and co-owner of Emeril’s",
+      "source": "https://emerilsrestaurant.com/the-team/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "donald-link",
+      "name": "Donald Link",
+      "tags": [
+        "Restaurateur"
+      ],
+      "distinction": "Louisiana chef · Link Restaurant Group",
+      "source": "https://cochonrestaurant.com/about/team/donald-link/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "meg-bickford",
+      "name": "Meg Bickford",
+      "tags": [
+        "Executive chef"
+      ],
+      "distinction": "Executive chef of Commander’s Palace",
+      "source": "https://www.commanderspalace.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "cory-bahr",
+      "name": "Cory Bahr",
+      "tags": [
+        "Food Network Star"
+      ],
+      "distinction": "Food Network Star finalist · Monroe restaurateur",
+      "source": "https://www.chefcorybahr.com/about",
       "note": "",
       "featured": false
     }
@@ -2650,6 +2828,395 @@ THIS SOFTWARE.
       "city": "Los Angeles",
       "state": "CA",
       "source": "https://www.curtisstone.com/"
+    },
+    {
+      "id": "press",
+      "name": "PRESS",
+      "city": "St. Helena",
+      "state": "CA",
+      "source": "https://pressnapavalley.com/food/",
+      "location": {
+        "address": "587 St Helena Hwy, St. Helena, CA 94574",
+        "source": "https://pressnapavalley.com/food/",
+        "latitude": 38.48874,
+        "longitude": -122.45023,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/saint-helena/restaurant/press",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "under-study",
+      "name": "Under-Study",
+      "city": "St. Helena",
+      "state": "CA",
+      "source": "https://under-study.com/about/",
+      "location": {
+        "address": "595 St Helena Hwy, St. Helena, CA 94574",
+        "source": "https://under-study.com/about/",
+        "latitude": 38.489015,
+        "longitude": -122.450285,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "joon",
+      "name": "Joon",
+      "city": "Vienna",
+      "state": "VA",
+      "source": "https://www.eatjoon.com/",
+      "location": {
+        "address": "8045 Leesburg Pike, Suite 120, Vienna, VA 22182",
+        "source": "https://www.eatjoon.com/",
+        "latitude": 38.912965,
+        "longitude": -77.223997,
+        "precision": "venue",
+        "pin_source": "https://www.eatjoon.com/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "anelya",
+      "name": "Anelya",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.anelyarestaurant.com/",
+      "location": {
+        "address": "3472 N Elston Ave, Chicago, IL 60618",
+        "source": "https://www.anelyarestaurant.com/",
+        "latitude": 41.944261,
+        "longitude": -87.705614,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/anelya",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "parachute-hifi",
+      "name": "Parachute Hi-Fi",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.parachute-hifi.com/",
+      "location": {
+        "address": "3500 N Elston Ave, Chicago, IL 60618",
+        "source": "https://www.parachute-hifi.com/",
+        "latitude": 41.94478,
+        "longitude": -87.70646,
+        "precision": "venue",
+        "pin_source": "https://poiexplorer.com/north-america/united-states/illinois/cook-county/chicago/avondale/food/parachute-n3652967808",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "hugos",
+      "name": "Hugo’s",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.hugosrestaurant.net/",
+      "location": {
+        "address": "1600 Westheimer Rd, Houston, TX 77006",
+        "source": "https://www.hugosrestaurant.net/",
+        "latitude": 29.742989,
+        "longitude": -95.39969,
+        "precision": "venue",
+        "pin_source": "https://www.themugsusa.com/catalog/texas/houston/restaurant/hugos",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "caracol",
+      "name": "Caracol",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.caracol.net/",
+      "location": {
+        "address": "2200 Post Oak Blvd, Suite 160, Houston, TX 77056",
+        "source": "https://www.caracol.net/",
+        "latitude": 29.743402,
+        "longitude": -95.462316,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/houston-tx/food-drink/caracol-houston-tx",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "xochi",
+      "name": "Xochi",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.xochihouston.com/",
+      "location": {
+        "address": "1777 Walker St, Suite A, Houston, TX 77010",
+        "source": "https://www.xochihouston.com/",
+        "latitude": 29.754635,
+        "longitude": -95.35882,
+        "precision": "venue",
+        "pin_source": "https://www.latlong.net/poi/xochi-101352",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "theodore-rex",
+      "name": "Theodore Rex",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://trexhouston.com/",
+      "location": {
+        "address": "1302 Nance St, Houston, TX 77002",
+        "source": "https://trexhouston.com/",
+        "latitude": 29.76777,
+        "longitude": -95.354029,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/theodore-rex",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "bludorn",
+      "name": "Bludorn",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.bludornrestaurant.com/",
+      "location": {
+        "address": "807 Taft St, Houston, TX 77019",
+        "source": "https://www.bludornrestaurant.com/",
+        "latitude": 29.758994,
+        "longitude": -95.385696,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/bludorn",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "navy-blue",
+      "name": "Navy Blue",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.navybluerestaurant.com/",
+      "location": {
+        "address": "2445 Times Blvd, Houston, TX 77005",
+        "source": "https://www.navybluerestaurant.com/",
+        "latitude": 29.716611,
+        "longitude": -95.415725,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "blind-goat",
+      "name": "The Blind Goat",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.theblindgoat.com/",
+      "location": {
+        "address": "8145 Long Point Rd, Houston, TX 77055",
+        "source": "https://www.theblindgoat.com/",
+        "latitude": 29.802291,
+        "longitude": -95.49176,
+        "precision": "venue",
+        "pin_source": "https://www.theblindgoat.com/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "emerils",
+      "name": "Emeril’s",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://emerilsrestaurant.com/the-team/",
+      "location": {
+        "address": "800 Tchoupitoulas St, New Orleans, LA 70130",
+        "source": "https://emerilsrestaurant.com/the-team/",
+        "latitude": 29.944645,
+        "longitude": -90.06731,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/emeril-s",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "compere-lapin",
+      "name": "Compère Lapin",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://comperelapin.com/",
+      "location": {
+        "address": "535 Tchoupitoulas St, New Orleans, LA 70130",
+        "source": "https://comperelapin.com/",
+        "latitude": 29.948381,
+        "longitude": -90.067158,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/compere-lapin",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "toups",
+      "name": "Toups’ Meatery",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://toupsmeatery.com/",
+      "location": {
+        "address": "845 N Carrollton Ave, New Orleans, LA 70119",
+        "source": "https://toupsmeatery.com/",
+        "latitude": 29.980691,
+        "longitude": -90.094575,
+        "precision": "venue",
+        "pin_source": "https://toupsmeatery.com/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "cochon",
+      "name": "Cochon",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://cochonrestaurant.com/",
+      "location": {
+        "address": "930 Tchoupitoulas St, New Orleans, LA 70130",
+        "source": "https://cochonrestaurant.com/",
+        "latitude": 29.942264,
+        "longitude": -90.067241,
+        "precision": "venue",
+        "pin_source": "https://cochonrestaurant.com/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "herbsaint",
+      "name": "Herbsaint",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://herbsaint.com/",
+      "location": {
+        "address": "701 St Charles Ave, New Orleans, LA 70130",
+        "source": "https://herbsaint.com/",
+        "latitude": 29.94727,
+        "longitude": -90.07143,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/herbsaint",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "commanders",
+      "name": "Commander’s Palace",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://www.commanderspalace.com/",
+      "location": {
+        "address": "1403 Washington Ave, New Orleans, LA 70130",
+        "source": "https://www.commanderspalace.com/",
+        "latitude": 29.928807,
+        "longitude": -90.084204,
+        "precision": "venue",
+        "pin_source": "https://www.commanderspalace.com/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "parish",
+      "name": "Parish Restaurant",
+      "city": "Monroe",
+      "state": "LA",
+      "source": "https://www.parishrestaurant.com/",
+      "location": {
+        "address": "318 N 2nd St, Monroe, LA 71201",
+        "source": "https://www.parishrestaurant.com/",
+        "latitude": 32.504601,
+        "longitude": -92.118502,
+        "precision": "venue",
+        "pin_source": "https://www.parishrestaurant.com/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "prelude",
+      "name": "Prélude",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://austin.eater.com/venue/104834/prelude-austin"
+    },
+    {
+      "id": "tao-yuan",
+      "name": "Tao Yuan",
+      "city": "Brunswick",
+      "state": "ME",
+      "source": "https://baobao-maine.com/"
+    },
+    {
+      "id": "memorial",
+      "name": "Bar Bludorn Memorial",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.barbludorn.com/",
+      "location": {
+        "address": "9061 Gaylord Dr, Houston, TX 77024",
+        "source": "https://www.barbludorn.com/",
+        "latitude": 29.78193,
+        "longitude": -95.51256,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/bar-bludorn",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "woodlands",
+      "name": "Bar Bludorn The Woodlands",
+      "city": "The Woodlands",
+      "state": "TX",
+      "source": "https://barbludornwoodlands.com/",
+      "location": {
+        "address": "25 Waterway Ave, Suite 100, The Woodlands, TX 77380",
+        "source": "https://barbludornwoodlands.com/",
+        "latitude": 30.160499,
+        "longitude": -95.459126,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "delmonico-nola",
+      "name": "Delmonico Steakhouse",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/delmonico-steakhouse.restaurant.html",
+      "location": {
+        "address": "1010 Common St, New Orleans, LA 70112",
+        "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/location-contact.html",
+        "latitude": 29.953674,
+        "longitude": -90.073699,
+        "precision": "property",
+        "pin_source": "https://all.accor.com/hotel/B5Q3/index.es.shtml",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "cafe-emeril",
+      "name": "The Café by Emeril",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining.html",
+      "location": {
+        "address": "1010 Common St, New Orleans, LA 70112",
+        "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/location-contact.html",
+        "latitude": 29.953674,
+        "longitude": -90.073699,
+        "precision": "property",
+        "pin_source": "https://all.accor.com/hotel/B5Q3/index.es.shtml",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "alleyway-grill",
+      "name": "Alleyway Grill",
+      "city": "Evanston",
+      "state": "IL",
+      "source": "https://chicago.eater.com/restaurant-news/170382/chicago-new-restaurant-openings-winter-2027"
     }
   ],
   "affiliations": [
@@ -3552,6 +4119,296 @@ THIS SOFTWARE.
       "note": "Chef or network biography establishes concept history; verify current venue operation.",
       "event_date": "",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "philip-tessier",
+      "venue_id": "press",
+      "role": "Chef partner",
+      "source": "https://under-study.com/team/philip-tessier/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "philip-tessier",
+      "venue_id": "under-study",
+      "role": "Chef partner",
+      "source": "https://under-study.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "chris-morgan",
+      "venue_id": "joon",
+      "role": "Chef and co-owner",
+      "source": "https://eatjoon.com/gallery",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "beverly-kim",
+      "venue_id": "anelya",
+      "role": "Chef partner",
+      "source": "https://www.anelyarestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "beverly-kim",
+      "venue_id": "parachute-hifi",
+      "role": "Chef and co-owner",
+      "source": "https://chicago.eater.com/restaurant-news/170382/chicago-new-restaurant-openings-winter-2027",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hugo-ortega",
+      "venue_id": "hugos",
+      "role": "Executive chef",
+      "source": "https://www.hugosrestaurant.net/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hugo-ortega",
+      "venue_id": "caracol",
+      "role": "Chef",
+      "source": "https://www.caracol.net/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hugo-ortega",
+      "venue_id": "xochi",
+      "role": "Chef",
+      "source": "https://www.xochihouston.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "justin-yu",
+      "venue_id": "theodore-rex",
+      "role": "Chef and owner",
+      "source": "https://trexhouston.com/team/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "aaron-bludorn",
+      "venue_id": "bludorn",
+      "role": "Chef",
+      "source": "https://www.bludornrestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "aaron-bludorn",
+      "venue_id": "navy-blue",
+      "role": "Concept creator",
+      "source": "https://www.navybluerestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "christine-ha",
+      "venue_id": "blind-goat",
+      "role": "Chef and co-owner",
+      "source": "https://www.theblindgoat.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "emeril",
+      "venue_id": "emerils",
+      "role": "Chef and owner",
+      "source": "https://emerilsrestaurant.com/the-team/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "nina-compton",
+      "venue_id": "compere-lapin",
+      "role": "Chef and owner",
+      "source": "https://comperelapin.com/about.html",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "isaac-toups",
+      "venue_id": "toups",
+      "role": "Chef and co-founder",
+      "source": "https://toupsmeatery.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "donald-link",
+      "venue_id": "cochon",
+      "role": "Chef partner",
+      "source": "https://cochonrestaurant.com/about/team/donald-link/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "donald-link",
+      "venue_id": "herbsaint",
+      "role": "Founding chef",
+      "source": "https://herbsaint.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "meg-bickford",
+      "venue_id": "commanders",
+      "role": "Executive chef",
+      "source": "https://www.commanderspalace.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "cory-bahr",
+      "venue_id": "parish",
+      "role": "Owner and founder",
+      "source": "https://www.chefcorybahr.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "ej-lagasse",
+      "venue_id": "emerils",
+      "role": "Chef and co-owner",
+      "source": "https://emerilsrestaurant.com/the-team/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "matt-peters",
+      "venue_id": "prelude",
+      "role": "Founder",
+      "source": "https://chefmattpeters.com/matts-story/",
+      "status": "former",
+      "note": "Eater Austin lists the lounge as permanently closed.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "matt-peters",
+      "venue_id": "perse",
+      "role": "Executive sous chef",
+      "source": "https://chefmattpeters.com/matts-story/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "matt-peters",
+      "venue_id": "laundry",
+      "role": "Kitchen team",
+      "source": "https://chefmattpeters.com/matts-story/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "tao-yuan",
+      "role": "Chef",
+      "source": "https://www.pressherald.com/2025/10/27/zaoze-cafe-market-to-close-in-brunswick/",
+      "status": "former",
+      "note": "The restaurant closed in May 2024.",
+      "event_date": "2024-05",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "aaron-bludorn",
+      "venue_id": "memorial",
+      "role": "Chef partner",
+      "source": "https://www.barbludorn.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "aaron-bludorn",
+      "venue_id": "woodlands",
+      "role": "Chef partner",
+      "source": "https://barbludornwoodlands.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "emeril",
+      "venue_id": "delmonico-nola",
+      "role": "Chef and concept creator",
+      "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/delmonico-steakhouse.restaurant.html",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "emeril",
+      "venue_id": "cafe-emeril",
+      "role": "Chef and concept creator",
+      "source": "https://nola.eater.com/maps/best-new-restaurants-new-orleans-nola-heatmap",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "beverly-kim",
+      "venue_id": "alleyway-grill",
+      "role": "Announced chef partner",
+      "source": "https://chicago.eater.com/restaurant-news/170382/chicago-new-restaurant-openings-winter-2027",
+      "status": "planned",
+      "note": "Eater Chicago reports a planned opening with Johnny Clark.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
     }
   ],
   "portraits": {
@@ -3760,10 +4617,33 @@ THIS SOFTWARE.
     "Yountville, CA": [
       39.64,
       248.07
+    ],
+    "St. Helena, CA": [
+      38.66,
+      244.94
+    ],
+    "Vienna, VA": [
+      823.67,
+      268.27
+    ],
+    "New Orleans, LA": [
+      614.43,
+      501.64
+    ],
+    "Monroe, LA": [
+      572.63,
+      444.94
+    ],
+    "The Woodlands, TX": [
+      507.62,
+      499.89
     ]
   }
 }</script><script>
-const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef alum','TOC champion','TOC alum','TOC qualifier','TOC judge','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Top Chef winner'?'Top Chef winners':t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');const chips=c=>c.tags.map(t=>`<span class="chip ${t.includes('champion')||t.includes('winner')?'champ':''}">${esc(t)}</span>`).join('');
+const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef alum','TOC champion','TOC alum','TOC qualifier','TOC judge','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Top Chef winner'?'Top Chef winners':t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');const chips=c=>c.tags.map(t=>`<span class="chip ${t.includes('champion')||t.includes('winner')?'champ':''}">${esc(t)}</span>`).join('');
+const stateNames = {AL:'Alabama',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',NC:'North Carolina',NJ:'New Jersey',NV:'Nevada',NY:'New York',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',WA:'Washington',WI:'Wisconsin'};
+const chefAliases={'philip-tessier':'Phillip Tessler Philip Tessler Phillip Tessier', 'matt-peters':'Mathew Peters','chris-morgan':'Christopher Morgan'};
+const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culinary-cup-cast-chefs-cbs/';
 const searchKey=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('’',"'").toLowerCase();
 const pinLink=v=>v.location ? `<a class="pin-link" href="#map/${esc(v.id)}">Show pin</a>` : '';
 const mapRoute=()=>location.hash==='#map'||location.hash.startsWith('#map/');
@@ -3990,13 +4870,13 @@ $('status').hidden=mapping;
 $('mapPanel').hidden=$('mapNote').hidden=!mapping;
 $('cards').hidden=mapping;
 $('sort').hidden=view!=='chefs';
-document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(!city||cityLabel(v)===city)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.tags.join(' '),v.name,v.city,v.state,v.location?.address,a.role].join(' ')).includes(q)};let selected=d.chefs.filter(matchesCat).map(c=>({c,a:allLinks(c).filter(a=>filterLink(a)&&searchText(c,a)),all:allLinks(c)})).filter(({c,a,all})=>a.length||(!st&&!city&&['all','review'].includes(stat)&&(!all.some(x=>x.status==='listed'||x.status==='review'||x.status==='planned'))&&searchKey([c.name,c.distinction,c.note,c.tags.join(' ')].join(' ')).includes(q)));const sort=$('sort').value;selected.sort((a,b)=>(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
+document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(!city||cityLabel(v)===city)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.tags.join(' '),chefAliases[c.id],v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};let selected=d.chefs.filter(matchesCat).map(c=>({c,a:allLinks(c).filter(a=>filterLink(a)&&searchText(c,a)),all:allLinks(c)})).filter(({c,a,all})=>a.length||(!st&&!city&&['all','review'].includes(stat)&&(!all.some(x=>x.status==='listed'||x.status==='review'||x.status==='planned'))&&searchKey([c.name,c.distinction,c.note,chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q)));const sort=$('sort').value;selected.sort((a,b)=>(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
 $('tabs').innerHTML=categories.map(t=>`<button data-cat="${esc(t)}" aria-pressed="${category===t}">${esc(label(t))}</button>`).join('');$('heading').textContent=mapping?'Restaurant map':view==='chefs'?'Explore the chefs':'Explore the venues';$('chefView').setAttribute('aria-pressed',view==='chefs');$('venueView').setAttribute('aria-pressed',view==='venues');let out=[];
 if(view==='chefs'){out=selected.map(({c,a,all})=>{const current=a.filter(x=>x.status!=='former'),former=a.filter(x=>x.status==='former');const venueRow=x=>{const v=venues.get(x.venue_id);return `<div class="venue"><div><strong>${esc(v.name)}</strong><div class="meta">${esc(x.status==="listed" && v.location ? v.location.address : cityLabel(v))} · ${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div><div>${link(x.source,'Source')} ${x.status==='listed'?mapLink(v):''}</div></div>`};return `<article class="card"><div class="cardtop"><div class="monogram" aria-hidden="true">${esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''))}</div><div><h3><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></h3><div class="sub">${esc(c.distinction)}</div></div><button class="save" data-save="${esc(c.id)}" aria-label="${saved.has(c.id)?'Remove':'Save'} ${esc(c.name)}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'♥':'♡'}</button></div><div class="chips">${chips(c)}</div><div class="venues">${current.map(venueRow).join('')||'<p class="note">No current venue matches these filters.</p>'}${former.length?`<details ${stat==='former'?'open':''}><summary>${former.length} former affiliation${former.length===1?'':'s'}</summary>${former.map(venueRow).join('')}</details>`:''}</div>${c.note?`<p class="note research">${esc(c.note)}</p>`:''}<div class="cardfooter"><a class="source" href="#chef/${esc(c.id)}">View profile →</a><span class="meta">${a.length} matching affiliation${a.length===1?'':'s'}</span></div></article>`});$('count').textContent=`${out.length} chef${out.length===1?'':'s'}`;}
 else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));if(mapping){restaurantMap.update(byVenue);return;}
 out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3><div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
 $('cards').innerHTML=out.join('')||'<div class="empty">No matches. Try a different search or filter.</div>'}
-$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort().forEach(st=>$('state').add(new Option(st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',render);$('clear').onclick=()=>{$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
+$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',render);$('clear').onclick=()=>{$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
 $('mapFilters').onclick=()=>{
  const expanded=$('directory').classList.toggle('expanded');
  $('mapFilters').setAttribute('aria-expanded',expanded);
@@ -4036,7 +4916,7 @@ function showProfile(){
  const portrait=p?'<figure class="profile-portrait"><img src="'+esc(p.url)+'" alt="'+esc(c.name)+'" referrerpolicy="no-referrer"><div class="placeholder" hidden aria-hidden="true">'+initials+'</div><figcaption>Photo: '+esc(p.credit)+' · '+link(p.source,'Original file')+' · '+link(p.license_url,p.license)+' · '+esc(p.changes)+'</figcaption></figure>':'<figure class="profile-portrait"><div class="placeholder" aria-hidden="true">'+initials+'</div></figure>';
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
  const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3><div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
- $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+link(c.source,'Chef or competition source')+' <button class="profile-save" data-profile-save="'+esc(id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Saved':'♡ Save chef')+'</button></div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
+ $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+link(c.source,'Chef or competition source')+(c.tags.includes('America’s Culinary Cup')?' · '+link(cupCast,'Culinary Cup cast'):'')+' <button class="profile-save" data-profile-save="'+esc(id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Saved':'♡ Save chef')+'</button></div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(view==='map'){
   const back=$('profile').querySelector('.profile-back');
   back.href=restaurantMap.route();

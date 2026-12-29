@@ -1,0 +1,104 @@
+from datetime import date
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from research import Review, FEEDS, crawl_host, public_only
+
+
+class ResearchTests(unittest.TestCase):
+    def setUp(self):
+        self.review = Review(date(2026, 12, 29))
+        self.url = "https://example.org/"
+        self.review.sources[self.url].add("Test kitchen")
+
+    def kinds(self):
+        return [row["kind"] for row in self.review.tasks.values()]
+
+    def test_closure_but_not_hours(self):
+        self.review.inspect(self.url, "<p>Open for dinner on weekdays. Closed for the holidays.</p>")
+        self.assertEqual(self.kinds(), [])
+        self.review.inspect(self.url, "<p>Our Austin cocktail lounge is now permanently closed.</p>")
+        self.assertEqual(self.kinds(), ["Possible closure"])
+
+    def test_blocked_source_does_not_imply_closure(self):
+        self.review.inspect(self.url, None, "HTTP Error 403")
+        self.review.inspect(self.url, "Just a moment... verify that you are human before proceeding")
+        self.assertEqual(self.kinds(), ["Source unavailable"])
+        self.assertEqual(self.review.reached, 0)
+
+    def test_new_venue_and_escaped_html(self):
+        self.review.directory_pages.add(self.url)
+        self.review.inspect(self.url, """
+          <h1>Welcome to our restaurants in New Orleans.</h1>
+          <script type="application/ld+json">{"@graph":[
+            {"@type":"Restaurant","name":"Jūn"},
+            {"@type":"Restaurant","name":"The <script> Kitchen"}
+          ]}</script>""")
+        self.assertEqual(self.kinds(), ["Possible new venue"])
+        with tempfile.TemporaryDirectory() as folder:
+            self.review.write(Path(folder))
+            self.assertIn("&lt;script&gt;", (Path(folder)/"review.html").read_text())
+
+    def test_atom_and_rss(self):
+        self.review.news(FEEDS["Houston"], """
+          <feed xmlns="http://www.w3.org/2005/Atom">
+          <entry><title>A new restaurant opens</title><link href="/opening"/></entry>
+          <entry><title>Chef news</title><link href="/kim"/><summary>Beverly Kim joins the team</summary></entry>
+          <entry><title>Hugo Ortega opens a cafe</title><link href="javascript:alert(1)"/></entry>
+          </feed>""")
+        self.review.news(FEEDS["National"], """
+          <rss><channel><item><title>Matt Peters returns to Austin</title>
+          <link>https://example.org/matt</link></item></channel></rss>""")
+        self.assertEqual({r["subject"] for r in self.review.tasks.values()},
+                         {"Houston", "Beverly Kim", "Matt Peters"})
+
+    def test_branch_names_and_address_changes(self):
+        self.review.source_venues[self.url].add("arlo")
+        item = {"name": "Arlo Grey by Kristen Kish", "address": {"streetAddress": "111 E Cesar Chavez"}}
+        self.review.candidate(item, self.url, "Austin")
+        self.review.candidate({"name": "Los Angeles"}, self.url, "Austin")
+        self.assertEqual(self.kinds(), [])
+        item["address"]["streetAddress"] = "321 Other St"
+        self.review.candidate(item, self.url, "Austin")
+        self.assertEqual(self.kinds(), ["Check branch or move"])
+
+    def test_conflicting_sources_stay_separate(self):
+        self.review.prepare()
+        self.review.inspect("https://chefmattpeters.com/", "Prélude is a cocktail lounge in Austin.")
+        self.review.inspect("https://austin.eater.com/venue/104834/prelude-austin",
+                            "Prélude in Austin. This restaurant is permanently closed.")
+        self.assertIn("Possible closure", self.kinds())
+        self.assertTrue(any(row["subject"] == "Matt Peters" and row["kind"] == "Find venue"
+                            for row in self.review.tasks.values()))
+
+    def test_roundup_does_not_transfer_unrelated_closure_or_ownership(self):
+        url = "https://nola.eater.com/maps/restaurant-roundup"
+        self.review.sources[url].add("Emeril Lagasse / The Café by Emeril")
+        self.review.inspect(url, """
+            <p>The Café by Emeril opens. Elsewhere, Upperline closed for good in 2021.</p>
+            <script type="application/ld+json">[{"@type":"Restaurant","name":"Upperline"},
+            {"@type":"Restaurant","name":"Another Business"}]</script>""")
+        self.assertEqual(self.kinds(), [])
+        self.assertEqual(self.review.reached, 1)
+
+    def test_shared_site_does_not_flag_an_existing_sibling_branch(self):
+        self.review.source_venues[self.url].add("barbuto")
+        self.review.candidate({"name":"Barbuto Brooklyn", "address":{
+            "streetAddress":"60 Furman", "addressLocality":"Brooklyn"}}, self.url, "Barbuto")
+        self.assertEqual(self.kinds(), [])
+
+    def test_staleness(self):
+        self.review.age({"reviewed_on":"2026-10-01", "source":self.url}, "Fresh", "Address")
+        self.review.age({"reviewed_on":"2026-09-30", "source":self.url}, "Due", "Address")
+        self.review.age({"reviewed_on":"", "source":self.url}, "Missing", "Address")
+        self.assertEqual([r["subject"] for r in self.review.tasks.values()], ["Due", "Missing"])
+
+    def test_robots_and_public_sources(self):
+        with patch("research.fetch", return_value="User-agent: *\nDisallow: /") as fetch:
+            self.assertIsNone(list(crawl_host([self.url]))[0][1])
+            self.assertEqual(fetch.call_count, 1)
+        for url in ("http://example.org", "file:///etc/hosts", "https://127.0.0.1/"):
+            with self.assertRaises(ValueError):
+                public_only(url)
