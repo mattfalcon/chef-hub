@@ -16,6 +16,9 @@ async function check(page) {
   page.setDefaultTimeout(4000);
   // Keep the check offline and exercise the broken-image fallback.
   await page.route('https://*.wikimedia.org/**', route => route.abort());
+  // Verify the requested marker without loading external maps for every restaurant.
+  await page.route('https://www.openstreetmap.org/export/embed.html*', route =>
+    route.fulfill({contentType:'text/html', body:'<p>Street map</p>'}));
   const cards = page.locator('#cards article');
   const names = () => page.locator('#cards .profile-link').allTextContents();
   const layout = async () => assert.ok(await page.evaluate(() =>
@@ -114,14 +117,124 @@ async function check(page) {
     for (const row of rows) {
       const venue = data.venues.find(v => v.id === row.venue_id);
       const sources = [row.source, venue.source];
+      if (row.status === 'listed' && venue.location) sources.push('#map/' + venue.id);
       if (row.status === 'listed') sources.push('https://www.google.com/maps/search/?api=1&query=' +
-        encodeURIComponent(venue.name + ' ' + locationOf(venue) + ' USA'));
+        encodeURIComponent(venue.name + ' ' + (venue.location?.address || locationOf(venue)) + ' USA'));
       assert.ok(actual.some(card => card.venue === venue.name && card.status === row.status &&
         JSON.stringify(card.sources) === JSON.stringify(sources)), chef.name + ' / ' + venue.name);
     }
   }
   await page.goto(url + '#chef/unknown-id');
   await page.waitForSelector('#directory:not([hidden])');
+  await page.setViewportSize({ width: 1360, height: 950 });
+  await page.click('.open-map');
+  await page.waitForSelector('#mapPanel:visible');
+  const expected = new Map();
+  for (const v of data.venues.filter(v => listed.some(a => a.venue_id === v.id))) {
+    const key = locationOf(v);
+    if (!expected.has(key)) expected.set(key, []);
+    expected.get(key).push(v);
+  }
+  const pinCount = () => page.locator('.pin').evaluateAll(nodes =>
+    nodes.reduce((sum, node) => sum + Number(node.textContent), 0));
+  assert.equal(await pinCount(), distinct(listed));
+  const destinations = await page.locator('.place-row').evaluateAll(nodes => nodes.map(n => n.dataset.place));
+  assert.deepEqual(destinations.sort(), [...expected.keys()].sort());
+  for (const name of destinations) {
+    await page.click('[data-place="' + name + '"]');
+    const records = expected.get(name);
+    assert.deepEqual((await page.locator('.map-venue h4').allTextContents()).sort(), records.map(v => v.name).sort());
+    const chefs = listed.filter(a => records.some(v => v.id === a.venue_id)).map(a => '#chef/' + a.chef_id);
+    const links = await page.locator('.map-venue .profile-link').evaluateAll(nodes => nodes.map(n => n.hash));
+    assert.deepEqual(links.sort(), chefs.sort());
+    assert.equal(await page.locator('.map-venue a[href*="google.com/maps"]').count(), records.length);
+    await page.click('.place-back');
+  }
+  for (const pin of await page.locator('.pin').all()) {
+    await pin.click();
+    const sidebar = await page.locator('#places').evaluate(el =>
+      el.querySelectorAll('.map-venue').length || [...el.querySelectorAll('.place-row small')].reduce((s, n) => s + Number(n.textContent), 0));
+    assert.equal(sidebar, Number(await pin.textContent()));
+    await page.click('.place-back');
+  }
+  const groups = await page.locator('.pin').count();
+  await page.click('#zoomIn');
+  assert.ok(await page.locator('.pin').count() > groups);
+  assert.equal(await pinCount(), distinct(listed));
+  await page.click('#fitMap');
+  assert.equal(await page.locator('.pin').count(), groups);
+  await page.click('[data-place="Farmers Branch, TX"]');
+  await page.locator('.map-venue .profile-link').first().click();
+  await page.waitForSelector('#profile:not([hidden])');
+  await page.click('.profile-back');
+  await page.waitForSelector('#mapPanel:visible');
+  assert.equal(await page.locator('.map-venue').count(), 2);
+  await page.fill('#q', 'Mei Lin');
+  assert.equal(await pinCount(), 0);
+  await page.click('#clear');
+  await page.fill('#q', 'Wye Oak Tavern');
+  assert.equal(await pinCount(), 1);
+  assert.equal(await page.locator('.map-venue .profile-link').count(), 2);
+  await page.click('#clear');
+  await page.click('[data-cat="TOC judge"]');
+  const judges = data.chefs.filter(c => c.tags.includes('TOC judge'));
+  assert.equal(await pinCount(), distinct(listed.filter(a => judges.some(c => c.id === a.chef_id))));
+  await page.click('#clear');
+  await page.reload();
+  await page.waitForSelector('#mapPanel:visible');
+  for (const width of [390, 320]) {
+    await page.setViewportSize({width, height: 700});
+    await page.waitForFunction(() => document.querySelector('.pin').offsetWidth === 28);
+    await layout();
+    assert.equal(await pinCount(), distinct(listed));
+    await page.locator('#viewport').scrollIntoViewIfNeeded();
+    await page.waitForFunction(() => [...document.querySelectorAll('.pin')].every(pin => {
+      const box = pin.getBoundingClientRect();
+      return document.elementFromPoint(box.x + box.width/2, box.y + box.height/2) === pin;
+    }));
+    await page.click('#mapFilters');
+    await page.selectOption('#state', 'TX');
+    await page.selectOption('#city', 'Farmers Branch, TX');
+    assert.equal(await pinCount(), 2);
+    await page.click('#clear');
+    await page.click('#mapFilters');
+  }
+  await page.click('#venueView');
+  assert.equal(await cards.count(), data.venues.length);
+  assert.ok(await page.isHidden('#mapPanel'));
+  const locations = data.venues.filter(v => v.location);
+  assert.ok(locations.length);
+  for (const v of locations) {
+    assert.ok(listed.some(row => row.venue_id === v.id));
+    await page.goto(url + '#map/' + v.id);
+    await page.waitForSelector('#places a[aria-current][href="#map/' + v.id + '"]');
+    const embed = new URL(await page.getAttribute('#street iframe', 'src'));
+    assert.equal(embed.origin, 'https://www.openstreetmap.org');
+    assert.equal(embed.searchParams.get('marker'), [v.location.latitude,v.location.longitude].join(','));
+    assert.equal(await page.textContent('.street-head p'), v.location.address);
+    assert.equal(await page.textContent('.street-head h3'), v.name);
+    await layout();
+  }
+  await page.goto(url + '#map/roots-table');
+  await page.reload();
+  await page.click('#street .place-back');
+  await page.waitForSelector('#street[hidden]', {state:'attached'});
+  await page.fill('#q', '12990 Bee');
+  assert.equal(await pinCount(), 1);
+  await page.click('#places .pin-link');
+  await page.waitForSelector('#street iframe');
+  assert.equal(await page.textContent('.street-head h3'), 'Radici Wood-Fired Grill');
+  await page.click('#places .profile-link');
+  await page.click('.profile-back');
+  await page.waitForSelector('#street iframe:visible');
+  assert.equal(await page.textContent('.street-head h3'), 'Radici Wood-Fired Grill');
+  await page.fill('#q', 'unmatched search');
+  assert.equal(await page.locator('#street iframe').count(), 0);
+  assert.equal(new URL(page.url()).hash, '#map');
+  await page.goto(url + '#map/sweet');
+  assert.equal(await page.locator('#street iframe').count(), 0);
+  console.log(locations.length, 'street addresses, markers, search and navigation passed.');
+  console.log(expected.size, 'destinations, grouped markers, zoom, chef links, filters and mobile map passed.');
   assert.deepEqual(errors, []);
   console.log(data.chefs.length, 'profiles and', data.affiliations.length, 'affiliations passed, including links and portrait fallback.');
 }

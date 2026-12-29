@@ -1158,14 +1158,32 @@
       "name": "Wye Oak Tavern",
       "city": "Frederick",
       "state": "MD",
-      "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers"
+      "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers",
+      "location": {
+        "address": "211 E Church St, Frederick, MD 21701",
+        "source": "https://www.wyeoaktavern.com/",
+        "latitude": 39.416199,
+        "longitude": -77.406998,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/frederick-md/food-drink/wye-oak-tavern",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "steak",
       "name": "Voltaggio Brothers Steak House",
       "city": "Oxon Hill",
       "state": "MD",
-      "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN"
+      "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN",
+      "location": {
+        "address": "101 MGM National Ave, Oxon Hill, MD 20745",
+        "source": "https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html",
+        "latitude": 38.795075,
+        "longitude": -77.009163,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/national-harbor-md/food-drink/voltaggio-brothers-steak-house",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "88",
@@ -1186,21 +1204,48 @@
       "name": "Duchess",
       "city": "Fort Worth",
       "state": "TX",
-      "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/"
+      "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/",
+      "location": {
+        "address": "503 Bryan Ave, Fort Worth, TX 76104",
+        "source": "https://www.duchessatthenobleman.com/",
+        "latitude": 32.739009,
+        "longitude": -97.324843,
+        "precision": "venue",
+        "pin_source": "https://www.duchessatthenobleman.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "playa",
       "name": "Playa Provisions",
       "city": "Playa del Rey",
       "state": "CA",
-      "source": "https://www.playaprovisions.com/contactinfo"
+      "source": "https://www.playaprovisions.com/contactinfo",
+      "location": {
+        "address": "119 Culver Blvd, Playa del Rey, CA 90293",
+        "source": "https://www.playaprovisions.com/contactinfo",
+        "latitude": 33.957967,
+        "longitude": -118.449753,
+        "precision": "venue",
+        "pin_source": "https://www.playaprovisions.com/contactinfo",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "chauhan",
       "name": "Chauhan Ale & Masala House",
       "city": "Nashville",
       "state": "TN",
-      "source": "https://www.chauhannashville.com/about"
+      "source": "https://www.chauhannashville.com/about",
+      "location": {
+        "address": "123 12th Ave N, Nashville, TN 37203",
+        "source": "https://www.chauhannashville.com/",
+        "latitude": 36.15773,
+        "longitude": -86.78857,
+        "precision": "venue",
+        "pin_source": "https://aroundus.com/p/172009897-chauhan-ale-and-masala-house",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "sweet",
@@ -1221,168 +1266,384 @@
       "name": "Scopa Italian Roots",
       "city": "Venice",
       "state": "CA",
-      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "location": {
+        "address": "2905 Washington Blvd, Venice, CA 90292",
+        "source": "https://scopaitalianroots.com/",
+        "latitude": 33.98834,
+        "longitude": -118.451448,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/venice-ca/food-drink/scopa-italian-roots",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "black",
       "name": "Black Market Liquor Bar",
       "city": "Studio City",
       "state": "CA",
-      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "location": {
+        "address": "11915 Ventura Blvd, Studio City, CA 91604",
+        "source": "https://blackmarketliquorbar.com/",
+        "latitude": 34.142894,
+        "longitude": -118.391104,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "dama",
       "name": "DAMA",
       "city": "Los Angeles",
       "state": "CA",
-      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"
+      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "location": {
+        "address": "612 E 11th St, Los Angeles, CA 90015",
+        "source": "https://damafashiondistrict.com/",
+        "latitude": 34.035273,
+        "longitude": -118.253066,
+        "precision": "venue",
+        "pin_source": "https://www.latlong.net/poi/dama-309529",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "goat",
       "name": "Girl & the Goat",
       "city": "Chicago",
       "state": "IL",
-      "source": "https://www.bokagrp.com/stephanie-izard"
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "location": {
+        "address": "809 W Randolph St, Chicago, IL 60607",
+        "source": "https://www.girlandthegoat.com/chicago",
+        "latitude": 41.88418,
+        "longitude": -87.64785,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/girl-the-goat",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "goatla",
       "name": "Girl & the Goat",
       "city": "Los Angeles",
       "state": "CA",
-      "source": "https://www.bokagrp.com/stephanie-izard"
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "location": {
+        "address": "555 Mateo St, Unit 3, Los Angeles, CA 90013",
+        "source": "https://www.girlandthegoat.com/los-angeles",
+        "latitude": 34.040379,
+        "longitude": -118.233044,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/girl-the-goat-los-angeles",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "little",
       "name": "Little Goat Diner",
       "city": "Chicago",
       "state": "IL",
-      "source": "https://www.bokagrp.com/stephanie-izard"
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "location": {
+        "address": "3325 N Southport Ave, Chicago, IL 60657",
+        "source": "https://www.littlegoatchicago.com/",
+        "latitude": 41.942397,
+        "longitude": -87.663431,
+        "precision": "venue",
+        "pin_source": "https://www.littlegoatchicago.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "duck",
       "name": "Duck Duck Goat",
       "city": "Chicago",
       "state": "IL",
-      "source": "https://www.bokagrp.com/stephanie-izard"
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "location": {
+        "address": "857 W Fulton Market, Chicago, IL 60607",
+        "source": "https://duckduckgoatchicago.com/contact",
+        "latitude": 41.8866,
+        "longitude": -87.64964,
+        "precision": "venue",
+        "pin_source": "https://mapcarta.com/N5441374473",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "cab",
       "name": "Cabra",
       "city": "Chicago",
       "state": "IL",
-      "source": "https://www.bokagrp.com/stephanie-izard"
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "location": {
+        "address": "200 N Green St, Chicago, IL 60607",
+        "source": "https://www.cabrachicago.com/",
+        "latitude": 41.885976,
+        "longitude": -87.648727,
+        "precision": "venue",
+        "pin_source": "https://www.cabrachicago.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "valley",
       "name": "Valley Goat",
       "city": "Sunnyvale",
       "state": "CA",
-      "source": "https://www.bokagrp.com/stephanie-izard"
+      "source": "https://www.bokagrp.com/stephanie-izard",
+      "location": {
+        "address": "1100 N Mathilda Ave, Sunnyvale, CA 94089",
+        "source": "https://www.valleygoatsv.com/contact",
+        "latitude": 37.404738,
+        "longitude": -122.025216,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/sunnyvale-ca/food-drink/valley-goat",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "ember",
       "name": "Ember & Rye",
       "city": "Carlsbad",
       "state": "CA",
-      "source": "https://www.richardblais.net/"
+      "source": "https://www.richardblais.net/",
+      "location": {
+        "address": "7447 Batiquitos Dr, Carlsbad, CA 92011",
+        "source": "https://parkhyattaviara.com/resort-dining/ember-and-rye/",
+        "latitude": 33.093201,
+        "longitude": -117.285227,
+        "precision": "venue",
+        "pin_source": "https://www.sandiegorestaurantweek.com/restaurants/?neighborhoods=Carlsbad",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "flamingo",
       "name": "Four Flamingos",
       "city": "Orlando",
       "state": "FL",
-      "source": "https://www.richardblais.net/"
+      "source": "https://www.richardblais.net/",
+      "location": {
+        "address": "1 Grand Cypress Blvd, Orlando, FL 32836",
+        "source": "https://fourflamingosorlando.com/",
+        "latitude": 28.381577,
+        "longitude": -81.51078,
+        "precision": "venue",
+        "pin_source": "https://fourflamingosorlando.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "kestrel",
       "name": "Kestrel",
       "city": "Indian Wells",
       "state": "CA",
-      "source": "https://www.richardblais.net/"
+      "source": "https://www.richardblais.net/",
+      "location": {
+        "address": "44500 Indian Wells Ln, Indian Wells, CA 92210",
+        "source": "https://www.indianwellsgolfresort.com/",
+        "latitude": 33.724485,
+        "longitude": -116.32947,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/indian-wells-ca/food-drink/kestrel-kitchen",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "gun",
       "name": "Gunshow",
       "city": "Atlanta",
       "state": "GA",
-      "source": "https://gunshowatl.com/atlanta-glenwood-park-gunshow-about"
+      "source": "https://gunshowatl.com/atlanta-glenwood-park-gunshow-about",
+      "location": {
+        "address": "924 Garrett St, Atlanta, GA 30316",
+        "source": "https://gunshowatl.com/",
+        "latitude": 33.740668,
+        "longitude": -84.358043,
+        "precision": "venue",
+        "pin_source": "https://gunshowatl.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "hell",
       "name": "Hell’s Kitchen",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/",
+      "location": {
+        "address": "3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/",
+        "latitude": 36.11572,
+        "longitude": -115.17329,
+        "precision": "venue",
+        "pin_source": "https://aroundus.com/p/172364478-gordon-ramsay-s-hell-s-kitchen",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "burger",
       "name": "Gordon Ramsay Burger",
       "city": "Chicago",
       "state": "IL",
-      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/",
+      "location": {
+        "address": "2 E Ontario St, Chicago, IL 60611",
+        "source": "https://gordonramsayburger.com/chicago/",
+        "latitude": 41.893524,
+        "longitude": -87.62791,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/chicago-il/food-drink/gordon-ramsay-chicago",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "lake",
       "name": "Gordon Ramsay Steak",
       "city": "Lake Charles",
       "state": "LA",
-      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/"
+      "source": "https://www.gordonramsayrestaurants.com/restaurants-and-bars/",
+      "location": {
+        "address": "100 Westlake Ave, Westlake, LA 70669",
+        "source": "https://www.gordonramsayrestaurants.com/en/us/gordon-ramsay-steak/lake-charles",
+        "latitude": 30.236434,
+        "longitude": -93.248434,
+        "precision": "property",
+        "pin_source": "https://maps.roadtrippers.com/us/lake-charles-la/accommodation/horseshoe-lake-charles-hotel-casino-a-caesars-rewards-destination-lake-charles-la--0",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "laundry",
       "name": "The French Laundry",
       "city": "Yountville",
       "state": "CA",
-      "source": "https://thomaskeller.com/biography/"
+      "source": "https://thomaskeller.com/biography/",
+      "location": {
+        "address": "6640 Washington St, Yountville, CA 94599",
+        "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
+        "latitude": 38.40443,
+        "longitude": -122.36474,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/yountville/restaurant/the-french-laundry",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "perse",
       "name": "Per Se",
       "city": "New York",
       "state": "NY",
-      "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/"
+      "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/",
+      "location": {
+        "address": "10 Columbus Circle, 4th Floor, New York, NY 10019",
+        "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
+        "latitude": 40.768054,
+        "longitude": -73.982588,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/per-se",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "alinea",
       "name": "Alinea",
       "city": "Chicago",
       "state": "IL",
-      "source": "https://www.alinearestaurant.com/"
+      "source": "https://www.alinearestaurant.com/",
+      "location": {
+        "address": "1723 N Halsted St, Chicago, IL 60614",
+        "source": "https://www.alinearestaurant.com/",
+        "latitude": 41.913274,
+        "longitude": -87.648174,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/alinea",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "danielny",
       "name": "DANIEL",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.danielboulud.com/restaurants"
+      "source": "https://www.danielboulud.com/restaurants",
+      "location": {
+        "address": "60 E 65th St, New York, NY 10065",
+        "source": "https://www.danielnyc.com/",
+        "latitude": 40.766752,
+        "longitude": -73.967504,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/daniel",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "pavillon",
       "name": "Le Pavillon",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.danielboulud.com/restaurants"
+      "source": "https://www.danielboulud.com/restaurants",
+      "location": {
+        "address": "1 Vanderbilt Ave, New York, NY 10017",
+        "source": "https://www.lepavillonnyc.com/",
+        "latitude": 40.752517,
+        "longitude": -73.978369,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-pavillon-1192744",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "tete",
       "name": "La Tête d’Or",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.danielboulud.com/restaurants"
+      "source": "https://www.danielboulud.com/restaurants",
+      "location": {
+        "address": "318 Park Ave S, New York, NY 10010",
+        "source": "https://www.latetedorbydaniel.com/",
+        "latitude": 40.740468,
+        "longitude": -73.98643,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/la-tete-d-or",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "huso",
       "name": "Huso",
       "city": "New York",
       "state": "NY",
-      "source": "https://husony.com/our-team/"
+      "source": "https://husony.com/our-team/",
+      "location": {
+        "address": "323A Greenwich St, New York, NY 10013",
+        "source": "https://husony.com/contact-us/",
+        "latitude": 40.717397,
+        "longitude": -74.010584,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/huso-1218089",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "arlo",
       "name": "Arlo Grey",
       "city": "Austin",
       "state": "TX",
-      "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/"
+      "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
+      "location": {
+        "address": "111 E Cesar Chavez St, Austin, TX 78701",
+        "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
+        "latitude": 30.262665,
+        "longitude": -97.743622,
+        "precision": "venue",
+        "pin_source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "canoe",
@@ -1403,14 +1664,32 @@
       "name": "Freight House",
       "city": "Paducah",
       "state": "KY",
-      "source": "https://freighthousefood.com/about-freight-house/"
+      "source": "https://freighthousefood.com/about-freight-house/",
+      "location": {
+        "address": "330 S 3rd St, Suite 102, Paducah, KY 42003",
+        "source": "https://freighthousefood.com/",
+        "latitude": 37.084945,
+        "longitude": -88.59517,
+        "precision": "venue",
+        "pin_source": "https://api2.roadtrippers.com/us/paducah-ky/food-drink/freight-house-paducah",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "jun",
       "name": "Jūn",
       "city": "Houston",
       "state": "TX",
-      "source": "https://www.chefevelyngarcia.com/about"
+      "source": "https://www.chefevelyngarcia.com/about",
+      "location": {
+        "address": "420 E 20th St, Houston, TX 77008",
+        "source": "https://www.junbykin.com/",
+        "latitude": 29.803974,
+        "longitude": -95.3942,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "taku",
@@ -1424,35 +1703,80 @@
       "name": "Fiamma",
       "city": "Ketchum",
       "state": "ID",
-      "source": "https://fiammasunvalley.com/"
+      "source": "https://fiammasunvalley.com/",
+      "location": {
+        "address": "211 N Leadville Ave, Ketchum, ID 83340",
+        "source": "https://fiammasunvalley.com/",
+        "latitude": 43.680712,
+        "longitude": -114.362908,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "fox",
       "name": "Fox & the Knife",
       "city": "Boston",
       "state": "MA",
-      "source": "https://www.foxandtheknife.com/chef-karen"
+      "source": "https://www.foxandtheknife.com/chef-karen",
+      "location": {
+        "address": "28 W Broadway, Boston, MA 02127",
+        "source": "https://www.foxandtheknife.com/",
+        "latitude": 42.342723,
+        "longitude": -71.056486,
+        "precision": "venue",
+        "pin_source": "https://www.foxandtheknife.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "volpe",
       "name": "Bar Volpe",
       "city": "Boston",
       "state": "MA",
-      "source": "https://www.karenakunowicz.com/about"
+      "source": "https://www.karenakunowicz.com/about",
+      "location": {
+        "address": "170 W Broadway, Boston, MA 02127",
+        "source": "https://www.barvolpe.com/",
+        "latitude": 42.340412,
+        "longitude": -71.053037,
+        "precision": "venue",
+        "pin_source": "https://directindex.org/r/barvolpe.com",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "elmina",
       "name": "Elmina",
       "city": "Washington",
       "state": "DC",
-      "source": "https://www.elminarestaurant.com/about"
+      "source": "https://www.elminarestaurant.com/about",
+      "location": {
+        "address": "2208 14th St NW, Washington, DC 20009",
+        "source": "https://www.elminarestaurant.com/",
+        "latitude": 38.919532,
+        "longitude": -77.03232,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/washington-dc/food-drink/elmina-washington",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "goose",
       "name": "Goosefeather",
       "city": "Tarrytown",
       "state": "NY",
-      "source": "https://www.goosefeatherny.com/about"
+      "source": "https://www.goosefeatherny.com/about",
+      "location": {
+        "address": "49 E Sunnyside Ln, Tarrytown, NY 10591",
+        "source": "https://www.goosefeatherny.com/",
+        "latitude": 41.051066,
+        "longitude": -73.856761,
+        "precision": "venue",
+        "pin_source": "https://www.goosefeatherny.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "dragon",
@@ -1466,21 +1790,48 @@
       "name": "KBC",
       "city": "Dothan",
       "state": "AL",
-      "source": "https://www.eatkbc.com/"
+      "source": "https://www.eatkbc.com/",
+      "location": {
+        "address": "151 N Foster St, Dothan, AL 36303",
+        "source": "https://www.eatkbc.com/",
+        "latitude": 31.22432,
+        "longitude": -85.392423,
+        "precision": "venue",
+        "pin_source": "https://www.eatkbc.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "blackbelly",
       "name": "Blackbelly",
       "city": "Boulder",
       "state": "CO",
-      "source": "https://www.blackbelly.com/restaurant"
+      "source": "https://www.blackbelly.com/restaurant",
+      "location": {
+        "address": "1606 Conestoga St, Suite 1, Boulder, CO 80301",
+        "source": "https://www.blackbelly.com/home-boulder",
+        "latitude": 40.015028,
+        "longitude": -105.22728,
+        "precision": "venue",
+        "pin_source": "https://www.latlong.net/poi/blackbelly-market-319874",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "morso",
       "name": "Morso",
       "city": "Boulder",
       "state": "CO",
-      "source": "https://www.morsoboulder.com/about"
+      "source": "https://www.morsoboulder.com/about",
+      "location": {
+        "address": "627 S Broadway, Suite A, Boulder, CO 80305",
+        "source": "https://www.morsoboulder.com/",
+        "latitude": 39.978066,
+        "longitude": -105.243385,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "laurel",
@@ -1494,203 +1845,464 @@
       "name": "Rose Mary",
       "city": "Chicago",
       "state": "IL",
-      "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/"
+      "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/",
+      "location": {
+        "address": "932 W Fulton Market, Chicago, IL 60607",
+        "source": "https://www.rosemarychicago.com/",
+        "latitude": 41.886831,
+        "longitude": -87.651074,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/Rose-Mary",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "stubborn-miami",
       "name": "Stubborn Seed",
       "city": "Miami Beach",
       "state": "FL",
-      "source": "https://www.stubbornseed.com/about"
+      "source": "https://www.stubbornseed.com/about",
+      "location": {
+        "address": "101 Washington Ave, Miami Beach, FL 33139",
+        "source": "https://www.stubbornseed.com/miami",
+        "latitude": 25.770023,
+        "longitude": -80.135047,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/florida/miami-beach/restaurant/stubborn-seed",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "stubborn-vegas",
       "name": "Stubborn Seed",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://www.stubbornseed.com/about"
+      "source": "https://www.stubbornseed.com/about",
+      "location": {
+        "address": "3000 S Las Vegas Blvd, Las Vegas, NV 89109",
+        "source": "https://www.stubbornseed.com/las-vegas",
+        "latitude": 36.134638,
+        "longitude": -115.164773,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/nevada/las-vegas_2935077/restaurant/stubborn-seed-las-vegas",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "dandan",
       "name": "DanDan",
       "city": "Milwaukee",
       "state": "WI",
-      "source": "https://www.chefdanjacobs.com/about"
+      "source": "https://www.chefdanjacobs.com/about",
+      "location": {
+        "address": "360 E Erie St, Milwaukee, WI 53202",
+        "source": "https://dandanmke.com/",
+        "latitude": 43.030034,
+        "longitude": -87.905334,
+        "precision": "venue",
+        "pin_source": "https://dandanmke.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "esterev",
       "name": "EsterEv",
       "city": "Milwaukee",
       "state": "WI",
-      "source": "https://www.chefdanjacobs.com/about"
+      "source": "https://www.chefdanjacobs.com/about",
+      "location": {
+        "address": "2165 S Kinnickinnic Ave, Milwaukee, WI 53207",
+        "source": "https://www.esterev.com/",
+        "latitude": 43.005095,
+        "longitude": -87.906298,
+        "precision": "venue",
+        "pin_source": "https://www.esterev.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "lonesome-fw",
       "name": "Lonesome Dove Western Bistro",
       "city": "Fort Worth",
       "state": "TX",
-      "source": "https://www.lonesomedovefortworth.com/"
+      "source": "https://www.lonesomedovefortworth.com/",
+      "location": {
+        "address": "2406 N Main St, Fort Worth, TX 76164",
+        "source": "https://www.lonesomedovefortworth.com/hours-location",
+        "latitude": 32.78831,
+        "longitude": -97.349087,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/fort-worth-tx/food-drink/the-lonesome-dove-western-bistro",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "lonesome-austin",
       "name": "Lonesome Dove Western Bistro",
       "city": "Austin",
       "state": "TX",
-      "source": "https://www.lonesomedovefortworth.com/"
+      "source": "https://www.lonesomedovefortworth.com/",
+      "location": {
+        "address": "123 W 6th St, Austin, TX 78701",
+        "source": "https://www.lonesomedoveaustin.com/hours-location",
+        "latitude": 30.268268,
+        "longitude": -97.744033,
+        "precision": "venue",
+        "pin_source": "https://directindex.org/r/lonesomedoveaustin.com",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "maht",
       "name": "MAHT",
       "city": "Oklahoma City",
       "state": "OK",
-      "source": "https://www.mahtokc.com/about"
+      "source": "https://www.mahtokc.com/about",
+      "location": {
+        "address": "519 NW 23rd St, Suite 111, Oklahoma City, OK 73103",
+        "source": "https://www.mahtokc.com/",
+        "latitude": 35.493602,
+        "longitude": -97.521594,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/oklahoma-city-ok/food-drink/maht-oklahoma-city-ok--0",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "hawkeye",
       "name": "Hawkeye & Huckleberry Lounge",
       "city": "Bend",
       "state": "OR",
-      "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story"
+      "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story",
+      "location": {
+        "address": "225 SW Century Dr, Bend, OR 97702",
+        "source": "https://www.hawkeyeandhuckleberrylounge.com/",
+        "latitude": 44.047981,
+        "longitude": -121.331911,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "heirloom",
       "name": "Heirloom Kitchen",
       "city": "Old Bridge",
       "state": "NJ",
-      "source": "https://www.heirloomkitchen.com/about/"
+      "source": "https://www.heirloomkitchen.com/about/",
+      "location": {
+        "address": "3853 Route 516, Old Bridge, NJ 08857",
+        "source": "https://www.heirloomkitchen.com/",
+        "latitude": 40.402296,
+        "longitude": -74.298305,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/old-bridge-nj/shopping/heirloom-kitchen-old-bridge",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "prettybird-slc",
       "name": "Pretty Bird",
       "city": "Salt Lake City",
       "state": "UT",
-      "source": "https://prettybirdchicken.com/"
+      "source": "https://prettybirdchicken.com/",
+      "location": {
+        "address": "146 Regent St, Salt Lake City, UT 84111",
+        "source": "https://prettybirdchicken.com/",
+        "latitude": 40.766032,
+        "longitude": -111.889931,
+        "precision": "venue",
+        "pin_source": "https://smokedby.ai/browse/salt-lake-city/pretty-bird",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "butter",
       "name": "Butter Midtown",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.butterrestaurant.com/"
+      "source": "https://www.butterrestaurant.com/",
+      "location": {
+        "address": "70 W 45th St, New York, NY 10036",
+        "source": "https://www.butterrestaurant.com/",
+        "latitude": 40.756278,
+        "longitude": -73.98233,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/new-york-ny/food-drink/butter-midtown-new-york",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "kindling",
       "name": "Kindling",
       "city": "Chicago",
       "state": "IL",
-      "source": "https://www.kindlingchicago.com/about/"
+      "source": "https://www.kindlingchicago.com/about/",
+      "location": {
+        "address": "202 S Franklin St, Chicago, IL 60606",
+        "source": "https://www.kindlingchicago.com/",
+        "latitude": 41.87924,
+        "longitude": -87.63594,
+        "precision": "venue",
+        "pin_source": "https://www.kindlingchicago.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "ramen-hood",
       "name": "Ramen Hood",
       "city": "Los Angeles",
       "state": "CA",
-      "source": "https://ramenhood.com/chef"
+      "source": "https://ramenhood.com/chef",
+      "location": {
+        "address": "317 S Broadway, Los Angeles, CA 90013",
+        "source": "https://ramenhood.com/",
+        "latitude": 34.050651,
+        "longitude": -118.248688,
+        "precision": "venue",
+        "pin_source": "https://ramenhood.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "roots-table",
       "name": "Roots Southern Table",
       "city": "Farmers Branch",
       "state": "TX",
-      "source": "https://www.rootssoutherntable.com/"
+      "source": "https://www.rootssoutherntable.com/",
+      "location": {
+        "address": "13050 Bee St, Farmers Branch, TX 75234",
+        "source": "https://www.rootssoutherntable.com/",
+        "latitude": 32.922835,
+        "longitude": -96.895381,
+        "precision": "venue",
+        "pin_source": "https://www.rootssoutherntable.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "radici-fb",
       "name": "Radici Wood-Fired Grill",
       "city": "Farmers Branch",
       "state": "TX",
-      "source": "https://www.radiciwoodfiredgrill.com/farmers-branch"
+      "source": "https://www.radiciwoodfiredgrill.com/farmers-branch",
+      "location": {
+        "address": "12990 Bee St, Farmers Branch, TX 75234",
+        "source": "https://www.radiciwoodfiredgrill.com/farmers-branch",
+        "latitude": 32.92276,
+        "longitude": -96.895208,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/farmers-branch-tx/food-drink/radici-woodfired-grill",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "scratch-austin",
       "name": "Sushi by Scratch Restaurants",
       "city": "Austin",
       "state": "TX",
-      "source": "https://www.sushibyscratchrestaurants.com/austin"
+      "source": "https://www.sushibyscratchrestaurants.com/austin",
+      "location": {
+        "address": "603 Brazos St, Austin, TX 78701",
+        "source": "https://www.sushibyscratchrestaurants.com/austin",
+        "latitude": 30.268013,
+        "longitude": -97.741143,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/austin-tx/food-drink/sushi-by-scratch-restaurants-austin",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "scratch-cedar-creek",
       "name": "Sushi by Scratch Restaurants",
       "city": "Cedar Creek",
       "state": "TX",
-      "source": "https://www.sushibyscratchrestaurants.com/cedarcreek"
+      "source": "https://www.sushibyscratchrestaurants.com/cedarcreek",
+      "location": {
+        "address": "575 Hyatt Lost Pines Rd, Cedar Creek, TX 78612",
+        "source": "https://www.sushibyscratchrestaurants.com/cedarcreek",
+        "latitude": 30.1634,
+        "longitude": -97.4455,
+        "precision": "property",
+        "pin_source": "https://www.findlatitudeandlongitude.com/l/Hyatt%2BRegency%2BLost%2BPines%2BResort%2B%26%2BSpa%2C%2B575%2C%2BHyatt%2BLost%2BPines%2BRoad%2C%2BCedar%2BCreek%2C%2BBastrop%2BCounty%2C%2BTexas%2C%2B78612%2C%2BUSA/6935769/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "balaboosta",
       "name": "Balaboosta",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.balaboostanyc.com/"
+      "source": "https://www.balaboostanyc.com/",
+      "location": {
+        "address": "611 Hudson St, New York, NY 10014",
+        "source": "https://www.balaboostanyc.com/",
+        "latitude": 40.737673,
+        "longitude": -74.005889,
+        "precision": "venue",
+        "pin_source": "https://www.balaboostanyc.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "boon",
       "name": "boon eat + drink",
       "city": "Guerneville",
       "state": "CA",
-      "source": "https://eatatboon.com/"
+      "source": "https://eatatboon.com/",
+      "location": {
+        "address": "16248 Main St, Guerneville, CA 95446",
+        "source": "https://eatatboon.com/",
+        "latitude": 38.502248,
+        "longitude": -122.998343,
+        "precision": "venue",
+        "pin_source": "https://steller.co/p/boon-eat--3tfT2cZDcbMUUJn29jZAKHk",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "sparrow",
       "name": "Sparrow Pizza Bar",
       "city": "West Hartford",
       "state": "CT",
-      "source": "https://www.sparrowpizzabar.com/the-chef"
+      "source": "https://www.sparrowpizzabar.com/the-chef",
+      "location": {
+        "address": "977 Farmington Ave, West Hartford, CT 06107",
+        "source": "https://www.sparrowpizzabar.com/",
+        "latitude": 41.761024,
+        "longitude": -72.743981,
+        "precision": "venue",
+        "pin_source": "https://www.sparrowpizzabar.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "pig-khao",
       "name": "Pig & Khao",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.pigandkhao.com/chef-leah-cohen"
+      "source": "https://www.pigandkhao.com/chef-leah-cohen",
+      "location": {
+        "address": "433 Amsterdam Ave, New York, NY 10024",
+        "source": "https://www.pigandkhao.com/",
+        "latitude": 40.784192,
+        "longitude": -73.977307,
+        "precision": "venue",
+        "pin_source": "https://directindex.org/r/pigandkhao.com",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "kann",
       "name": "kann",
       "city": "Portland",
       "state": "OR",
-      "source": "https://kannrestaurant.com/"
+      "source": "https://kannrestaurant.com/",
+      "location": {
+        "address": "548 SE Ash St, Portland, OR 97214",
+        "source": "https://kannrestaurant.com/",
+        "latitude": 45.521286,
+        "longitude": -122.659895,
+        "precision": "venue",
+        "pin_source": "https://kannrestaurant.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "tinroof",
       "name": "Tin Roof",
       "city": "Kahului",
       "state": "HI",
-      "source": "https://www.tinroofmaui.com/"
+      "source": "https://www.tinroofmaui.com/",
+      "location": {
+        "address": "360 Papa Pl, Kahului, HI 96732",
+        "source": "https://www.tinroofmaui.com/",
+        "latitude": 20.8852,
+        "longitude": -156.454115,
+        "precision": "venue",
+        "pin_source": "https://www.tinroofmaui.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "610-magnolia",
       "name": "610 Magnolia",
       "city": "Louisville",
       "state": "KY",
-      "source": "https://610magnolia.com/"
+      "source": "https://610magnolia.com/",
+      "location": {
+        "address": "610 Magnolia Ave, Louisville, KY 40208",
+        "source": "https://610magnolia.com/",
+        "latitude": 38.2294,
+        "longitude": -85.7654,
+        "precision": "venue",
+        "pin_source": "https://opentravelguide.com/united-states/kentucky/louisville/restaurants/610-magnolia/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "forgione-ny",
       "name": "Forgione",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.marcforgione.com/location/marc-forgione/"
+      "source": "https://www.marcforgione.com/location/marc-forgione/",
+      "location": {
+        "address": "30 Hudson St, New York, NY 10013",
+        "source": "https://www.marcforgione.com/location/marc-forgione/",
+        "latitude": 40.716661,
+        "longitude": -74.008951,
+        "precision": "venue",
+        "pin_source": "https://www.marcforgione.com/location/marc-forgione/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "atelier-crenn",
       "name": "Atelier Crenn",
       "city": "San Francisco",
       "state": "CA",
-      "source": "https://www.ateliercrenn.com/"
+      "source": "https://www.ateliercrenn.com/",
+      "location": {
+        "address": "3127 Fillmore St, San Francisco, CA 94123",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/atelier-crenn",
+        "latitude": 37.79835,
+        "longitude": -122.43586,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/atelier-crenn",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "good-hot-fish",
       "name": "Good Hot Fish",
       "city": "Asheville",
       "state": "NC",
-      "source": "https://www.goodhotfish.com/"
+      "source": "https://www.goodhotfish.com/",
+      "location": {
+        "address": "10 Buxton Ave, Asheville, NC 28801",
+        "source": "https://www.goodhotfish.com/",
+        "latitude": 35.588347,
+        "longitude": -82.553926,
+        "precision": "venue",
+        "pin_source": "https://www.atlasobscura.com/places/good-hot-fish",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "lita",
       "name": "Lita",
       "city": "Aberdeen Township",
       "state": "NJ",
-      "source": "https://www.thelovelylita.com/about"
+      "source": "https://www.thelovelylita.com/about",
+      "location": {
+        "address": "1055 NJ-34, Aberdeen Township, NJ 07747",
+        "source": "https://www.thelovelylita.com/",
+        "latitude": 40.401572,
+        "longitude": -74.228525,
+        "precision": "venue",
+        "pin_source": "https://www.thelovelylita.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "amalfi",
@@ -1711,49 +2323,112 @@
       "name": "Morimoto Asia",
       "city": "Lake Buena Vista",
       "state": "FL",
-      "source": "https://www.morimotoasia.com/about/"
+      "source": "https://www.morimotoasia.com/about/",
+      "location": {
+        "address": "1600 E Buena Vista Dr, Lake Buena Vista, FL 32830",
+        "source": "https://www.morimotoasia.com/",
+        "latitude": 28.370918,
+        "longitude": -81.518033,
+        "precision": "venue",
+        "pin_source": "https://www.morimotoasia.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "red-rooster",
       "name": "Red Rooster Harlem",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.redroosterharlem.com/"
+      "source": "https://www.redroosterharlem.com/",
+      "location": {
+        "address": "310 Lenox Ave, New York, NY 10027",
+        "source": "https://www.redroosterharlem.com/",
+        "latitude": 40.808144,
+        "longitude": -73.944882,
+        "precision": "venue",
+        "pin_source": "https://www.redroosterharlem.com/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "le-bernardin",
       "name": "Le Bernardin",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.ericripert.com/bio"
+      "source": "https://www.ericripert.com/bio",
+      "location": {
+        "address": "155 W 51st St, New York, NY 10019",
+        "source": "https://www.le-bernardin.com/reservations/hours-and-information",
+        "latitude": 40.761432,
+        "longitude": -73.981684,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-bernardin",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "osteria-mozza",
       "name": "Osteria Mozza",
       "city": "Los Angeles",
       "state": "CA",
-      "source": "https://www.osteriamozza.com/team-member/the-silent-partner/"
+      "source": "https://www.osteriamozza.com/team-member/the-silent-partner/",
+      "location": {
+        "address": "6602 Melrose Ave, Los Angeles, CA 90038",
+        "source": "https://www.osteriamozza.com/",
+        "latitude": 34.083425,
+        "longitude": -118.338686,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/osteria-mozza",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "bourbon-steak-sf",
       "name": "Bourbon Steak",
       "city": "San Francisco",
       "state": "CA",
-      "source": "https://www.bourbonsteak.com/location/san-francisco/"
+      "source": "https://www.bourbonsteak.com/location/san-francisco/",
+      "location": {
+        "address": "335 Powell St, San Francisco, CA 94102",
+        "source": "https://www.bourbonsteak.com/location/san-francisco/",
+        "latitude": 37.7878,
+        "longitude": -122.40875,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/san-francisco-ca/food-drink/bourbon-steak-san-francisco-ca--0",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "barbuto",
       "name": "Barbuto",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.barbutonyc.com/team-member/jonathan-waxman/"
+      "source": "https://www.barbutonyc.com/team-member/jonathan-waxman/",
+      "location": {
+        "address": "113 Horatio St, New York, NY 10014",
+        "source": "https://www.barbutonyc.com/",
+        "latitude": 40.73885,
+        "longitude": -74.00932,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/new-york-ny/food-drink/barbuto-new-york",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "barbuto-brooklyn",
       "name": "Barbuto Brooklyn",
       "city": "Brooklyn",
       "state": "NY",
-      "source": "https://www.barbutonyc.com/team-member/jonathan-waxman/"
+      "source": "https://www.barbutonyc.com/team-member/jonathan-waxman/",
+      "location": {
+        "address": "60 Furman St, Brooklyn, NY 11201",
+        "source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
+        "latitude": 40.70244,
+        "longitude": -73.995476,
+        "precision": "venue",
+        "pin_source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "gwen",
@@ -1858,21 +2533,21 @@
       "chef_id": "tiffani",
       "venue_id": "sweet",
       "role": "Restaurant group",
-      "source": "https://www.tiffanifaison.com/about",
-      "status": "listed",
-      "note": "",
-      "event_date": "",
-      "reviewed_on": "2026-12-28"
+      "source": "https://www.nbcboston.com/entertainment/food-drink-nightlife/sweet-cheeks-q-and-fools-errand-in-bostons-fenway-have-closed/4054304/",
+      "status": "former",
+      "note": "Closed in November 2026.",
+      "event_date": "2026-11",
+      "reviewed_on": "2026-12-29"
     },
     {
       "chef_id": "tiffani",
       "venue_id": "fool",
       "role": "Restaurant group",
-      "source": "https://www.tiffanifaison.com/about",
-      "status": "listed",
-      "note": "",
-      "event_date": "",
-      "reviewed_on": "2026-12-28"
+      "source": "https://www.nbcboston.com/entertainment/food-drink-nightlife/sweet-cheeks-q-and-fools-errand-in-bostons-fenway-have-closed/4054304/",
+      "status": "former",
+      "note": "Closed in November 2026.",
+      "event_date": "2026-11",
+      "reviewed_on": "2026-12-29"
     },
     {
       "chef_id": "antonia",
@@ -2690,5 +3365,187 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "changes": "Wikimedia cropped version and thumbnail; no further modification."
     }
+  },
+  "destinations": {
+    "Aberdeen Township, NJ": [
+      867.55,
+      222.89
+    ],
+    "Asheville, NC": [
+      743.16,
+      359.34
+    ],
+    "Atlanta, GA": [
+      714.28,
+      404.88
+    ],
+    "Austin, TX": [
+      463.72,
+      496.73
+    ],
+    "Bend, OR": [
+      91.65,
+      128.16
+    ],
+    "Boston, MA": [
+      909.46,
+      167.38
+    ],
+    "Boulder, CO": [
+      338.99,
+      266.95
+    ],
+    "Brooklyn, NY": [
+      871.05,
+      217.26
+    ],
+    "Carlsbad, CA": [
+      99.56,
+      387.74
+    ],
+    "Cedar Creek, TX": [
+      468.39,
+      501.73
+    ],
+    "Chicago, IL": [
+      637.38,
+      227.13
+    ],
+    "Dothan, AL": [
+      702.4,
+      464.37
+    ],
+    "Farmers Branch, TX": [
+      481.39,
+      437.07
+    ],
+    "Fort Worth, TX": [
+      472.45,
+      440.3
+    ],
+    "Frederick, MD": [
+      818.61,
+      256.77
+    ],
+    "Guerneville, CA": [
+      29.87,
+      242.3
+    ],
+    "Houston, TX": [
+      510.05,
+      508.66
+    ],
+    "Indian Wells, CA": [
+      119.92,
+      378.92
+    ],
+    "Kahului, HI": [
+      296.63,
+      559.09
+    ],
+    "Ketchum, ID": [
+      199.74,
+      162.08
+    ],
+    "Lake Buena Vista, FL": [
+      786.63,
+      518.6
+    ],
+    "Lake Charles, LA": [
+      552.63,
+      498.51
+    ],
+    "Las Vegas, NV": [
+      151.13,
+      326.26
+    ],
+    "Los Angeles, CA": [
+      83.6,
+      363.12
+    ],
+    "Louisville, KY": [
+      678.76,
+      306.16
+    ],
+    "Miami Beach, FL": [
+      823.43,
+      571.31
+    ],
+    "Milwaukee, WI": [
+      630.31,
+      199.63
+    ],
+    "Nashville, TN": [
+      664.98,
+      354.85
+    ],
+    "New York, NY": [
+      871.1,
+      216.59
+    ],
+    "Oklahoma City, OK": [
+      470.3,
+      378.87
+    ],
+    "Old Bridge, NJ": [
+      866.29,
+      223.79
+    ],
+    "Orlando, FL": [
+      791.86,
+      517.07
+    ],
+    "Oxon Hill, MD": [
+      829.08,
+      269.75
+    ],
+    "Paducah, KY": [
+      629.77,
+      337.26
+    ],
+    "Playa del Rey, CA": [
+      82.69,
+      364.6
+    ],
+    "Portland, OR": [
+      79.97,
+      89.94
+    ],
+    "Salt Lake City, UT": [
+      227.89,
+      234.78
+    ],
+    "San Francisco, CA": [
+      34.87,
+      261.33
+    ],
+    "Studio City, CA": [
+      84.54,
+      360.51
+    ],
+    "Sunnyvale, CA": [
+      39.15,
+      271.92
+    ],
+    "Tarrytown, NY": [
+      870.18,
+      207.35
+    ],
+    "Venice, CA": [
+      82.48,
+      363.46
+    ],
+    "Washington, DC": [
+      827.79,
+      267.31
+    ],
+    "West Hartford, CT": [
+      884.61,
+      187.33
+    ],
+    "Yountville, CA": [
+      39.64,
+      248.07
+    ]
   }
 }
