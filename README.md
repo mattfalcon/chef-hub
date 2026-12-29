@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.8 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.9 (development).
 
 ## Run locally
 
@@ -108,9 +108,16 @@ The read-only GitHub Actions workflow runs on development pushes that change the
 
 The [December review](research/2026-12-29.md) covers the 19 profiles still lacking a source-listed venue. Distinguish original concept contributors from on-site chefs. Check the event listings for rotating dinners and private studios.
 
-## v0.8 development
+## v0.8
 
 - The [follow-up review](research/2026-12-29-follow-up.md) covers all 19 outstanding profiles. The directory now has a source-listed venue for 99 chefs. The new map pin is 1123 Miami.
 - Seven new listings include limited-run dishes and festival appearances. Multiple sessions can use the same organizer page. The scanner checks that page once and flags each affected session for review.
 - Use `YYYY-MM` only for an ongoing pop-up with a known final month and no exact end date. The site displays “Through” and hides it when the next month begins in the venue’s time zone.
 - Eight additional Flickr photos bring coverage to 50 profiles. Preserve the original title, photographer, photo page, license link and crop notice in `data/meta.json`. Run the online portrait check after each addition.
+
+## v0.9 development
+
+- The [review of 18 profiles](research/2026-12-29-v09.md) adds San Diego as a destination, seven past affiliations, four events and five photos. 100 chefs now have a source-listed venue.
+- Chef cards share grid rows for headers, badges, venue details, links, expandable listings and footers. Keep inline size containment on the header wrapper so the card can inherit row sizes from the directory grid.
+- Extra affiliations expand in place. A text search or a single matching chef opens additional current results automatically. Former affiliations keep their own control.
+- Preserve the full frame, author credit and license link in both placements for the GFDL photograph.

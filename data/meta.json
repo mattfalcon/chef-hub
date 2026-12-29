@@ -408,6 +408,51 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "changes": "Flickr image, cropped to fit on directory cards.",
       "title": "Bocuse d'Or Dinner"
+    },
+    "marc": {
+      "url": "https://live.staticflickr.com/3677/14300903915_0993340e4f.jpg",
+      "source": "https://www.flickr.com/photos/24311648@N00/14300903915/",
+      "credit": "Mack Male",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Marc Murphy at Host Edmonton. Cropped on directory cards.",
+      "title": "Chef Marc Murphy"
+    },
+    "amanda": {
+      "url": "https://live.staticflickr.com/65535/54919464018_5dfe883099.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/54919464018/",
+      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Amanda Freitag at right, with Spike Mendelsohn. Cropped on directory cards.",
+      "title": "2245410046"
+    },
+    "tiffany-derry": {
+      "url": "https://live.staticflickr.com/65535/55650655271_4fe2d2c7e1.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/55650655271/",
+      "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Tiffany Derry at left, with Eric Adjepong. Cropped on directory cards.",
+      "title": "2304857619"
+    },
+    "eric": {
+      "url": "https://live.staticflickr.com/65535/54919464958_614617cd42.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/54919464958/",
+      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Eric Adjepong at Capital Food Fight 2025. Cropped on directory cards.",
+      "title": "2245410782"
+    },
+    "eric-ripert": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Eric_ripert_5213048.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Eric_ripert_5213048.jpg",
+      "credit": "S L O W K I N G",
+      "license": "GFDL 1.2",
+      "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "changes": "Original photograph, shown in full.",
+      "title": "Eric ripert 5213048.jpg"
     }
   }
 }

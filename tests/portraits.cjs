@@ -17,6 +17,16 @@ async function check(page) {
     return images.filter(img => !img.naturalWidth || img.hidden).map(img => img.src);
   });
   assert.deepEqual(unavailable, [], 'Directory portraits failed to load');
+  // Check visible directory credits before navigating to the first profile.
+  for (const [id, photo] of portraits) {
+    if (photo.license === 'GFDL 1.2') {
+      const card = page.locator('article:has([data-save="' + id + '"])');
+      assert.ok(await card.locator('.card-credit').isVisible());
+      assert.ok((await card.locator('.card-credit').innerText()).includes(photo.credit));
+      assert.equal(await card.locator('.card-credit a').getAttribute('href'), photo.license_url);
+      assert.equal(await card.locator('.monogram img').evaluate(n => getComputedStyle(n).objectFit), 'contain');
+    }
+  }
   const figure = page.locator('.profile-portrait');
   for (const [id, photo] of portraits) {
     const chef = data.chefs.find(c => c.id === id);
