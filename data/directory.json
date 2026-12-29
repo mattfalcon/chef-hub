@@ -106,7 +106,14 @@
       "distinction": "Top Chef S4 · Iron Chef Gauntlet winner",
       "source": "https://stephanieizard.com/about/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2013,
+          "award": "James Beard · Best Chef, Great Lakes",
+          "source": "https://archive.jamesbeard.org/chef/stephanie-izard"
+        }
+      ]
     },
     {
       "id": "richard",
@@ -172,7 +179,14 @@
       "distinction": "Modernist fine dining",
       "source": "https://www.alinearestaurant.com/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2008,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/chef/grant-achatz"
+        }
+      ]
     },
     {
       "id": "daniel",
@@ -248,10 +262,17 @@
       "tags": [
         "Top Chef alum"
       ],
-      "distinction": "Top Chef finalist · 2026 Beard award",
+      "distinction": "Top Chef finalist · Houston",
       "source": "https://www.houston.org/news/houston-chefs-bring-home-two-james-beard-awards/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2026,
+          "award": "James Beard · Best Chef, Texas",
+          "source": "https://web.jamesbeard.org/stories/james-beard-award-winners-2026"
+        }
+      ]
     },
     {
       "id": "shota",
@@ -286,7 +307,14 @@
       "distinction": "James Beard winner",
       "source": "https://www.foxandtheknife.com/chef-karen",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2018,
+          "award": "James Beard · Best Chef, Northeast",
+          "source": "https://www.jamesbeard.org/stories/the-2018-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "eric",
@@ -387,7 +415,7 @@
       ],
       "distinction": "Top Chef S11 winner",
       "source": "https://www.larkpa.com/about",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -420,7 +448,7 @@
       ],
       "distinction": "Top Chef S21 winner",
       "source": "https://www.bravotv.com/the-daily-dish/who-got-eliminated-top-chef-season-21",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "Time and Tide closed in June 2025. His next project has yet to be confirmed.",
       "featured": false
     },
     {
@@ -524,7 +552,7 @@
       ],
       "distinction": "House of Knives winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -560,7 +588,7 @@
       ],
       "distinction": "Chef and culinary producer",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -594,7 +622,7 @@
       ],
       "distinction": "Iron Chef and restaurateur",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -605,7 +633,7 @@
       ],
       "distinction": "Chopped judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -616,7 +644,7 @@
       ],
       "distinction": "Chef and competition veteran",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -628,7 +656,14 @@
       "distinction": "24 in 24 S2 winner",
       "source": "https://chefjonathonsawyer.com/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2015,
+          "award": "James Beard · Best Chef, Great Lakes",
+          "source": "https://www.jamesbeard.org/stories/the-2015-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "ashleigh",
@@ -673,7 +708,7 @@
       ],
       "distinction": "Top Chef S3 winner",
       "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -684,8 +719,15 @@
       ],
       "distinction": "Top Chef S9 winner",
       "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
-      "featured": false
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2012,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://archive.jamesbeard.org/blog/award-winner-recap-1"
+        }
+      ]
     },
     {
       "id": "gabe",
@@ -752,7 +794,7 @@
       ],
       "distinction": "TOC VII competitor",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/tournament-of-champion-vii-episodic-updates",
-      "note": "Public professional projects include restaurant development; individual restaurant affiliations pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -785,7 +827,7 @@
       ],
       "distinction": "Chopped: Casino Royale winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -875,7 +917,7 @@
       ],
       "distinction": "TOC VII competitor and Chopped judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/tournament-of-champion-vii-episodic-updates",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -887,7 +929,14 @@
       "distinction": "Two-time Top Chef finalist",
       "source": "https://www.bravotv.com/people/gregory-gourdet",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2024,
+          "award": "James Beard · Best Chef, Northwest and Pacific",
+          "source": "https://www.jamesbeard.org/stories/the-2024-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "sheldon",
@@ -908,7 +957,7 @@
       ],
       "distinction": "Top Chef S5 fan favorite",
       "source": "https://www.bravotv.com/people/fabio-viviani",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -943,7 +992,7 @@
       ],
       "distinction": "Iron Chef and television host",
       "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
-      "note": "Official network biography lists several restaurant concepts; individual locations will be checked separately.",
+      "note": "",
       "featured": false
     },
     {
@@ -955,7 +1004,7 @@
       ],
       "distinction": "The Next Iron Chef S1 winner",
       "source": "https://www.foodnetwork.com/profiles/talent/michael-symon",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1018,7 +1067,14 @@
       "distinction": "Michelin-recognized fine dining chef",
       "source": "https://www.ateliercrenn.com/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2018,
+          "award": "James Beard · Best Chef, West",
+          "source": "https://www.jamesbeard.org/stories/the-2018-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "curtis",
@@ -1029,7 +1085,7 @@
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1041,8 +1097,15 @@
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
-      "featured": false
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2013,
+          "award": "James Beard · Outstanding Chef (tie)",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-4"
+        }
+      ]
     },
     {
       "id": "ken",
@@ -1053,7 +1116,7 @@
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1077,8 +1140,15 @@
       ],
       "distinction": "Chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
-      "featured": false
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2008,
+          "award": "James Beard · Best Chef",
+          "source": "https://archive.jamesbeard.org/chef/michelle-bernstein"
+        }
+      ]
     },
     {
       "id": "nancy",
@@ -1101,7 +1171,7 @@
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1113,7 +1183,7 @@
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1150,7 +1220,14 @@
       "distinction": "Chef and TOC judge",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2016,
+          "award": "James Beard · Best Chef, New York City",
+          "source": "https://www.jamesbeard.org/stories/the-2016-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "matt-peters",
@@ -1195,7 +1272,14 @@
       "distinction": "Top Chef Texas · Chicago chef and restaurateur",
       "source": "https://www.bravotv.com/people/beverly-kim",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2019,
+          "award": "James Beard · Best Chef, Great Lakes",
+          "source": "https://www.jamesbeard.org/stories/the-2019-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "cara-stadler",
@@ -1225,10 +1309,17 @@
       "tags": [
         "Restaurateur"
       ],
-      "distinction": "James Beard Award winner · Regional Mexican cooking",
+      "distinction": "Houston restaurateur · Regional Mexican cooking",
       "source": "https://www.hugosrestaurant.net/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2017,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://www.jamesbeard.org/stories/the-2017-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "justin-yu",
@@ -1239,7 +1330,14 @@
       "distinction": "Chef and owner of Theodore Rex",
       "source": "https://trexhouston.com/team/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2016,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://www.jamesbeard.org/stories/the-2016-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "aaron-bludorn",
@@ -1261,7 +1359,14 @@
       "distinction": "Top Chef New Orleans runner-up",
       "source": "https://www.bravotv.com/people/nina-compton?page=0",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2018,
+          "award": "James Beard · Best Chef, South",
+          "source": "https://www.jamesbeard.org/stories/the-2018-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "isaac-toups",
@@ -1328,6 +1433,24 @@
       "source": "https://www.chefcorybahr.com/about",
       "note": "",
       "featured": false
+    },
+    {
+      "id": "henry-lu",
+      "name": "Henry Lu",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef season 22 · Houston",
+      "source": "https://www.bravotv.com/people/henry-lu",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2026,
+          "award": "James Beard · Best Chef, Texas",
+          "source": "https://web.jamesbeard.org/stories/james-beard-award-winners-2026"
+        }
+      ]
     }
   ],
   "venues": [
@@ -1701,6 +1824,13 @@
       "city": "Yountville",
       "state": "CA",
       "source": "https://thomaskeller.com/biography/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
       "location": {
         "address": "6640 Washington St, Yountville, CA 94599",
         "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
@@ -1717,6 +1847,13 @@
       "city": "New York",
       "state": "NY",
       "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "10 Columbus Circle, 4th Floor, New York, NY 10019",
         "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
@@ -1733,6 +1870,13 @@
       "city": "Chicago",
       "state": "IL",
       "source": "https://www.alinearestaurant.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "1723 N Halsted St, Chicago, IL 60614",
         "source": "https://www.alinearestaurant.com/",
@@ -1749,6 +1893,13 @@
       "city": "New York",
       "state": "NY",
       "source": "https://www.danielboulud.com/restaurants",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "60 E 65th St, New York, NY 10065",
         "source": "https://www.danielnyc.com/",
@@ -1765,6 +1916,13 @@
       "city": "New York",
       "state": "NY",
       "source": "https://www.danielboulud.com/restaurants",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "1 Vanderbilt Ave, New York, NY 10017",
         "source": "https://www.lepavillonnyc.com/",
@@ -1797,6 +1955,13 @@
       "city": "New York",
       "state": "NY",
       "source": "https://husony.com/our-team/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "323A Greenwich St, New York, NY 10013",
         "source": "https://husony.com/contact-us/",
@@ -1826,9 +1991,18 @@
     {
       "id": "canoe",
       "name": "CanoeHouse",
-      "city": "Kohala Coast",
+      "city": "Waimea",
       "state": "HI",
-      "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/"
+      "source": "https://auberge.com/mauna-lani/dine/canoe-house/",
+      "location": {
+        "address": "68-1400 Mauna Lani Dr, Waimea, HI 96743",
+        "source": "https://auberge.com/mauna-lani/getting-here/",
+        "latitude": 19.942971,
+        "longitude": -155.862779,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "buboy",
@@ -1858,7 +2032,7 @@
       "name": "Jūn",
       "city": "Houston",
       "state": "TX",
-      "source": "https://www.chefevelyngarcia.com/about",
+      "source": "https://www.junbykin.com/about",
       "location": {
         "address": "420 E 20th St, Houston, TX 77008",
         "source": "https://www.junbykin.com/",
@@ -2376,6 +2550,13 @@
       "city": "Portland",
       "state": "OR",
       "source": "https://kannrestaurant.com/",
+      "awards": [
+        {
+          "year": 2023,
+          "award": "James Beard · Best New Restaurant",
+          "source": "https://www.jamesbeard.org/stories/the-2023-james-beard-award-winners"
+        }
+      ],
       "location": {
         "address": "548 SE Ash St, Portland, OR 97214",
         "source": "https://kannrestaurant.com/",
@@ -2440,6 +2621,13 @@
       "city": "San Francisco",
       "state": "CA",
       "source": "https://www.ateliercrenn.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
       "location": {
         "address": "3127 Fillmore St, San Francisco, CA 94123",
         "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/atelier-crenn",
@@ -2487,14 +2675,32 @@
       "name": "Amalfi by Bobby Flay",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay"
+      "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+      "location": {
+        "address": "3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+        "latitude": 36.118285,
+        "longitude": -115.17288,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "brasserie-b",
       "name": "Brasserie B by Bobby Flay",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay"
+      "source": "https://bobbyflay.com/portfolio/brasserie-b/",
+      "location": {
+        "address": "3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.vegasnearme.com/restaurants/brasserie-b-by-bobby-flay",
+        "latitude": 36.118285,
+        "longitude": -115.17288,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "morimoto-asia",
@@ -2534,6 +2740,13 @@
       "city": "New York",
       "state": "NY",
       "source": "https://www.ericripert.com/bio",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "155 W 51st St, New York, NY 10019",
         "source": "https://www.le-bernardin.com/reservations/hours-and-information",
@@ -2550,6 +2763,13 @@
       "city": "Los Angeles",
       "state": "CA",
       "source": "https://www.osteriamozza.com/team-member/the-silent-partner/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
       "location": {
         "address": "6602 Melrose Ave, Los Angeles, CA 90038",
         "source": "https://www.osteriamozza.com/",
@@ -2613,7 +2833,16 @@
       "name": "Gwen",
       "city": "Los Angeles",
       "state": "CA",
-      "source": "https://www.curtisstone.com/"
+      "source": "https://www.gwenla.com/",
+      "location": {
+        "address": "6600 Sunset Blvd, Los Angeles, CA 90028",
+        "source": "https://www.gwenla.com/contact",
+        "latitude": 34.097926,
+        "longitude": -118.33328,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "press",
@@ -2621,6 +2850,13 @@
       "city": "St. Helena",
       "state": "CA",
       "source": "https://pressnapavalley.com/food/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
       "location": {
         "address": "587 St Helena Hwy, St. Helena, CA 94574",
         "source": "https://pressnapavalley.com/food/",
@@ -2813,6 +3049,13 @@
       "city": "New Orleans",
       "state": "LA",
       "source": "https://emerilsrestaurant.com/the-team/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-the-american-south-for-2026"
+        }
+      ],
       "location": {
         "address": "800 Tchoupitoulas St, New Orleans, LA 70130",
         "source": "https://emerilsrestaurant.com/the-team/",
@@ -3003,6 +3246,317 @@
       "city": "Evanston",
       "state": "IL",
       "source": "https://chicago.eater.com/restaurant-news/170382/chicago-new-restaurant-openings-winter-2027"
+    },
+    {
+      "id": "time-tide",
+      "name": "Time and Tide",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://nycwff.org/personality/danny-garcia/"
+    },
+    {
+      "id": "bubble-bath",
+      "name": "Bubble Bath",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.highstreetplace.com/food-and-beverage/bubble-bath-2/",
+      "location": {
+        "address": "100 High St, Boston, MA 02110",
+        "source": "https://www.highstreetplace.com/food-and-beverage/bubble-bath-2/",
+        "latitude": 42.354196,
+        "longitude": -71.055238,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "lark",
+      "name": "Lark",
+      "city": "Bala Cynwyd",
+      "state": "PA",
+      "source": "https://www.larkpa.com/",
+      "location": {
+        "address": "611 Righters Ferry Rd, Bala Cynwyd, PA 19004",
+        "source": "https://www.larkpa.com/",
+        "latitude": 40.015532,
+        "longitude": -75.215132,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "night-rooster",
+      "name": "Night Rooster",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.opentable.com/restaurant/profile/1402141",
+      "location": {
+        "address": "1000 N Riverfront Blvd, Dallas, TX 75207",
+        "source": "https://www.opentable.com/restaurant/profile/1402141",
+        "latitude": 32.7865472,
+        "longitude": -96.8172823,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1402141",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "koko-head",
+      "name": "Koko Head Cafe",
+      "city": "Honolulu",
+      "state": "HI",
+      "source": "https://www.kokoheadcafe.com/",
+      "location": {
+        "address": "1120 12th Ave, Honolulu, HI 96816",
+        "source": "https://www.kokoheadcafe.com/",
+        "latitude": 21.281441,
+        "longitude": -157.799575,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "amada-philly",
+      "name": "Amada",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.amadarestaurant.com/amada-philadelphia/",
+      "location": {
+        "address": "217-219 Chestnut St, Philadelphia, PA 19106",
+        "source": "https://www.amadarestaurant.com/amada-philadelphia/",
+        "latitude": 39.948537,
+        "longitude": -75.144852,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "marc179",
+      "name": "Marc179",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://chefmarcmurphy.com/marc-179",
+      "location": {
+        "address": "179 W Broadway, New York, NY 10013",
+        "source": "https://chefmarcmurphy.com/marc-179",
+        "latitude": 40.717875,
+        "longitude": -74.007277,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "nicks-cove",
+      "name": "Nick’s Cove",
+      "city": "Marshall",
+      "state": "CA",
+      "source": "https://www.nickscove.com/contact",
+      "location": {
+        "address": "23240 Highway 1, Marshall, CA 94940",
+        "source": "https://www.nickscove.com/contact",
+        "latitude": 38.19949,
+        "longitude": -122.920595,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/marshall-ca/accommodation/nicks-cove-petaluma",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "pomelo",
+      "name": "Pomelo",
+      "city": "Orlando",
+      "state": "FL",
+      "source": "https://www.pomelofl.com/",
+      "location": {
+        "address": "1632 N Mills Ave, Orlando, FL 32803",
+        "source": "https://www.pomelofl.com/",
+        "latitude": 28.565985,
+        "longitude": -81.364518,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "pao",
+      "name": "Pao by Paul Qui",
+      "city": "Miami Beach",
+      "state": "FL",
+      "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+      "location": {
+        "address": "3201 Collins Ave, Miami Beach, FL 33140",
+        "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+        "latitude": 25.807206,
+        "longitude": -80.123964,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "cindys",
+      "name": "Cindy’s Rooftop",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://cindysrooftop.com/contact",
+      "location": {
+        "address": "12 S Michigan Ave, Chicago, IL 60603",
+        "source": "https://cindysrooftop.com/contact",
+        "latitude": 41.881617,
+        "longitude": -87.624536,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "johnny-sanchez",
+      "name": "Johnny Sánchez",
+      "city": "Lake Charles",
+      "state": "LA",
+      "source": "https://www.pennentertainment.com/lauberge-lake-charles/dining/johnny-sanchez",
+      "location": {
+        "address": "777 Avenue L'Auberge, Lake Charles, LA 70601",
+        "source": "https://www.pennentertainment.com/lauberge-lake-charles/dining/johnny-sanchez",
+        "latitude": 30.20701,
+        "longitude": -93.25921,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/W493745500",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "siena-tavern",
+      "name": "Siena Tavern",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.sienatavern.com/location/siena-tavern/",
+      "location": {
+        "address": "51 W Kinzie St, Chicago, IL 60654",
+        "source": "https://www.sienatavern.com/location/siena-tavern/",
+        "latitude": 41.889169,
+        "longitude": -87.62996,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "noodle-ev",
+      "name": "Momofuku Noodle Bar East Village",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
+      "location": {
+        "address": "171 1st Ave, New York, NY 10003",
+        "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
+        "latitude": 40.729059,
+        "longitude": -73.984331,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "toro",
+      "name": "Toro",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.toro-restaurant.com/hours-location-index",
+      "location": {
+        "address": "1704 Washington St, Boston, MA 02118",
+        "source": "https://www.toro-restaurant.com/hours-location-index",
+        "latitude": 42.337062,
+        "longitude": -71.076119,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "la-trova",
+      "name": "Café La Trova",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://www.cafelatrova.com/about/",
+      "location": {
+        "address": "971 SW 8th St, Miami, FL 33130",
+        "source": "https://www.cafelatrova.com/about/",
+        "latitude": 25.7662284,
+        "longitude": -80.210578,
+        "precision": "venue",
+        "pin_source": "https://www.latlong.net/poi/cafe-la-trova-177175",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "americano",
+      "name": "The Americano",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.theamericanoatlanta.com/home",
+      "location": {
+        "address": "3315 Peachtree Rd NE, Atlanta, GA 30326",
+        "source": "https://www.theamericanoatlanta.com/home",
+        "latitude": 33.84539,
+        "longitude": -84.3678,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/W268403538",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "border-grill",
+      "name": "Border Grill Mandalay Bay",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+      "location": {
+        "address": "3950 S Las Vegas Blvd, Las Vegas, NV 89119",
+        "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+        "latitude": 36.093409,
+        "longitude": -115.172954,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "house-of-birds",
+      "name": "House of Birds Drop Biscuits",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://regattagrove.com/culinary-lineup",
+      "location": {
+        "address": "3415 Pan American Dr, Miami, FL 33133",
+        "source": "https://regattagrove.com/culinary-lineup",
+        "latitude": 25.728906,
+        "longitude": -80.235091,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "angeline",
+      "name": "Angeline by Michael Symon",
+      "city": "Atlantic City",
+      "state": "NJ",
+      "source": "https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html",
+      "location": {
+        "address": "1 Borgata Way, Atlantic City, NJ 08401",
+        "source": "https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html",
+        "latitude": 39.37853,
+        "longitude": -74.43493,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/N7936233348",
+        "reviewed_on": "2026-12-29"
+      }
     }
   ],
   "affiliations": [
@@ -3359,12 +3913,12 @@
     {
       "chef_id": "rhoda",
       "venue_id": "canoe",
-      "role": "Executive chef (June 2026 announcement)",
-      "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/",
-      "status": "review",
-      "note": "Dated appointment evidence; reconfirm current role.",
+      "role": "Executive chef",
+      "source": "https://auberge.com/mauna-lani/dine/canoe-house/",
+      "status": "listed",
+      "note": "",
       "event_date": "",
-      "reviewed_on": "2026-12-28"
+      "reviewed_on": "2026-12-29"
     },
     {
       "chef_id": "tristen",
@@ -3390,11 +3944,11 @@
       "chef_id": "evelyn",
       "venue_id": "jun",
       "role": "Chef / co-owner",
-      "source": "https://www.chefevelyngarcia.com/about",
+      "source": "https://houston.culturemap.com/news/entertainment/top-chef-season-22-houston-chefs/",
       "status": "listed",
       "note": "",
       "event_date": "",
-      "reviewed_on": "2026-12-28"
+      "reviewed_on": "2026-12-29"
     },
     {
       "chef_id": "shota",
@@ -3810,9 +4364,9 @@
       "chef_id": "bobby",
       "venue_id": "amalfi",
       "role": "Chef concept",
-      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
-      "status": "review",
-      "note": "Chef or network biography establishes concept history; verify current venue operation.",
+      "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+      "status": "listed",
+      "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-29"
     },
@@ -3820,9 +4374,9 @@
       "chef_id": "bobby",
       "venue_id": "brasserie-b",
       "role": "Chef concept",
-      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
-      "status": "review",
-      "note": "Chef or network biography establishes concept history; verify current venue operation.",
+      "source": "https://bobbyflay.com/portfolio/brasserie-b/",
+      "status": "listed",
+      "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-29"
     },
@@ -3899,10 +4453,10 @@
     {
       "chef_id": "curtis",
       "venue_id": "gwen",
-      "role": "Chef concept",
-      "source": "https://www.curtisstone.com/",
-      "status": "review",
-      "note": "Chef or network biography establishes concept history; verify current venue operation.",
+      "role": "Chef / co-founder",
+      "source": "https://www.gwenla.com/",
+      "status": "listed",
+      "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-29"
     },
@@ -4195,6 +4749,216 @@
       "note": "Eater Chicago reports a planned opening with Johnny Clark.",
       "event_date": "",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "henry-lu",
+      "venue_id": "jun",
+      "role": "Chef / co-owner",
+      "source": "https://houston.culturemap.com/news/entertainment/top-chef-season-22-houston-chefs/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "danny",
+      "venue_id": "time-tide",
+      "role": "Opening executive chef / partner",
+      "source": "https://nycwff.org/personality/danny-garcia/",
+      "status": "former",
+      "note": "Closed in June 2025.",
+      "event_date": "2025-06",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tiffani",
+      "venue_id": "bubble-bath",
+      "role": "Chef concept",
+      "source": "https://www.tiffanifaison.com/bhh",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "nicholas",
+      "venue_id": "lark",
+      "role": "Chef / co-creator",
+      "source": "https://www.larkpa.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "shirley",
+      "venue_id": "night-rooster",
+      "role": "Chef",
+      "source": "https://www.nightroosterdallas.com/location",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "lee-anne",
+      "venue_id": "koko-head",
+      "role": "Chef / owner",
+      "source": "https://www.kokoheadcafe.com/our-team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jose",
+      "venue_id": "amada-philly",
+      "role": "Founding chef",
+      "source": "https://www.amadarestaurant.com/amada-philadelphia/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "marc",
+      "venue_id": "marc179",
+      "role": "Chef · monthly pop-up only",
+      "source": "https://chefmarcmurphy.com/marc-179",
+      "status": "listed",
+      "note": "Open on select dates only. Check the chef’s calendar before making plans.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "chris-cosentino",
+      "venue_id": "nicks-cove",
+      "role": "Culinary collaborator",
+      "source": "https://www.nickscove.com/chris-cosentino",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hung",
+      "venue_id": "pomelo",
+      "role": "Chef · preview opening",
+      "source": "https://www.orlandomagazine.com/top-chef-winner-hung-huynhs-pomelo-debuts-in-mills-50/",
+      "status": "listed",
+      "note": "Preview service began in December 2026. Check availability with the venue.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "paul",
+      "venue_id": "pao",
+      "role": "Chef",
+      "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "kaleena",
+      "venue_id": "cindys",
+      "role": "Chef",
+      "source": "https://www.chicagoathletichotel.com/weddings/cindys/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "aaron-sanchez",
+      "venue_id": "johnny-sanchez",
+      "role": "Chef / partner",
+      "source": "https://www.chefaaronsanchez.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "fabio",
+      "venue_id": "siena-tavern",
+      "role": "Founding chef",
+      "source": "https://www.sienatavern.com/team-member/fabio-viviani/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "david-chang",
+      "venue_id": "noodle-ev",
+      "role": "Founder",
+      "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "ken",
+      "venue_id": "toro",
+      "role": "Creator",
+      "source": "https://www.toro-restaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "michelle",
+      "venue_id": "la-trova",
+      "role": "Chef",
+      "source": "https://www.cafelatrova.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "scott",
+      "venue_id": "americano",
+      "role": "Chef concept",
+      "source": "https://www.theamericanoatlanta.com/home",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "susan",
+      "venue_id": "border-grill",
+      "role": "Chef / co-founder",
+      "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "kenny",
+      "venue_id": "house-of-birds",
+      "role": "Chef concept at Regatta Grove",
+      "source": "https://regattagrove.com/culinary-lineup",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "symon",
+      "venue_id": "angeline",
+      "role": "Chef concept",
+      "source": "https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
     }
   ],
   "portraits": {
@@ -4204,7 +4968,7 @@
       "credit": "jo-marshall (Jo-h)",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "changes": "Displayed with proportional sizing; no file modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
     },
     "thomas": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chef_Thomas_Keller_(4202807186).jpg/330px-Chef_Thomas_Keller_(4202807186).jpg",
@@ -4212,7 +4976,7 @@
       "credit": "Arnold Gatilao",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Wikimedia thumbnail; no further modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
     },
     "carla": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress%2C_Washington%2C_D.C._in_August_2026_%28cropped%29.jpg/500px-Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress%2C_Washington%2C_D.C._in_August_2026_%28cropped%29.jpg",
@@ -4220,7 +4984,239 @@
       "credit": "Shawn Miller / Library of Congress",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "changes": "Wikimedia cropped version and thumbnail; no further modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
+    },
+    "brooke": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Brooke_Williamson_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png/330px-Brooke_Williamson_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Brooke_Williamson_(Bobby%27s_Triple_Threat)_2_00_(cropped).png",
+      "credit": "Sidewalks Entertainment",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "daniel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/DanielBoulud.jpg/330px-DanielBoulud.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DanielBoulud.jpg",
+      "credit": "Lwundrock",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "grant": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/JOH_0416_%286079731832%29.jpg/330px-JOH_0416_%286079731832%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:JOH_0416_(6079731832).jpg",
+      "credit": "star5112",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "jet": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Jet_Tila_for_Acts_Retirement.jpg/330px-Jet_Tila_for_Acts_Retirement.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jet_Tila_for_Acts_Retirement.jpg",
+      "credit": "ActsRetirement",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "karen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Karen_Akunowicz.jpg/330px-Karen_Akunowicz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Karen_Akunowicz.jpg",
+      "credit": "Jjanczew",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "kristen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kristen_Kish_at_Floriditas.jpg/330px-Kristen_Kish_at_Floriditas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kristen_Kish_at_Floriditas.jpg",
+      "credit": "Ambrosia10",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "ashleigh": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ashleigh_Shanti.jpg/330px-Ashleigh_Shanti.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ashleigh_Shanti.jpg",
+      "credit": "KellyDoyle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "shota": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Chef_Shota.jpg/330px-Chef_Shota.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Shota.jpg",
+      "credit": "Ging-ging27",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "chris-cosentino": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Cosentino.jpg/330px-Chris_Cosentino.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chris_Cosentino.jpg",
+      "credit": "Gary Stevens",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "elizabeth": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Elizabeth_Falkner_in_NY.jpg/330px-Elizabeth_Falkner_in_NY.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Falkner_in_NY.jpg",
+      "credit": "ElizabethFalkner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "ilan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ilan_Hall.jpg/330px-Ilan_Hall.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilan_Hall.jpg",
+      "credit": "Dana Robinson",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "michael": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Michael_Voltaggio_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png/330px-Michael_Voltaggio_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Voltaggio_(Bobby%27s_Triple_Threat)_2_00_(cropped).png",
+      "credit": "Sidewalks Entertainment",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "tiffani": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tiffani_Faison_headshot%2C_hi-res.Mike_Diskin.jpg/330px-Tiffani_Faison_headshot%2C_hi-res.Mike_Diskin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiffani_Faison_headshot,_hi-res.Mike_Diskin.jpg",
+      "credit": "Mike Diskin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "curtis": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg/330px-1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg",
+      "credit": "Ray Kachatorian / Stones Food Inc",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "bobby": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bobby_Flay_Green_Bay_2007.jpg/330px-Bobby_Flay_Green_Bay_2007.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_Green_Bay_2007.jpg",
+      "credit": "Larkworb at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "cat": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/CatCoraApr10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:CatCoraApr10.jpg",
+      "credit": "Greg Hernandez",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "christine-ha": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Christine_Ha_2021.png/330px-Christine_Ha_2021.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Christine_Ha_2021.png",
+      "credit": "TAG TV",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "david-chang": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/David_Chang_David_Shankbone_2010_%283x4_cropped%29.jpg/330px-David_Chang_David_Shankbone_2010_%283x4_cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Chang_David_Shankbone_2010_(3x4_cropped).jpg",
+      "credit": "David Shankbone",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nini": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Headshot-NiniNguyen.jpg/330px-Headshot-NiniNguyen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Headshot-NiniNguyen.jpg",
+      "credit": "Ben Franke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "jose": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Jose_Garces_%28sq_cropped%29.jpg/330px-Jose_Garces_%28sq_cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jose_Garces_(sq_cropped).jpg",
+      "credit": "U.S. Department of Agriculture",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "rocco": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Rocco_DiSpirito_in_July_2008_%282712230904%29.jpg/330px-Rocco_DiSpirito_in_July_2008_%282712230904%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rocco_DiSpirito_in_July_2008_(2712230904).jpg",
+      "credit": "Sheri Wetherell from Seattle, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "timothy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Timothy_Hollingsworth.png/330px-Timothy_Hollingsworth.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Timothy_Hollingsworth.png",
+      "credit": "Carolinehajjar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "michael-mina": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chef_Michael_Mina.jpg/330px-Chef_Michael_Mina.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Michael_Mina.jpg",
+      "credit": "Financial Times",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "emeril": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Emeril_Lagasse_book_signing.jpg/330px-Emeril_Lagasse_book_signing.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_book_signing.jpg",
+      "credit": "Spc. Leah R. Burton",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "morimoto": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/IronChefMorimoto.jpg/330px-IronChefMorimoto.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:IronChefMorimoto.jpg",
+      "credit": "Justin Doub, derivative by 293.xx.xxx.xx",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "marcus": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Marcus_Samuelsson_2012_%28cropped%29.jpg/330px-Marcus_Samuelsson_2012_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcus_Samuelsson_2012_(cropped).jpg",
+      "credit": "Vogler",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nancy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nancy_Silverton.jpg/330px-Nancy_Silverton.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton.jpg",
+      "credit": "US Embassy",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nina-compton": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Nina_Compton_%28cropped%29.jpg/330px-Nina_Compton_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nina_Compton_(cropped).jpg",
+      "credit": "Kolby Ari",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "susan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Susan1.jpg/330px-Susan1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Susan1.jpg",
+      "credit": "Anne Fishbein / Bordergrill",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
     }
   },
   "destinations": {
@@ -4423,6 +5419,172 @@
     "The Woodlands, TX": [
       507.62,
       499.89
+    ],
+    "Waimea, HI": [
+      314.65,
+      578.4
+    ],
+    "Bala Cynwyd, PA": [
+      852.89,
+      236.06
+    ],
+    "Dallas, TX": [
+      483.49,
+      440.16
+    ],
+    "Honolulu, HI": [
+      267.19,
+      548.8
+    ],
+    "Philadelphia, PA": [
+      854.49,
+      235.75
+    ],
+    "Marshall, CA": [
+      29.53,
+      249.67
+    ],
+    "Miami, FL": [
+      822.35,
+      572.3
+    ],
+    "Atlantic City, NJ": [
+      869.2,
+      247.26
     ]
-  }
+  },
+  "news": [
+    {
+      "date": "2026-12-22",
+      "chef_ids": [
+        "hung"
+      ],
+      "headline": "Hung Huynh previews Pomelo in Orlando’s Mills 50 neighborhood.",
+      "source": "https://www.orlandomagazine.com/top-chef-winner-hung-huynhs-pomelo-debuts-in-mills-50/"
+    },
+    {
+      "date": "2026-12-14",
+      "chef_ids": [
+        "eric-ripert",
+        "thomas"
+      ],
+      "headline": "Le Bernardin and Per Se each earn three stars in the 2026 Michelin Guide.",
+      "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+    },
+    {
+      "date": "2026-10-21",
+      "chef_ids": [
+        "emeril",
+        "ej-lagasse"
+      ],
+      "headline": "Emeril’s earns two Michelin stars in New Orleans.",
+      "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-the-american-south-for-2026"
+    },
+    {
+      "date": "2026-08-20",
+      "chef_ids": [
+        "mei"
+      ],
+      "headline": "Mei Lin left both 88 Club and Daybird in April.",
+      "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip"
+    },
+    {
+      "date": "2026-06-24",
+      "chef_ids": [
+        "dominique"
+      ],
+      "headline": "Dominique Crenn’s Atelier Crenn earns three Michelin stars in San Francisco.",
+      "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+    },
+    {
+      "date": "2026-06-15",
+      "chef_ids": [
+        "evelyn",
+        "henry-lu"
+      ],
+      "headline": "Jūn co-owners Evelyn García and Henry Lu share the James Beard award for Best Chef in Texas.",
+      "source": "https://web.jamesbeard.org/stories/james-beard-award-winners-2026"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-14",
+      "chef_ids": [
+        "eric-ripert"
+      ],
+      "title": "Cayman Cookout’s Barefoot BBQ with Eric Ripert and guest chefs",
+      "location": "The Ritz-Carlton Beach, Grand Cayman · 7 pm EST",
+      "source": "https://www.caymancookout.com/exploreevents",
+      "timezone": "America/Cayman"
+    },
+    {
+      "date": "2027-02-25",
+      "chef_ids": [
+        "stephanie",
+        "mei",
+        "kenny"
+      ],
+      "title": "Dinner with Stephanie Izard, Mei Lin and Kenny Gilbert · Capital One cardholders only",
+      "location": "Lido Bayside Grill, Miami Beach, FL · 7 pm ET",
+      "source": "https://sobewff.org/events/izard/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-25",
+      "chef_ids": [
+        "maneet"
+      ],
+      "title": "Dinner with Maneet Chauhan and guest chefs",
+      "location": "Frost Museum of Science, Miami, FL · 7 pm ET",
+      "source": "https://sobewff.org/events/frost/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-26",
+      "chef_ids": [
+        "richard"
+      ],
+      "title": "Dinner with Richard Blais, José Enrique and Gian Morales",
+      "location": "Pauline, Miami Beach, FL · 7 pm ET",
+      "source": "https://sobewff.org/events/pauline/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-27",
+      "chef_ids": [
+        "alex",
+        "geoffrey",
+        "marcus",
+        "antonia",
+        "bryan",
+        "michael",
+        "maneet"
+      ],
+      "title": "Food Network celebration with Alex Guarnaschelli, Marcus Samuelsson and more",
+      "location": "Loews Miami Beach Hotel, Miami Beach, FL · 7 pm ET",
+      "source": "https://sobewff.org/events/foodnetwork/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-27",
+      "chef_ids": [
+        "alex",
+        "jet"
+      ],
+      "title": "Food Network dinner after-party with Alex Guarnaschelli and Jet Tila",
+      "location": "Loews Miami Beach Hotel, Miami Beach, FL · 11 pm ET",
+      "source": "https://sobewff.org/events/afterparty/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "",
+      "chef_ids": [
+        "marc"
+      ],
+      "title": "Marc Murphy’s monthly Marc179 pop-up",
+      "location": "Tribeca, New York, NY · Check the chef’s calendar for dates",
+      "source": "https://chefmarcmurphy.com/marc-179",
+      "timezone": "America/New_York"
+    }
+  ]
 }

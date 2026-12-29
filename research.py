@@ -32,6 +32,8 @@ CLOSURE = re.compile(r"\b(permanently closed|closed permanently|closing (our|its
                      r"final (night of )?service|last day of service|clos(es|ing|ed) for good)\b", re.I)
 CHANGE = re.compile(r"\b(open(s|ing|ed)?|debuts?|clos(es|ing|ed)|new restaurant|leav(es|ing)|"
                     r"depart(s|ure)|return(s|ing)|expan(ds|sion)|takes over|moves?)\b", re.I)
+APPEARANCE = re.compile(r"\b(pop[- ]?ups?|guest chef|chef takeover|collaboration dinner|"
+                        r"one[- ]night[- ]only|cooking class|food (and |& )?wine festival)\b", re.I)
 CHALLENGE = re.compile(r"just a moment\.\.\.|verify (that )?you are human|access denied|checking your browser", re.I)
 
 
@@ -127,16 +129,16 @@ class Page(HTMLParser):
         return " ".join(" ".join(self.parts).split())
 
 
-def restaurants(data):
+def named_items(data, types):
     if isinstance(data, list):
         for item in data:
-            yield from restaurants(item)
+            yield from named_items(item, types)
     elif isinstance(data, dict):
-        if data.get("@type") in ("Restaurant", "FoodEstablishment", "CafeOrCoffeeShop", "BarOrPub"):
+        if data.get("@type") in types:
             if isinstance(data.get("name"), str) and data["name"].strip():
                 yield data
         for item in data.values():
-            yield from restaurants(item)
+            yield from named_items(item, types)
 
 
 def feed_items(raw, url):
@@ -173,6 +175,8 @@ class Review:
         self.cities = {normalize(v["city"]) for v in self.venues.values()}
         self.source_venues = defaultdict(set)
         self.feeds = {url: city for city, url in FEEDS.items()}
+        self.events = {r["source"]: r for r in read("events")
+                       if not r["date"] or date.fromisoformat(r["date"]) >= today}
         self.checked = 0
         self.reached = 0
 
@@ -210,6 +214,8 @@ class Review:
             self.sources[chef["source"]].add(chef["name"])
             if chef["id"] not in listed:
                 self.flag(3, "Find venue", chef["name"], "No source-listed venue.", chef["source"])
+        for url, event in self.events.items():
+            self.sources[url].add(event["title"])
         for url, area in self.feeds.items():
             self.sources[url].add(area + " news")
 
@@ -230,9 +236,27 @@ class Review:
                     matches.append(v["name"])
             if not matches and (area not in ("Houston", "New Orleans") or not CHANGE.search(title)):
                 continue
-            kind = "Possible closure" if CLOSURE.search(title) else "News lead"
+            kind = "Event lead" if APPEARANCE.search(title + " " + body) else "News lead"
+            if CLOSURE.search(title):
+                kind = "Possible closure"
             self.flag(1 if kind == "Possible closure" else 2, kind,
                       ", ".join(sorted(set(matches))) or area, " ".join(title.split()[:15]), href)
+
+    def event_leads(self, page, url, subject):
+        published = self.events.get(url)
+        if published and re.search(r"\b(cancelled|canceled|postponed|rescheduled)\b", page.text, re.I):
+            self.flag(1, "Check event change", published["title"], "Verify date with organizer.", url)
+        for event in named_items(page.schemas, ("Event", "FoodEvent", "Festival")):
+            try:
+                day = date.fromisoformat(str(event.get("startDate"))[:10])
+            except ValueError:
+                continue
+            if day < self.today or (published and published["date"] == str(day)):
+                continue
+            if str(event.get("eventStatus", "")).endswith("EventCancelled"):
+                continue
+            name = " ".join(event["name"].split())[:100]
+            self.flag(2, "Event lead", f"{day} · {name}", "Check participants against " + subject, url)
 
     def candidate(self, candidate, url, subject):
         name = candidate["name"].strip()[:100]
@@ -277,7 +301,8 @@ class Review:
                 text = page.text
                 if CHALLENGE.search(text[:200]) or len(text) < 35:
                     raise ValueError("No readable page or access challenge")
-                entries = list(restaurants(page.schemas))
+                self.event_leads(page, url, subject)
+                entries = list(named_items(page.schemas, ("Restaurant", "FoodEstablishment", "CafeOrCoffeeShop", "BarOrPub")))
                 # Editorial lists provide leads, but one restaurant's news or ownership
                 # cannot be projected onto the other businesses in the same article.
                 roundup = "/maps/" in urlsplit(url).path or (

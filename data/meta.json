@@ -7,7 +7,7 @@
       "credit": "jo-marshall (Jo-h)",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "changes": "Displayed with proportional sizing; no file modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
     },
     "thomas": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chef_Thomas_Keller_(4202807186).jpg/330px-Chef_Thomas_Keller_(4202807186).jpg",
@@ -15,7 +15,7 @@
       "credit": "Arnold Gatilao",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Wikimedia thumbnail; no further modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
     },
     "carla": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress%2C_Washington%2C_D.C._in_August_2026_%28cropped%29.jpg/500px-Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress%2C_Washington%2C_D.C._in_August_2026_%28cropped%29.jpg",
@@ -23,7 +23,239 @@
       "credit": "Shawn Miller / Library of Congress",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "changes": "Wikimedia cropped version and thumbnail; no further modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
+    },
+    "brooke": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Brooke_Williamson_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png/330px-Brooke_Williamson_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Brooke_Williamson_(Bobby%27s_Triple_Threat)_2_00_(cropped).png",
+      "credit": "Sidewalks Entertainment",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "daniel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/DanielBoulud.jpg/330px-DanielBoulud.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DanielBoulud.jpg",
+      "credit": "Lwundrock",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "grant": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/JOH_0416_%286079731832%29.jpg/330px-JOH_0416_%286079731832%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:JOH_0416_(6079731832).jpg",
+      "credit": "star5112",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "jet": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Jet_Tila_for_Acts_Retirement.jpg/330px-Jet_Tila_for_Acts_Retirement.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jet_Tila_for_Acts_Retirement.jpg",
+      "credit": "ActsRetirement",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "karen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Karen_Akunowicz.jpg/330px-Karen_Akunowicz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Karen_Akunowicz.jpg",
+      "credit": "Jjanczew",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "kristen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kristen_Kish_at_Floriditas.jpg/330px-Kristen_Kish_at_Floriditas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kristen_Kish_at_Floriditas.jpg",
+      "credit": "Ambrosia10",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "ashleigh": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ashleigh_Shanti.jpg/330px-Ashleigh_Shanti.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ashleigh_Shanti.jpg",
+      "credit": "KellyDoyle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "shota": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Chef_Shota.jpg/330px-Chef_Shota.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Shota.jpg",
+      "credit": "Ging-ging27",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "chris-cosentino": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Cosentino.jpg/330px-Chris_Cosentino.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chris_Cosentino.jpg",
+      "credit": "Gary Stevens",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "elizabeth": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Elizabeth_Falkner_in_NY.jpg/330px-Elizabeth_Falkner_in_NY.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Falkner_in_NY.jpg",
+      "credit": "ElizabethFalkner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "ilan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ilan_Hall.jpg/330px-Ilan_Hall.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilan_Hall.jpg",
+      "credit": "Dana Robinson",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "michael": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Michael_Voltaggio_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png/330px-Michael_Voltaggio_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Voltaggio_(Bobby%27s_Triple_Threat)_2_00_(cropped).png",
+      "credit": "Sidewalks Entertainment",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "tiffani": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tiffani_Faison_headshot%2C_hi-res.Mike_Diskin.jpg/330px-Tiffani_Faison_headshot%2C_hi-res.Mike_Diskin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiffani_Faison_headshot,_hi-res.Mike_Diskin.jpg",
+      "credit": "Mike Diskin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "curtis": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg/330px-1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg",
+      "credit": "Ray Kachatorian / Stones Food Inc",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "bobby": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bobby_Flay_Green_Bay_2007.jpg/330px-Bobby_Flay_Green_Bay_2007.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_Green_Bay_2007.jpg",
+      "credit": "Larkworb at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "cat": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/CatCoraApr10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:CatCoraApr10.jpg",
+      "credit": "Greg Hernandez",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "christine-ha": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Christine_Ha_2021.png/330px-Christine_Ha_2021.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Christine_Ha_2021.png",
+      "credit": "TAG TV",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "david-chang": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/David_Chang_David_Shankbone_2010_%283x4_cropped%29.jpg/330px-David_Chang_David_Shankbone_2010_%283x4_cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Chang_David_Shankbone_2010_(3x4_cropped).jpg",
+      "credit": "David Shankbone",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nini": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Headshot-NiniNguyen.jpg/330px-Headshot-NiniNguyen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Headshot-NiniNguyen.jpg",
+      "credit": "Ben Franke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "jose": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Jose_Garces_%28sq_cropped%29.jpg/330px-Jose_Garces_%28sq_cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jose_Garces_(sq_cropped).jpg",
+      "credit": "U.S. Department of Agriculture",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "rocco": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Rocco_DiSpirito_in_July_2008_%282712230904%29.jpg/330px-Rocco_DiSpirito_in_July_2008_%282712230904%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rocco_DiSpirito_in_July_2008_(2712230904).jpg",
+      "credit": "Sheri Wetherell from Seattle, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "timothy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Timothy_Hollingsworth.png/330px-Timothy_Hollingsworth.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Timothy_Hollingsworth.png",
+      "credit": "Carolinehajjar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "michael-mina": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chef_Michael_Mina.jpg/330px-Chef_Michael_Mina.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Michael_Mina.jpg",
+      "credit": "Financial Times",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "emeril": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Emeril_Lagasse_book_signing.jpg/330px-Emeril_Lagasse_book_signing.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_book_signing.jpg",
+      "credit": "Spc. Leah R. Burton",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "morimoto": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/IronChefMorimoto.jpg/330px-IronChefMorimoto.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:IronChefMorimoto.jpg",
+      "credit": "Justin Doub, derivative by 293.xx.xxx.xx",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "marcus": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Marcus_Samuelsson_2012_%28cropped%29.jpg/330px-Marcus_Samuelsson_2012_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcus_Samuelsson_2012_(cropped).jpg",
+      "credit": "Vogler",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nancy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nancy_Silverton.jpg/330px-Nancy_Silverton.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton.jpg",
+      "credit": "US Embassy",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nina-compton": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Nina_Compton_%28cropped%29.jpg/330px-Nina_Compton_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nina_Compton_(cropped).jpg",
+      "credit": "Kolby Ari",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "susan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Susan1.jpg/330px-Susan1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Susan1.jpg",
+      "credit": "Anne Fishbein / Bordergrill",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
     }
   }
 }

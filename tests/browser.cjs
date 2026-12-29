@@ -29,10 +29,38 @@ async function check(page) {
   assert.deepEqual(JSON.parse(await page.textContent('#data')), data);
   assert.equal(await cards.count(), data.chefs.length);
   assert.equal(await page.textContent('#nVenues'), String(distinct(listed)));
-  for (const width of [320, 390, 768, 1280]) {
+  for (const width of [320, 375, 390, 721, 768, 965, 1280, 1286, 1366, 1440, 1920]) {
     await page.setViewportSize({ width, height: 820 });
     await layout();
+    const broken = await page.locator('.cardtop h3 a').evaluateAll(links => links.filter(link => {
+      const range = document.createRange();
+      const heart = link.closest('.cardtop').querySelector('.save').getBoundingClientRect();
+      return [...link.textContent.matchAll(/\S+/g)].some(([word], i, words) => {
+        const start = words[i].index;
+        range.setStart(link.firstChild, start);
+        range.setEnd(link.firstChild, start + word.length);
+        return range.getClientRects().length !== 1 || range.getBoundingClientRect().right > heart.left;
+      });
+    }).map(link => link.textContent));
+    assert.deepEqual(broken, [], 'Name splits or overlaps at ' + width + ' px');
   }
+  await page.click('#nextNews');
+  assert.equal(await page.textContent('#toggleNews'), 'Play');
+  await page.click('#prevNews');
+  assert.equal(await page.getAttribute('#headlines .current a', 'href'), data.news[0].source);
+  await page.click('#schedule summary');
+  const upcoming = await page.evaluate(() => liveEvents());
+  assert.deepEqual(await page.locator('#appearances li > a').evaluateAll(a => a.map(n => n.href)),
+    upcoming.map(e => e.source));
+  assert.deepEqual(await page.evaluate(() => liveEvents(new Date('2099-01-01')).map(e => e.date)),
+    data.events.filter(e => !e.date).map(e => e.date));
+  await page.click('#schedule summary');
+  await page.fill('#q', '420 E 20th');
+  assert.deepEqual((await names()).sort(), ['Evelyn García','Henry Lu']);
+  assert.equal(await page.locator('#cards .award').count(), 2);
+  await page.fill('#q','Michelin');
+  assert.ok((await names()).includes('Eric Ripert'));
+  await page.click('#clear');
   await page.click('#venueView');
   assert.equal(await cards.count(), data.venues.length);
   assert.equal(await page.locator('#cards .venue').count(), data.affiliations.length);
@@ -114,6 +142,10 @@ async function check(page) {
     await page.goto(url + '#chef/' + chef.id);
     await page.waitForSelector('[data-profile-save="' + chef.id + '"]');
     assert.equal(await page.textContent('.profile-name'), chef.name);
+    assert.equal(await page.locator('#profile .appearances li').count(),
+      upcoming.filter(e => e.chef_ids.includes(chef.id)).length);
+    assert.deepEqual(await page.locator('.profile-hero .award').evaluateAll(a => a.map(n => n.href)),
+      (chef.awards || []).map(a => a.source));
     assert.equal(await page.title(), chef.name + ' — Chef Hub');
     assert.ok(await page.isHidden('.hero'));
     await page.waitForSelector('.profile-portrait .placeholder:visible');
@@ -127,7 +159,7 @@ async function check(page) {
     assert.equal(actual.length, rows.length);
     for (const row of rows) {
       const venue = data.venues.find(v => v.id === row.venue_id);
-      const sources = [row.source, venue.source];
+      const sources = [...(venue.awards || []).map(a => a.source), row.source, venue.source];
       if (row.status === 'listed' && venue.location) sources.push('#map/' + venue.id);
       if (row.status === 'listed') sources.push('https://www.google.com/maps/search/?api=1&query=' +
         encodeURIComponent(venue.name + ' ' + (venue.location?.address || locationOf(venue)) + ' USA'));

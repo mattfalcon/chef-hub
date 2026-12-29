@@ -5,6 +5,7 @@ from math import radians, sin, cos, sqrt, hypot
 from pathlib import Path
 from urllib.parse import urlparse
 from datetime import date
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -88,6 +89,40 @@ def attach_locations(venues, affiliations, points, as_of):
             require(hypot(x - cx, y - cy) < 10, f"Pin far from destination: {key}")
             venue["location"] = row
 
+def attach_awards(chefs, venues, awards, as_of):
+    people = {c["id"]: c for c in chefs}
+    restaurants = {v["id"]: v for v in venues}
+    seen = set()
+    for row in awards:
+        chef, venue = row["chef_id"], row["venue_id"]
+        require(bool(chef) != bool(venue), "Award needs exactly one recipient")
+        recipient = people.get(chef) if chef else restaurants.get(venue)
+        require(recipient is not None, "Unknown award recipient: " + (chef or venue))
+        year, award = int(row["year"]), row["award"].strip()
+        require(1900 <= year <= date.fromisoformat(as_of).year and award, "Invalid award or year")
+        require(not (chef and "michelin star" in award.lower()), "Michelin stars belong to a venue")
+        key = chef, venue, year, award
+        require(key not in seen, "Duplicate award")
+        seen.add(key)
+        recipient.setdefault("awards", []).append(dict(year=year, award=award, source=row["source"]))
+
+def updates(kind, chef_ids, as_of):
+    rows = read(kind)
+    unique(rows, "source")
+    for row in rows:
+        ids = row["chef_ids"].split("|")
+        require(set(ids) <= chef_ids and len(set(ids)) == len(ids), "Invalid chef list in " + kind)
+        row["chef_ids"] = ids
+        if kind == "news":
+            require(row["headline"].strip() and date.fromisoformat(row["date"]) <= date.fromisoformat(as_of),
+                    "Invalid news headline or date")
+        else:
+            require(row["title"].strip() and row["location"].strip(), "Missing event details")
+            ZoneInfo(row["timezone"])
+            if row["date"]:  # An empty date is reserved for recurring events.
+                date.fromisoformat(row["date"])
+    return sorted(rows, key=lambda r: r["date"] or "9999-12-31", reverse=kind == "news")
+
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
     for c in chefs:
@@ -103,10 +138,14 @@ def main():
         require(a["status"] in {"listed", "former", "review", "planned"}, "Invalid status")
         if a["reviewed_on"]:
             date.fromisoformat(a["reviewed_on"])
-    for row in chefs + venues + affiliations:
+    meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
+    awards = read("awards")
+    attach_awards(chefs, venues, awards, meta["as_of"])
+    news = updates("news", ci, meta["as_of"])
+    events = updates("events", ci, meta["as_of"])
+    for row in chefs + venues + affiliations + awards + news + events:
         url = urlparse(row["source"])
         require(url.scheme == "https" and bool(url.netloc), "Invalid source URL")
-    meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
     date.fromisoformat(meta["as_of"])
     portraits = meta.get("portraits", {})
     for chef_id, photo in portraits.items():
@@ -118,9 +157,11 @@ def main():
     points = map_points(venues, affiliations)
     attach_locations(venues, affiliations, points, meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
-             portraits=portraits, destinations=points)
+             portraits=portraits, destinations=points, news=news, events=events)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
+    require(template.count("__updates.js__") == 1, "Expected one updates script")
+    template = template.replace("__updates.js__", (ROOT / "updates.js").read_text(encoding="utf-8"))
     for name in ("map.css", "map.js", "states.svg", "LICENSE-us-atlas.txt"):
         marker = f"__{name}__"
         require(template.count(marker) == 1, f"Expected one {marker}")
