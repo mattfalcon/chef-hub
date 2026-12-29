@@ -134,8 +134,15 @@
       ],
       "distinction": "Top Chef S17 winner",
       "source": "https://www.chefmelissaking.com/",
-      "note": "No permanent restaurant identified from the reviewed sources.",
-      "featured": false
+      "note": "King’s cookbook Cook Like a King, written with JJ Goode, won a James Beard Book Award in 2026.",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2026,
+          "award": "James Beard Book Award · Professional and Restaurant",
+          "source": "https://www.jamesbeard.org/stories/james-beard-media-award-winners-2026"
+        }
+      ]
     },
     {
       "id": "kevin",
@@ -283,7 +290,7 @@
       ],
       "distinction": "Top Chef S18 fan favorite",
       "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/",
-      "note": "Taku ended its run in 2025 according to the festival biography; future venue to research.",
+      "note": "Taku closed in 2025. Check the events section for guest appearances.",
       "featured": false
     },
     {
@@ -3796,6 +3803,71 @@
       "city": "Tuscumbia",
       "state": "AL",
       "source": "https://downtowntuscumbia.com/directory/superhero-chefs/"
+    },
+    {
+      "id": "novecientos",
+      "name": "Novecientos Grados by Tony Hawk",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.san.org/shop-dine/?location=terminal-1&type=dine",
+      "location": {
+        "address": "San Diego International Airport, Terminal 1, near Gate 115, San Diego, CA",
+        "source": "https://www.san.org/shop-dine/?location=terminal-1&type=dine",
+        "latitude": 32.73141,
+        "longitude": -117.19265,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/W1241492462",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "adana",
+      "name": "Adana",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://seattle.eater.com/2020/5/21/21266597/adana-capitol-hill-closing-permanently-shota-nakajima"
+    },
+    {
+      "id": "perilla",
+      "name": "Perilla",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://ny.eater.com/2015/12/7/9863168/harold-dieterle-perilla"
+    },
+    {
+      "id": "kin-shop",
+      "name": "Kin Shop",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://ny.eater.com/2015/12/7/9863168/harold-dieterle-perilla"
+    },
+    {
+      "id": "the-marrow",
+      "name": "The Marrow",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://ny.eater.com/2015/12/7/9863168/harold-dieterle-perilla"
+    },
+    {
+      "id": "zaoze",
+      "name": "ZaoZe Cafe & Market",
+      "city": "Brunswick",
+      "state": "ME",
+      "source": "https://spectrumlocalnews.com/me/maine/human-interest/2026/05/19/maine-celebrity-chef-cara-stadler-looks-to-the-future"
+    },
+    {
+      "id": "bao-bao",
+      "name": "Bao Bao Dumpling House",
+      "city": "Brunswick",
+      "state": "ME",
+      "source": "https://spectrumlocalnews.com/me/maine/human-interest/2026/05/19/maine-celebrity-chef-cara-stadler-looks-to-the-future"
+    },
+    {
+      "id": "cal-mare-la",
+      "name": "Cal Mare",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://la.eater.com/2018/9/5/17819240/morning-briefing-restaurant-news-los-angeles-monsieur-marcel-santa-monica"
     }
   ],
   "affiliations": [
@@ -5398,6 +5470,86 @@
       "note": "Ferguson sold the Superhero Chefs brand in 2023.",
       "event_date": "2023",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "claudette",
+      "venue_id": "novecientos",
+      "role": "Chef / concept partner",
+      "source": "https://www.chefclaudettezepeda.com/about",
+      "status": "listed",
+      "note": "Mexican restaurant with Tony Hawk. Past security at San Diego International Airport. The pin marks Terminal 1.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "shota",
+      "venue_id": "adana",
+      "role": "Chef / owner",
+      "source": "https://seattle.eater.com/2020/5/21/21266597/adana-capitol-hill-closing-permanently-shota-nakajima",
+      "status": "former",
+      "note": "The Capitol Hill restaurant, originally called Naka, closed in 2020.",
+      "event_date": "2020",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "harold",
+      "venue_id": "perilla",
+      "role": "Chef / partner",
+      "source": "https://ny.eater.com/2015/12/7/9863168/harold-dieterle-perilla",
+      "status": "former",
+      "note": "The Jones Street restaurant closed in December 2015.",
+      "event_date": "2015-12",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "harold",
+      "venue_id": "kin-shop",
+      "role": "Chef / partner",
+      "source": "https://ny.eater.com/2015/12/7/9863168/harold-dieterle-perilla",
+      "status": "former",
+      "note": "The Thai restaurant closed in November 2015.",
+      "event_date": "2015-11",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "harold",
+      "venue_id": "the-marrow",
+      "role": "Chef / partner",
+      "source": "https://ny.eater.com/2015/12/7/9863168/harold-dieterle-perilla",
+      "status": "former",
+      "note": "The restaurant closed in 2014.",
+      "event_date": "2014",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "zaoze",
+      "role": "Chef / operator",
+      "source": "https://spectrumlocalnews.com/me/maine/human-interest/2026/05/19/maine-celebrity-chef-cara-stadler-looks-to-the-future",
+      "status": "former",
+      "note": "Stadler confirmed the closure in a May 2026 interview.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "bao-bao",
+      "role": "Chef / operator",
+      "source": "https://spectrumlocalnews.com/me/maine/human-interest/2026/05/19/maine-celebrity-chef-cara-stadler-looks-to-the-future",
+      "status": "former",
+      "note": "Moved from Portland to Brunswick before closing.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "joe-sasto",
+      "venue_id": "cal-mare-la",
+      "role": "Chef",
+      "source": "https://la.eater.com/2018/9/5/17819240/morning-briefing-restaurant-news-los-angeles-monsieur-marcel-santa-monica",
+      "status": "former",
+      "note": "Sasto left the Beverly Center restaurant in 2018.",
+      "event_date": "2018",
+      "reviewed_on": "2026-12-29"
     }
   ],
   "portraits": {
@@ -5808,6 +5960,51 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "changes": "Flickr image, cropped to fit on directory cards.",
       "title": "Bocuse d'Or Dinner"
+    },
+    "marc": {
+      "url": "https://live.staticflickr.com/3677/14300903915_0993340e4f.jpg",
+      "source": "https://www.flickr.com/photos/24311648@N00/14300903915/",
+      "credit": "Mack Male",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Marc Murphy at Host Edmonton. Cropped on directory cards.",
+      "title": "Chef Marc Murphy"
+    },
+    "amanda": {
+      "url": "https://live.staticflickr.com/65535/54919464018_5dfe883099.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/54919464018/",
+      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Amanda Freitag at right, with Spike Mendelsohn. Cropped on directory cards.",
+      "title": "2245410046"
+    },
+    "tiffany-derry": {
+      "url": "https://live.staticflickr.com/65535/55650655271_4fe2d2c7e1.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/55650655271/",
+      "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Tiffany Derry at left, with Eric Adjepong. Cropped on directory cards.",
+      "title": "2304857619"
+    },
+    "eric": {
+      "url": "https://live.staticflickr.com/65535/54919464958_614617cd42.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/54919464958/",
+      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Eric Adjepong at Capital Food Fight 2025. Cropped on directory cards.",
+      "title": "2245410782"
+    },
+    "eric-ripert": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Eric_ripert_5213048.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Eric_ripert_5213048.jpg",
+      "credit": "S L O W K I N G",
+      "license": "GFDL 1.2",
+      "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "changes": "Original photograph, shown in full.",
+      "title": "Eric ripert 5213048.jpg"
     }
   },
   "destinations": {
@@ -6054,6 +6251,10 @@
     "Scottsdale, AZ": [
       202.08,
       395.12
+    ],
+    "San Diego, CA": [
+      100.72,
+      395.36
     ]
   },
   "news": [
@@ -6073,6 +6274,22 @@
       ],
       "headline": "Le Bernardin and Per Se each earn three stars in the 2026 Michelin Guide.",
       "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+    },
+    {
+      "date": "2026-11-19",
+      "chef_ids": [
+        "shota",
+        "david-chang",
+        "amanda",
+        "maneet",
+        "kevin-lee",
+        "alex",
+        "stephanie",
+        "marc",
+        "scott"
+      ],
+      "headline": "Shota Nakajima joins David Chang and Maneet Chauhan for a September 2027 food cruise to Alaska.",
+      "source": "https://www.globenewswire.com/news-release/2026/11/19/3407184/0/en/chefs-making-waves-2027-unveils-two-voyages-a-caribbean-journey-to-turks-caicos-an-alaskan-adventure-led-by-david-chang-maneet-chauhan-and-more-culinary-superstars.html"
     },
     {
       "date": "2026-11-12",
@@ -6123,6 +6340,14 @@
       ],
       "headline": "Jūn co-owners Evelyn García and Henry Lu share the James Beard award for Best Chef in Texas.",
       "source": "https://web.jamesbeard.org/stories/james-beard-award-winners-2026"
+    },
+    {
+      "date": "2026-06-13",
+      "chef_ids": [
+        "melissa"
+      ],
+      "headline": "Melissa King and JJ Goode win a James Beard Book Award for Cook Like a King.",
+      "source": "https://www.jamesbeard.org/stories/james-beard-media-award-winners-2026"
     }
   ],
   "events": [
@@ -6177,6 +6402,16 @@
       "location": "Frost Museum of Science, Miami, FL · 7 pm ET",
       "source": "https://sobewff.org/events/frost/",
       "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-25",
+      "chef_ids": [
+        "melissa"
+      ],
+      "title": "Celebrity Chef fundraiser with Melissa King for Food Bank for the Heartland",
+      "location": "CHI Health Center, Omaha, NE",
+      "source": "https://foodbankheartland.org/celebrity-chef-2027/",
+      "timezone": "America/Chicago"
     },
     {
       "date": "2027-02-26",
@@ -6250,6 +6485,16 @@
       "timezone": "America/Los_Angeles"
     },
     {
+      "date": "2027-03-04",
+      "chef_ids": [
+        "tristen"
+      ],
+      "title": "The Caribbean Table with Tristen Epps and guest chefs",
+      "location": "The Longboard, Sullivan’s Island, SC · 7 pm ET",
+      "source": "https://chswf.org/events/the-caribbean-table/",
+      "timezone": "America/New_York"
+    },
+    {
       "date": "2027-03-06",
       "chef_ids": [
         "mei"
@@ -6290,6 +6535,37 @@
       "title": "Ojai Food + Wine grand tasting with Joe Sasto, Nancy Silverton and more",
       "location": "The Farmhouse at Ojai Valley Inn, Ojai, CA · 12:30 pm PT",
       "source": "https://www.ojaifoodandwine.com/sunday",
+      "timezone": "America/Los_Angeles"
+    },
+    {
+      "date": "2027-04-20",
+      "chef_ids": [
+        "carla",
+        "symon",
+        "tiffany-derry",
+        "marcus"
+      ],
+      "title": "Chefs Making Waves departs for Grand Turk with Carla Hall, Tiffany Derry and more",
+      "location": "Miami, FL · Norwegian Jewel · April 20–24",
+      "source": "https://www.chefsmakingwaves.com/talent/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-09-21",
+      "chef_ids": [
+        "shota",
+        "david-chang",
+        "maneet",
+        "scott",
+        "amanda",
+        "alex",
+        "stephanie",
+        "kevin-lee",
+        "marc"
+      ],
+      "title": "Chefs Making Waves departs for Alaska with Shota Nakajima, David Chang and more",
+      "location": "Seattle, WA · Norwegian Jade · September 21–28",
+      "source": "https://alaska.chefsmakingwaves.com/talent/",
       "timezone": "America/Los_Angeles"
     },
     {

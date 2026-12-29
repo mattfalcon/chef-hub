@@ -44,7 +44,41 @@ async function check(page) {
       });
     }).map(link => link.textContent));
     assert.deepEqual(broken, [], 'Name splits or overlaps at ' + width + ' px');
+    const misaligned = await cards.evaluateAll(nodes => {
+      const rows = new Map(), problems = [];
+      for (const card of nodes) {
+        const y = Math.round(card.getBoundingClientRect().top);
+        if (!rows.has(y)) rows.set(y, new Map());
+        const positions = rows.get(y);
+        for (const selector of ['.monogram','h3','.save','.chips','.venues',
+          '.venues > .venue strong','.venues > .venue .review-line',
+          '.venues > .venue .venue-actions','.cardfooter']) {
+          const part = card.querySelector(selector);
+          if (!part) continue;
+          const top = part.getBoundingClientRect().top;
+          if (!positions.has(selector)) positions.set(selector,top);
+          if (Math.abs(top - positions.get(selector)) > 1) {
+            problems.push([card.querySelector('h3').textContent,selector]);
+          }
+        }
+      }
+      return problems;
+    });
+    assert.deepEqual(misaligned, [], 'Card rows drift at ' + width + ' px');
   }
+  const tiffany = cards.filter({has:page.locator('[data-save="tiffany-derry"]')});
+  const extra = tiffany.locator('details').filter({hasText:'Radici'});
+  assert.equal(await extra.locator('.venue').first().isVisible(), false);
+  await extra.locator('summary').click();
+  assert.ok(await extra.locator('.venue').first().isVisible());
+  await extra.locator('summary').click();
+  await page.fill('#q', 'Tiffany Derry');
+  assert.ok(await extra.locator('.venue').first().isVisible());
+  await page.fill('#q','Radici');
+  assert.match(await tiffany.locator('.venue strong').first().textContent(), /Radici/);
+  await page.fill('#q', 'Gate 115');
+  assert.deepEqual(await names(), ['Claudette Zepeda']);
+  await page.click('#clear');
   await page.click('#nextNews');
   assert.equal(await page.textContent('#toggleNews'), 'Play');
   await page.click('#prevNews');
