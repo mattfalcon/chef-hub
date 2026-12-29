@@ -336,6 +336,78 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "beverly-kim": {
+      "url": "https://live.staticflickr.com/65535/50260655901_e22a129471_w.jpg",
+      "source": "https://www.flickr.com/photos/62558987@N07/50260655901/",
+      "credit": "Kurman Communications LLC",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Flickr image, cropped to fit on directory cards.",
+      "title": "Beverly Kim"
+    },
+    "stephanie": {
+      "url": "https://live.staticflickr.com/1651/24443732820_7174663332.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/24443732820/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Flickr image, cropped to fit on directory cards.",
+      "title": "Stephanie Izard"
+    },
+    "fabio": {
+      "url": "https://live.staticflickr.com/1582/26675170745_2c99b6be6c.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/26675170745/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Flickr image, cropped to fit on directory cards.",
+      "title": "Fabio Viviani"
+    },
+    "bryan": {
+      "url": "https://live.staticflickr.com/7194/6818515744_e250e94a5a.jpg",
+      "source": "https://www.flickr.com/photos/59832207@N04/6818515744/",
+      "credit": "DrivingtheNortheast",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Flickr image, cropped to fit on directory cards.",
+      "title": "BVoltaggio cookbook signing"
+    },
+    "maneet": {
+      "url": "https://live.staticflickr.com/65535/52310537664_761fdee477.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/52310537664/",
+      "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Flickr image, cropped to fit on directory cards.",
+      "title": "Capital Food Fight 2022"
+    },
+    "adam-sobel": {
+      "url": "https://live.staticflickr.com/5797/21628302379_ce8f546ef4.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/21628302379/",
+      "credit": "DC Central Kitchen",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Flickr image, cropped to fit on directory cards.",
+      "title": "Chefs Jose Andres and Adam Sobel at the 'Suppers' Portion of this Event"
+    },
+    "donald-link": {
+      "url": "https://live.staticflickr.com/89/223703217_40798ba3e6.jpg",
+      "source": "https://www.flickr.com/photos/41894170584@N01/223703217/",
+      "credit": "Rex Hammock",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Flickr image, cropped to fit on directory cards.",
+      "title": "Louisiana Cookin' Chefs to Watch Benefit"
+    },
+    "philip-tessier": {
+      "url": "https://live.staticflickr.com/3772/13219631873_4778f65efa.jpg",
+      "source": "https://www.flickr.com/photos/27119975@N00/13219631873/",
+      "credit": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Flickr image, cropped to fit on directory cards.",
+      "title": "Bocuse d'Or Dinner"
     }
   }
 }

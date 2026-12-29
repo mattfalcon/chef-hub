@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.7 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.8 (development).
 
 ## Run locally
 
@@ -23,7 +23,7 @@ npm install --prefix .cache/qa --no-save playwright@1.61.1
 NODE_PATH=.cache/qa/node_modules node tests/browser.cjs
 ```
 
-The test opens the generated file in a fresh browser. To check a served build against the same local dataset, append its URL, for example `http://localhost:8000/`. It checks page startup, filters, favorites, responsive layouts, every profile and the affiliation links. It blocks Wikimedia images to test the initials fallback and substitutes a local response for the street map iframe to check each marker without repeated tile requests. Run the optional online check with `NODE_PATH=.cache/qa/node_modules node tests/portraits.cjs` to load each real photo and verify its profile credits and license links. The tests compare link targets with the directory data and do not verify restaurant operations.
+The test opens the generated file in a fresh browser. To check a served build against the same local dataset, append its URL, for example `http://localhost:8000/`. It checks page startup, filters, favorites, responsive layouts, every profile and the affiliation links. It blocks Wikimedia and Flickr images to test the initials fallback and substitutes a local response for the street map iframe to check each marker without repeated tile requests. Run the optional online check with `NODE_PATH=.cache/qa/node_modules node tests/portraits.cjs` to load each real photo and verify its profile credits and license links. The tests compare link targets with the directory data and do not verify restaurant operations.
 
 ## Data contract
 
@@ -102,8 +102,15 @@ The read-only GitHub Actions workflow runs on development pushes that change the
 - In `data/events.csv`, use the organizer’s link, the local date, location, local time and IANA time zone. Entries disappear after the event day in that time zone. Leave the date blank only for recurring events with a schedule link. One-off events belong here and do not create map pins. The builder uses the system time zone database.
 - The scanner queues possible events from matching news feeds and dated event metadata on source pages. It also checks upcoming event pages for changes. Check dates, participants, availability and ticket restrictions on the organizer’s site before editing the CSV. The review queue never automatically feeds the ticker.
 - In `data/awards.csv`, name one recipient per row and cite the year and award category. Use a separate row for each joint winner. Michelin stars attach to the exact restaurant. Include wins only. Coverage is selective.
-- For portraits, check identity, creator, attribution requirements and permission to reuse. Keep file and license links in `data/meta.json` and note the square crop on cards. The card links to the profile with full credits. Unavailable photos fall back to initials.
+- For portraits, check identity, creator, attribution requirements and permission to reuse. Keep file and license links in `data/meta.json` and note the square crop on cards. Flickr images link back to the original photo page. Each chef’s name links to the profile with full credits. Unavailable photos fall back to initials.
 
 ## v0.7 directory research
 
 The [December review](research/2026-12-29.md) covers the 19 profiles still lacking a source-listed venue. Distinguish original concept contributors from on-site chefs. Check the event listings for rotating dinners and private studios.
+
+## v0.8 development
+
+- The [follow-up review](research/2026-12-29-follow-up.md) covers all 19 outstanding profiles. The directory now has a source-listed venue for 99 chefs. The new map pin is 1123 Miami.
+- Seven new listings include limited-run dishes and festival appearances. Multiple sessions can use the same organizer page. The scanner checks that page once and flags each affected session for review.
+- Use `YYYY-MM` only for an ongoing pop-up with a known final month and no exact end date. The site displays “Through” and hides it when the next month begins in the venue’s time zone.
+- Eight additional Flickr photos bring coverage to 50 profiles. Preserve the original title, photographer, photo page, license link and crop notice in `data/meta.json`. Run the online portrait check after each addition.

@@ -79,9 +79,11 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(self.kinds(), ["Event lead", "Event lead"])
 
     def test_event_warning_requires_review(self):
-        self.review.events[self.url] = {"date": "2027-01-15", "title": "Dinner"}
+        self.review.events[self.url] = [{"date": "2027-01-15", "title": title}
+                                        for title in ("Lunch", "Dinner")]
         self.review.inspect(self.url, "Our January dinner has been rescheduled. Please check back soon.")
-        self.assertEqual(self.kinds(), ["Check event change"])
+        self.assertEqual(self.kinds(), ["Check event change"] * 2)
+        self.assertEqual({t["subject"] for t in self.review.tasks.values()}, {"Lunch", "Dinner"})
 
     def test_conflicting_sources_stay_separate(self):
         self.review.prepare()

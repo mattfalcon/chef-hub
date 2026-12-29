@@ -108,8 +108,12 @@ def attach_awards(chefs, venues, awards, as_of):
 
 def updates(kind, chef_ids, as_of):
     rows = read(kind)
-    unique(rows, "source")
+    seen = set()
     for row in rows:
+        # A festival may publish several different sessions on the same page.
+        key = row["source"] if kind == "news" else (row["date"], row["title"].strip().casefold(), row["location"])
+        require(key not in seen, "Duplicate " + kind + " entry")
+        seen.add(key)
         ids = row["chef_ids"].split("|")
         require(set(ids) <= chef_ids and len(set(ids)) == len(ids), "Invalid chef list in " + kind)
         row["chef_ids"] = ids
@@ -120,7 +124,10 @@ def updates(kind, chef_ids, as_of):
             require(row["title"].strip() and row["location"].strip(), "Missing event details")
             ZoneInfo(row["timezone"])
             if row["date"]:  # An empty date is reserved for recurring events.
-                date.fromisoformat(row["date"])
+                value = row["date"]
+                # A month alone means the last advertised month of a pop-up.
+                day = value + "-01" if len(value) == 7 else value
+                require(date.fromisoformat(day).isoformat() == day, "Invalid event date")
     return sorted(rows, key=lambda r: r["date"] or "9999-12-31", reverse=kind == "news")
 
 def main():

@@ -21,7 +21,9 @@ async function check(page) {
   for (const [id, photo] of portraits) {
     const chef = data.chefs.find(c => c.id === id);
     const route = '#chef/' + id;
-    assert.equal(await page.locator('.monogram[href="' + route + '"] img').getAttribute('src'), photo.url);
+    const flickr = photo.source.startsWith('https://www.flickr.com/');
+    const destination = flickr ? photo.source : route;
+    assert.equal(await page.locator('.monogram[href="' + destination + '"] img').getAttribute('src'), photo.url);
     await page.goto(base + route);
     await page.waitForSelector('[data-profile-save="' + id + '"]');
     const img = figure.locator('img');
@@ -31,7 +33,11 @@ async function check(page) {
     assert.ok(await img.isVisible(), chef.name);
     const caption = await figure.locator('figcaption').textContent();
     for (const value of [photo.credit, photo.license, photo.changes]) assert.ok(caption.includes(value), id);
-    assert.deepEqual(await figure.locator('a').evaluateAll(nodes => nodes.map(a => a.getAttribute('href'))),
+    if (flickr) {
+      assert.ok(caption.includes(photo.title));
+      assert.equal(await figure.locator('a:has(img)').getAttribute('href'), photo.source);
+    }
+    assert.deepEqual(await figure.locator('figcaption a').evaluateAll(nodes => nodes.map(a => a.getAttribute('href'))),
       [photo.source, photo.license_url], chef.name);
   }
   console.log(portraits.length, 'portraits loaded with matching card, profile, credit and license links.');
