@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.5 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.6 (development).
 
 ## Run locally
 
@@ -27,7 +27,7 @@ The test opens the generated file in a fresh browser. To check a served build ag
 
 ## Data contract
 
-The authoritative files are data/chefs.csv, data/venues.csv, data/affiliations.csv, data/destinations.csv and data/locations.csv. data/meta.json holds the dataset revision date. Edit these files, then run build.py to regenerate directory.json and index.html. Never edit the generated files directly. Build validates IDs, foreign keys, uniqueness, status, review dates, destination coverage and HTTPS source links.
+The authoritative files are the CSVs in data/ and data/meta.json, which holds the dataset revision date and portrait credits. Edit these files, then run build.py to regenerate directory.json and index.html. Never edit the generated files directly. Build validates IDs, foreign keys, uniqueness, status, review dates, destination coverage and HTTPS source links.
 
 Status: listed (a cited source describes an affiliation, not guaranteed on-site presence), former, planned, review (requires follow-up). Chef profiles without verified current affiliations remain visible. Qualifiers are distinguished from main-tournament contestants. Not a complete portfolio or booking service. A new dataset revision does not re-verify earlier relationships.
 
@@ -95,3 +95,11 @@ The offline audit writes to `.cache/offline/`. The online run writes a collapsib
 - A reviewer should open the evidence, confirm the chef's role and branch, look for newer contradictory reports, and edit the canonical CSVs only after verification. Treat network failures as access issues. Keep past relationships as former and unconfirmed openings as planned. Run the builder and browser checks before publishing.
 
 The read-only GitHub Actions workflow runs on development pushes that change the scanner or workflow. It also supports manual dispatch and a monthly run at 11:17 UTC on the first day once the workflow reaches the default branch. Download the source-review artifact from the run to view the queue. No workflow step writes to the repository or publishes to Pages.
+
+## v0.6 news, events and recognition
+
+- Add verified stories to `data/news.csv` with the publication date and a short original headline. Use pipe-separated chef IDs for shared stories and appearances. The ticker alternates recent stories with upcoming events. It pauses for reduced motion and has manual controls.
+- In `data/events.csv`, use the organizer’s link, the local date, location, local time and IANA time zone. Entries disappear after the event day in that time zone. Leave the date blank only for recurring events with a schedule link. One-off events belong here and do not create map pins. The builder uses the system time zone database.
+- The scanner queues possible events from matching news feeds and dated event metadata on source pages. It also checks upcoming event pages for changes. Check dates, participants, availability and ticket restrictions on the organizer’s site before editing the CSV. The review queue never automatically feeds the ticker.
+- In `data/awards.csv`, name one recipient per row and cite the year and award category. Use a separate row for each joint winner. Michelin stars attach to the exact restaurant. Include wins only. Coverage is selective.
+- For portraits, check identity, creator, attribution requirements and permission to reuse. Keep file and license links in `data/meta.json` and note the square crop on cards. The card links to the profile with full credits. Unavailable photos fall back to initials.

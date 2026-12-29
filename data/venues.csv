@@ -32,10 +32,10 @@ pavillon,Le Pavillon,New York,NY,https://www.danielboulud.com/restaurants
 tete,La Tête d’Or,New York,NY,https://www.danielboulud.com/restaurants
 huso,Huso,New York,NY,https://husony.com/our-team/
 arlo,Arlo Grey,Austin,TX,https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/
-canoe,CanoeHouse,Kohala Coast,HI,https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/
+canoe,CanoeHouse,Waimea,HI,https://auberge.com/mauna-lani/dine/canoe-house/
 buboy,Buboy,Houston,TX,https://www.oneelevate.com/culinary/tristen-epps
 freight,Freight House,Paducah,KY,https://freighthousefood.com/about-freight-house/
-jun,Jūn,Houston,TX,https://www.chefevelyngarcia.com/about
+jun,Jūn,Houston,TX,https://www.junbykin.com/about
 taku,Taku,Seattle,WA,https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/
 fiamma,Fiamma,Ketchum,ID,https://fiammasunvalley.com/
 fox,Fox & the Knife,Boston,MA,https://www.foxandtheknife.com/chef-karen
@@ -76,8 +76,8 @@ forgione-ny,Forgione,New York,NY,https://www.marcforgione.com/location/marc-forg
 atelier-crenn,Atelier Crenn,San Francisco,CA,https://www.ateliercrenn.com/
 good-hot-fish,Good Hot Fish,Asheville,NC,https://www.goodhotfish.com/
 lita,Lita,Aberdeen Township,NJ,https://www.thelovelylita.com/about
-amalfi,Amalfi by Bobby Flay,Las Vegas,NV,https://www.foodnetwork.com/profiles/talent/bobby-flay
-brasserie-b,Brasserie B by Bobby Flay,Las Vegas,NV,https://www.foodnetwork.com/profiles/talent/bobby-flay
+amalfi,Amalfi by Bobby Flay,Las Vegas,NV,https://www.opentable.com/r/amalfi-caesars-palace-las-vegas
+brasserie-b,Brasserie B by Bobby Flay,Las Vegas,NV,https://bobbyflay.com/portfolio/brasserie-b/
 morimoto-asia,Morimoto Asia,Lake Buena Vista,FL,https://www.morimotoasia.com/about/
 red-rooster,Red Rooster Harlem,New York,NY,https://www.redroosterharlem.com/
 le-bernardin,Le Bernardin,New York,NY,https://www.ericripert.com/bio
@@ -85,7 +85,7 @@ osteria-mozza,Osteria Mozza,Los Angeles,CA,https://www.osteriamozza.com/team-mem
 bourbon-steak-sf,Bourbon Steak,San Francisco,CA,https://www.bourbonsteak.com/location/san-francisco/
 barbuto,Barbuto,New York,NY,https://www.barbutonyc.com/team-member/jonathan-waxman/
 barbuto-brooklyn,Barbuto Brooklyn,Brooklyn,NY,https://www.barbutonyc.com/team-member/jonathan-waxman/
-gwen,Gwen,Los Angeles,CA,https://www.curtisstone.com/
+gwen,Gwen,Los Angeles,CA,https://www.gwenla.com/
 press,PRESS,St. Helena,CA,https://pressnapavalley.com/food/
 under-study,Under-Study,St. Helena,CA,https://under-study.com/about/
 joon,Joon,Vienna,VA,https://www.eatjoon.com/
@@ -112,3 +112,23 @@ woodlands,Bar Bludorn The Woodlands,The Woodlands,TX,https://barbludornwoodlands
 delmonico-nola,Delmonico Steakhouse,New Orleans,LA,https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/delmonico-steakhouse.restaurant.html
 cafe-emeril,The Café by Emeril,New Orleans,LA,https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining.html
 alleyway-grill,Alleyway Grill,Evanston,IL,https://chicago.eater.com/restaurant-news/170382/chicago-new-restaurant-openings-winter-2027
+time-tide,Time and Tide,New York,NY,https://nycwff.org/personality/danny-garcia/
+bubble-bath,Bubble Bath,Boston,MA,https://www.highstreetplace.com/food-and-beverage/bubble-bath-2/
+lark,Lark,Bala Cynwyd,PA,https://www.larkpa.com/
+night-rooster,Night Rooster,Dallas,TX,https://www.opentable.com/restaurant/profile/1402141
+koko-head,Koko Head Cafe,Honolulu,HI,https://www.kokoheadcafe.com/
+amada-philly,Amada,Philadelphia,PA,https://www.amadarestaurant.com/amada-philadelphia/
+marc179,Marc179,New York,NY,https://chefmarcmurphy.com/marc-179
+nicks-cove,Nick’s Cove,Marshall,CA,https://www.nickscove.com/contact
+pomelo,Pomelo,Orlando,FL,https://www.pomelofl.com/
+pao,Pao by Paul Qui,Miami Beach,FL,https://www.faena.com/miami-beach/dining/pao-by-paul-qui
+cindys,Cindy’s Rooftop,Chicago,IL,https://cindysrooftop.com/contact
+johnny-sanchez,Johnny Sánchez,Lake Charles,LA,https://www.pennentertainment.com/lauberge-lake-charles/dining/johnny-sanchez
+siena-tavern,Siena Tavern,Chicago,IL,https://www.sienatavern.com/location/siena-tavern/
+noodle-ev,Momofuku Noodle Bar East Village,New York,NY,https://www.momofuku.com/restaurants/noodle-bar-east-village
+toro,Toro,Boston,MA,https://www.toro-restaurant.com/hours-location-index
+la-trova,Café La Trova,Miami,FL,https://www.cafelatrova.com/about/
+americano,The Americano,Atlanta,GA,https://www.theamericanoatlanta.com/home
+border-grill,Border Grill Mandalay Bay,Las Vegas,NV,https://www.bordergrill.com/location/border-grill-mandalay-bay/
+house-of-birds,House of Birds Drop Biscuits,Miami,FL,https://regattagrove.com/culinary-lineup
+angeline,Angeline by Michael Symon,Atlantic City,NJ,https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html

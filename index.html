@@ -8,7 +8,61 @@ header{background:radial-gradient(ellipse at 84% 10%,#47634e 0,transparent 55%),
 body.on-profile header{padding-bottom:20px}
 body.on-profile nav{padding-bottom:0;border:0}
 body.on-profile .hero{display:none}
-.cardtop>div:nth-child(2){min-width:0;overflow-wrap:anywhere}
+#cards .card{container-type:inline-size}
+.cardtop>div:nth-child(2){min-width:min-content}
+.cardtop h3,.profile-name{overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
+.cardtop .save{flex:none;width:30px;height:36px;padding:0}
+.monogram{position:relative;overflow:hidden;text-decoration:none}
+.monogram img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.monogram:focus-visible{outline-offset:3px}
+.award{display:inline-flex;gap:5px;align-items:baseline;background:#faefd3;border:1px solid #e8d3a1;color:#694605;font:650 11px/1.45 system-ui,sans-serif;border-radius:8px;padding:4px 8px;text-decoration:none}
+.award:hover{text-decoration:underline}
+.venue .award,.map-venue .award{display:flex;width:fit-content;margin:5px 0}
+@container (max-width:285px){
+ .cardtop{gap:8px}
+ .cardtop h3{font-size:21px}
+ .cardtop .monogram{width:50px;height:50px;font-size:22px}
+ .venue{grid-template-columns:1fr}
+ .venue>div:last-child{display:flex;gap:12px;flex-wrap:wrap}
+}
+@container (max-width:250px){
+ .cardtop h3{font-size:20px}
+ .cardtop .monogram{width:44px;height:44px;font-size:19px}
+}
+@container (max-width:224px){
+ .cardtop{flex-wrap:wrap}
+ .cardtop>div:nth-child(2){order:1;flex-basis:100%}
+ .cardtop .save{margin-left:auto}
+}
+.update{display:block;padding:0;overflow:hidden}
+.news-row{display:grid;align-items:center;grid-template-columns:auto 1fr auto;gap:18px;padding:12px 18px}
+#headlines{display:grid;font-size:14px}
+#headlines>div{grid-area:1/1;visibility:hidden;align-self:center}
+#headlines .current{visibility:visible}
+@media(prefers-reduced-motion:no-preference){
+ #headlines .current{animation:enter .3s ease-out}
+ @keyframes enter{from{opacity:0;transform:translateY(5px)}}
+}
+#headlines b,.appearances b{display:block;font-size:11px;color:#79512a;letter-spacing:.04em;text-transform:uppercase}
+#headlines a{font-size:14px;font-weight:500;color:var(--green);text-decoration:none}
+#headlines a:hover{text-decoration:underline}
+#newsTools{display:flex;gap:5px;align-items:center}
+#newsTools span{margin-right:6px;font-size:12px;color:var(--muted)}
+#newsTools button{border:1px solid #d3cbb9;background:#fffaf0;color:var(--green);border-radius:20px;height:34px;min-width:34px}
+#toggleNews{font-size:12px;width:58px}
+#schedule{border-top:1px solid #dcd4c1;padding:9px 18px}
+#schedule summary{cursor:pointer;font-size:13px;color:var(--green);font-weight:650}
+.appearances{padding:0;margin:0;list-style:none}
+.appearances li{border-top:1px solid #ded6c4;display:grid;grid-template-columns:106px 1fr auto;gap:12px;align-items:baseline;padding:14px 0;font-size:13px}
+.appearances li:first-child{border:0}
+.appearances small a{font-size:12px;color:#385d46}
+@media(max-width:720px){
+ .news-row{grid-template-columns:1fr auto;gap:8px;padding:12px}
+ #headlines{grid-row:2;grid-column:1/-1}
+ .appearances li{grid-template-columns:1fr;gap:4px}
+ #schedule{padding:10px 12px}
+}
+@media(max-width:360px){.news-row .stamp{font-size:10px;letter-spacing:0}#newsTools span{display:none}}
 .cardfooter{flex-wrap:wrap}
 @media(max-width:880px){.hero{grid-template-columns:1fr;gap:8px}.stats{max-width:480px}}
 @media(max-width:600px){
@@ -128,7 +182,11 @@ body.on-profile .hero{display:none}
  .map-venue .links{gap:8px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.5</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update"><span class="stamp">2026 update</span><p>Mei Lin stepped away from 88 Club and Daybird in April. Both are now shown as former affiliations, not places to find her. <a href="https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip" target="_blank" rel="noopener">Read source ↗</a></p></section><section class="discover"><a href="#map" class="open-map">
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.6</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+<div class="news-row"><span class="stamp">Chef news</span>
+<div id="headlines" aria-live="off"></div>
+<div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
+<details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></section><section class="discover"><a href="#map" class="open-map">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city tabs">Filters</button><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button></div></div>
 <section id="mapPanel" hidden aria-label="Restaurant map">
  <div class="atlas">
@@ -320,7 +378,14 @@ THIS SOFTWARE.
       "distinction": "Top Chef S4 · Iron Chef Gauntlet winner",
       "source": "https://stephanieizard.com/about/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2013,
+          "award": "James Beard · Best Chef, Great Lakes",
+          "source": "https://archive.jamesbeard.org/chef/stephanie-izard"
+        }
+      ]
     },
     {
       "id": "richard",
@@ -386,7 +451,14 @@ THIS SOFTWARE.
       "distinction": "Modernist fine dining",
       "source": "https://www.alinearestaurant.com/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2008,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/chef/grant-achatz"
+        }
+      ]
     },
     {
       "id": "daniel",
@@ -462,10 +534,17 @@ THIS SOFTWARE.
       "tags": [
         "Top Chef alum"
       ],
-      "distinction": "Top Chef finalist · 2026 Beard award",
+      "distinction": "Top Chef finalist · Houston",
       "source": "https://www.houston.org/news/houston-chefs-bring-home-two-james-beard-awards/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2026,
+          "award": "James Beard · Best Chef, Texas",
+          "source": "https://web.jamesbeard.org/stories/james-beard-award-winners-2026"
+        }
+      ]
     },
     {
       "id": "shota",
@@ -500,7 +579,14 @@ THIS SOFTWARE.
       "distinction": "James Beard winner",
       "source": "https://www.foxandtheknife.com/chef-karen",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2018,
+          "award": "James Beard · Best Chef, Northeast",
+          "source": "https://www.jamesbeard.org/stories/the-2018-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "eric",
@@ -601,7 +687,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Top Chef S11 winner",
       "source": "https://www.larkpa.com/about",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -634,7 +720,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Top Chef S21 winner",
       "source": "https://www.bravotv.com/the-daily-dish/who-got-eliminated-top-chef-season-21",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "Time and Tide closed in June 2025. His next project has yet to be confirmed.",
       "featured": false
     },
     {
@@ -738,7 +824,7 @@ THIS SOFTWARE.
       ],
       "distinction": "House of Knives winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -774,7 +860,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Chef and culinary producer",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -808,7 +894,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Iron Chef and restaurateur",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -819,7 +905,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Chopped judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -830,7 +916,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Chef and competition veteran",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
-      "note": "Competition or professional profile sourced; current restaurant research pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -842,7 +928,14 @@ THIS SOFTWARE.
       "distinction": "24 in 24 S2 winner",
       "source": "https://chefjonathonsawyer.com/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2015,
+          "award": "James Beard · Best Chef, Great Lakes",
+          "source": "https://www.jamesbeard.org/stories/the-2015-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "ashleigh",
@@ -887,7 +980,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Top Chef S3 winner",
       "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -898,8 +991,15 @@ THIS SOFTWARE.
       ],
       "distinction": "Top Chef S9 winner",
       "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
-      "featured": false
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2012,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://archive.jamesbeard.org/blog/award-winner-recap-1"
+        }
+      ]
     },
     {
       "id": "gabe",
@@ -966,7 +1066,7 @@ THIS SOFTWARE.
       ],
       "distinction": "TOC VII competitor",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/tournament-of-champion-vii-episodic-updates",
-      "note": "Public professional projects include restaurant development; individual restaurant affiliations pending.",
+      "note": "",
       "featured": false
     },
     {
@@ -999,7 +1099,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Chopped: Casino Royale winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1089,7 +1189,7 @@ THIS SOFTWARE.
       ],
       "distinction": "TOC VII competitor and Chopped judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/tournament-of-champion-vii-episodic-updates",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1101,7 +1201,14 @@ THIS SOFTWARE.
       "distinction": "Two-time Top Chef finalist",
       "source": "https://www.bravotv.com/people/gregory-gourdet",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2024,
+          "award": "James Beard · Best Chef, Northwest and Pacific",
+          "source": "https://www.jamesbeard.org/stories/the-2024-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "sheldon",
@@ -1122,7 +1229,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Top Chef S5 fan favorite",
       "source": "https://www.bravotv.com/people/fabio-viviani",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1157,7 +1264,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Iron Chef and television host",
       "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
-      "note": "Official network biography lists several restaurant concepts; individual locations will be checked separately.",
+      "note": "",
       "featured": false
     },
     {
@@ -1169,7 +1276,7 @@ THIS SOFTWARE.
       ],
       "distinction": "The Next Iron Chef S1 winner",
       "source": "https://www.foodnetwork.com/profiles/talent/michael-symon",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1232,7 +1339,14 @@ THIS SOFTWARE.
       "distinction": "Michelin-recognized fine dining chef",
       "source": "https://www.ateliercrenn.com/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2018,
+          "award": "James Beard · Best Chef, West",
+          "source": "https://www.jamesbeard.org/stories/the-2018-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "curtis",
@@ -1243,7 +1357,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1255,8 +1369,15 @@ THIS SOFTWARE.
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
-      "featured": false
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2013,
+          "award": "James Beard · Outstanding Chef (tie)",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-4"
+        }
+      ]
     },
     {
       "id": "ken",
@@ -1267,7 +1388,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1291,8 +1412,15 @@ THIS SOFTWARE.
       ],
       "distinction": "Chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
-      "featured": false
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2008,
+          "award": "James Beard · Best Chef",
+          "source": "https://archive.jamesbeard.org/chef/michelle-bernstein"
+        }
+      ]
     },
     {
       "id": "nancy",
@@ -1315,7 +1443,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1327,7 +1455,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
-      "note": "Current restaurant research pending; competition or professional history is not a current venue confirmation.",
+      "note": "",
       "featured": false
     },
     {
@@ -1364,7 +1492,14 @@ THIS SOFTWARE.
       "distinction": "Chef and TOC judge",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2016,
+          "award": "James Beard · Best Chef, New York City",
+          "source": "https://www.jamesbeard.org/stories/the-2016-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "matt-peters",
@@ -1409,7 +1544,14 @@ THIS SOFTWARE.
       "distinction": "Top Chef Texas · Chicago chef and restaurateur",
       "source": "https://www.bravotv.com/people/beverly-kim",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2019,
+          "award": "James Beard · Best Chef, Great Lakes",
+          "source": "https://www.jamesbeard.org/stories/the-2019-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "cara-stadler",
@@ -1439,10 +1581,17 @@ THIS SOFTWARE.
       "tags": [
         "Restaurateur"
       ],
-      "distinction": "James Beard Award winner · Regional Mexican cooking",
+      "distinction": "Houston restaurateur · Regional Mexican cooking",
       "source": "https://www.hugosrestaurant.net/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2017,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://www.jamesbeard.org/stories/the-2017-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "justin-yu",
@@ -1453,7 +1602,14 @@ THIS SOFTWARE.
       "distinction": "Chef and owner of Theodore Rex",
       "source": "https://trexhouston.com/team/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2016,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://www.jamesbeard.org/stories/the-2016-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "aaron-bludorn",
@@ -1475,7 +1631,14 @@ THIS SOFTWARE.
       "distinction": "Top Chef New Orleans runner-up",
       "source": "https://www.bravotv.com/people/nina-compton?page=0",
       "note": "",
-      "featured": false
+      "featured": false,
+      "awards": [
+        {
+          "year": 2018,
+          "award": "James Beard · Best Chef, South",
+          "source": "https://www.jamesbeard.org/stories/the-2018-james-beard-award-winners"
+        }
+      ]
     },
     {
       "id": "isaac-toups",
@@ -1542,6 +1705,24 @@ THIS SOFTWARE.
       "source": "https://www.chefcorybahr.com/about",
       "note": "",
       "featured": false
+    },
+    {
+      "id": "henry-lu",
+      "name": "Henry Lu",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef season 22 · Houston",
+      "source": "https://www.bravotv.com/people/henry-lu",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2026,
+          "award": "James Beard · Best Chef, Texas",
+          "source": "https://web.jamesbeard.org/stories/james-beard-award-winners-2026"
+        }
+      ]
     }
   ],
   "venues": [
@@ -1915,6 +2096,13 @@ THIS SOFTWARE.
       "city": "Yountville",
       "state": "CA",
       "source": "https://thomaskeller.com/biography/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
       "location": {
         "address": "6640 Washington St, Yountville, CA 94599",
         "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
@@ -1931,6 +2119,13 @@ THIS SOFTWARE.
       "city": "New York",
       "state": "NY",
       "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "10 Columbus Circle, 4th Floor, New York, NY 10019",
         "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
@@ -1947,6 +2142,13 @@ THIS SOFTWARE.
       "city": "Chicago",
       "state": "IL",
       "source": "https://www.alinearestaurant.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "1723 N Halsted St, Chicago, IL 60614",
         "source": "https://www.alinearestaurant.com/",
@@ -1963,6 +2165,13 @@ THIS SOFTWARE.
       "city": "New York",
       "state": "NY",
       "source": "https://www.danielboulud.com/restaurants",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "60 E 65th St, New York, NY 10065",
         "source": "https://www.danielnyc.com/",
@@ -1979,6 +2188,13 @@ THIS SOFTWARE.
       "city": "New York",
       "state": "NY",
       "source": "https://www.danielboulud.com/restaurants",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "1 Vanderbilt Ave, New York, NY 10017",
         "source": "https://www.lepavillonnyc.com/",
@@ -2011,6 +2227,13 @@ THIS SOFTWARE.
       "city": "New York",
       "state": "NY",
       "source": "https://husony.com/our-team/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "323A Greenwich St, New York, NY 10013",
         "source": "https://husony.com/contact-us/",
@@ -2040,9 +2263,18 @@ THIS SOFTWARE.
     {
       "id": "canoe",
       "name": "CanoeHouse",
-      "city": "Kohala Coast",
+      "city": "Waimea",
       "state": "HI",
-      "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/"
+      "source": "https://auberge.com/mauna-lani/dine/canoe-house/",
+      "location": {
+        "address": "68-1400 Mauna Lani Dr, Waimea, HI 96743",
+        "source": "https://auberge.com/mauna-lani/getting-here/",
+        "latitude": 19.942971,
+        "longitude": -155.862779,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "buboy",
@@ -2072,7 +2304,7 @@ THIS SOFTWARE.
       "name": "Jūn",
       "city": "Houston",
       "state": "TX",
-      "source": "https://www.chefevelyngarcia.com/about",
+      "source": "https://www.junbykin.com/about",
       "location": {
         "address": "420 E 20th St, Houston, TX 77008",
         "source": "https://www.junbykin.com/",
@@ -2590,6 +2822,13 @@ THIS SOFTWARE.
       "city": "Portland",
       "state": "OR",
       "source": "https://kannrestaurant.com/",
+      "awards": [
+        {
+          "year": 2023,
+          "award": "James Beard · Best New Restaurant",
+          "source": "https://www.jamesbeard.org/stories/the-2023-james-beard-award-winners"
+        }
+      ],
       "location": {
         "address": "548 SE Ash St, Portland, OR 97214",
         "source": "https://kannrestaurant.com/",
@@ -2654,6 +2893,13 @@ THIS SOFTWARE.
       "city": "San Francisco",
       "state": "CA",
       "source": "https://www.ateliercrenn.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
       "location": {
         "address": "3127 Fillmore St, San Francisco, CA 94123",
         "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/atelier-crenn",
@@ -2701,14 +2947,32 @@ THIS SOFTWARE.
       "name": "Amalfi by Bobby Flay",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay"
+      "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+      "location": {
+        "address": "3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+        "latitude": 36.118285,
+        "longitude": -115.17288,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "brasserie-b",
       "name": "Brasserie B by Bobby Flay",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay"
+      "source": "https://bobbyflay.com/portfolio/brasserie-b/",
+      "location": {
+        "address": "3570 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.vegasnearme.com/restaurants/brasserie-b-by-bobby-flay",
+        "latitude": 36.118285,
+        "longitude": -115.17288,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "morimoto-asia",
@@ -2748,6 +3012,13 @@ THIS SOFTWARE.
       "city": "New York",
       "state": "NY",
       "source": "https://www.ericripert.com/bio",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
       "location": {
         "address": "155 W 51st St, New York, NY 10019",
         "source": "https://www.le-bernardin.com/reservations/hours-and-information",
@@ -2764,6 +3035,13 @@ THIS SOFTWARE.
       "city": "Los Angeles",
       "state": "CA",
       "source": "https://www.osteriamozza.com/team-member/the-silent-partner/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
       "location": {
         "address": "6602 Melrose Ave, Los Angeles, CA 90038",
         "source": "https://www.osteriamozza.com/",
@@ -2827,7 +3105,16 @@ THIS SOFTWARE.
       "name": "Gwen",
       "city": "Los Angeles",
       "state": "CA",
-      "source": "https://www.curtisstone.com/"
+      "source": "https://www.gwenla.com/",
+      "location": {
+        "address": "6600 Sunset Blvd, Los Angeles, CA 90028",
+        "source": "https://www.gwenla.com/contact",
+        "latitude": 34.097926,
+        "longitude": -118.33328,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
     },
     {
       "id": "press",
@@ -2835,6 +3122,13 @@ THIS SOFTWARE.
       "city": "St. Helena",
       "state": "CA",
       "source": "https://pressnapavalley.com/food/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
       "location": {
         "address": "587 St Helena Hwy, St. Helena, CA 94574",
         "source": "https://pressnapavalley.com/food/",
@@ -3027,6 +3321,13 @@ THIS SOFTWARE.
       "city": "New Orleans",
       "state": "LA",
       "source": "https://emerilsrestaurant.com/the-team/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-the-american-south-for-2026"
+        }
+      ],
       "location": {
         "address": "800 Tchoupitoulas St, New Orleans, LA 70130",
         "source": "https://emerilsrestaurant.com/the-team/",
@@ -3217,6 +3518,317 @@ THIS SOFTWARE.
       "city": "Evanston",
       "state": "IL",
       "source": "https://chicago.eater.com/restaurant-news/170382/chicago-new-restaurant-openings-winter-2027"
+    },
+    {
+      "id": "time-tide",
+      "name": "Time and Tide",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://nycwff.org/personality/danny-garcia/"
+    },
+    {
+      "id": "bubble-bath",
+      "name": "Bubble Bath",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.highstreetplace.com/food-and-beverage/bubble-bath-2/",
+      "location": {
+        "address": "100 High St, Boston, MA 02110",
+        "source": "https://www.highstreetplace.com/food-and-beverage/bubble-bath-2/",
+        "latitude": 42.354196,
+        "longitude": -71.055238,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "lark",
+      "name": "Lark",
+      "city": "Bala Cynwyd",
+      "state": "PA",
+      "source": "https://www.larkpa.com/",
+      "location": {
+        "address": "611 Righters Ferry Rd, Bala Cynwyd, PA 19004",
+        "source": "https://www.larkpa.com/",
+        "latitude": 40.015532,
+        "longitude": -75.215132,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "night-rooster",
+      "name": "Night Rooster",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.opentable.com/restaurant/profile/1402141",
+      "location": {
+        "address": "1000 N Riverfront Blvd, Dallas, TX 75207",
+        "source": "https://www.opentable.com/restaurant/profile/1402141",
+        "latitude": 32.7865472,
+        "longitude": -96.8172823,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1402141",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "koko-head",
+      "name": "Koko Head Cafe",
+      "city": "Honolulu",
+      "state": "HI",
+      "source": "https://www.kokoheadcafe.com/",
+      "location": {
+        "address": "1120 12th Ave, Honolulu, HI 96816",
+        "source": "https://www.kokoheadcafe.com/",
+        "latitude": 21.281441,
+        "longitude": -157.799575,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "amada-philly",
+      "name": "Amada",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.amadarestaurant.com/amada-philadelphia/",
+      "location": {
+        "address": "217-219 Chestnut St, Philadelphia, PA 19106",
+        "source": "https://www.amadarestaurant.com/amada-philadelphia/",
+        "latitude": 39.948537,
+        "longitude": -75.144852,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "marc179",
+      "name": "Marc179",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://chefmarcmurphy.com/marc-179",
+      "location": {
+        "address": "179 W Broadway, New York, NY 10013",
+        "source": "https://chefmarcmurphy.com/marc-179",
+        "latitude": 40.717875,
+        "longitude": -74.007277,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "nicks-cove",
+      "name": "Nick’s Cove",
+      "city": "Marshall",
+      "state": "CA",
+      "source": "https://www.nickscove.com/contact",
+      "location": {
+        "address": "23240 Highway 1, Marshall, CA 94940",
+        "source": "https://www.nickscove.com/contact",
+        "latitude": 38.19949,
+        "longitude": -122.920595,
+        "precision": "venue",
+        "pin_source": "https://maps.roadtrippers.com/us/marshall-ca/accommodation/nicks-cove-petaluma",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "pomelo",
+      "name": "Pomelo",
+      "city": "Orlando",
+      "state": "FL",
+      "source": "https://www.pomelofl.com/",
+      "location": {
+        "address": "1632 N Mills Ave, Orlando, FL 32803",
+        "source": "https://www.pomelofl.com/",
+        "latitude": 28.565985,
+        "longitude": -81.364518,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "pao",
+      "name": "Pao by Paul Qui",
+      "city": "Miami Beach",
+      "state": "FL",
+      "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+      "location": {
+        "address": "3201 Collins Ave, Miami Beach, FL 33140",
+        "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+        "latitude": 25.807206,
+        "longitude": -80.123964,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "cindys",
+      "name": "Cindy’s Rooftop",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://cindysrooftop.com/contact",
+      "location": {
+        "address": "12 S Michigan Ave, Chicago, IL 60603",
+        "source": "https://cindysrooftop.com/contact",
+        "latitude": 41.881617,
+        "longitude": -87.624536,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "johnny-sanchez",
+      "name": "Johnny Sánchez",
+      "city": "Lake Charles",
+      "state": "LA",
+      "source": "https://www.pennentertainment.com/lauberge-lake-charles/dining/johnny-sanchez",
+      "location": {
+        "address": "777 Avenue L'Auberge, Lake Charles, LA 70601",
+        "source": "https://www.pennentertainment.com/lauberge-lake-charles/dining/johnny-sanchez",
+        "latitude": 30.20701,
+        "longitude": -93.25921,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/W493745500",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "siena-tavern",
+      "name": "Siena Tavern",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.sienatavern.com/location/siena-tavern/",
+      "location": {
+        "address": "51 W Kinzie St, Chicago, IL 60654",
+        "source": "https://www.sienatavern.com/location/siena-tavern/",
+        "latitude": 41.889169,
+        "longitude": -87.62996,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "noodle-ev",
+      "name": "Momofuku Noodle Bar East Village",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
+      "location": {
+        "address": "171 1st Ave, New York, NY 10003",
+        "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
+        "latitude": 40.729059,
+        "longitude": -73.984331,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "toro",
+      "name": "Toro",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.toro-restaurant.com/hours-location-index",
+      "location": {
+        "address": "1704 Washington St, Boston, MA 02118",
+        "source": "https://www.toro-restaurant.com/hours-location-index",
+        "latitude": 42.337062,
+        "longitude": -71.076119,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "la-trova",
+      "name": "Café La Trova",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://www.cafelatrova.com/about/",
+      "location": {
+        "address": "971 SW 8th St, Miami, FL 33130",
+        "source": "https://www.cafelatrova.com/about/",
+        "latitude": 25.7662284,
+        "longitude": -80.210578,
+        "precision": "venue",
+        "pin_source": "https://www.latlong.net/poi/cafe-la-trova-177175",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "americano",
+      "name": "The Americano",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.theamericanoatlanta.com/home",
+      "location": {
+        "address": "3315 Peachtree Rd NE, Atlanta, GA 30326",
+        "source": "https://www.theamericanoatlanta.com/home",
+        "latitude": 33.84539,
+        "longitude": -84.3678,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/W268403538",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "border-grill",
+      "name": "Border Grill Mandalay Bay",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+      "location": {
+        "address": "3950 S Las Vegas Blvd, Las Vegas, NV 89119",
+        "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+        "latitude": 36.093409,
+        "longitude": -115.172954,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "house-of-birds",
+      "name": "House of Birds Drop Biscuits",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://regattagrove.com/culinary-lineup",
+      "location": {
+        "address": "3415 Pan American Dr, Miami, FL 33133",
+        "source": "https://regattagrove.com/culinary-lineup",
+        "latitude": 25.728906,
+        "longitude": -80.235091,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "angeline",
+      "name": "Angeline by Michael Symon",
+      "city": "Atlantic City",
+      "state": "NJ",
+      "source": "https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html",
+      "location": {
+        "address": "1 Borgata Way, Atlantic City, NJ 08401",
+        "source": "https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html",
+        "latitude": 39.37853,
+        "longitude": -74.43493,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/N7936233348",
+        "reviewed_on": "2026-12-29"
+      }
     }
   ],
   "affiliations": [
@@ -3573,12 +4185,12 @@ THIS SOFTWARE.
     {
       "chef_id": "rhoda",
       "venue_id": "canoe",
-      "role": "Executive chef (June 2026 announcement)",
-      "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/",
-      "status": "review",
-      "note": "Dated appointment evidence; reconfirm current role.",
+      "role": "Executive chef",
+      "source": "https://auberge.com/mauna-lani/dine/canoe-house/",
+      "status": "listed",
+      "note": "",
       "event_date": "",
-      "reviewed_on": "2026-12-28"
+      "reviewed_on": "2026-12-29"
     },
     {
       "chef_id": "tristen",
@@ -3604,11 +4216,11 @@ THIS SOFTWARE.
       "chef_id": "evelyn",
       "venue_id": "jun",
       "role": "Chef / co-owner",
-      "source": "https://www.chefevelyngarcia.com/about",
+      "source": "https://houston.culturemap.com/news/entertainment/top-chef-season-22-houston-chefs/",
       "status": "listed",
       "note": "",
       "event_date": "",
-      "reviewed_on": "2026-12-28"
+      "reviewed_on": "2026-12-29"
     },
     {
       "chef_id": "shota",
@@ -4024,9 +4636,9 @@ THIS SOFTWARE.
       "chef_id": "bobby",
       "venue_id": "amalfi",
       "role": "Chef concept",
-      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
-      "status": "review",
-      "note": "Chef or network biography establishes concept history; verify current venue operation.",
+      "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+      "status": "listed",
+      "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-29"
     },
@@ -4034,9 +4646,9 @@ THIS SOFTWARE.
       "chef_id": "bobby",
       "venue_id": "brasserie-b",
       "role": "Chef concept",
-      "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
-      "status": "review",
-      "note": "Chef or network biography establishes concept history; verify current venue operation.",
+      "source": "https://bobbyflay.com/portfolio/brasserie-b/",
+      "status": "listed",
+      "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-29"
     },
@@ -4113,10 +4725,10 @@ THIS SOFTWARE.
     {
       "chef_id": "curtis",
       "venue_id": "gwen",
-      "role": "Chef concept",
-      "source": "https://www.curtisstone.com/",
-      "status": "review",
-      "note": "Chef or network biography establishes concept history; verify current venue operation.",
+      "role": "Chef / co-founder",
+      "source": "https://www.gwenla.com/",
+      "status": "listed",
+      "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-29"
     },
@@ -4409,6 +5021,216 @@ THIS SOFTWARE.
       "note": "Eater Chicago reports a planned opening with Johnny Clark.",
       "event_date": "",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "henry-lu",
+      "venue_id": "jun",
+      "role": "Chef / co-owner",
+      "source": "https://houston.culturemap.com/news/entertainment/top-chef-season-22-houston-chefs/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "danny",
+      "venue_id": "time-tide",
+      "role": "Opening executive chef / partner",
+      "source": "https://nycwff.org/personality/danny-garcia/",
+      "status": "former",
+      "note": "Closed in June 2025.",
+      "event_date": "2025-06",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "tiffani",
+      "venue_id": "bubble-bath",
+      "role": "Chef concept",
+      "source": "https://www.tiffanifaison.com/bhh",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "nicholas",
+      "venue_id": "lark",
+      "role": "Chef / co-creator",
+      "source": "https://www.larkpa.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "shirley",
+      "venue_id": "night-rooster",
+      "role": "Chef",
+      "source": "https://www.nightroosterdallas.com/location",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "lee-anne",
+      "venue_id": "koko-head",
+      "role": "Chef / owner",
+      "source": "https://www.kokoheadcafe.com/our-team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "jose",
+      "venue_id": "amada-philly",
+      "role": "Founding chef",
+      "source": "https://www.amadarestaurant.com/amada-philadelphia/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "marc",
+      "venue_id": "marc179",
+      "role": "Chef · monthly pop-up only",
+      "source": "https://chefmarcmurphy.com/marc-179",
+      "status": "listed",
+      "note": "Open on select dates only. Check the chef’s calendar before making plans.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "chris-cosentino",
+      "venue_id": "nicks-cove",
+      "role": "Culinary collaborator",
+      "source": "https://www.nickscove.com/chris-cosentino",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "hung",
+      "venue_id": "pomelo",
+      "role": "Chef · preview opening",
+      "source": "https://www.orlandomagazine.com/top-chef-winner-hung-huynhs-pomelo-debuts-in-mills-50/",
+      "status": "listed",
+      "note": "Preview service began in December 2026. Check availability with the venue.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "paul",
+      "venue_id": "pao",
+      "role": "Chef",
+      "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "kaleena",
+      "venue_id": "cindys",
+      "role": "Chef",
+      "source": "https://www.chicagoathletichotel.com/weddings/cindys/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "aaron-sanchez",
+      "venue_id": "johnny-sanchez",
+      "role": "Chef / partner",
+      "source": "https://www.chefaaronsanchez.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "fabio",
+      "venue_id": "siena-tavern",
+      "role": "Founding chef",
+      "source": "https://www.sienatavern.com/team-member/fabio-viviani/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "david-chang",
+      "venue_id": "noodle-ev",
+      "role": "Founder",
+      "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "ken",
+      "venue_id": "toro",
+      "role": "Creator",
+      "source": "https://www.toro-restaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "michelle",
+      "venue_id": "la-trova",
+      "role": "Chef",
+      "source": "https://www.cafelatrova.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "scott",
+      "venue_id": "americano",
+      "role": "Chef concept",
+      "source": "https://www.theamericanoatlanta.com/home",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "susan",
+      "venue_id": "border-grill",
+      "role": "Chef / co-founder",
+      "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "kenny",
+      "venue_id": "house-of-birds",
+      "role": "Chef concept at Regatta Grove",
+      "source": "https://regattagrove.com/culinary-lineup",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "symon",
+      "venue_id": "angeline",
+      "role": "Chef concept",
+      "source": "https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
     }
   ],
   "portraits": {
@@ -4418,7 +5240,7 @@ THIS SOFTWARE.
       "credit": "jo-marshall (Jo-h)",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "changes": "Displayed with proportional sizing; no file modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
     },
     "thomas": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chef_Thomas_Keller_(4202807186).jpg/330px-Chef_Thomas_Keller_(4202807186).jpg",
@@ -4426,7 +5248,7 @@ THIS SOFTWARE.
       "credit": "Arnold Gatilao",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Wikimedia thumbnail; no further modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
     },
     "carla": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress%2C_Washington%2C_D.C._in_August_2026_%28cropped%29.jpg/500px-Carla_Hall_audiobook_recording_session_at_the_Library_of_Congress%2C_Washington%2C_D.C._in_August_2026_%28cropped%29.jpg",
@@ -4434,7 +5256,239 @@ THIS SOFTWARE.
       "credit": "Shawn Miller / Library of Congress",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "changes": "Wikimedia cropped version and thumbnail; no further modification."
+      "changes": "Cropped to fit on directory cards. Full image on profile."
+    },
+    "brooke": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Brooke_Williamson_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png/330px-Brooke_Williamson_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Brooke_Williamson_(Bobby%27s_Triple_Threat)_2_00_(cropped).png",
+      "credit": "Sidewalks Entertainment",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "daniel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/DanielBoulud.jpg/330px-DanielBoulud.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DanielBoulud.jpg",
+      "credit": "Lwundrock",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "grant": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/JOH_0416_%286079731832%29.jpg/330px-JOH_0416_%286079731832%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:JOH_0416_(6079731832).jpg",
+      "credit": "star5112",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "jet": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Jet_Tila_for_Acts_Retirement.jpg/330px-Jet_Tila_for_Acts_Retirement.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jet_Tila_for_Acts_Retirement.jpg",
+      "credit": "ActsRetirement",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "karen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Karen_Akunowicz.jpg/330px-Karen_Akunowicz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Karen_Akunowicz.jpg",
+      "credit": "Jjanczew",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "kristen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kristen_Kish_at_Floriditas.jpg/330px-Kristen_Kish_at_Floriditas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kristen_Kish_at_Floriditas.jpg",
+      "credit": "Ambrosia10",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "ashleigh": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ashleigh_Shanti.jpg/330px-Ashleigh_Shanti.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ashleigh_Shanti.jpg",
+      "credit": "KellyDoyle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "shota": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Chef_Shota.jpg/330px-Chef_Shota.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Shota.jpg",
+      "credit": "Ging-ging27",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "chris-cosentino": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Cosentino.jpg/330px-Chris_Cosentino.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chris_Cosentino.jpg",
+      "credit": "Gary Stevens",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "elizabeth": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Elizabeth_Falkner_in_NY.jpg/330px-Elizabeth_Falkner_in_NY.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Falkner_in_NY.jpg",
+      "credit": "ElizabethFalkner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "ilan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ilan_Hall.jpg/330px-Ilan_Hall.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilan_Hall.jpg",
+      "credit": "Dana Robinson",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "michael": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Michael_Voltaggio_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png/330px-Michael_Voltaggio_%28Bobby%27s_Triple_Threat%29_2_00_%28cropped%29.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Voltaggio_(Bobby%27s_Triple_Threat)_2_00_(cropped).png",
+      "credit": "Sidewalks Entertainment",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "tiffani": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tiffani_Faison_headshot%2C_hi-res.Mike_Diskin.jpg/330px-Tiffani_Faison_headshot%2C_hi-res.Mike_Diskin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiffani_Faison_headshot,_hi-res.Mike_Diskin.jpg",
+      "credit": "Mike Diskin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "curtis": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg/330px-1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1801_Curtis_Stone_Photographer_Ray_Kachatorian.jpg",
+      "credit": "Ray Kachatorian / Stones Food Inc",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "bobby": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bobby_Flay_Green_Bay_2007.jpg/330px-Bobby_Flay_Green_Bay_2007.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_Green_Bay_2007.jpg",
+      "credit": "Larkworb at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "cat": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/CatCoraApr10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:CatCoraApr10.jpg",
+      "credit": "Greg Hernandez",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "christine-ha": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Christine_Ha_2021.png/330px-Christine_Ha_2021.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Christine_Ha_2021.png",
+      "credit": "TAG TV",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "david-chang": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/David_Chang_David_Shankbone_2010_%283x4_cropped%29.jpg/330px-David_Chang_David_Shankbone_2010_%283x4_cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Chang_David_Shankbone_2010_(3x4_cropped).jpg",
+      "credit": "David Shankbone",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nini": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Headshot-NiniNguyen.jpg/330px-Headshot-NiniNguyen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Headshot-NiniNguyen.jpg",
+      "credit": "Ben Franke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "jose": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Jose_Garces_%28sq_cropped%29.jpg/330px-Jose_Garces_%28sq_cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jose_Garces_(sq_cropped).jpg",
+      "credit": "U.S. Department of Agriculture",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "rocco": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Rocco_DiSpirito_in_July_2008_%282712230904%29.jpg/330px-Rocco_DiSpirito_in_July_2008_%282712230904%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rocco_DiSpirito_in_July_2008_(2712230904).jpg",
+      "credit": "Sheri Wetherell from Seattle, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "timothy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Timothy_Hollingsworth.png/330px-Timothy_Hollingsworth.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Timothy_Hollingsworth.png",
+      "credit": "Carolinehajjar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "michael-mina": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chef_Michael_Mina.jpg/330px-Chef_Michael_Mina.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Michael_Mina.jpg",
+      "credit": "Financial Times",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "emeril": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Emeril_Lagasse_book_signing.jpg/330px-Emeril_Lagasse_book_signing.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_book_signing.jpg",
+      "credit": "Spc. Leah R. Burton",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "morimoto": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/IronChefMorimoto.jpg/330px-IronChefMorimoto.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:IronChefMorimoto.jpg",
+      "credit": "Justin Doub, derivative by 293.xx.xxx.xx",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "marcus": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Marcus_Samuelsson_2012_%28cropped%29.jpg/330px-Marcus_Samuelsson_2012_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcus_Samuelsson_2012_(cropped).jpg",
+      "credit": "Vogler",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nancy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nancy_Silverton.jpg/330px-Nancy_Silverton.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton.jpg",
+      "credit": "US Embassy",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "nina-compton": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Nina_Compton_%28cropped%29.jpg/330px-Nina_Compton_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nina_Compton_(cropped).jpg",
+      "credit": "Kolby Ari",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
+    },
+    "susan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Susan1.jpg/330px-Susan1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Susan1.jpg",
+      "credit": "Anne Fishbein / Bordergrill",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail, cropped to fit on directory cards."
     }
   },
   "destinations": {
@@ -4637,16 +5691,274 @@ THIS SOFTWARE.
     "The Woodlands, TX": [
       507.62,
       499.89
+    ],
+    "Waimea, HI": [
+      314.65,
+      578.4
+    ],
+    "Bala Cynwyd, PA": [
+      852.89,
+      236.06
+    ],
+    "Dallas, TX": [
+      483.49,
+      440.16
+    ],
+    "Honolulu, HI": [
+      267.19,
+      548.8
+    ],
+    "Philadelphia, PA": [
+      854.49,
+      235.75
+    ],
+    "Marshall, CA": [
+      29.53,
+      249.67
+    ],
+    "Miami, FL": [
+      822.35,
+      572.3
+    ],
+    "Atlantic City, NJ": [
+      869.2,
+      247.26
     ]
-  }
+  },
+  "news": [
+    {
+      "date": "2026-12-22",
+      "chef_ids": [
+        "hung"
+      ],
+      "headline": "Hung Huynh previews Pomelo in Orlando’s Mills 50 neighborhood.",
+      "source": "https://www.orlandomagazine.com/top-chef-winner-hung-huynhs-pomelo-debuts-in-mills-50/"
+    },
+    {
+      "date": "2026-12-14",
+      "chef_ids": [
+        "eric-ripert",
+        "thomas"
+      ],
+      "headline": "Le Bernardin and Per Se each earn three stars in the 2026 Michelin Guide.",
+      "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+    },
+    {
+      "date": "2026-10-21",
+      "chef_ids": [
+        "emeril",
+        "ej-lagasse"
+      ],
+      "headline": "Emeril’s earns two Michelin stars in New Orleans.",
+      "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-the-american-south-for-2026"
+    },
+    {
+      "date": "2026-08-20",
+      "chef_ids": [
+        "mei"
+      ],
+      "headline": "Mei Lin left both 88 Club and Daybird in April.",
+      "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip"
+    },
+    {
+      "date": "2026-06-24",
+      "chef_ids": [
+        "dominique"
+      ],
+      "headline": "Dominique Crenn’s Atelier Crenn earns three Michelin stars in San Francisco.",
+      "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+    },
+    {
+      "date": "2026-06-15",
+      "chef_ids": [
+        "evelyn",
+        "henry-lu"
+      ],
+      "headline": "Jūn co-owners Evelyn García and Henry Lu share the James Beard award for Best Chef in Texas.",
+      "source": "https://web.jamesbeard.org/stories/james-beard-award-winners-2026"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-14",
+      "chef_ids": [
+        "eric-ripert"
+      ],
+      "title": "Cayman Cookout’s Barefoot BBQ with Eric Ripert and guest chefs",
+      "location": "The Ritz-Carlton Beach, Grand Cayman · 7 pm EST",
+      "source": "https://www.caymancookout.com/exploreevents",
+      "timezone": "America/Cayman"
+    },
+    {
+      "date": "2027-02-25",
+      "chef_ids": [
+        "stephanie",
+        "mei",
+        "kenny"
+      ],
+      "title": "Dinner with Stephanie Izard, Mei Lin and Kenny Gilbert · Capital One cardholders only",
+      "location": "Lido Bayside Grill, Miami Beach, FL · 7 pm ET",
+      "source": "https://sobewff.org/events/izard/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-25",
+      "chef_ids": [
+        "maneet"
+      ],
+      "title": "Dinner with Maneet Chauhan and guest chefs",
+      "location": "Frost Museum of Science, Miami, FL · 7 pm ET",
+      "source": "https://sobewff.org/events/frost/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-26",
+      "chef_ids": [
+        "richard"
+      ],
+      "title": "Dinner with Richard Blais, José Enrique and Gian Morales",
+      "location": "Pauline, Miami Beach, FL · 7 pm ET",
+      "source": "https://sobewff.org/events/pauline/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-27",
+      "chef_ids": [
+        "alex",
+        "geoffrey",
+        "marcus",
+        "antonia",
+        "bryan",
+        "michael",
+        "maneet"
+      ],
+      "title": "Food Network celebration with Alex Guarnaschelli, Marcus Samuelsson and more",
+      "location": "Loews Miami Beach Hotel, Miami Beach, FL · 7 pm ET",
+      "source": "https://sobewff.org/events/foodnetwork/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-02-27",
+      "chef_ids": [
+        "alex",
+        "jet"
+      ],
+      "title": "Food Network dinner after-party with Alex Guarnaschelli and Jet Tila",
+      "location": "Loews Miami Beach Hotel, Miami Beach, FL · 11 pm ET",
+      "source": "https://sobewff.org/events/afterparty/",
+      "timezone": "America/New_York"
+    },
+    {
+      "date": "",
+      "chef_ids": [
+        "marc"
+      ],
+      "title": "Marc Murphy’s monthly Marc179 pop-up",
+      "location": "Tribeca, New York, NY · Check the chef’s calendar for dates",
+      "source": "https://chefmarcmurphy.com/marc-179",
+      "timezone": "America/New_York"
+    }
+  ]
 }</script><script>
-const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef alum','TOC champion','TOC alum','TOC qualifier','TOC judge','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Top Chef winner'?'Top Chef winners':t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');const chips=c=>c.tags.map(t=>`<span class="chip ${t.includes('champion')||t.includes('winner')?'champ':''}">${esc(t)}</span>`).join('');
+const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef alum','TOC champion','TOC alum','TOC qualifier','TOC judge','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Top Chef winner'?'Top Chef winners':t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
+const awards = row => (row.awards || []).map(a =>
+  `<a class="award" href="${esc(a.source)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span>${esc(a.award)} · ${a.year} ↗</a>`).join('');
+const awardText = row => (row.awards || []).map(a => a.award+' '+a.year).join(' ');
+function avatar(c) {
+  const initials = esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
+  const p = d.portraits[c.id];
+  if (!p) return `<div class="monogram" aria-hidden="true">${initials}</div>`;
+  const credit = esc(c.name+' · Photo by '+p.credit+' · '+p.license+' · Open profile for credits');
+  return `<a class="monogram" href="#chef/${esc(c.id)}" aria-label="${credit}" title="${credit}">${initials}<img loading="lazy" src="${esc(p.url)}" referrerpolicy="no-referrer" alt=""></a>`;
+}
+$('cards').addEventListener('error', e => { if(e.target.tagName==='IMG') e.target.hidden=true; },true);
+const chips=c=>c.tags.map(t=>`<span class="chip ${t.includes('champion')||t.includes('winner')?'champ':''}">${esc(t)}</span>`).join('') + awards(c);
 const stateNames = {AL:'Alabama',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',NC:'North Carolina',NJ:'New Jersey',NV:'Nevada',NY:'New York',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',WA:'Washington',WI:'Wisconsin'};
 const chefAliases={'philip-tessier':'Phillip Tessler Philip Tessler Phillip Tessier', 'matt-peters':'Mathew Peters','chris-morgan':'Christopher Morgan'};
 const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culinary-cup-cast-chefs-cbs/';
 const searchKey=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('’',"'").toLowerCase();
 const pinLink=v=>v.location ? `<a class="pin-link" href="#map/${esc(v.id)}">Show pin</a>` : '';
 const mapRoute=()=>location.hash==='#map'||location.hash.startsWith('#map/');
+// Only reviewed headlines and appearances are bundled. Event dates are local to the venue.
+const zones = new Map();
+const calendarDate = (value, zone) => {
+  if (!zones.has(zone)) zones.set(zone, new Intl.DateTimeFormat('en-CA', {
+    timeZone:zone, year:'numeric', month:'2-digit', day:'2-digit'
+  }));
+  const parts = zones.get(zone).formatToParts(value);
+  return ['year','month','day'].map(k => parts.find(p => p.type === k).value).join('-');
+};
+const liveEvents = (now = new Date()) => d.events.filter(e =>
+  !e.date || e.date >= calendarDate(now,e.timezone));
+const dateLabel = date => date ? new Date(date+'T12:00:00').toLocaleDateString('en-US',
+  {month:'short',day:'numeric',year:'numeric'}) : 'Recurring';
+function appearances(events, profile=false) {
+  return events.map(e => {
+    const people = e.chef_ids.map(id => `<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`);
+    return `<li><b>${dateLabel(e.date)}</b><div><strong>${esc(e.title)}</strong>
+      <div>${esc(e.location)}</div>${profile?'':`<small>${people.join(' · ')}</small>`}</div>
+      ${link(e.source,e.date?'Details & tickets':'Check dates')}</li>`;
+  }).join('');
+}
+function profileUpdates(id) {
+  const events = liveEvents().filter(e => e.chef_ids.includes(id));
+  const news = d.news.filter(n => n.chef_ids.includes(id));
+  return (events.length ? `<section class="profile-section"><h2>Pop-ups &amp; events</h2>
+    <ul class="appearances">${appearances(events,true)}</ul></section>` : '') +
+    (news.length ? `<section class="profile-section"><h2>Chef news</h2>${news.map(n =>
+      `<p>${dateLabel(n.date)} · ${link(n.source,n.headline)}</p>`).join('')}</section>` : '');
+}
+(function setupNews() {
+  const panel = $('updates'), toggle = $('toggleNews'), motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = motion.matches, index = 0, stories = [], eventCount;
+  function show(delta) {
+    index = (index + delta + stories.length) % stories.length;
+    stories.forEach((node,i) => {
+      node.inert = i !== index;
+      node.classList.toggle('current',i === index);
+    });
+    $('position').textContent = (index+1)+' / '+stories.length;
+  }
+  function setPaused(value) {
+    paused = value;
+    toggle.textContent = paused ? 'Play' : 'Pause';
+    $('headlines').setAttribute('aria-live',paused?'polite':'off');
+  }
+  function fill() {
+    const events = liveEvents();
+    eventCount = events.length;
+    $('schedule').hidden = !events.length;
+    $('appearances').innerHTML = appearances(events);
+    const items = d.news.flatMap((n,i) => [n,events[i]]).concat(events.slice(d.news.length)).filter(Boolean);
+    panel.hidden = !items.length;
+    $('newsTools').hidden = items.length < 2;
+    $('headlines').innerHTML = items.map(item =>
+      `<div><b>${item.title?'Event':'News'} · ${dateLabel(item.date)}</b> ${link(item.source,
+        item.title ? item.title+' — '+item.location : item.headline)}</div>`).join('');
+    stories = [...$('headlines').children];
+    index = 0;
+    if(stories.length) show(0);
+  }
+  for(const id of ['prevNews','nextNews']) $(id).onclick = () => {
+    setPaused(true);
+    show(id==='prevNews'?-1:1);
+  };
+  toggle.onclick = () => setPaused(!paused);
+  motion.addEventListener('change', () => { if(motion.matches) setPaused(true); });
+  setPaused(paused);
+  fill();
+  setInterval(() => {
+    if(document.hidden) return;
+    if(liveEvents().length !== eventCount) {
+      fill();
+      if(!$('profile').hidden) showProfile();
+      return;
+    }
+    if(stories.length > 1 && !paused && panel.offsetWidth && !panel.matches(':hover') &&
+       !$('headlines').matches(':focus-within') && !$('schedule').open) show(1);
+  },9000);
+})();
+
 // Plot the same filtered, deduplicated venues as the directory, using city-level points.
 const restaurantMap = (() => {
   const viewport = $('viewport'), canvas = $('canvas'), pins = $('pins'), panel = $('places');
@@ -4779,7 +6091,7 @@ const restaurantMap = (() => {
     const details = point ? `<p class="meta">${esc(point.address)}</p>
       <details><summary>Location sources</summary>Checked ${esc(point.reviewed_on)} · ${precision[point.precision]}<br>
       ${link(point.source,'Address')}${point.source !== point.pin_source ? ' · '+link(point.pin_source,'Coordinates') : ''}</details>` : '';
-    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${chefsHere}${details}
+    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${chefsHere}${details}
       <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')}</div></article>`;
   }
 
@@ -4870,11 +6182,11 @@ $('status').hidden=mapping;
 $('mapPanel').hidden=$('mapNote').hidden=!mapping;
 $('cards').hidden=mapping;
 $('sort').hidden=view!=='chefs';
-document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(!city||cityLabel(v)===city)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.tags.join(' '),chefAliases[c.id],v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};let selected=d.chefs.filter(matchesCat).map(c=>({c,a:allLinks(c).filter(a=>filterLink(a)&&searchText(c,a)),all:allLinks(c)})).filter(({c,a,all})=>a.length||(!st&&!city&&['all','review'].includes(stat)&&(!all.some(x=>x.status==='listed'||x.status==='review'||x.status==='planned'))&&searchKey([c.name,c.distinction,c.note,chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q)));const sort=$('sort').value;selected.sort((a,b)=>(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
+document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(!city||cityLabel(v)===city)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};let selected=d.chefs.filter(matchesCat).map(c=>({c,a:allLinks(c).filter(a=>filterLink(a)&&searchText(c,a)),all:allLinks(c)})).filter(({c,a,all})=>a.length||(!st&&!city&&['all','review'].includes(stat)&&(!all.some(x=>x.status==='listed'||x.status==='review'||x.status==='planned'))&&searchKey([c.name,c.distinction,c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q)));const sort=$('sort').value;selected.sort((a,b)=>(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
 $('tabs').innerHTML=categories.map(t=>`<button data-cat="${esc(t)}" aria-pressed="${category===t}">${esc(label(t))}</button>`).join('');$('heading').textContent=mapping?'Restaurant map':view==='chefs'?'Explore the chefs':'Explore the venues';$('chefView').setAttribute('aria-pressed',view==='chefs');$('venueView').setAttribute('aria-pressed',view==='venues');let out=[];
-if(view==='chefs'){out=selected.map(({c,a,all})=>{const current=a.filter(x=>x.status!=='former'),former=a.filter(x=>x.status==='former');const venueRow=x=>{const v=venues.get(x.venue_id);return `<div class="venue"><div><strong>${esc(v.name)}</strong><div class="meta">${esc(x.status==="listed" && v.location ? v.location.address : cityLabel(v))} · ${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div><div>${link(x.source,'Source')} ${x.status==='listed'?mapLink(v):''}</div></div>`};return `<article class="card"><div class="cardtop"><div class="monogram" aria-hidden="true">${esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''))}</div><div><h3><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></h3><div class="sub">${esc(c.distinction)}</div></div><button class="save" data-save="${esc(c.id)}" aria-label="${saved.has(c.id)?'Remove':'Save'} ${esc(c.name)}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'♥':'♡'}</button></div><div class="chips">${chips(c)}</div><div class="venues">${current.map(venueRow).join('')||'<p class="note">No current venue matches these filters.</p>'}${former.length?`<details ${stat==='former'?'open':''}><summary>${former.length} former affiliation${former.length===1?'':'s'}</summary>${former.map(venueRow).join('')}</details>`:''}</div>${c.note?`<p class="note research">${esc(c.note)}</p>`:''}<div class="cardfooter"><a class="source" href="#chef/${esc(c.id)}">View profile →</a><span class="meta">${a.length} matching affiliation${a.length===1?'':'s'}</span></div></article>`});$('count').textContent=`${out.length} chef${out.length===1?'':'s'}`;}
+if(view==='chefs'){out=selected.map(({c,a,all})=>{const current=a.filter(x=>x.status!=='former'),former=a.filter(x=>x.status==='former');const venueRow=x=>{const v=venues.get(x.venue_id);return `<div class="venue"><div><strong>${esc(v.name)}</strong>${awards(v)}<div class="meta">${esc(x.status==="listed" && v.location ? v.location.address : cityLabel(v))} · ${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div><div>${link(x.source,'Source')} ${x.status==='listed'?mapLink(v):''}</div></div>`};return `<article class="card"><div class="cardtop">${avatar(c)}<div><h3><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></h3><div class="sub">${esc(c.distinction)}</div></div><button class="save" data-save="${esc(c.id)}" aria-label="${saved.has(c.id)?'Remove':'Save'} ${esc(c.name)}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'♥':'♡'}</button></div><div class="chips">${chips(c)}</div><div class="venues">${current.map(venueRow).join('')||'<p class="note">No current venue matches these filters.</p>'}${former.length?`<details ${stat==='former'?'open':''}><summary>${former.length} former affiliation${former.length===1?'':'s'}</summary>${former.map(venueRow).join('')}</details>`:''}</div>${c.note?`<p class="note research">${esc(c.note)}</p>`:''}<div class="cardfooter"><a class="source" href="#chef/${esc(c.id)}">View profile →</a><span class="meta">${a.length} matching affiliation${a.length===1?'':'s'}</span></div></article>`});$('count').textContent=`${out.length} chef${out.length===1?'':'s'}`;}
 else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));if(mapping){restaurantMap.update(byVenue);return;}
-out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3><div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
+out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
 $('cards').innerHTML=out.join('')||'<div class="empty">No matches. Try a different search or filter.</div>'}
 $('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',render);$('clear').onclick=()=>{$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
 $('mapFilters').onclick=()=>{
@@ -4915,8 +6227,8 @@ function showProfile(){
  const a=allLinks(c), p=d.portraits?.[id], initials=esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
  const portrait=p?'<figure class="profile-portrait"><img src="'+esc(p.url)+'" alt="'+esc(c.name)+'" referrerpolicy="no-referrer"><div class="placeholder" hidden aria-hidden="true">'+initials+'</div><figcaption>Photo: '+esc(p.credit)+' · '+link(p.source,'Original file')+' · '+link(p.license_url,p.license)+' · '+esc(p.changes)+'</figcaption></figure>':'<figure class="profile-portrait"><div class="placeholder" aria-hidden="true">'+initials+'</div></figure>';
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
- const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3><div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
- $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+link(c.source,'Chef or competition source')+(c.tags.includes('America’s Culinary Cup')?' · '+link(cupCast,'Culinary Cup cast'):'')+' <button class="profile-save" data-profile-save="'+esc(id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Saved':'♡ Save chef')+'</button></div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
+ const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
+ $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+link(c.source,'Chef or competition source')+(c.tags.includes('America’s Culinary Cup')?' · '+link(cupCast,'Culinary Cup cast'):'')+' <button class="profile-save" data-profile-save="'+esc(id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Saved':'♡ Save chef')+'</button></div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+profileUpdates(id)+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(view==='map'){
   const back=$('profile').querySelector('.profile-back');
   back.href=restaurantMap.route();

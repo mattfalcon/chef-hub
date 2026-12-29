@@ -64,6 +64,25 @@ class ResearchTests(unittest.TestCase):
         self.review.candidate(item, self.url, "Austin")
         self.assertEqual(self.kinds(), ["Check branch or move"])
 
+    def test_event_leads_are_separate_from_restaurants(self):
+        self.review.inspect(self.url, """
+          <p>Join us for upcoming special events at this test kitchen.</p>
+          <script type="application/ld+json">{"@graph":[
+            {"@type":"Event","name":"Old dinner","startDate":"2026-10-15"},
+            {"@type":"Event","name":"Dinner","startDate":"2027-01-15","eventStatus":"EventCancelled"},
+            {"@type":"FoodEvent","name":"Pop-up","startDate":"2027-01-15T19:00:00-06:00"}
+          ]}</script>""")
+        self.assertEqual(self.kinds(), ["Event lead"])
+        self.review.news(FEEDS["Houston"], """
+          <rss><channel><item><title>Henry Lu hosts a pop-up</title>
+          <link>https://example.org/pop</link></item></channel></rss>""")
+        self.assertEqual(self.kinds(), ["Event lead", "Event lead"])
+
+    def test_event_warning_requires_review(self):
+        self.review.events[self.url] = {"date": "2027-01-15", "title": "Dinner"}
+        self.review.inspect(self.url, "Our January dinner has been rescheduled. Please check back soon.")
+        self.assertEqual(self.kinds(), ["Check event change"])
+
     def test_conflicting_sources_stay_separate(self):
         self.review.prepare()
         self.review.inspect("https://chefmattpeters.com/", "Prélude is a cocktail lounge in Austin.")
