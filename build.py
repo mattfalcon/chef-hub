@@ -1,6 +1,7 @@
 """Build Chef Hub from canonical CSVs; standard library only."""
 import csv
 import json
+from math import radians, sin, cos, sqrt
 from pathlib import Path
 from urllib.parse import urlparse
 from datetime import date
@@ -20,6 +21,46 @@ def unique(rows, key):
     values = [r[key] for r in rows]
     require(all(values) and len(values) == len(set(values)), "Missing or duplicate " + key)
     return set(values)
+
+def project(row):
+    """Match the US Atlas 975 x 610 Albers projection, including inset states."""
+    lat, lon = float(row["latitude"]), float(row["longitude"])
+    state = row["state"]
+    require(-180 <= lon <= 180 and 18 <= lat <= 72, f"Invalid coordinates for {row['city']}")
+    scale, tx, ty = 1300, 487.5, 305
+    p1, p2, rotation, clat, clon = 29.5, 45.5, 96, 38.7, -0.6
+    if state == "HI":
+        p1, p2, rotation, clat, clon = 8, 18, 157, 19.9, -3
+        tx, ty = tx - .205 * scale, ty + .212 * scale
+    elif state == "AK":
+        p1, p2, rotation, clat, clon = 55, 65, 154, 58.5, -2
+        tx, ty, scale = tx - .307 * scale, ty + .201 * scale, .35 * scale
+    n = (sin(radians(p1)) + sin(radians(p2))) / 2
+    c = 1 + sin(radians(p1)) * sin(radians(p2))
+
+    def offsets(latitude, longitude):
+        radius = sqrt(c - 2 * n * sin(radians(latitude))) / n
+        angle = n * radians(longitude)
+        return radius * sin(angle), radius * cos(angle)
+
+    x0, y0 = offsets(clat, clon)
+    x, y = offsets(lat, (lon + rotation + 180) % 360 - 180)
+    x, y = tx + scale * (x - x0), ty + scale * (y - y0)
+    require(0 <= x <= 975 and 0 <= y <= 610, f"Destination outside map: {row['city']}")
+    return [round(x, 2), round(y, 2)]
+
+def map_points(venues, affiliations):
+    points = {}
+    listed = {a["venue_id"] for a in affiliations if a["status"] == "listed"}
+    required = {f"{v['city']}, {v['state']}" for v in venues if v["id"] in listed}
+    for row in read("destinations"):
+        key = f"{row['city']}, {row['state']}"
+        require(key not in points, "Duplicate destination: " + key)
+        require(row["geography"] in {"place", "cousub", "zcta"} and row["geoid"].isdigit(),
+                "Missing Census reference: " + key)
+        points[key] = project(row)
+    require(required <= points.keys(), f"Missing destinations: {sorted(required - points.keys())}")
+    return points
 
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
@@ -48,9 +89,14 @@ def main():
             u = urlparse(photo[key])
             require(u.scheme == "https" and bool(u.netloc), "Invalid portrait URL")
         require(all(photo.get(k) for k in ("credit", "license", "changes")), "Missing portrait attribution")
-    d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations, portraits=portraits)
+    d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
+             portraits=portraits, destinations=map_points(venues, affiliations))
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
+    for name in ("map.css", "map.js", "states.svg", "LICENSE-us-atlas.txt"):
+        marker = f"__{name}__"
+        require(template.count(marker) == 1, f"Expected one {marker}")
+        template = template.replace(marker, (ROOT / "map" / name).read_text(encoding="utf-8"))
     require(template.count("__CHEF_DATA__") == 1, "Expected exactly one data placeholder")
     (DATA / "directory.json").write_text(payload, encoding="utf-8")
     (ROOT / "index.html").write_text(template.replace("__CHEF_DATA__", payload.replace("</", "<\\/")), encoding="utf-8")

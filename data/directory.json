@@ -2690,5 +2690,187 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "changes": "Wikimedia cropped version and thumbnail; no further modification."
     }
+  },
+  "destinations": {
+    "Aberdeen Township, NJ": [
+      867.55,
+      222.89
+    ],
+    "Asheville, NC": [
+      743.16,
+      359.34
+    ],
+    "Atlanta, GA": [
+      714.28,
+      404.88
+    ],
+    "Austin, TX": [
+      463.72,
+      496.73
+    ],
+    "Bend, OR": [
+      91.65,
+      128.16
+    ],
+    "Boston, MA": [
+      909.46,
+      167.38
+    ],
+    "Boulder, CO": [
+      338.99,
+      266.95
+    ],
+    "Brooklyn, NY": [
+      871.05,
+      217.26
+    ],
+    "Carlsbad, CA": [
+      99.56,
+      387.74
+    ],
+    "Cedar Creek, TX": [
+      468.39,
+      501.73
+    ],
+    "Chicago, IL": [
+      637.38,
+      227.13
+    ],
+    "Dothan, AL": [
+      702.4,
+      464.37
+    ],
+    "Farmers Branch, TX": [
+      481.39,
+      437.07
+    ],
+    "Fort Worth, TX": [
+      472.45,
+      440.3
+    ],
+    "Frederick, MD": [
+      818.61,
+      256.77
+    ],
+    "Guerneville, CA": [
+      29.87,
+      242.3
+    ],
+    "Houston, TX": [
+      510.05,
+      508.66
+    ],
+    "Indian Wells, CA": [
+      119.92,
+      378.92
+    ],
+    "Kahului, HI": [
+      296.63,
+      559.09
+    ],
+    "Ketchum, ID": [
+      199.74,
+      162.08
+    ],
+    "Lake Buena Vista, FL": [
+      786.63,
+      518.6
+    ],
+    "Lake Charles, LA": [
+      552.63,
+      498.51
+    ],
+    "Las Vegas, NV": [
+      151.13,
+      326.26
+    ],
+    "Los Angeles, CA": [
+      83.6,
+      363.12
+    ],
+    "Louisville, KY": [
+      678.76,
+      306.16
+    ],
+    "Miami Beach, FL": [
+      823.43,
+      571.31
+    ],
+    "Milwaukee, WI": [
+      630.31,
+      199.63
+    ],
+    "Nashville, TN": [
+      664.98,
+      354.85
+    ],
+    "New York, NY": [
+      871.1,
+      216.59
+    ],
+    "Oklahoma City, OK": [
+      470.3,
+      378.87
+    ],
+    "Old Bridge, NJ": [
+      866.29,
+      223.79
+    ],
+    "Orlando, FL": [
+      791.86,
+      517.07
+    ],
+    "Oxon Hill, MD": [
+      829.08,
+      269.75
+    ],
+    "Paducah, KY": [
+      629.77,
+      337.26
+    ],
+    "Playa del Rey, CA": [
+      82.69,
+      364.6
+    ],
+    "Portland, OR": [
+      79.97,
+      89.94
+    ],
+    "Salt Lake City, UT": [
+      227.89,
+      234.78
+    ],
+    "San Francisco, CA": [
+      34.87,
+      261.33
+    ],
+    "Studio City, CA": [
+      84.54,
+      360.51
+    ],
+    "Sunnyvale, CA": [
+      39.15,
+      271.92
+    ],
+    "Tarrytown, NY": [
+      870.18,
+      207.35
+    ],
+    "Venice, CA": [
+      82.48,
+      363.46
+    ],
+    "Washington, DC": [
+      827.79,
+      267.31
+    ],
+    "West Hartford, CT": [
+      884.61,
+      187.33
+    ],
+    "Yountville, CA": [
+      39.64,
+      248.07
+    ]
   }
 }
