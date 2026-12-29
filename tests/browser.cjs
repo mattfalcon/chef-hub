@@ -1,0 +1,139 @@
+// Optional release check. Only Playwright and Chromium are needed for testing.
+const assert = require('node:assert/strict');
+const { pathToFileURL } = require('node:url');
+const { join } = require('node:path');
+const { chromium } = require('playwright');
+const data = require('../data/directory.json');
+
+const url = process.argv[2] || pathToFileURL(join(__dirname, '..', 'index.html')).href;
+const listed = data.affiliations.filter(row => row.status === 'listed');
+const distinct = rows => new Set(rows.map(row => row.venue_id)).size;
+const locationOf = venue => venue.city + ', ' + venue.state;
+
+async function check(page) {
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  page.setDefaultTimeout(4000);
+  // Keep the check offline and exercise the broken-image fallback.
+  await page.route('https://*.wikimedia.org/**', route => route.abort());
+  const cards = page.locator('#cards article');
+  const names = () => page.locator('#cards .profile-link').allTextContents();
+  const layout = async () => assert.ok(await page.evaluate(() =>
+    document.documentElement.scrollWidth <= innerWidth), 'Horizontal overflow at ' + page.url());
+
+  await page.goto(url);
+  assert.deepEqual(errors, []);
+  assert.deepEqual(JSON.parse(await page.textContent('#data')), data);
+  assert.equal(await cards.count(), data.chefs.length);
+  assert.equal(await page.textContent('#nVenues'), String(distinct(listed)));
+  for (const width of [320, 390, 768, 1280]) {
+    await page.setViewportSize({ width, height: 820 });
+    await layout();
+  }
+  await page.click('#venueView');
+  assert.equal(await cards.count(), data.venues.length);
+  assert.equal(await page.locator('#cards .venue').count(), data.affiliations.length);
+  assert.ok(await page.isHidden('#sort'));
+  await page.selectOption('#status', 'listed');
+  assert.equal(await cards.count(), distinct(listed));
+  await page.selectOption('#status', 'former');
+  assert.equal(await cards.count(), distinct(data.affiliations.filter(a => a.status === 'former')));
+  assert.equal(await page.locator('#cards a[href*="google.com/maps"]').count(), 0);
+  await page.click('#clear');
+  console.log('Directory, totals, venue grouping, status filters and responsive widths passed.');
+
+  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'Iron Chef', 'Top Chef winner', 'Top Chef alum', 'Culinary icon']) {
+    await page.click('[data-cat="' + tag + '"]');
+    const expected = data.chefs.filter(c => c.tags.includes(tag) ||
+      (tag === 'TOC alum' && c.tags.includes('TOC champion')) ||
+      (tag === 'Top Chef alum' && c.tags.includes('Top Chef winner')));
+    assert.deepEqual((await names()).sort(), expected.map(c => c.name).sort(), tag);
+  }
+  await page.click('#clear');
+  await page.selectOption('#sort', 'alpha');
+  const sorted = await names();
+  assert.deepEqual(sorted, [...sorted].sort((a, b) => a.localeCompare(b)));
+  await page.selectOption('#sort', 'venues');
+  const counts = await cards.evaluateAll(nodes => nodes.map(n => n.querySelectorAll('.venue').length));
+  assert.deepEqual(counts, [...counts].sort((a, b) => b - a));
+  await page.fill('#q', 'aaron sanchez');
+  assert.deepEqual(await names(), ['Aarón Sánchez']);
+  await page.fill('#q', 'no_such_chef');
+  assert.ok(await page.isVisible('#cards .empty'));
+  await page.fill('#q', 'Roots Southern Table');
+  assert.deepEqual(await names(), ['Tiffany Derry']);
+  await page.click('#clear');
+  await page.selectOption('#state', 'TX');
+  await page.selectOption('#city', 'Farmers Branch, TX');
+  assert.deepEqual(await names(), ['Tiffany Derry']);
+  await page.selectOption('#state', 'CA');
+  assert.equal(await page.inputValue('#city'), '');
+  for (const button of await page.locator('[data-city]').all()) {
+    const city = await button.getAttribute('data-city');
+    await button.click();
+    const venues = data.venues.filter(v => locationOf(v) === city && listed.some(a => a.venue_id === v.id));
+    assert.deepEqual((await page.locator('#cards h3').allTextContents()).sort(), venues.map(v => v.name).sort());
+  }
+  console.log('Categories, sorting, search, cities and destinations passed.');
+
+  await page.click('#clear');
+  await page.fill('#q', 'Tiffany Derry');
+  await page.click('.profile-link');
+  await page.waitForSelector('#profile:not([hidden])');
+  await page.click('.profile-save');
+  await page.click('.profile-back');
+  await page.waitForSelector('#directory:not([hidden])');
+  assert.equal(await page.inputValue('#q'), 'Tiffany Derry');
+  assert.ok(await page.evaluate(() => scrollY > 0));
+  await page.reload();
+  await page.click('[data-cat="Saved"]');
+  assert.deepEqual(await names(), ['Tiffany Derry']);
+  await page.click('[data-save="tiffany-derry"]');
+  assert.equal(await cards.count(), 0);
+  console.log('Profile navigation, return to results and persisted favorites passed.');
+
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto(url + '#chef/tiffany-derry');
+  await page.reload();
+  assert.equal(await page.textContent('.profile-name'), 'Tiffany Derry');
+  for (const chef of data.chefs) {
+    await page.goto(url + '#chef/' + chef.id);
+    await page.waitForSelector('[data-profile-save="' + chef.id + '"]');
+    assert.equal(await page.textContent('.profile-name'), chef.name);
+    assert.equal(await page.title(), chef.name + ' — Chef Hub');
+    assert.ok(await page.isHidden('.hero'));
+    await page.waitForSelector('.profile-portrait .placeholder:visible');
+    await layout();
+    const rows = data.affiliations.filter(a => a.chef_id === chef.id);
+    const actual = await page.locator('#profile article').evaluateAll(nodes => nodes.map(n => ({
+      venue: n.querySelector('h3').textContent,
+      status: n.querySelector('.status').classList[1],
+      sources: [...n.querySelectorAll('a')].map(a => a.getAttribute('href'))
+    })));
+    assert.equal(actual.length, rows.length);
+    for (const row of rows) {
+      const venue = data.venues.find(v => v.id === row.venue_id);
+      const sources = [row.source, venue.source];
+      if (row.status === 'listed') sources.push('https://www.google.com/maps/search/?api=1&query=' +
+        encodeURIComponent(venue.name + ' ' + locationOf(venue) + ' USA'));
+      assert.ok(actual.some(card => card.venue === venue.name && card.status === row.status &&
+        JSON.stringify(card.sources) === JSON.stringify(sources)), chef.name + ' / ' + venue.name);
+    }
+  }
+  await page.goto(url + '#chef/unknown-id');
+  await page.waitForSelector('#directory:not([hidden])');
+  assert.deepEqual(errors, []);
+  console.log(data.chefs.length, 'profiles and', data.affiliations.length, 'affiliations passed, including links and portrait fallback.');
+}
+
+(async () => {
+  const browser = await chromium.launch();
+  try {
+    await check(await browser.newPage());
+  } finally {
+    await browser.close();
+  }
+})().catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});

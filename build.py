@@ -1,91 +1,60 @@
-import csv,json,pathlib
-P=pathlib.Path(__file__).resolve().parent
-D=P/'data';D.mkdir(exist_ok=True)
-TC='https://www.bravotv.com/the-daily-dish/top-chef-winners-now'
-TOC='https://parade.com/tv/tournament-of-champions-season-8-renewed-2027'
-T6='https://www.foodnetwork.com/shows/tournament-of-champions/meet-the-chefs-competing-in-tournament-of-champions-season-six'
-T7='https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii'
-M='https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip'
-W='https://www.visitationhotel.com/savor/the-voltaggio-brothers'
-S='https://mgmnationalharbor.mgmresorts.com/en/restaurants/voltaggio-brothers-steakhouse.html?icid=NS-AW-FB-GMB_Voltaggio-NH-MN'
-chefs=[];venues={};links=[]
-def chef(id,name,tags,distinction,source,note='',featured=False):
- chefs.append(dict(id=id,name=name,tags=tags.split('|'),distinction=distinction,source=source,note=note,featured=featured))
-def venue(id,name,city,state,source):
- venues[id]=dict(id=id,name=name,city=city,state=state,source=source)
-def rel(c,v,role,source,status='listed',note='',date=''):
- links.append(dict(chef_id=c,venue_id=v,role=role,source=source,status=status,note=note,event_date=date,reviewed_on='2026-12-28'))
-def add(c,id,name,city,state,role,source,status='listed',note='',date=''):
- venue(id,name,city,state,source);rel(c,id,role,source,status,note,date)
-chef('bryan','Bryan Voltaggio','Top Chef alum|TOC champion','TOC VII champion · Top Chef finalist','https://press.wbd.com/us/media-release/food-networks-tournament-champions-crowns-new-winner',featured=True)
-chef('michael','Michael Voltaggio','Top Chef winner|TOC alum','Top Chef S6 winner',W,featured=True)
-chef('mei','Mei Lin','Top Chef winner|TOC champion','Top Chef S12 · TOC IV winner','https://www.meihlin.com/about','Left both prior restaurant partnerships in April 2026; no new permanent venue established in this review.',True)
-chef('casey','Casey Thompson','Top Chef alum|TOC alum','Top Chef fan favorite','https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/',featured=True)
-chef('brooke','Brooke Williamson','Top Chef winner|TOC champion','Top Chef S14 · TOC I winner','https://www.chefbrookewilliamson.com/bio',featured=True)
-chef('maneet','Maneet Chauhan','TOC champion','TOC II & V winner',TOC,featured=True)
-chef('tiffani','Tiffani Faison','Top Chef alum|TOC champion','TOC III winner',TOC,featured=True)
-chef('antonia','Antonia Lofaso','Top Chef alum|TOC champion','TOC VI winner',TOC,featured=True)
-chef('stephanie','Stephanie Izard','Top Chef winner|TOC alum','Top Chef S4 · Iron Chef Gauntlet winner','https://stephanieizard.com/about/')
-chef('richard','Richard Blais','Top Chef winner','Top Chef S8 winner','https://www.richardblais.net/')
-chef('melissa','Melissa King','Top Chef winner','Top Chef S17 winner','https://www.chefmelissaking.com/','No permanent restaurant identified from the reviewed sources.')
-chef('kevin','Kevin Gillespie','Top Chef alum','Top Chef S6 fan favorite','https://www.bravotv.com/people/kevin-gillespie')
-chef('gordon','Gordon Ramsay','Culinary icon','International restaurant group','https://www.gordonramsayrestaurants.com/en/us/about')
-chef('thomas','Thomas Keller','Culinary icon','Fine dining restaurateur','https://thomaskeller.com/biography/')
-chef('grant','Grant Achatz','Culinary icon','Modernist fine dining','https://www.alinearestaurant.com/')
-chef('daniel','Daniel Boulud','Culinary icon','International fine dining group','https://www.danielboulud.com/team')
-chef('buddha','Buddha Lo','Top Chef winner','Top Chef S19 & S20 winner','https://husony.com/our-team/')
-chef('kristen','Kristen Kish','Top Chef winner','Top Chef S10 winner & host','https://www.bravotv.com/people/kristen-kish')
-chef('rhoda','Rhoda Magbitang','Top Chef winner','Top Chef S23 winner','https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/')
-chef('tristen','Tristen Epps','Top Chef winner','Top Chef S22 winner','https://www.bravotv.com/the-daily-dish/top-chef-season-22-winner-revealed-details','Buboy is an announced concept; opening not verified here.')
-chef('sara','Sara Bradley','Top Chef alum|TOC alum','Top Chef and TOC finalist','https://freighthousefood.com/about-freight-house/')
-chef('evelyn','Evelyn García','Top Chef alum','Top Chef finalist · 2026 Beard award','https://www.houston.org/news/houston-chefs-bring-home-two-james-beard-awards/')
-chef('shota','Shota Nakajima','Top Chef alum|TOC alum','Top Chef S18 fan favorite','https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/','Taku ended its run in 2025 according to the festival biography; future venue to research.')
-chef('britt','Britt Rescigno','TOC alum','Recurring TOC semifinalist','https://www.foodnetwork.com/profiles/talent/britt-rescigno/bio')
-chef('karen','Karen Akunowicz','Top Chef alum|TOC alum','James Beard winner','https://www.foxandtheknife.com/chef-karen')
-chef('eric','Eric Adjepong','Top Chef alum','Top Chef finalist','https://www.elminarestaurant.com/about')
-chef('dale','Dale Talde','Top Chef alum|TOC alum','Top Chef alum · restaurateur','https://www.daletalde.com/bio')
-chef('jet','Jet Tila','TOC alum','Food Network mainstay','https://www.foodnetwork.com/profiles/talent/jet-tila')
-chef('amanda','Amanda Freitag','TOC alum','Chopped judge · TOC contender',T6,'Restaurant and event research pending.')
-chef('tobias','Tobias Dorzon','TOC alum','TOC contender · restaurateur',T6,'Current restaurant affiliation research pending.')
-chef('claudette','Claudette Zepeda','Top Chef alum|TOC alum','James Beard semifinalist',T7,'Current restaurant affiliation research pending.')
-add('bryan','wye','Wye Oak Tavern','Frederick','MD','Executive chef',W)
-rel('michael','wye','Culinary collaborator',W)
-add('bryan','steak','Voltaggio Brothers Steak House','Oxon Hill','MD','Restaurant venture',S)
-rel('michael','steak','Restaurant venture',S)
-add('mei','88','88 Club','Beverly Hills','CA','Former partner',M,'former','Departed April 2026; concept later replaced by Tiger Tiger.','2026-04')
-add('mei','daybird','Daybird','Los Angeles','CA','Former partner',M,'former','Departed April 2026.','2026-04')
-add('casey','duchess','Duchess','Fort Worth','TX','Consulting chef','https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/')
-add('brooke','playa','Playa Provisions','Playa del Rey','CA','Co-executive chef / owner','https://www.playaprovisions.com/contactinfo')
-add('maneet','chauhan','Chauhan Ale & Masala House','Nashville','TN','Co-owner / executive chef','https://www.chauhannashville.com/about')
-add('tiffani','sweet','Sweet Cheeks Q','Boston','MA','Restaurant group','https://www.tiffanifaison.com/about')
-add('tiffani','fool','Fool’s Errand','Boston','MA','Restaurant group','https://www.tiffanifaison.com/about')
-for id,n,city in [('scopa','Scopa Italian Roots','Venice'),('black','Black Market Liquor Bar','Studio City'),('dama','DAMA','Los Angeles')]: add('antonia',id,n,city,'CA','Owner / executive chef','https://www.foodnetwork.com/profiles/talent/antonia-lofaso')
-for id,n,city,st in [('goat','Girl & the Goat','Chicago','IL'),('goatla','Girl & the Goat','Los Angeles','CA'),('little','Little Goat Diner','Chicago','IL'),('duck','Duck Duck Goat','Chicago','IL'),('cab','Cabra','Chicago','IL'),('valley','Valley Goat','Sunnyvale','CA')]: add('stephanie',id,n,city,st,'Chef partner','https://www.bokagrp.com/stephanie-izard')
-for id,n,city,st in [('ember','Ember & Rye','Carlsbad','CA'),('flamingo','Four Flamingos','Orlando','FL'),('kestrel','Kestrel','Indian Wells','CA')]: add('richard',id,n,city,st,'Culinary concept','https://www.richardblais.net/')
-add('kevin','gun','Gunshow','Atlanta','GA','Founder','https://gunshowatl.com/atlanta-glenwood-park-gunshow-about')
-for id,n,city,st in [('hell','Hell’s Kitchen','Las Vegas','NV'),('burger','Gordon Ramsay Burger','Chicago','IL'),('lake','Gordon Ramsay Steak','Lake Charles','LA')]: add('gordon',id,n,city,st,'Brand affiliation','https://www.gordonramsayrestaurants.com/restaurants-and-bars/')
-add('thomas','laundry','The French Laundry','Yountville','CA','Chef proprietor','https://thomaskeller.com/biography/')
-add('thomas','perse','Per Se','New York','NY','Chef proprietor','https://thomaskeller.com/new-york-new-york/per-se/restaurant/')
-add('grant','alinea','Alinea','Chicago','IL','Chef / founder','https://www.alinearestaurant.com/')
-for id,n in [('danielny','DANIEL'),('pavillon','Le Pavillon'),('tete','La Tête d’Or')]: add('daniel',id,n,'New York','NY','Chef / restaurant group','https://www.danielboulud.com/restaurants')
-add('buddha','huso','Huso','New York','NY','Executive chef / co-owner','https://husony.com/our-team/')
-add('kristen','arlo','Arlo Grey','Austin','TX','Chef partner','https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/','listed','Alejandro Munoz is listed as executive chef.')
-add('rhoda','canoe','CanoeHouse','Kohala Coast','HI','Executive chef (June 2026 announcement)','https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/','review','Dated appointment evidence; reconfirm current role.')
-add('tristen','buboy','Buboy','Houston','TX','Announced concept','https://www.oneelevate.com/culinary/tristen-epps','planned','Opening not verified.')
-add('sara','freight','Freight House','Paducah','KY','Owner / operator','https://freighthousefood.com/about-freight-house/')
-add('evelyn','jun','Jūn','Houston','TX','Chef / co-owner','https://www.chefevelyngarcia.com/about')
-add('shota','taku','Taku','Seattle','WA','Former operator','https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/','former','Operated through 2025 according to festival bio.','2025')
-add('britt','fiamma','Fiamma','Ketchum','ID','Co-founder','https://fiammasunvalley.com/')
-add('karen','fox','Fox & the Knife','Boston','MA','Chef / owner','https://www.foxandtheknife.com/chef-karen')
-add('karen','volpe','Bar Volpe','Boston','MA','Chef / owner','https://www.karenakunowicz.com/about')
-add('eric','elmina','Elmina','Washington','DC','Culinary founder','https://www.elminarestaurant.com/about')
-add('dale','goose','Goosefeather','Tarrytown','NY','Culinary partner','https://www.goosefeatherny.com/about')
-add('jet','dragon','Dragon Tiger Noodle Co.','Las Vegas','NV','Managing partner','https://sobewff.org/personality/tila-jet/','review','Confirm individual branch and current operation.')
-data=dict(as_of='2026-12-28',chefs=chefs,venues=list(venues.values()),affiliations=links)
-for key in ['chefs','venues','affiliations']:
- rows=data[key]; out=D/(key+'.csv')
- with out.open('w',newline='',encoding='utf-8-sig') as f:
-  w=csv.DictWriter(f,fieldnames=rows[0].keys());w.writeheader();w.writerows([{k:'|'.join(v) if isinstance(v,list) else v for k,v in r.items()} for r in rows])
-(D/'directory.json').write_text(json.dumps(data,ensure_ascii=False,indent=2))
-html=(P/'template.html').read_text();(P/'index.html').write_text(html.replace('__CHEF_DATA__',json.dumps(data,ensure_ascii=False).replace('</','<\\/')))
-print(len(chefs),len(venues),len(links),sum(l['status']=='listed' for l in links))
+"""Build Chef Hub from canonical CSVs; standard library only."""
+import csv
+import json
+from pathlib import Path
+from urllib.parse import urlparse
+from datetime import date
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+
+def read(name):
+    with (DATA / (name + ".csv")).open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+def unique(rows, key):
+    values = [r[key] for r in rows]
+    require(all(values) and len(values) == len(set(values)), "Missing or duplicate " + key)
+    return set(values)
+
+def main():
+    chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
+    for c in chefs:
+        c["tags"] = c["tags"].split("|")
+        require(c["featured"] in ("True", "False"), "Invalid featured value")
+        c["featured"] = c["featured"] == "True"
+    ci, vi = unique(chefs, "id"), unique(venues, "id")
+    pairs = set()
+    for a in affiliations:
+        pair = (a["chef_id"], a["venue_id"])
+        require(pair[0] in ci and pair[1] in vi and pair not in pairs, "Invalid affiliation: " + str(pair))
+        pairs.add(pair)
+        require(a["status"] in {"listed", "former", "review", "planned"}, "Invalid status")
+        if a["reviewed_on"]:
+            date.fromisoformat(a["reviewed_on"])
+    for row in chefs + venues + affiliations:
+        url = urlparse(row["source"])
+        require(url.scheme == "https" and bool(url.netloc), "Invalid source URL")
+    meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
+    date.fromisoformat(meta["as_of"])
+    portraits = meta.get("portraits", {})
+    for chef_id, photo in portraits.items():
+        require(chef_id in ci, "Unknown portrait chef")
+        for key in ("url", "source", "license_url"):
+            u = urlparse(photo[key])
+            require(u.scheme == "https" and bool(u.netloc), "Invalid portrait URL")
+        require(all(photo.get(k) for k in ("credit", "license", "changes")), "Missing portrait attribution")
+    d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations, portraits=portraits)
+    payload = json.dumps(d, ensure_ascii=False, indent=2)
+    template = (ROOT / "template.html").read_text(encoding="utf-8")
+    require(template.count("__CHEF_DATA__") == 1, "Expected exactly one data placeholder")
+    (DATA / "directory.json").write_text(payload, encoding="utf-8")
+    (ROOT / "index.html").write_text(template.replace("__CHEF_DATA__", payload.replace("</", "<\\/")), encoding="utf-8")
+    print(f"{len(chefs)} chefs, {len(venues)} venues, {len(affiliations)} affiliations")
+
+if __name__ == "__main__":
+    main()
