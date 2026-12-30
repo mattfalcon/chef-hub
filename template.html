@@ -23,6 +23,8 @@ body.on-profile .hero{display:none}
 .chef-event strong{font-size:14px}
 .chef-event .source{justify-self:start}
 .additional .chef-event{border-top:1px dotted var(--line);padding-top:9px;margin-top:6px}
+.monogram[data-portrait="paul"] img{object-position:left center;transform:scale(4.65);transform-origin:39% 36%;filter:brightness(1.45)}
+.monogram[data-portrait="david-viana"] img{object-position:right center;transform:scale(2.05);transform-origin:45% 3%}
 .monogram[data-portrait="tiffany-derry"] img{object-position:left center;transform:scale(1.85);transform-origin:44% 39%}
 .monogram[data-portrait="amanda"] img{object-position:right center;transform:scale(1.7);transform-origin:33% 14%}
 .monogram[data-portrait="marc"] img{object-position:left center;transform:scale(1.7);transform-origin:20% 4%}
@@ -116,7 +118,7 @@ body.on-profile .hero{display:none}
 }
 @media(max-width:380px){.results{flex-wrap:wrap}.stats{gap:8px}.stats div{padding-left:8px}}
 __map.css__
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.11</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.12</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
@@ -146,8 +148,9 @@ const awardText = row => (row.awards || []).map(a => a.award+' '+a.year).join(' 
 const flickrPhoto = p => p.source.startsWith('https://www.flickr.com/');
 const fullFrame = p => p.full_frame || p.license === 'GFDL 1.2' || p.license.startsWith('CC BY-ND ') ? ' full-frame' : '';
 const originalPhoto = p => `href="${esc(p.source)}" target="_blank" rel="noopener noreferrer"`;
-// The creator of this GFDL photo requests credit and a license link wherever it appears.
+// Preserve required notices on cards as well as in full profile credits.
 function cardCredit(p) {
+  if (p?.notice) return `<small class="card-credit">${link(p.source,p.credit)} · ${esc(p.notice)}</small>`;
   if (p?.license !== 'GFDL 1.2') return '';
   return `<small class="card-credit">Photo © ${esc(p.credit)} · ${link(p.license_url,p.license)}</small>`;
 }
@@ -157,7 +160,7 @@ function portrait(c, p, initials) {
   const image = `<img src="${esc(p.url)}" alt="${esc(c.name)}" referrerpolicy="no-referrer">`;
   const photo = flickrPhoto(p) ? `<a ${originalPhoto(p)} aria-label="View ${esc(c.name)} photo on Flickr">${image}</a>` : image;
   return `<figure class="profile-portrait${fullFrame(p)}">${photo}${fallback}<figcaption>
-    Photo by ${esc(p.credit)} · ${link(p.source,p.title || 'Original file')} · ${link(p.license_url,p.license)} · ${esc(p.changes)}
+    Photo by ${esc(p.credit)} · ${link(p.source,p.title || 'Original file')} · ${link(p.license_url,p.license)} · ${esc(p.changes)}${p.notice?' '+esc(p.notice):''}
     </figcaption></figure>`;
 }
 function avatar(c) {

@@ -23,6 +23,8 @@ body.on-profile .hero{display:none}
 .chef-event strong{font-size:14px}
 .chef-event .source{justify-self:start}
 .additional .chef-event{border-top:1px dotted var(--line);padding-top:9px;margin-top:6px}
+.monogram[data-portrait="paul"] img{object-position:left center;transform:scale(4.65);transform-origin:39% 36%;filter:brightness(1.45)}
+.monogram[data-portrait="david-viana"] img{object-position:right center;transform:scale(2.05);transform-origin:45% 3%}
 .monogram[data-portrait="tiffany-derry"] img{object-position:left center;transform:scale(1.85);transform-origin:44% 39%}
 .monogram[data-portrait="amanda"] img{object-position:right center;transform:scale(1.7);transform-origin:33% 14%}
 .monogram[data-portrait="marc"] img{object-position:left center;transform:scale(1.7);transform-origin:20% 4%}
@@ -218,7 +220,7 @@ body.on-profile .hero{display:none}
  .map-venue .links{gap:8px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.11</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.12</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
@@ -4341,6 +4343,61 @@ THIS SOFTWARE.
       "city": "New York",
       "state": "NY",
       "source": "https://geoffreyzakarian.com/restaurants"
+    },
+    {
+      "id": "quello",
+      "name": "Quello",
+      "city": "Greenwich",
+      "state": "CT",
+      "source": "https://www.quellogreenwich.com/",
+      "location": {
+        "address": "420 Field Point Rd, Greenwich, CT 06830",
+        "source": "https://www.quellogreenwich.com/",
+        "latitude": 41.015052,
+        "longitude": -73.633707,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "bourbon-steak-dc",
+      "name": "Bourbon Steak",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.bourbonsteak.com/location/washington-dc/",
+      "location": {
+        "address": "2800 Pennsylvania Ave NW, Washington, DC 20007",
+        "source": "https://www.bourbonsteak.com/location/washington-dc/",
+        "latitude": 38.904906,
+        "longitude": -77.057141,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "bourbon-steak-ny",
+      "name": "Bourbon Steak",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.bourbonsteak.com/location/new-york/",
+      "location": {
+        "address": "160 Central Park S, New York, NY 10019",
+        "source": "https://www.bourbonsteak.com/location/new-york/",
+        "latitude": 40.766354,
+        "longitude": -73.977996,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    {
+      "id": "rn74-sf",
+      "name": "RN74",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://sf.eater.com/2015/9/23/9381019/rn74-new-executive-chef-michael-lee-rafidi-san-francisco"
     }
   ],
   "affiliations": [
@@ -6263,6 +6320,76 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "harold",
+      "venue_id": "quello",
+      "role": "Culinary director",
+      "source": "https://www.quellogreenwich.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "michael-mina",
+      "venue_id": "bourbon-steak-dc",
+      "role": "Chef concept",
+      "source": "https://www.bourbonsteak.com/location/washington-dc/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "michael-mina",
+      "venue_id": "bourbon-steak-ny",
+      "role": "Chef concept",
+      "source": "https://www.bourbonsteak.com/location/new-york/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "adam-sobel",
+      "venue_id": "bourbon-steak-dc",
+      "role": "Executive chef",
+      "source": "https://dc.eater.com/2013/2/26/6475261/john-critchley-is-the-new-chef-at-bourbon-steak",
+      "status": "former",
+      "note": "Sobel left the Georgetown restaurant for RN74 in San Francisco.",
+      "event_date": "2013-02",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "adam-sobel",
+      "venue_id": "rn74-sf",
+      "role": "Executive chef / partner",
+      "source": "https://dc.eater.com/2013/2/26/6475261/john-critchley-is-the-new-chef-at-bourbon-steak",
+      "status": "former",
+      "note": "Michael Lee Rafidi took over as executive chef in 2015.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "adam-sobel",
+      "venue_id": "cal-mare-la",
+      "role": "Corporate chef",
+      "source": "https://la.eater.com/2019/12/18/21028371/cal-mare-closing-beverly-center-michael-mina-gone-news",
+      "status": "former",
+      "note": "Sobel helped open Cal Mare at the Beverly Center in 2017.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "adam-sobel",
+      "venue_id": "bourbon-steak-ny",
+      "role": "Opening team",
+      "source": "https://www.chefadamsobel.com/about",
+      "status": "former",
+      "note": "Sobel helped develop the 2024 opening at JW Marriott Essex House.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
     }
   ],
   "portraits": {
@@ -6783,6 +6910,25 @@ THIS SOFTWARE.
       "changes": "Group photo at Hugo’s with Hugo Ortega and Diana Kennedy. Shown in full.",
       "title": "At Hugo's with Hugo Ortega and Diana Kennedy.",
       "full_frame": true
+    },
+    "paul": {
+      "url": "https://live.staticflickr.com/2937/14251672571_c6c1a42961_z.jpg",
+      "source": "https://www.flickr.com/photos/23818635@N08/14251672571/",
+      "credit": "Alyssa & Colin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Paul Qui in the apron at left. Full group photo here. Card crop brightened and shared under CC BY-SA 2.0.",
+      "title": "The family and our adopted chef, Paul Qui!"
+    },
+    "david-viana": {
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1910/5837420/1000w_q95.jpg",
+      "source": "https://www.dvidshub.net/image/5837420/top-chefs-discovered-dfac",
+      "credit": "Senior Airman Abbigayle Williams, U.S. Air Force",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "David Viana demonstrating plating during the USO Celebrity Chef Tour in 2019. Cropped on directory cards.",
+      "title": "Top Chefs discovered at DFAC",
+      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
     }
   },
   "destinations": {
@@ -7037,6 +7183,10 @@ THIS SOFTWARE.
     "Charleston, SC": [
       800.31,
       413.88
+    ],
+    "Greenwich, CT": [
+      874.33,
+      207.24
     ]
   },
   "news": [
@@ -7047,6 +7197,14 @@ THIS SOFTWARE.
       ],
       "headline": "Hung Huynh previews Pomelo in Orlando’s Mills 50 neighborhood.",
       "source": "https://www.orlandomagazine.com/top-chef-winner-hung-huynhs-pomelo-debuts-in-mills-50/"
+    },
+    {
+      "date": "2026-12-22",
+      "chef_ids": [
+        "harold"
+      ],
+      "headline": "Quello opens at the Field Point Hotel in Greenwich, Connecticut.",
+      "source": "https://www.surfacemag.com/articles/home-studios-and-joe-campanale-open-quello-at-the-field-point-hotel/"
     },
     {
       "date": "2026-12-14",
@@ -7240,6 +7398,16 @@ THIS SOFTWARE.
       "location": "CHI Health Center, Omaha, NE",
       "source": "https://foodbankheartland.org/celebrity-chef-2027/",
       "timezone": "America/Chicago"
+    },
+    {
+      "date": "2027-02-25",
+      "chef_ids": [
+        "shota"
+      ],
+      "title": "Shota Nakajima joins Brian Nasajon and Hiroshi Shintaku for a Japanese dinner",
+      "location": "Mottai Miami, Coral Gables, FL · 7–10 pm ET · 21+",
+      "source": "https://sobewff.org/events/mottai/",
+      "timezone": "America/New_York"
     },
     {
       "date": "2027-02-26",
@@ -7455,8 +7623,9 @@ const awardText = row => (row.awards || []).map(a => a.award+' '+a.year).join(' 
 const flickrPhoto = p => p.source.startsWith('https://www.flickr.com/');
 const fullFrame = p => p.full_frame || p.license === 'GFDL 1.2' || p.license.startsWith('CC BY-ND ') ? ' full-frame' : '';
 const originalPhoto = p => `href="${esc(p.source)}" target="_blank" rel="noopener noreferrer"`;
-// The creator of this GFDL photo requests credit and a license link wherever it appears.
+// Preserve required notices on cards as well as in full profile credits.
 function cardCredit(p) {
+  if (p?.notice) return `<small class="card-credit">${link(p.source,p.credit)} · ${esc(p.notice)}</small>`;
   if (p?.license !== 'GFDL 1.2') return '';
   return `<small class="card-credit">Photo © ${esc(p.credit)} · ${link(p.license_url,p.license)}</small>`;
 }
@@ -7466,7 +7635,7 @@ function portrait(c, p, initials) {
   const image = `<img src="${esc(p.url)}" alt="${esc(c.name)}" referrerpolicy="no-referrer">`;
   const photo = flickrPhoto(p) ? `<a ${originalPhoto(p)} aria-label="View ${esc(c.name)} photo on Flickr">${image}</a>` : image;
   return `<figure class="profile-portrait${fullFrame(p)}">${photo}${fallback}<figcaption>
-    Photo by ${esc(p.credit)} · ${link(p.source,p.title || 'Original file')} · ${link(p.license_url,p.license)} · ${esc(p.changes)}
+    Photo by ${esc(p.credit)} · ${link(p.source,p.title || 'Original file')} · ${link(p.license_url,p.license)} · ${esc(p.changes)}${p.notice?' '+esc(p.notice):''}
     </figcaption></figure>`;
 }
 function avatar(c) {
