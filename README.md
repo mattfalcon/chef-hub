@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.12 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.13 (development).
 
 ## Run locally
 
@@ -134,8 +134,14 @@ The [December review](research/2026-12-29.md) covers the 19 profiles still lacki
 - In Chefs with all statuses selected, search by event title or place to find chefs without a listed restaurant. For state and city filtering, include the destination as `City, ST` or `Venue, City, ST` in a location segment separated by ` · `. Events never create restaurant pins.
 - The two new photos bring coverage to 62 profiles. Only use photos whose terms allow commercial reuse. Check the original page for identity, creator, rights and required credits before adding metadata. The builder checks recognized license labels against their canonical links. Set `full_frame` to true to preserve an entire image in both placements. GFDL and CC BY-ND entries already use this display automatically.
 
-## v0.12 development
+## v0.12
 
 - The [review of 17 chefs](research/2026-12-29-v012.md) confirms Harold Dieterle at Quello in Greenwich, Connecticut. 101 chefs have a current restaurant. The map now includes 138 restaurants in 64 destinations.
 - Michael Mina’s Washington and New York Bourbon Steak branches have separate pins. Adam Sobel’s previous roles remain in the history section. Shota Nakajima’s Mottai dinner appears in the calendar.
 - Paul Qui and David Viana bring photo coverage to 64 profiles. Keep the share-alike credit for Qui’s card crop. Preserve Viana’s publisher notice in both placements. The online portrait test checks notice display, credits and license links.
+
+## v0.13 development
+
+- The [December 30 review](research/2026-12-30-v013.md) covers the 16 chefs without a confirmed current kitchen. It adds Michael Mina’s Warfield in Ketchum, three Sun Valley events and three former affiliations.
+- In `data/meta.json`, `additional_portraits` provides a second full-frame photo on four profiles. Use the same commercial reuse and credit checks as for the primary photo. The online test checks both images and their credits.
+- For 52 chefs with initials, `photo_pages` links to a biography or gallery on the publisher’s website. Only use a link after checking the page shows the chef. Remove the link when adding a licensed portrait.

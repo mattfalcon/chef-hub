@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "chefs": [
     {
       "id": "bryan",
@@ -877,7 +877,7 @@
         "TOC alum"
       ],
       "distinction": "Food Network competitor",
-      "source": "https://www.madisoncowan.com/?page_id=2",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-30",
       "note": "Cowan’s work includes private dining and consulting. No public dining room has been confirmed.",
       "featured": false
     },
@@ -4088,6 +4088,43 @@
       "city": "San Francisco",
       "state": "CA",
       "source": "https://sf.eater.com/2015/9/23/9381019/rn74-new-executive-chef-michael-lee-rafidi-san-francisco"
+    },
+    {
+      "id": "warfield",
+      "name": "Warfield Alpine Tavern & Grill",
+      "city": "Ketchum",
+      "state": "ID",
+      "source": "https://dinewarfield.com/contact/",
+      "location": {
+        "address": "280 N Main St, Ketchum, ID 83340",
+        "source": "https://dinewarfield.com/contact/",
+        "latitude": 43.680562,
+        "longitude": -114.36404,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "lio",
+      "name": "Lio",
+      "city": "Portland",
+      "state": "ME",
+      "source": "https://www.portlandfoodmap.com/lio-has-permanently-closed/"
+    },
+    {
+      "id": "krescendo",
+      "name": "Krescendo",
+      "city": "Brooklyn",
+      "state": "NY",
+      "source": "https://ny.eater.com/2013/6/3/6426101/krescendo-announces-successor-to-elizabeth-falkner"
+    },
+    {
+      "id": "corvo-bianco",
+      "name": "Corvo Bianco",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://ny.eater.com/2014/2/11/6281171/runaway-chef-elizabeth-falkner-out-at-corvo-bianco"
     }
   ],
   "affiliations": [
@@ -6080,6 +6117,46 @@
       "note": "Sobel helped develop the 2024 opening at JW Marriott Essex House.",
       "event_date": "",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "michael-mina",
+      "venue_id": "warfield",
+      "role": "Chef concept",
+      "source": "https://theminagroup.com/restaurants/warfield-ketchum/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "lio",
+      "role": "Co-founder",
+      "source": "https://canopyfarms.org/our-team/",
+      "status": "former",
+      "note": "Cara and Cecile Stadler opened Lio in 2018. The restaurant closed in 2020.",
+      "event_date": "2020",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "elizabeth",
+      "venue_id": "krescendo",
+      "role": "Opening chef / partner",
+      "source": "https://ny.eater.com/2013/6/3/6426101/krescendo-announces-successor-to-elizabeth-falkner",
+      "status": "former",
+      "note": "Falkner left the Brooklyn pizzeria in 2013.",
+      "event_date": "2013",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "elizabeth",
+      "venue_id": "corvo-bianco",
+      "role": "Executive chef",
+      "source": "https://ny.eater.com/2014/2/11/6281171/runaway-chef-elizabeth-falkner-out-at-corvo-bianco",
+      "status": "former",
+      "note": "Falkner left the Upper West Side kitchen in 2014.",
+      "event_date": "2014",
+      "reviewed_on": "2026-12-30"
     }
   ],
   "portraits": {
@@ -6621,6 +6698,102 @@
       "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
     }
   },
+  "additional_portraits": {
+    "marcel": {
+      "url": "https://live.staticflickr.com/7004/6843316465_b32fd9d14c_z.jpg",
+      "source": "https://www.flickr.com/photos/54036389@N04/6843316465/",
+      "title": "DSC_0225",
+      "credit": "Tara Griffith / TEDxSantaMonica",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Marcel Vigneron speaking at TEDxSantaMonica. Shown in full.",
+      "full_frame": true
+    },
+    "geoffrey": {
+      "url": "https://live.staticflickr.com/8114/8701573081_12ce244437_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8701573081/",
+      "title": "Margaret and Chef Geoffrey Zakarian, Chef Michael Schlow_5933264905_l",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Geoffrey Zakarian, center, with Margaret Zakarian and Michael Schlow. Shown in full.",
+      "full_frame": true
+    },
+    "beverly-kim": {
+      "url": "https://live.staticflickr.com/7715/17511710893_a22323f520.jpg",
+      "source": "https://www.flickr.com/photos/62558987@N07/17511710893/",
+      "title": "Beverly Kim and husband-partner Jon Clark",
+      "credit": "Kurman Communications LLC",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Beverly Kim, left, with Johnny Clark. Shown in full.",
+      "full_frame": true
+    },
+    "kevin": {
+      "url": "https://live.staticflickr.com/4050/4538936884_9a7a71c5f6_z.jpg",
+      "source": "https://www.flickr.com/photos/75921150@N00/4538936884/",
+      "title": "Top Chef Cooking Demo @ JCT",
+      "credit": "AVID Vines",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Kevin Gillespie, left, and Richard Blais giving a cooking demonstration in Atlanta. Shown in full.",
+      "full_frame": true
+    }
+  },
+  "photo_pages": {
+    "melissa": "https://www.bravotv.com/people/melissa-king",
+    "antonia": "https://www.bravotv.com/people/antonia-lofaso",
+    "rhoda": "https://www.bravotv.com/people/rhoda-magbitang",
+    "britt": "https://www.foodnetwork.com/profiles/talent/britt-rescigno/bio",
+    "dale": "https://www.bravotv.com/people/dale-talde",
+    "kelsey": "https://www.bravotv.com/people/kelsey-barnard-clark",
+    "alex": "https://www.foodnetwork.com/profiles/talent/alex-guarnaschelli/bio",
+    "gregory": "https://www.bravotv.com/people/gregory-gourdet",
+    "chris-morgan": "https://tasteofnova.com/talent/chris-morgan/",
+    "isaac-toups": "https://www.bravotv.com/people/isaac-toups",
+    "brian-malarkey": "https://www.bravotv.com/people/brian-malarkey",
+    "casey": "https://www.bravotv.com/people/casey-thompson",
+    "dan-jacobs": "https://www.bravotv.com/people/dan-jacobs",
+    "henry-lu": "https://www.bravotv.com/people/henry-lu",
+    "jeremy": "https://www.bravotv.com/people/jeremy-ford",
+    "kenny": "https://www.bravotv.com/people/kenny-gilbert",
+    "lee-anne": "https://www.bravotv.com/people/lee-anne-wong",
+    "nicholas": "https://www.bravotv.com/people/nicholas-elmi",
+    "phillip": "https://www.bravotv.com/people/phillip-frankland-lee",
+    "sheldon": "https://www.bravotv.com/people/sheldon-simeon",
+    "shirley": "https://www.bravotv.com/people/shirley-chung",
+    "buddha": "https://husony.com/our-team/",
+    "joe-flamm": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/",
+    "leah": "https://www.chefleahcohen.com/about",
+    "tristen": "https://chswf.org/participants/tristen-epps/",
+    "gabe": "https://www.gabeerales.com/about",
+    "joe-sasto": "https://www.joesasto.com/about",
+    "danny": "https://www.bravotv.com/people/danny-garcia",
+    "cara-stadler": "https://canopyfarms.org/our-team/",
+    "christian": "https://www.foodnetwork.com/profiles/talent/christian-petroni",
+    "kevin-lee": "https://www.foodnetwork.com/profiles/talent/kevin-lee",
+    "claudette": "https://www.bravotv.com/people/claudette-zepeda-wilkins",
+    "harold": "https://www.quellogreenwich.com/",
+    "mei": "https://www.bravotv.com/people/mei-lin",
+    "matt-peters": "https://www.mentorbkb.org/usa_team/2017-2/",
+    "tobias": "https://www.levelman.com/chef-tobias-dorzon-interview/",
+    "tim-love": "https://www.cheftimlove.com/",
+    "adam-greenberg": "https://www.sparrowpizzabar.com/the-chef",
+    "einat": "https://www.chefeinat.com/about-me",
+    "michelle": "https://sobewff.org/personality/bernstein-michelle/",
+    "kaleena": "https://www.bravotv.com/people/kaleena-bliss",
+    "forgione": "https://nycwff.org/personality/marc-forgione/",
+    "aaron-bludorn": "https://www.barbludorn.com/team",
+    "madison": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-30",
+    "crista": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-15",
+    "carlos": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-9",
+    "justin-yu": "https://trexhouston.com/team/",
+    "hosea": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hosea%20Rosenberg%20in%20his%20Top%20Chef%20Season",
+    "hung": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hung%20Huynh%20in%20his%20Top%20Chef%20Season",
+    "ken": "https://www.starchefs.com/profiles/ken-oringer",
+    "meg-bickford": "https://www.starchefs.com/on-the-ground/meg-bickford",
+    "cory-bahr": "https://www.parishrestaurant.com/about"
+  },
   "destinations": {
     "Aberdeen Township, NJ": [
       867.55,
@@ -7046,6 +7219,41 @@
       "location": "Meatpacking Collective, New York, NY · 7 pm ET",
       "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
       "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-01-28",
+      "chef_ids": [
+        "michael-mina"
+      ],
+      "title": "Sun Valley Food & Wine lunch with Michael Mina",
+      "location": "Warfield Alpine Tavern & Grill, Ketchum, ID · 11:30 am MT",
+      "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=0f8ab4b4-cafd-478c-bc19-48ad081ca4b1&target=0f8ab4b4-cafd-478c-bc19-48ad081ca4b1",
+      "timezone": "America/Boise"
+    },
+    {
+      "date": "2027-01-28",
+      "chef_ids": [
+        "britt",
+        "joe-sasto",
+        "jonathon"
+      ],
+      "title": "Britt’s Wild Winter Feast with Britt Rescigno, Joe Sasto, Jonathon Sawyer and guests",
+      "location": "Trail Creek Cabin, Sun Valley, ID · 6:30 pm MT",
+      "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=6f97ff4e-397d-4f15-865d-4f79118c9f02&target=6f97ff4e-397d-4f15-865d-4f79118c9f02",
+      "timezone": "America/Boise"
+    },
+    {
+      "date": "2027-01-30",
+      "chef_ids": [
+        "britt",
+        "lee-anne",
+        "crista",
+        "kaleena"
+      ],
+      "title": "Empower & Savor with Britt Rescigno, Lee Anne Wong, Crista Luedtke, Kaleena Bliss and guests",
+      "location": "Sun Valley, ID · Private dinner · 6:30 pm MT · Sold out at review",
+      "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=715edd72-c876-400d-bff6-85fccd8020ec&target=715edd72-c876-400d-bff6-85fccd8020ec",
+      "timezone": "America/Boise"
     },
     {
       "date": "2027-02",

@@ -173,17 +173,27 @@ def main():
         require(url.scheme == "https" and bool(url.netloc), "Invalid source URL")
     date.fromisoformat(meta["as_of"])
     portraits = meta.get("portraits", {})
-    for chef_id, photo in portraits.items():
+    additional = meta.get("additional_portraits", {})
+    pages = meta.get("photo_pages", {})
+    require(additional.keys() <= portraits.keys(), "Extra photo needs a primary portrait")
+    for chef_id, page in pages.items():
+        require(chef_id in ci and chef_id not in portraits, "Invalid external photo profile")
+        url = urlparse(page)
+        require(url.scheme == "https" and url.hostname, "Invalid photo page")
+    for chef_id, photo in [*portraits.items(), *additional.items()]:
         require(chef_id in ci, "Unknown portrait chef")
         for key in ("url", "source", "license_url"):
             u = urlparse(photo[key])
             require(u.scheme == "https" and bool(u.netloc), "Invalid portrait URL")
         require(all(photo.get(k) for k in ("credit", "license", "changes")), "Missing portrait attribution")
         validate_portrait_license(photo)
+    for chef_id, photo in additional.items():
+        require(photo["url"] != portraits[chef_id]["url"], "Duplicate profile photo")
     points = map_points(venues, affiliations)
     attach_locations(venues, affiliations, points, meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
-             portraits=portraits, destinations=points, news=news, events=events)
+             portraits=portraits, additional_portraits=additional, photo_pages=pages,
+             destinations=points, news=news, events=events)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     require(template.count("__updates.js__") == 1, "Expected one updates script")

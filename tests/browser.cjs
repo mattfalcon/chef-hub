@@ -246,6 +246,14 @@ async function check(page) {
     assert.equal(await page.title(), chef.name + ' — Chef Hub');
     assert.ok(await page.isHidden('.hero'));
     await page.waitForSelector('.profile-portrait .placeholder:visible');
+    const bio = page.locator('.photo-bio a');
+    assert.deepEqual(await bio.evaluateAll(a => a.map(n => n.getAttribute('href'))),
+      data.photo_pages[chef.id] ? [data.photo_pages[chef.id]] : []);
+    if (data.additional_portraits[chef.id]) {
+      await page.click('[data-switch-photo]');
+      await page.waitForSelector('.profile-portrait .placeholder:visible');
+      assert.match(await page.innerText('.photo-nav'), /Photo 2 of 2/);
+    }
     await layout();
     const rows = data.affiliations.filter(a => a.chef_id === chef.id);
     const actual = await page.locator('#profile article').evaluateAll(nodes => nodes.map(n => ({

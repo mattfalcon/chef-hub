@@ -18,6 +18,10 @@ body.on-profile .hero{display:none}
 .monogram img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .monogram.full-frame,.profile-portrait.full-frame img{border-radius:0}
 .monogram.full-frame img{object-fit:contain;background:var(--paper);transform:none}
+.photo-nav{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:8px;font-size:12px}
+.photo-nav button{font:inherit;font-weight:650;color:var(--green);padding:6px 10px;background:var(--paper);border:1px solid var(--line);border-radius:6px;cursor:pointer}
+.photo-nav button:hover{border-color:currentColor}
+.photo-bio{display:inline-block;margin-top:8px;font-size:13px}
 .chef-event{display:grid;gap:5px;line-height:1.4}
 .chef-event .event-label{color:#87622b;font-size:10px;letter-spacing:.45px;text-transform:uppercase;font-weight:700}
 .chef-event strong{font-size:14px}
@@ -118,7 +122,7 @@ body.on-profile .hero{display:none}
 }
 @media(max-width:380px){.results{flex-wrap:wrap}.stats{gap:8px}.stats div{padding-left:8px}}
 __map.css__
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.12</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.13</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
@@ -154,12 +158,19 @@ function cardCredit(p) {
   if (p?.license !== 'GFDL 1.2') return '';
   return `<small class="card-credit">Photo © ${esc(p.credit)} · ${link(p.license_url,p.license)}</small>`;
 }
-function portrait(c, p, initials) {
+function portrait(c, p, initials, second=false) {
   const fallback = `<div class="placeholder" ${p?'hidden':''} aria-hidden="true">${initials}</div>`;
-  if (!p) return `<figure class="profile-portrait">${fallback}</figure>`;
+  if (!p) {
+    const page=d.photo_pages[c.id];
+    return `<figure class="profile-portrait">${fallback}${page?`<div class="photo-bio">${link(page,'View photo & bio')}</div>`:''}</figure>`;
+  }
+  const nav = d.additional_portraits[c.id] ? `<div class="photo-nav">
+    <span aria-live="polite">Photo ${second?2:1} of 2</span>
+    <button type="button" data-switch-photo="${esc(c.id)}" data-next="${second?'first':'second'}">${second?'← Previous':'Next →'}</button>
+  </div>` : '';
   const image = `<img src="${esc(p.url)}" alt="${esc(c.name)}" referrerpolicy="no-referrer">`;
   const photo = flickrPhoto(p) ? `<a ${originalPhoto(p)} aria-label="View ${esc(c.name)} photo on Flickr">${image}</a>` : image;
-  return `<figure class="profile-portrait${fullFrame(p)}">${photo}${fallback}<figcaption>
+  return `<figure class="profile-portrait${fullFrame(p)}">${photo}${fallback}${nav}<figcaption>
     Photo by ${esc(p.credit)} · ${link(p.source,p.title || 'Original file')} · ${link(p.license_url,p.license)} · ${esc(p.changes)}${p.notice?' '+esc(p.notice):''}
     </figcaption></figure>`;
 }
@@ -309,7 +320,7 @@ function showProfile(){
  const a=allLinks(c), p=d.portraits?.[id], initials=esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
  const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
- $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+link(c.source,'Chef or competition source')+(c.tags.includes('America’s Culinary Cup')?' · '+link(cupCast,'Culinary Cup cast'):'')+' <button class="profile-save" data-profile-save="'+esc(id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Saved':'♡ Save chef')+'</button></div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+profileUpdates(id)+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
+ $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+' <button class="profile-save" data-profile-save="'+esc(id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Saved':'♡ Save chef')+'</button></div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+profileUpdates(id)+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(view==='map'){
   const back=$('profile').querySelector('.profile-back');
   back.href=restaurantMap.route();
@@ -323,6 +334,15 @@ $('profile').addEventListener('error', e => {
   (e.target.closest('a') || e.target).hidden = true;
   figure.querySelector('.placeholder').hidden = false;
 },true);
+$('profile').addEventListener('click', e => {
+  const button=e.target.closest('[data-switch-photo]');
+  if(!button) return;
+  const id=button.dataset.switchPhoto, second=button.dataset.next==='second';
+  const photo=second ? d.additional_portraits[id] : d.portraits[id];
+  const figure=button.closest('figure');
+  figure.outerHTML=portrait(chefs.get(id),photo,esc(figure.querySelector('.placeholder').textContent),second);
+  $('profile').querySelector('[data-switch-photo]').focus({preventScroll:true});
+});
 $('profile').addEventListener('click',e=>{const b=e.target.closest('[data-profile-save]');if(!b)return;const id=b.dataset.profileSave;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}showProfile();if(view!=='map'||category==='Saved')render();$('profile').querySelector('[data-profile-save]')?.focus()});
 let returnTo;
 $('directory').addEventListener('click',e=>{
