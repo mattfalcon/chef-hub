@@ -14,7 +14,9 @@ const mobileDirectory = (() => {
       show.add(new Option('All shows & categories',tag));
       continue;
     }
-    const name = tag.startsWith('Top Chef') ? 'Top Chef' :
+    const name = tag.startsWith('Top Chef Masters') ? 'Top Chef Masters' :
+      tag.startsWith('Hell’s Kitchen') ? 'Hell’s Kitchen' :
+      tag.startsWith('Top Chef') ? 'Top Chef' :
       tag.startsWith('TOC') ? 'Tournament of Champions' :
       tag.startsWith('24 in 24') ? '24 in 24' : 'Other categories';
     if (!groups.has(name)) {

@@ -131,9 +131,10 @@ def attach_profiles(chefs, results, social, as_of):
     winners = set()
     for row in results:
         chef, show, season, result = (row[k] for k in ("chef_id", "show", "season", "result"))
-        require(chef in people and show in ("Top Chef", "24 in 24", "The Final Table", "Chopped Champions"),
+        require(chef in people and show in ("Top Chef", "24 in 24", "The Final Table", "Chopped Champions",
+                                           "Hell’s Kitchen", "Top Chef Masters"),
                 "Unknown chef or show")
-        if show in ("The Final Table", "Chopped Champions"):
+        if show not in ("Top Chef", "24 in 24"):
             require(result == "winner", "Only championship wins are tracked for " + show)
         require(re.fullmatch(r"[1-9][0-9]*", season) and result in ("winner", "runner-up"),
                 "Invalid competition result")
@@ -202,6 +203,7 @@ RESERVATION_HOSTS = {
     "Resy": ("resy.com", r"/cities/[a-z0-9-]+/venues/[a-z0-9-]+"),
     "SevenRooms": ("www.sevenrooms.com", r"/(?:explore/[a-z0-9-]+/reservations/create/search|reservations/[a-z0-9-]+)"),
     "Tock": ("www.exploretock.com", r"/[a-z0-9-]+"),
+    "Toast": ("toast.app", r"/r/[a-z0-9-]+"),
     "CAKE": ("book.w8li.st", r"/reservations/[a-z0-9-]+"),
     "Wisely": ("reservations.getwisely.com", r"/[a-z0-9-]+"),
 }
@@ -280,7 +282,7 @@ def attach_guide_notes(venues, affiliations, rows, as_of):
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
     for c in chefs:
-        c["tags"] = c["tags"].split("|")
+        c["tags"] = c["tags"].split("|") if c["tags"] else []
         require(c["featured"] in ("True", "False"), "Invalid featured value")
         c["featured"] = c["featured"] == "True"
     ci, vi = unique(chefs, "id"), unique(venues, "id")
@@ -293,9 +295,15 @@ def main():
         if a["reviewed_on"]:
             date.fromisoformat(a["reviewed_on"])
     meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
+    memorials = set(meta.get("memorials", []))
+    require(memorials <= ci, "Unknown memorial profile")
+    for chef in chefs:
+        if chef["id"] in memorials:
+            chef["memorial"] = True
     awards = read("awards")
     results, social = read("results"), read("instagram")
     attach_profiles(chefs, results, social, meta["as_of"])
+    require(all(c["tags"] for c in chefs), "Each chef needs a category or competition result")
     attach_awards(chefs, venues, awards, meta["as_of"])
     news = updates("news", ci, meta["as_of"])
     events = updates("events", ci, meta["as_of"])

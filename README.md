@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.19 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.20 (development).
 
 ## Run locally
 
@@ -198,10 +198,18 @@ All active filters must match one location. Chef profiles show the complete set 
 
 Maintain [data/dining.csv](data/dining.csv) by venue ID. Separate cuisines and experiences with a vertical bar and put the primary tag first. Use one to four dollar signs or leave the price empty. A separate price source is optional when the dining source supports the estimate. See the [review notes](research/2026-12-30-v018.md) for price bands, evidence and follow-up.
 
-## v0.19 development · Houston and New Orleans guides
+## v0.19 · Houston and New Orleans guides
 
 Open a city guide from the directory or use `#guide/houston` or `#guide/new-orleans`. Filter the local restaurants, pick a restaurant on the Map tab or check Events for appearances and flexible dates. Use **Share guide** on an HTTP preview to copy the current view. File previews keep the local path private.
 
 The guide takes listed branches, chef relationships, awards and appearances from the directory. Edit [guide notes](data/guide_notes.csv) to update dish suggestions and their sources. A new branch in a covered city appears automatically, even before a note is written. City introductions and the order of the first three restaurants are in [guides.js](guides.js).
 
 [Review notes](research/2026-12-30-v019.md) cover the new tournament stamps, pricing and map limitations, and guide maintenance.
+
+## v0.20 development · Chicago, New York and two new winner filters
+
+Open [Chicago](index.html#guide/chicago) or [New York](index.html#guide/new-york). Switch cities with the menu above the skyline. Switching clears local selections and keeps the original directory search. The New York guide includes Manhattan and Brooklyn. The directory still lists Brooklyn separately.
+
+Choose **Hell’s Kitchen winner** or **Top Chef Masters winner**. Each profile links its season stamp to a source. The [competition results](data/results.csv) supply these categories automatically, so a chef with only a sourced win can leave the tags column blank. Keep Masters results separate from Top Chef.
+
+[Review notes](research/2026-12-30-v020.md) explain competition coverage, restaurant sourcing and Chicago Restaurant Week.

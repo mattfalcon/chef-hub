@@ -8,7 +8,13 @@
 #guideLinks a[href="#guide/new-orleans"],#guideHub[data-city-guide="new-orleans"] .guide-banner{
   background:linear-gradient(110deg,#f5e8d1,#ecd1b5)
 }
-#guideLinks a{padding:0 10px 0 24px;font:clamp(22px,2.2vw,32px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a[href="#guide/chicago"],#guideHub[data-city-guide="chicago"] .guide-banner{
+  background:linear-gradient(110deg,#deebef,#bcd8e3)
+}
+#guideLinks a[href="#guide/new-york"],#guideHub[data-city-guide="new-york"] .guide-banner{
+  background:linear-gradient(110deg,#f2e4df,#e1cbd2)
+}
+#guideLinks a{padding:0 10px 0 16px;font:clamp(20px,1.65vw,26px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
 #guideLinks small,.guide-kicker,.guide-date small{
@@ -24,6 +30,7 @@
   display:flex;align-items:center;gap:10px
 }
 .guide-top,.guide-tools{justify-content:space-between}
+.guide-top{margin-bottom:10px}
 .guide-top a,#guideTabs a,.guide-calendar a,#guideHub button:not(.trip-add){
   display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:14px;font-weight:650
 }
@@ -42,6 +49,7 @@
 #guideShare{flex-wrap:wrap;margin-bottom:14px;font-size:13px}
 #guideShare input{min-width:180px;flex:1}
 #guideHub select{font-size:14px;min-width:0;min-height:44px;width:100%}
+#guideHub #guideCity{width:auto;max-width:55%}
 .guide-filters select{max-width:226px}
 #guideCount:not(:empty),.guide-caption{font-size:13px;color:#626954;margin:10px 0 16px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -70,6 +78,12 @@
 .guide-date small{margin-top:5px;letter-spacing:1px}
 .guide-actions{flex-wrap:wrap;justify-content:flex-end}
 .guide-actions .source{font-size:14px}
+@media(min-width:1001px){
+ #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+ #guideLinks a{min-height:80px}
+ #guideLinks .skyline{width:42%}
+ #guideLinks b{display:none}
+}
 @media(max-width:1000px){
  .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .guide-event{grid-template-columns:120px 1fr}
@@ -109,7 +123,8 @@
  .guide-grid{grid-template-columns:minmax(0,1fr)}
  .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
  #guideLinks .skyline{display:none}
- #guideLinks a{padding:9px 7px 10px 11px}
+ #guideLinks a{padding:6px 7px 6px 11px;min-height:44px}
+ #guideLinks small{display:none}
 }
 @media(max-width:480px){
  .guide-banner{padding:16px 15px 12px}
