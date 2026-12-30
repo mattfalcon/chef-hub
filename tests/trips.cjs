@@ -56,6 +56,8 @@ async function run(browser){
   assert.equal(await p.inputValue('[data-visit="v-jun"]'),'2027-01-18');
   assert.equal(await p.innerText('.trip-banner h2'),'Private weekend <TX> & LA');
   assert.equal(await p.locator('.trip-stop h3').first().innerText(),'Jūn');
+  assert.match(await p.locator('.trip-stop').first().locator('.dining-info').innerText(),/Latin American/);
+  assert.equal(await p.locator('.trip-stop:has-text("Buboy") .dining-info').count(),0);
   assert.match(await p.innerText('#tripsHub'),/United Cardmembers only/);
   assert.deepEqual(await p.locator('#tripsHub .reserve-link').evaluateAll(links=>links.map(a=>a.href)),
     ['https://www.opentable.com/restaurant/profile/1250380','https://resy.com/cities/new-orleans-la/venues/peche']);

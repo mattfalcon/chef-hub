@@ -1950,6 +1950,21 @@
         "url": "https://www.wyeoaktavern.com/reserve",
         "source": "https://www.wyeoaktavern.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/wye-oak-tavern-frederick",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -1972,6 +1987,20 @@
         "url": "https://www.opentable.com/restaurant/profile/341935",
         "source": "https://www.opentable.com/restaurant/profile/341935",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/341935",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2008,6 +2037,18 @@
         "url": "https://resy.com/cities/dallas-fort-worth-tx/venues/duchess-tx",
         "source": "https://www.duchessatthenobleman.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/dallas-fort-worth-tx/venues/duchess-tx",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Bar seating"
+        ]
       }
     },
     {
@@ -2030,6 +2071,19 @@
         "url": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
         "source": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2052,6 +2106,19 @@
         "url": "https://www.chauhannashville.com/reservations",
         "source": "https://www.chauhannashville.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/chauhan-ale-and-masala-house",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Indian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch"
+        ]
       }
     },
     {
@@ -2088,6 +2155,20 @@
         "url": "https://www.opentable.com/r/scopa-italian-roots-marina-del-rey",
         "source": "https://scopaitalianroots.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/scopa-italian-roots-marina-del-rey",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2110,6 +2191,18 @@
         "url": "https://www.opentable.com/r/black-market-liquor-and-bar-studio-city",
         "source": "https://blackmarketliquorbar.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/black-market-liquor-and-bar-studio-city",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -2132,6 +2225,18 @@
         "url": "https://www.opentable.com/r/dama-los-angeles",
         "source": "https://damafashiondistrict.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/dama-los-angeles",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Latin American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -2154,6 +2259,20 @@
         "url": "https://www.opentable.com/r/girl-and-the-goat-reservations-chicago",
         "source": "https://www.girlandthegoat.com/chicago",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/girl-and-the-goat-reservations-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Small plates",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2176,6 +2295,23 @@
         "url": "https://www.opentable.com/restaurant/profile/1099237",
         "source": "https://www.girlandthegoat.com/los-angeles",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1099237",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Small plates",
+          "Brunch",
+          "Outdoor dining",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2198,6 +2334,20 @@
         "url": "https://www.opentable.com/r/little-goat-southport-chicago",
         "source": "https://www.opentable.com/r/little-goat-southport-chicago",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/little-goat-southport-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Breakfast",
+          "Brunch"
+        ]
       }
     },
     {
@@ -2220,6 +2370,21 @@
         "url": "https://duckduckgoatchicago.com/reservation",
         "source": "https://duckduckgoatchicago.com/contact",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/duck-duck-goat-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Chinese"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Dim sum",
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2242,6 +2407,21 @@
         "url": "https://www.cabrachicago.com/reservation",
         "source": "https://www.cabrachicago.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/cabra-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Peruvian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -2264,6 +2444,20 @@
         "url": "https://www.sevenrooms.com/explore/valleygoat/reservations/create/search",
         "source": "https://www.valleygoatsv.com/contact",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/valley-goat-sunnyvale",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Californian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2286,6 +2480,22 @@
         "url": "https://www.opentable.com/restaurant/profile/16159",
         "source": "https://parkhyattaviara.com/resort-dining/ember-and-rye/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/16159",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2308,6 +2518,21 @@
         "url": "https://www.opentable.com/r/four-flamingos-a-richard-blais-florida-kitchen-orlando",
         "source": "https://fourflamingosorlando.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/four-flamingos-a-richard-blais-florida-kitchen-orlando",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -2330,6 +2555,24 @@
         "url": "https://www.opentable.com/restaurant/profile/1381171",
         "source": "https://www.opentable.com/restaurant/profile/1381171",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/1381171",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Californian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2352,6 +2595,19 @@
         "url": "https://resy.com/cities/atlanta-ga/venues/gunshow",
         "source": "https://resy.com/cities/atlanta-ga/venues/gunshow",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/atlanta-ga/venues/gunshow",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Small plates",
+          "Cocktails"
+        ]
       }
     },
     {
@@ -2374,6 +2630,20 @@
         "url": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
         "source": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American",
+          "Seafood"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -2396,6 +2666,19 @@
         "url": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
         "source": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Burgers",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -2418,6 +2701,19 @@
         "url": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
         "source": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -2447,6 +2743,20 @@
         "url": "https://www.exploretock.com/tfl/",
         "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
+        "price_source": "https://guide.michelin.com/en/california/yountville/restaurant/the-french-laundry",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -2476,6 +2786,20 @@
         "url": "https://www.exploretock.com/perse",
         "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
+        "price_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/per-se",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -2505,6 +2829,19 @@
         "url": "https://www.opentable.com/r/alinea",
         "source": "https://www.alinearestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/alinea",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -2534,6 +2871,19 @@
         "url": "https://resy.com/cities/new-york-ny/venues/daniel",
         "source": "https://www.danielnyc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/daniel",
+        "price_source": "https://www.danielnyc.com/cuisine/tasting-menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -2563,6 +2913,19 @@
         "url": "https://resy.com/cities/new-york-ny/venues/le-pavillon",
         "source": "https://www.lepavillonnyc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/le-pavillon",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
       }
     },
     {
@@ -2585,6 +2948,19 @@
         "url": "https://resy.com/cities/new-york-ny/venues/la-tete-dor",
         "source": "https://www.latetedorbydaniel.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/la-tete-dor",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Live fire"
+        ]
       }
     },
     {
@@ -2614,6 +2990,19 @@
         "url": "https://resy.com/cities/new-york-ny/venues/huso-nyc",
         "source": "https://husony.com/contact-us/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/huso-nyc",
+        "price_source": "https://husony.com/tasting-menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
       }
     },
     {
@@ -2636,6 +3025,20 @@
         "url": "https://www.opentable.com/restaurant/profile/1012651",
         "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1012651",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Happy hour",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -2658,6 +3061,21 @@
         "url": "https://www.opentable.com/r/canoehouse-reservations-kamuela",
         "source": "https://auberge.com/mauna-lani/dine/canoe-house/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/canoehouse-reservations-kamuela",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Japanese",
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2687,6 +3105,19 @@
         "url": "https://freighthousefood.com/reservations/",
         "source": "https://freighthousefood.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://freighthousefood.com/",
+        "price_source": "https://freighthousefood.com/menu/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Southern",
+          "American"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -2709,6 +3140,25 @@
         "url": "https://www.opentable.com/restaurant/profile/1250380",
         "source": "https://www.opentable.com/restaurant/profile/1250380",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1250380",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Asian",
+          "Latin American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Small plates",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2738,6 +3188,18 @@
         "url": "https://www.exploretock.com/fiammasunvalley/",
         "source": "https://fiammasunvalley.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://fiammasunvalley.com/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Live fire"
+        ]
       }
     },
     {
@@ -2760,6 +3222,20 @@
         "url": "https://www.opentable.com/r/fox-and-the-knife-reservations-south-boston",
         "source": "https://www.foxandtheknife.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/fox-and-the-knife-reservations-south-boston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -2776,6 +3252,21 @@
         "precision": "venue",
         "pin_source": "https://directindex.org/r/barvolpe.com",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/bar-volpe-boston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -2798,6 +3289,21 @@
         "url": "https://www.opentable.com/r/elmina-reservations-washington",
         "source": "https://www.elminarestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/elmina-reservations-washington",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "West African"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Tasting menu",
+          "Brunch",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2820,6 +3326,19 @@
         "url": "https://resy.com/cities/new-york-ny/venues/goosefeather",
         "source": "https://www.goosefeatherny.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/goosefeather",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Chinese",
+          "Cantonese"
+        ],
+        "experiences": [
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2836,6 +3355,19 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.dragontigernoodle.com/",
+        "price_source": "https://toast.app/r/dragon-tiger-noodle-summerlin-750-s-rampart-blvd-ste-11",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ramen",
+          "Asian"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -2858,6 +3390,19 @@
         "url": "https://book.w8li.st/reservations/kbc",
         "source": "https://www.eatkbc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.eatkbc.com/",
+        "price_source": "https://restaurantguru.com/KBC-Dothan/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Southern",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -2880,6 +3425,21 @@
         "url": "https://www.blackbelly.com/reservations",
         "source": "https://www.blackbelly.com/home-boulder",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/blackbelly-market",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2902,6 +3462,18 @@
         "url": "https://www.morsoboulder.com/reservation",
         "source": "https://www.morsoboulder.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.morsoboulder.com/",
+        "price_source": "https://www.morsoboulder.com/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -2931,6 +3503,23 @@
         "url": "https://www.sevenrooms.com/explore/rosemary/reservations/create/search/",
         "source": "https://www.rosemarychicago.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/rose-mary-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Croatian",
+          "Italian",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2953,6 +3542,19 @@
         "url": "https://www.sevenrooms.com/explore/stubbornseed/reservations/create/search/",
         "source": "https://www.stubbornseed.com/miami",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.stubbornseed.com/miami",
+        "price_source": "https://www.stubbornseed.com/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -2975,6 +3577,19 @@
         "url": "https://www.sevenrooms.com/explore/stubbornseedlv/reservations/create/search/",
         "source": "https://www.stubbornseed.com/las-vegas",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.stubbornseed.com/las-vegas",
+        "price_source": "https://www.stubbornseed.com/las-vegas-menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -2997,6 +3612,20 @@
         "url": "https://www.opentable.com/restaurant/profile/265018",
         "source": "https://www.opentable.com/restaurant/profile/265018",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/265018",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Chinese",
+          "Asian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -3019,6 +3648,19 @@
         "url": "https://www.opentable.com/restaurant/profile/349300",
         "source": "https://www.esterev.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/349300",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3041,6 +3683,19 @@
         "url": "https://www.exploretock.com/lonesome-dove-fort-worth",
         "source": "https://www.lonesomedovefortworth.com/hours-location",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/lonesome-dove-western-bistro-fort-worth",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -3063,6 +3718,19 @@
         "url": "https://www.exploretock.com/lonesome-dove-austin",
         "source": "https://www.lonesomedoveaustin.com/hours-location",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/lonesome-dove-western-bistro-austin",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -3085,6 +3753,19 @@
         "url": "https://www.opentable.com/restaurant/profile/1474669",
         "source": "https://www.mahtokc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1474669",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Korean"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -3107,6 +3788,22 @@
         "url": "https://www.opentable.com/r/hawkeye-and-huckleberry-lounge-bend",
         "source": "https://www.hawkeyeandhuckleberrylounge.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/hawkeye-and-huckleberry-lounge-bend",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3129,6 +3826,18 @@
         "url": "https://resy.com/cities/old-bridge-nj/venues/heirloom-kitchen",
         "source": "https://www.heirloomkitchen.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/old-bridge-nj/venues/heirloom-kitchen",
+        "price_source": "https://www.heirloomkitchen.com/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3145,6 +3854,19 @@
         "precision": "venue",
         "pin_source": "https://smokedby.ai/browse/salt-lake-city/pretty-bird",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://prettybirdchicken.com/",
+        "price_source": "https://order.prettybirdchicken.com/menu/pretty-bird-hot-chicken-downtown-146-s-regent-street",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Fried chicken",
+          "American"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -3167,6 +3889,18 @@
         "url": "https://www.opentable.com/restaurant/profile/112261",
         "source": "https://www.butterrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/112261",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -3189,6 +3923,23 @@
         "url": "https://www.opentable.com/restaurant/profile/1273309",
         "source": "https://www.opentable.com/restaurant/profile/1273309",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1273309",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3205,6 +3956,20 @@
         "precision": "venue",
         "pin_source": "https://ramenhood.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://ramenhood.com/",
+        "price_source": "https://ramenhood.com/menu-1",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ramen",
+          "Japanese",
+          "Vegan"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -3227,6 +3992,20 @@
         "url": "https://www.opentable.com/r/roots-southern-table-reservations-farmers-branch",
         "source": "https://www.rootssoutherntable.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/roots-southern-table-reservations-farmers-branch",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Southern",
+          "Soul food"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -3249,6 +4028,18 @@
         "url": "https://www.opentable.com/r/radici-farmers-branch",
         "source": "https://www.radiciwoodfiredgrill.com/farmers-branch",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/radici-farmers-branch",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3271,6 +4062,20 @@
         "url": "https://www.sevenrooms.com/explore/sushibyscratchaustin/reservations/create/search/",
         "source": "https://www.sushibyscratchrestaurants.com/austin",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.sushibyscratchrestaurants.com/austin",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3293,6 +4098,20 @@
         "url": "https://www.sevenrooms.com/explore/sushibyscratchcedarcreek/reservations/create/search/",
         "source": "https://www.sushibyscratchrestaurants.com/cedarcreek",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.sushibyscratchrestaurants.com/cedarcreek",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3315,6 +4134,19 @@
         "url": "https://resy.com/cities/new-york-ny/venues/balaboosta",
         "source": "https://www.balaboostanyc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/balaboosta",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Middle Eastern"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Cocktails"
+        ]
       }
     },
     {
@@ -3331,6 +4163,18 @@
         "precision": "venue",
         "pin_source": "https://steller.co/p/boon-eat--3tfT2cZDcbMUUJn29jZAKHk",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://eatatboon.com/",
+        "price_source": "https://eatatboon.com/dinner/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Californian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3353,6 +4197,19 @@
         "url": "https://reservations.getwisely.com/sparrow",
         "source": "https://www.sparrowpizzabar.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.sparrowpizzabar.com/",
+        "price_source": "https://order.sparrowpizzabar.com/order",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Pizza",
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3375,6 +4232,22 @@
         "url": "https://www.pigandkhao.com/uwsreservations",
         "source": "https://www.pigandkhao.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/pig-and-khao-uws-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Thai",
+          "Filipino",
+          "Asian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -3404,6 +4277,19 @@
         "url": "https://resy.com/cities/portland-or/venues/kann",
         "source": "https://kannrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/portland-or/venues/kann",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Haitian"
+        ],
+        "experiences": [
+          "Family style",
+          "Live fire"
+        ]
       }
     },
     {
@@ -3420,6 +4306,18 @@
         "precision": "venue",
         "pin_source": "https://www.tinroofmaui.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.tinroofmaui.com/",
+        "price_source": "https://toast.app/r/tinroof/order",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Hawaiian"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -3442,6 +4340,20 @@
         "url": "https://www.opentable.com/r/610-magnolia-louisville",
         "source": "https://610magnolia.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/610-magnolia-louisville",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Southern"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3464,6 +4376,18 @@
         "url": "https://resy.com/cities/new-york-ny/venues/marc-forgione",
         "source": "https://www.marcforgione.com/location/marc-forgione/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/marc-forgione",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -3493,6 +4417,19 @@
         "url": "https://www.opentable.com/r/atelier-crenn",
         "source": "https://www.ateliercrenn.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/atelier-crenn",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3509,6 +4446,19 @@
         "precision": "venue",
         "pin_source": "https://www.atlasobscura.com/places/good-hot-fish",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.goodhotfish.com/",
+        "price_source": "https://www.goodhotfish.com/menu/main/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood",
+          "Southern"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -3531,6 +4481,19 @@
         "url": "https://www.thelovelylita.com/make-a-reservation",
         "source": "https://www.thelovelylita.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.thelovelylita.com/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Spanish",
+          "Portuguese"
+        ],
+        "experiences": [
+          "Live fire"
+        ]
       }
     },
     {
@@ -3553,6 +4516,19 @@
         "url": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
         "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
       }
     },
     {
@@ -3575,6 +4551,21 @@
         "url": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
         "source": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "French"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3597,6 +4588,21 @@
         "url": "https://www.opentable.com/restaurant/profile/185596",
         "source": "https://www.morimotoasia.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/185596",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Asian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3619,6 +4625,22 @@
         "url": "https://www.redroosterharlem.com/reservations",
         "source": "https://www.redroosterharlem.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/red-rooster-harlem-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Soul food"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -3648,6 +4670,20 @@
         "url": "https://resy.com/cities/new-york-ny/venues/le-bernardin",
         "source": "https://www.le-bernardin.com/reservations/hours-and-information",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/le-bernardin",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3677,6 +4713,19 @@
         "url": "https://www.opentable.com/restaurant/profile/14410",
         "source": "https://www.opentable.com/restaurant/profile/14410",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/14410",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3699,6 +4748,19 @@
         "url": "https://www.sevenrooms.com/explore/bourbonsteaksanfrancisco/reservations/create/search",
         "source": "https://www.bourbonsteak.com/location/san-francisco/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1434214",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3721,6 +4783,20 @@
         "url": "https://resy.com/cities/new-york-ny/venues/barbuto",
         "source": "https://www.barbutonyc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/barbuto",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -3743,6 +4819,19 @@
         "url": "https://www.sevenrooms.com/explore/barbutobrooklyn/reservations/create/search",
         "source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/barbuto-brooklyn",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Californian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3765,6 +4854,21 @@
         "url": "https://www.opentable.com/r/gwen-reservations-los-angeles",
         "source": "https://www.gwenla.com/contact",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/gwen-reservations-los-angeles",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3794,6 +4898,21 @@
         "url": "https://www.opentable.com/restaurant/profile/4374",
         "source": "https://pressnapavalley.com/food/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/4374",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Californian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Tasting menu",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -3810,6 +4929,18 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://under-study.com/about/",
+        "price_source": "https://under-study.com/cafe/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Californian"
+        ],
+        "experiences": [
+          "Café"
+        ]
       }
     },
     {
@@ -3832,6 +4963,22 @@
         "url": "https://www.eatjoon.com/reservations",
         "source": "https://www.eatjoon.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/joon-vienna",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Persian",
+          "Middle Eastern",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -3854,6 +5001,21 @@
         "url": "https://www.opentable.com/r/anelya-reservations-chicago",
         "source": "https://www.anelyarestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/anelya-reservations-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ukrainian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3870,6 +5032,19 @@
         "precision": "venue",
         "pin_source": "https://poiexplorer.com/north-america/united-states/illinois/cook-county/chicago/avondale/food/parachute-n3652967808",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.parachute-hifi.com/",
+        "price_source": "https://www.axios.com/local/chicago/2024/09/17/parachute-restaurant-reopens",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Korean"
+        ],
+        "experiences": [
+          "Small plates",
+          "Cocktails"
+        ]
       }
     },
     {
@@ -3892,6 +5067,19 @@
         "url": "https://www.sevenrooms.com/explore/hugos/reservations/create/search/",
         "source": "https://www.hugosrestaurant.net/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.hugosrestaurant.net/",
+        "price_source": "https://www.hugosrestaurant.net/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Brunch",
+          "Live fire"
+        ]
       }
     },
     {
@@ -3914,6 +5102,19 @@
         "url": "https://www.sevenrooms.com/explore/caracol/reservations/create/search/",
         "source": "https://www.caracol.net/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.caracol.net/",
+        "price_source": "https://www.caracol.net/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican",
+          "Seafood"
+        ],
+        "experiences": [
+          "Brunch"
+        ]
       }
     },
     {
@@ -3936,6 +5137,19 @@
         "url": "https://www.sevenrooms.com/explore/xochi/reservations/create/search/",
         "source": "https://www.xochihouston.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.xochihouston.com/",
+        "price_source": "https://www.xochihouston.com/menus/dinner",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Brunch",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3958,6 +5172,18 @@
         "url": "https://trexhouston.com/reservations/",
         "source": "https://trexhouston.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://trexhouston.com/",
+        "price_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/theodore-rex",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -3980,6 +5206,22 @@
         "url": "https://www.opentable.com/r/bludorn-houston",
         "source": "https://www.opentable.com/r/bludorn-houston",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/bludorn-houston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4002,6 +5244,19 @@
         "url": "https://www.opentable.com/r/navy-blue-houston",
         "source": "https://www.opentable.com/r/navy-blue-houston",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/navy-blue-houston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
       }
     },
     {
@@ -4024,6 +5279,21 @@
         "url": "https://www.opentable.com/r/the-blind-goat-spring-branch-houston",
         "source": "https://www.theblindgoat.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/the-blind-goat-spring-branch-houston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Vietnamese"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4053,6 +5323,20 @@
         "url": "https://resy.com/cities/new-orleans-la/venues/emerils",
         "source": "https://emerilsrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-orleans-la/venues/emerils",
+        "price_source": "https://www.theinfatuation.com/new-orleans/reviews/emerils",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Creole",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -4075,6 +5359,23 @@
         "url": "https://www.opentable.com/r/compere-lapin-reservations-new-orleans",
         "source": "https://comperelapin.com/reservations.html",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/compere-lapin-reservations-new-orleans",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Caribbean",
+          "French",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4097,6 +5398,19 @@
         "url": "https://toupsmeatery.com/reservations/",
         "source": "https://toupsmeatery.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://toupsmeatery.com/",
+        "price_source": "https://www.opentable.com/toups-meatery",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Cajun",
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4119,6 +5433,19 @@
         "url": "https://resy.com/cities/new-orleans-la/venues/cochon",
         "source": "https://cochonrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-orleans-la/venues/cochon",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Cajun",
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4141,6 +5468,19 @@
         "url": "https://resy.com/cities/new-orleans-la/venues/herbsaint-bar-and-restaurant",
         "source": "https://herbsaint.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-orleans-la/venues/herbsaint-bar-and-restaurant",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Southern"
+        ],
+        "experiences": [
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4163,6 +5503,20 @@
         "url": "https://www.exploretock.com/commanderspalace",
         "source": "https://www.commanderspalace.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.commanderspalace.com/",
+        "price_source": "https://www.commanderspalace.com/menus",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Creole",
+          "Southern"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Brunch"
+        ]
       }
     },
     {
@@ -4185,6 +5539,19 @@
         "url": "https://resy.com/cities/monroe-la/venues/parish-restaurant-and-bar",
         "source": "https://www.parishrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/monroe-la/venues/parish-restaurant-and-bar",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Southern"
+        ],
+        "experiences": [
+          "Live fire"
+        ]
       }
     },
     {
@@ -4221,6 +5588,21 @@
         "url": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
         "source": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4243,6 +5625,21 @@
         "url": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
         "source": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "French"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -4265,6 +5662,19 @@
         "url": "https://www.opentable.com/restaurant/profile/1550950",
         "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/delmonico-steakhouse.restaurant.html",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1550950",
+        "price_source": "https://www.delmonicosteakhouseneworleans.com/menus/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
       }
     },
     {
@@ -4287,6 +5697,20 @@
         "url": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
         "source": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Creole",
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4317,6 +5741,19 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://www.highstreetplace.com/food-and-beverage/bubble-bath-2/",
+        "price_source": "https://www.bubblebathboston.com/hsp-nibbles",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Wine bar",
+          "Small plates"
+        ]
       }
     },
     {
@@ -4339,6 +5776,18 @@
         "url": "https://resy.com/cities/philadelphia-pa/venues/lark-bala-cynwyd",
         "source": "https://www.larkpa.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/philadelphia-pa/venues/lark-bala-cynwyd",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Bar seating"
+        ]
       }
     },
     {
@@ -4361,6 +5810,20 @@
         "url": "https://www.opentable.com/restaurant/profile/1402141",
         "source": "https://www.opentable.com/restaurant/profile/1402141",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1402141",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Chinese",
+          "Asian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4383,6 +5846,21 @@
         "url": "https://www.opentable.com/r/koko-head-cafe-honolulu",
         "source": "https://www.kokoheadcafe.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/koko-head-cafe-honolulu",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Hawaiian",
+          "Asian",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
       }
     },
     {
@@ -4405,6 +5883,23 @@
         "url": "https://www.amadarestaurant.com/reservations/",
         "source": "https://www.amadarestaurant.com/amada-philadelphia/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/amada-phl-philadelphia",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Spanish"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Small plates",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4427,6 +5922,18 @@
         "url": "https://resy.com/cities/new-york-ny/venues/marc179",
         "source": "https://chefmarcmurphy.com/marc-179",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/marc179",
+        "price_source": "https://chefmarcmurphy.com/blog/marc179-press",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French"
+        ],
+        "experiences": [
+          "Pop-up"
+        ]
       }
     },
     {
@@ -4443,6 +5950,19 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/marshall-ca/accommodation/nicks-cove-petaluma",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.nickscove.com/contact",
+        "price_source": "https://www.opentable.com/r/nicks-cove",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood",
+          "Californian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4459,6 +5979,18 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.pomelofl.com/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Asian"
+        ],
+        "experiences": [
+          "Cocktails"
+        ]
       }
     },
     {
@@ -4481,6 +6013,20 @@
         "url": "https://www.sevenrooms.com/reservations/paofaena",
         "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/pao-by-paul-qui-faena-hotel-miami-beach",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Asian",
+          "Filipino"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4503,6 +6049,22 @@
         "url": "https://www.cindysrooftop.com/menu#reservation",
         "source": "https://cindysrooftop.com/contact",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/cindys-rooftop-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4519,6 +6081,19 @@
         "precision": "property",
         "pin_source": "https://mapcarta.com/W493745500",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.pennentertainment.com/lauberge-lake-charles/dining/johnny-sanchez",
+        "price_source": "https://www.llakecharles.com/-/media/png/midwest/lauberge-lake-charles/pdfs/dining/johnny-sanchez/proof-new-weekend-dinner-menu-jan-2025-converted.pdf#page=1",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Breakfast"
+        ]
       }
     },
     {
@@ -4541,6 +6116,23 @@
         "url": "https://www.opentable.com/r/siena-tavern-reservations-chicago",
         "source": "https://www.sienatavern.com/location/siena-tavern/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/siena-tavern-reservations-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4563,6 +6155,19 @@
         "url": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
         "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Japanese",
+          "Ramen"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4585,6 +6190,20 @@
         "url": "https://www.toro-restaurant.com/reservations",
         "source": "https://www.toro-restaurant.com/hours-location-index",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/toro-boston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Spanish"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Small plates",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4607,6 +6226,20 @@
         "url": "https://www.cafelatrova.com/reservations/",
         "source": "https://www.cafelatrova.com/about/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/cafe-la-trova-miami",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Cuban",
+          "Latin American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -4629,6 +6262,20 @@
         "url": "https://www.opentable.com/r/the-americano-atlanta",
         "source": "https://www.theamericanoatlanta.com/home",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/the-americano-atlanta",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4651,6 +6298,21 @@
         "url": "https://www.bordergrill.com/reservations",
         "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/border-grill-mandalay-bay",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican",
+          "Latin American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4667,6 +6329,19 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://regattagrove.com/culinary-lineup",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Fried chicken",
+          "Southern"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -4689,6 +6364,18 @@
         "url": "https://www.sevenrooms.com/explore/angelineborgata/reservations/create/search",
         "source": "https://www.sevenrooms.com/explore/angelineborgata/reservations/create/search",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -4705,6 +6392,19 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.dragontigernoodle.com/",
+        "price_source": "https://www.seamless.com/menu/dragon-tiger-noodle-co--3578-st-rose-pkwy-101-henderson/2672476",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ramen",
+          "Asian"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -4721,6 +6421,19 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.dragontigernoodle.com/",
+        "price_source": "https://www.grubhub.com/restaurant/dragon-tiger-noodle-co-6580-s-rainbow-blvd-las-vegas/3317622",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ramen",
+          "Asian"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -4737,6 +6450,19 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://www.victorysocialeatery.com/risethyme/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Café",
+          "Breakfast"
+        ]
       }
     },
     {
@@ -4759,6 +6485,19 @@
         "url": "https://www.barroccony.com/reservations/",
         "source": "https://www.barroccony.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/bar-rocco-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4781,6 +6520,23 @@
         "url": "https://www.ellason2nd.com/reservations/",
         "source": "https://www.ellason2nd.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/ellas-on-2nd-nashville-tn",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4803,6 +6559,19 @@
         "url": "https://www.opentable.com/restaurant/profile/1536913",
         "source": "https://www.alphabetpalisades.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1536913",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4819,6 +6588,19 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://eatatovereasy.com/locations/scottsdale",
+        "price_source": "https://toast.app/r/over-easy-scottsdale/order",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Breakfast",
+          "Brunch"
+        ]
       }
     },
     {
@@ -4835,6 +6617,19 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://www.bumblebirdsdc.com/",
+        "price_source": "https://washingtonian.com/2026/05/22/reivew-chicken-spots-bumblebirds-and-little-engine-dc/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Fried chicken",
+          "American"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -4851,6 +6646,19 @@
         "precision": "property",
         "pin_source": "https://mapcarta.com/26610212",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.flysfo.com/passengers/shop-dine-relax/cat-cora",
+        "price_source": "https://restaurantguru.com/Cat-Cora-San-Francisco",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mediterranean",
+          "American"
+        ],
+        "experiences": [
+          "Airport dining"
+        ]
       }
     },
     {
@@ -4929,6 +6737,21 @@
         "url": "https://www.opentable.com/r/1123-miami-reservations-miami",
         "source": "https://www.1123miami.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/1123-miami-reservations-miami",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "West African",
+          "Asian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4959,6 +6782,18 @@
         "precision": "property",
         "pin_source": "https://mapcarta.com/W1241492462",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.san.org/shop-dine/?location=terminal-1&type=dine",
+        "price_source": "https://northcountysd.com/san-diego-airports-new-terminal-1-serves-up-local-flavor-with-just-one-golden-arches-exception/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Airport dining"
+        ]
       }
     },
     {
@@ -5030,6 +6865,19 @@
         "url": "https://resy.com/cities/charleston-sc/venues/sorelle",
         "source": "https://resy.com/cities/charleston-sc/venues/sorelle",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/charleston-sc/venues/sorelle",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Brunch",
+          "Family style"
+        ]
       }
     },
     {
@@ -5052,6 +6900,24 @@
         "url": "https://redroosterovertown.getbento.com/reservations-redroosterovertown",
         "source": "https://redroosterovertown.getbento.com/reservations-redroosterovertown",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/red-rooster-overtown-miami",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -5207,6 +7073,19 @@
         "url": "https://www.sevenrooms.com/explore/quello/reservations/create/search/",
         "source": "https://www.quellogreenwich.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.quellogreenwich.com/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -5229,6 +7108,21 @@
         "url": "https://www.opentable.com/r/bourbon-steak-washington-dc-washington",
         "source": "https://www.bourbonsteak.com/location/washington-dc/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/bourbon-steak-washington-dc-washington",
+        "price_source": "https://www.bourbonsteakdc.com/menu/dinner/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -5251,6 +7145,20 @@
         "url": "https://www.sevenrooms.com/explore/bourbonsteaknewyork/reservations/create/search",
         "source": "https://www.bourbonsteak.com/location/new-york/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/bourbon-steak-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
       }
     },
     {
@@ -5280,6 +7188,22 @@
         "url": "https://www.sevenrooms.com/explore/warfield/reservations/create/search",
         "source": "https://dinewarfield.com/contact/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/warfield-distillery-and-brewery",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brewpub",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -5323,6 +7247,18 @@
         "url": "https://resy.com/cities/new-york-ny/venues/empellon",
         "source": "https://www.empellon.com/restaurants/empellon/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/empellon",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Cocktails"
+        ]
       }
     },
     {
@@ -5345,6 +7281,19 @@
         "url": "https://resy.com/cities/new-orleans-la/venues/peche",
         "source": "https://www.pecherestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-orleans-la/venues/peche",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Live fire"
+        ]
       }
     }
   ],

@@ -507,6 +507,26 @@ nav .eyebrow{margin-left:auto}
  .trip-nav svg{display:none}
 }
 
+.dining-info{font-size:13px;line-height:1.5;color:#385d46;margin:4px 0}
+.price-tier{font-weight:750;letter-spacing:.04em;color:#294e39}
+.dining-sources{display:flex;gap:3px 14px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted);margin:4px 0 10px}
+.dining-sources a{color:#385d46;text-underline-offset:3px}
+#priceGuide{font-size:13px;color:var(--muted);margin:8px 0}
+.trip-map #priceGuide{display:none}
+@media(min-width:761px){
+ .bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .bar .search{grid-column:span 3;min-width:0}
+ .bar :is(select,input,button){min-width:0;width:100%;height:46px}
+ .bar select{font-size:14px;padding-inline:9px}
+ .bar select:has(option:checked:not([value=""],[value="all"],[value="featured"])){
+   border-color:#63816a;background-color:#eef3e9;color:var(--green);font-weight:600
+ }
+ .bar #clear{grid-column:-2/-1}
+}
+@media(min-width:1100px){
+ .bar{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+
 .dining-actions{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;flex-basis:100%}
 .reserve-link{display:inline-flex;align-items:center;justify-content:center;min-height:35px;padding:6px 13px;border-radius:22px;background:var(--green);color:#fffdf8;font-size:13px;font-weight:600;text-decoration:none}
 .reserve-link:hover{background:#385d46}
@@ -521,7 +541,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.17</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.18</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -529,8 +549,12 @@ nav .eyebrow{margin-left:auto}
 <div class="schedule-bar"><a href="#events" class="event-open">
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18m-14 5h3m3 0h3"/></svg>Events calendar →</a>
 <details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></div></section><section class="discover"><a href="#map" class="open-map">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city showFilter booking sort status">Filters</button><select id="showFilter" aria-label="Show or chef category"></select>
-<select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="booking" aria-label="Reservation links"><option value="">All booking options</option><option value="any">With booking links</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div class="result-name"><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div id="quickTools">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city showFilter booking cuisine price experience sort status">Filters</button><select id="showFilter" aria-label="Show or chef category"></select>
+<select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="booking" aria-label="Reservation links"><option value="">All booking options</option><option value="any">With booking links</option></select><select id="cuisine" aria-label="Filter by cuisine"><option value="">All cuisines</option></select>
+<select id="price" aria-label="Filter by estimated price" aria-describedby="priceGuide"><option value="">All prices</option></select>
+<select id="experience" aria-label="Filter by dining experience"><option value="">All experiences</option></select>
+<select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><p id="priceGuide" hidden>Estimated food cost per person · Budget up to $15 · Moderate $16–30 · Upscale $31–50 · Splurge over $50. Prices vary by menu.</p>
+<div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div class="result-name"><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div id="quickTools">
   <button id="quickSaved" aria-pressed="false"><span aria-hidden="true">♡</span> Saved</button>
 </div>
 <div class="switch" role="group" aria-label="Explore Chef Hub"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button> <button id="eventsView">Events</button></div></div>
@@ -2617,6 +2641,21 @@ THIS SOFTWARE.
         "url": "https://www.wyeoaktavern.com/reserve",
         "source": "https://www.wyeoaktavern.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/wye-oak-tavern-frederick",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -2639,6 +2678,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/341935",
         "source": "https://www.opentable.com/restaurant/profile/341935",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/341935",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2675,6 +2728,18 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/dallas-fort-worth-tx/venues/duchess-tx",
         "source": "https://www.duchessatthenobleman.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/dallas-fort-worth-tx/venues/duchess-tx",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Bar seating"
+        ]
       }
     },
     {
@@ -2697,6 +2762,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
         "source": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2719,6 +2797,19 @@ THIS SOFTWARE.
         "url": "https://www.chauhannashville.com/reservations",
         "source": "https://www.chauhannashville.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/chauhan-ale-and-masala-house",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Indian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch"
+        ]
       }
     },
     {
@@ -2755,6 +2846,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/scopa-italian-roots-marina-del-rey",
         "source": "https://scopaitalianroots.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/scopa-italian-roots-marina-del-rey",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2777,6 +2882,18 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/black-market-liquor-and-bar-studio-city",
         "source": "https://blackmarketliquorbar.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/black-market-liquor-and-bar-studio-city",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -2799,6 +2916,18 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/dama-los-angeles",
         "source": "https://damafashiondistrict.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/dama-los-angeles",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Latin American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -2821,6 +2950,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/girl-and-the-goat-reservations-chicago",
         "source": "https://www.girlandthegoat.com/chicago",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/girl-and-the-goat-reservations-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Small plates",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2843,6 +2986,23 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1099237",
         "source": "https://www.girlandthegoat.com/los-angeles",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1099237",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Small plates",
+          "Brunch",
+          "Outdoor dining",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2865,6 +3025,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/little-goat-southport-chicago",
         "source": "https://www.opentable.com/r/little-goat-southport-chicago",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/little-goat-southport-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Breakfast",
+          "Brunch"
+        ]
       }
     },
     {
@@ -2887,6 +3061,21 @@ THIS SOFTWARE.
         "url": "https://duckduckgoatchicago.com/reservation",
         "source": "https://duckduckgoatchicago.com/contact",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/duck-duck-goat-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Chinese"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Dim sum",
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2909,6 +3098,21 @@ THIS SOFTWARE.
         "url": "https://www.cabrachicago.com/reservation",
         "source": "https://www.cabrachicago.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/cabra-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Peruvian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -2931,6 +3135,20 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/valleygoat/reservations/create/search",
         "source": "https://www.valleygoatsv.com/contact",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/valley-goat-sunnyvale",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Californian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -2953,6 +3171,22 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/16159",
         "source": "https://parkhyattaviara.com/resort-dining/ember-and-rye/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/16159",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -2975,6 +3209,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/four-flamingos-a-richard-blais-florida-kitchen-orlando",
         "source": "https://fourflamingosorlando.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/four-flamingos-a-richard-blais-florida-kitchen-orlando",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -2997,6 +3246,24 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1381171",
         "source": "https://www.opentable.com/restaurant/profile/1381171",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/1381171",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Californian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3019,6 +3286,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/atlanta-ga/venues/gunshow",
         "source": "https://resy.com/cities/atlanta-ga/venues/gunshow",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/atlanta-ga/venues/gunshow",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Small plates",
+          "Cocktails"
+        ]
       }
     },
     {
@@ -3041,6 +3321,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
         "source": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American",
+          "Seafood"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3063,6 +3357,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
         "source": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Burgers",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3085,6 +3392,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
         "source": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3114,6 +3434,20 @@ THIS SOFTWARE.
         "url": "https://www.exploretock.com/tfl/",
         "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
+        "price_source": "https://guide.michelin.com/en/california/yountville/restaurant/the-french-laundry",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3143,6 +3477,20 @@ THIS SOFTWARE.
         "url": "https://www.exploretock.com/perse",
         "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
+        "price_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/per-se",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3172,6 +3520,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/alinea",
         "source": "https://www.alinearestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/alinea",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3201,6 +3562,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/daniel",
         "source": "https://www.danielnyc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/daniel",
+        "price_source": "https://www.danielnyc.com/cuisine/tasting-menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3230,6 +3604,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/le-pavillon",
         "source": "https://www.lepavillonnyc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/le-pavillon",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
       }
     },
     {
@@ -3252,6 +3639,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/la-tete-dor",
         "source": "https://www.latetedorbydaniel.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/la-tete-dor",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Live fire"
+        ]
       }
     },
     {
@@ -3281,6 +3681,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/huso-nyc",
         "source": "https://husony.com/contact-us/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/huso-nyc",
+        "price_source": "https://husony.com/tasting-menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
       }
     },
     {
@@ -3303,6 +3716,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1012651",
         "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1012651",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Happy hour",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -3325,6 +3752,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/canoehouse-reservations-kamuela",
         "source": "https://auberge.com/mauna-lani/dine/canoe-house/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/canoehouse-reservations-kamuela",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Japanese",
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3354,6 +3796,19 @@ THIS SOFTWARE.
         "url": "https://freighthousefood.com/reservations/",
         "source": "https://freighthousefood.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://freighthousefood.com/",
+        "price_source": "https://freighthousefood.com/menu/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Southern",
+          "American"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3376,6 +3831,25 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1250380",
         "source": "https://www.opentable.com/restaurant/profile/1250380",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1250380",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Asian",
+          "Latin American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Small plates",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3405,6 +3879,18 @@ THIS SOFTWARE.
         "url": "https://www.exploretock.com/fiammasunvalley/",
         "source": "https://fiammasunvalley.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://fiammasunvalley.com/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Live fire"
+        ]
       }
     },
     {
@@ -3427,6 +3913,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/fox-and-the-knife-reservations-south-boston",
         "source": "https://www.foxandtheknife.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/fox-and-the-knife-reservations-south-boston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -3443,6 +3943,21 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://directindex.org/r/barvolpe.com",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/bar-volpe-boston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -3465,6 +3980,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/elmina-reservations-washington",
         "source": "https://www.elminarestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/elmina-reservations-washington",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "West African"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Tasting menu",
+          "Brunch",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3487,6 +4017,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/goosefeather",
         "source": "https://www.goosefeatherny.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/goosefeather",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Chinese",
+          "Cantonese"
+        ],
+        "experiences": [
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -3503,6 +4046,19 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.dragontigernoodle.com/",
+        "price_source": "https://toast.app/r/dragon-tiger-noodle-summerlin-750-s-rampart-blvd-ste-11",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ramen",
+          "Asian"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -3525,6 +4081,19 @@ THIS SOFTWARE.
         "url": "https://book.w8li.st/reservations/kbc",
         "source": "https://www.eatkbc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.eatkbc.com/",
+        "price_source": "https://restaurantguru.com/KBC-Dothan/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Southern",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3547,6 +4116,21 @@ THIS SOFTWARE.
         "url": "https://www.blackbelly.com/reservations",
         "source": "https://www.blackbelly.com/home-boulder",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/blackbelly-market",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3569,6 +4153,18 @@ THIS SOFTWARE.
         "url": "https://www.morsoboulder.com/reservation",
         "source": "https://www.morsoboulder.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.morsoboulder.com/",
+        "price_source": "https://www.morsoboulder.com/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3598,6 +4194,23 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/rosemary/reservations/create/search/",
         "source": "https://www.rosemarychicago.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/rose-mary-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Croatian",
+          "Italian",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3620,6 +4233,19 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/stubbornseed/reservations/create/search/",
         "source": "https://www.stubbornseed.com/miami",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.stubbornseed.com/miami",
+        "price_source": "https://www.stubbornseed.com/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3642,6 +4268,19 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/stubbornseedlv/reservations/create/search/",
         "source": "https://www.stubbornseed.com/las-vegas",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.stubbornseed.com/las-vegas",
+        "price_source": "https://www.stubbornseed.com/las-vegas-menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3664,6 +4303,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/265018",
         "source": "https://www.opentable.com/restaurant/profile/265018",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/265018",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Chinese",
+          "Asian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -3686,6 +4339,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/349300",
         "source": "https://www.esterev.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/349300",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3708,6 +4374,19 @@ THIS SOFTWARE.
         "url": "https://www.exploretock.com/lonesome-dove-fort-worth",
         "source": "https://www.lonesomedovefortworth.com/hours-location",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/lonesome-dove-western-bistro-fort-worth",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -3730,6 +4409,19 @@ THIS SOFTWARE.
         "url": "https://www.exploretock.com/lonesome-dove-austin",
         "source": "https://www.lonesomedoveaustin.com/hours-location",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/lonesome-dove-western-bistro-austin",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -3752,6 +4444,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1474669",
         "source": "https://www.mahtokc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1474669",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Korean"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -3774,6 +4479,22 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/hawkeye-and-huckleberry-lounge-bend",
         "source": "https://www.hawkeyeandhuckleberrylounge.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/hawkeye-and-huckleberry-lounge-bend",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3796,6 +4517,18 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/old-bridge-nj/venues/heirloom-kitchen",
         "source": "https://www.heirloomkitchen.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/old-bridge-nj/venues/heirloom-kitchen",
+        "price_source": "https://www.heirloomkitchen.com/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3812,6 +4545,19 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://smokedby.ai/browse/salt-lake-city/pretty-bird",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://prettybirdchicken.com/",
+        "price_source": "https://order.prettybirdchicken.com/menu/pretty-bird-hot-chicken-downtown-146-s-regent-street",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Fried chicken",
+          "American"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -3834,6 +4580,18 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/112261",
         "source": "https://www.butterrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/112261",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -3856,6 +4614,23 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1273309",
         "source": "https://www.opentable.com/restaurant/profile/1273309",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1273309",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -3872,6 +4647,20 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://ramenhood.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://ramenhood.com/",
+        "price_source": "https://ramenhood.com/menu-1",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ramen",
+          "Japanese",
+          "Vegan"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -3894,6 +4683,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/roots-southern-table-reservations-farmers-branch",
         "source": "https://www.rootssoutherntable.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/roots-southern-table-reservations-farmers-branch",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Southern",
+          "Soul food"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -3916,6 +4719,18 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/radici-farmers-branch",
         "source": "https://www.radiciwoodfiredgrill.com/farmers-branch",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/radici-farmers-branch",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -3938,6 +4753,20 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/sushibyscratchaustin/reservations/create/search/",
         "source": "https://www.sushibyscratchrestaurants.com/austin",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.sushibyscratchrestaurants.com/austin",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3960,6 +4789,20 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/sushibyscratchcedarcreek/reservations/create/search/",
         "source": "https://www.sushibyscratchrestaurants.com/cedarcreek",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.sushibyscratchrestaurants.com/cedarcreek",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -3982,6 +4825,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/balaboosta",
         "source": "https://www.balaboostanyc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/balaboosta",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Middle Eastern"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Cocktails"
+        ]
       }
     },
     {
@@ -3998,6 +4854,18 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://steller.co/p/boon-eat--3tfT2cZDcbMUUJn29jZAKHk",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://eatatboon.com/",
+        "price_source": "https://eatatboon.com/dinner/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Californian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4020,6 +4888,19 @@ THIS SOFTWARE.
         "url": "https://reservations.getwisely.com/sparrow",
         "source": "https://www.sparrowpizzabar.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.sparrowpizzabar.com/",
+        "price_source": "https://order.sparrowpizzabar.com/order",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Pizza",
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4042,6 +4923,22 @@ THIS SOFTWARE.
         "url": "https://www.pigandkhao.com/uwsreservations",
         "source": "https://www.pigandkhao.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/pig-and-khao-uws-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Thai",
+          "Filipino",
+          "Asian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -4071,6 +4968,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/portland-or/venues/kann",
         "source": "https://kannrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/portland-or/venues/kann",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Haitian"
+        ],
+        "experiences": [
+          "Family style",
+          "Live fire"
+        ]
       }
     },
     {
@@ -4087,6 +4997,18 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.tinroofmaui.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.tinroofmaui.com/",
+        "price_source": "https://toast.app/r/tinroof/order",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Hawaiian"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -4109,6 +5031,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/610-magnolia-louisville",
         "source": "https://610magnolia.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/610-magnolia-louisville",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Southern"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -4131,6 +5067,18 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/marc-forgione",
         "source": "https://www.marcforgione.com/location/marc-forgione/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/marc-forgione",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -4160,6 +5108,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/atelier-crenn",
         "source": "https://www.ateliercrenn.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/atelier-crenn",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -4176,6 +5137,19 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.atlasobscura.com/places/good-hot-fish",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.goodhotfish.com/",
+        "price_source": "https://www.goodhotfish.com/menu/main/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood",
+          "Southern"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -4198,6 +5172,19 @@ THIS SOFTWARE.
         "url": "https://www.thelovelylita.com/make-a-reservation",
         "source": "https://www.thelovelylita.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.thelovelylita.com/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Spanish",
+          "Portuguese"
+        ],
+        "experiences": [
+          "Live fire"
+        ]
       }
     },
     {
@@ -4220,6 +5207,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
         "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
       }
     },
     {
@@ -4242,6 +5242,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
         "source": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "French"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4264,6 +5279,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/185596",
         "source": "https://www.morimotoasia.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/185596",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Asian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4286,6 +5316,22 @@ THIS SOFTWARE.
         "url": "https://www.redroosterharlem.com/reservations",
         "source": "https://www.redroosterharlem.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/red-rooster-harlem-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Soul food"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -4315,6 +5361,20 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/le-bernardin",
         "source": "https://www.le-bernardin.com/reservations/hours-and-information",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/le-bernardin",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -4344,6 +5404,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/14410",
         "source": "https://www.opentable.com/restaurant/profile/14410",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/14410",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4366,6 +5439,19 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/bourbonsteaksanfrancisco/reservations/create/search",
         "source": "https://www.bourbonsteak.com/location/san-francisco/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1434214",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4388,6 +5474,20 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/barbuto",
         "source": "https://www.barbutonyc.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/barbuto",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -4410,6 +5510,19 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/barbutobrooklyn/reservations/create/search",
         "source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/barbuto-brooklyn",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Californian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4432,6 +5545,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/gwen-reservations-los-angeles",
         "source": "https://www.gwenla.com/contact",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/gwen-reservations-los-angeles",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4461,6 +5589,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/4374",
         "source": "https://pressnapavalley.com/food/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/4374",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Californian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Tasting menu",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4477,6 +5620,18 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://under-study.com/about/",
+        "price_source": "https://under-study.com/cafe/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Californian"
+        ],
+        "experiences": [
+          "Café"
+        ]
       }
     },
     {
@@ -4499,6 +5654,22 @@ THIS SOFTWARE.
         "url": "https://www.eatjoon.com/reservations",
         "source": "https://www.eatjoon.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/joon-vienna",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Persian",
+          "Middle Eastern",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -4521,6 +5692,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/anelya-reservations-chicago",
         "source": "https://www.anelyarestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/anelya-reservations-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ukrainian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4537,6 +5723,19 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://poiexplorer.com/north-america/united-states/illinois/cook-county/chicago/avondale/food/parachute-n3652967808",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.parachute-hifi.com/",
+        "price_source": "https://www.axios.com/local/chicago/2024/09/17/parachute-restaurant-reopens",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Korean"
+        ],
+        "experiences": [
+          "Small plates",
+          "Cocktails"
+        ]
       }
     },
     {
@@ -4559,6 +5758,19 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/hugos/reservations/create/search/",
         "source": "https://www.hugosrestaurant.net/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.hugosrestaurant.net/",
+        "price_source": "https://www.hugosrestaurant.net/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Brunch",
+          "Live fire"
+        ]
       }
     },
     {
@@ -4581,6 +5793,19 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/caracol/reservations/create/search/",
         "source": "https://www.caracol.net/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.caracol.net/",
+        "price_source": "https://www.caracol.net/menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican",
+          "Seafood"
+        ],
+        "experiences": [
+          "Brunch"
+        ]
       }
     },
     {
@@ -4603,6 +5828,19 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/xochi/reservations/create/search/",
         "source": "https://www.xochihouston.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.xochihouston.com/",
+        "price_source": "https://www.xochihouston.com/menus/dinner",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Brunch",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -4625,6 +5863,18 @@ THIS SOFTWARE.
         "url": "https://trexhouston.com/reservations/",
         "source": "https://trexhouston.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://trexhouston.com/",
+        "price_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/theodore-rex",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -4647,6 +5897,22 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/bludorn-houston",
         "source": "https://www.opentable.com/r/bludorn-houston",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/bludorn-houston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4669,6 +5935,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/navy-blue-houston",
         "source": "https://www.opentable.com/r/navy-blue-houston",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/navy-blue-houston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
       }
     },
     {
@@ -4691,6 +5970,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/the-blind-goat-spring-branch-houston",
         "source": "https://www.theblindgoat.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/the-blind-goat-spring-branch-houston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Vietnamese"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4720,6 +6014,20 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-orleans-la/venues/emerils",
         "source": "https://emerilsrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-orleans-la/venues/emerils",
+        "price_source": "https://www.theinfatuation.com/new-orleans/reviews/emerils",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Creole",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
       }
     },
     {
@@ -4742,6 +6050,23 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/compere-lapin-reservations-new-orleans",
         "source": "https://comperelapin.com/reservations.html",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/compere-lapin-reservations-new-orleans",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Caribbean",
+          "French",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4764,6 +6089,19 @@ THIS SOFTWARE.
         "url": "https://toupsmeatery.com/reservations/",
         "source": "https://toupsmeatery.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://toupsmeatery.com/",
+        "price_source": "https://www.opentable.com/toups-meatery",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Cajun",
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4786,6 +6124,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-orleans-la/venues/cochon",
         "source": "https://cochonrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-orleans-la/venues/cochon",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Cajun",
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4808,6 +6159,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-orleans-la/venues/herbsaint-bar-and-restaurant",
         "source": "https://herbsaint.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-orleans-la/venues/herbsaint-bar-and-restaurant",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Southern"
+        ],
+        "experiences": [
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -4830,6 +6194,20 @@ THIS SOFTWARE.
         "url": "https://www.exploretock.com/commanderspalace",
         "source": "https://www.commanderspalace.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.commanderspalace.com/",
+        "price_source": "https://www.commanderspalace.com/menus",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Creole",
+          "Southern"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Brunch"
+        ]
       }
     },
     {
@@ -4852,6 +6230,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/monroe-la/venues/parish-restaurant-and-bar",
         "source": "https://www.parishrestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/monroe-la/venues/parish-restaurant-and-bar",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Southern"
+        ],
+        "experiences": [
+          "Live fire"
+        ]
       }
     },
     {
@@ -4888,6 +6279,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
         "source": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -4910,6 +6316,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
         "source": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "French"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -4932,6 +6353,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1550950",
         "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/delmonico-steakhouse.restaurant.html",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1550950",
+        "price_source": "https://www.delmonicosteakhouseneworleans.com/menus/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
       }
     },
     {
@@ -4954,6 +6388,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
         "source": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French",
+          "Creole",
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -4984,6 +6432,19 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://www.highstreetplace.com/food-and-beverage/bubble-bath-2/",
+        "price_source": "https://www.bubblebathboston.com/hsp-nibbles",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Wine bar",
+          "Small plates"
+        ]
       }
     },
     {
@@ -5006,6 +6467,18 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/philadelphia-pa/venues/lark-bala-cynwyd",
         "source": "https://www.larkpa.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/philadelphia-pa/venues/lark-bala-cynwyd",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Bar seating"
+        ]
       }
     },
     {
@@ -5028,6 +6501,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1402141",
         "source": "https://www.opentable.com/restaurant/profile/1402141",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1402141",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Chinese",
+          "Asian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -5050,6 +6537,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/koko-head-cafe-honolulu",
         "source": "https://www.kokoheadcafe.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/koko-head-cafe-honolulu",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Hawaiian",
+          "Asian",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
       }
     },
     {
@@ -5072,6 +6574,23 @@ THIS SOFTWARE.
         "url": "https://www.amadarestaurant.com/reservations/",
         "source": "https://www.amadarestaurant.com/amada-philadelphia/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/amada-phl-philadelphia",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Spanish"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Small plates",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -5094,6 +6613,18 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/marc179",
         "source": "https://chefmarcmurphy.com/marc-179",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/marc179",
+        "price_source": "https://chefmarcmurphy.com/blog/marc179-press",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "French"
+        ],
+        "experiences": [
+          "Pop-up"
+        ]
       }
     },
     {
@@ -5110,6 +6641,19 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/marshall-ca/accommodation/nicks-cove-petaluma",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.nickscove.com/contact",
+        "price_source": "https://www.opentable.com/r/nicks-cove",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood",
+          "Californian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -5126,6 +6670,18 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.pomelofl.com/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Asian"
+        ],
+        "experiences": [
+          "Cocktails"
+        ]
       }
     },
     {
@@ -5148,6 +6704,20 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/reservations/paofaena",
         "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/pao-by-paul-qui-faena-hotel-miami-beach",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Asian",
+          "Filipino"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -5170,6 +6740,22 @@ THIS SOFTWARE.
         "url": "https://www.cindysrooftop.com/menu#reservation",
         "source": "https://cindysrooftop.com/contact",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/cindys-rooftop-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -5186,6 +6772,19 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://mapcarta.com/W493745500",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.pennentertainment.com/lauberge-lake-charles/dining/johnny-sanchez",
+        "price_source": "https://www.llakecharles.com/-/media/png/midwest/lauberge-lake-charles/pdfs/dining/johnny-sanchez/proof-new-weekend-dinner-menu-jan-2025-converted.pdf#page=1",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Breakfast"
+        ]
       }
     },
     {
@@ -5208,6 +6807,23 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/siena-tavern-reservations-chicago",
         "source": "https://www.sienatavern.com/location/siena-tavern/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/siena-tavern-reservations-chicago",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -5230,6 +6846,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
         "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Japanese",
+          "Ramen"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -5252,6 +6881,20 @@ THIS SOFTWARE.
         "url": "https://www.toro-restaurant.com/reservations",
         "source": "https://www.toro-restaurant.com/hours-location-index",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/toro-boston",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Spanish"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Small plates",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -5274,6 +6917,20 @@ THIS SOFTWARE.
         "url": "https://www.cafelatrova.com/reservations/",
         "source": "https://www.cafelatrova.com/about/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/cafe-la-trova-miami",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Cuban",
+          "Latin American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Happy hour"
+        ]
       }
     },
     {
@@ -5296,6 +6953,20 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/the-americano-atlanta",
         "source": "https://www.theamericanoatlanta.com/home",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/the-americano-atlanta",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -5318,6 +6989,21 @@ THIS SOFTWARE.
         "url": "https://www.bordergrill.com/reservations",
         "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/border-grill-mandalay-bay",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican",
+          "Latin American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -5334,6 +7020,19 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://regattagrove.com/culinary-lineup",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Fried chicken",
+          "Southern"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -5356,6 +7055,18 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/angelineborgata/reservations/create/search",
         "source": "https://www.sevenrooms.com/explore/angelineborgata/reservations/create/search",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://borgata.mgmresorts.com/en/restaurants/angeline-by-michael-symon.html",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -5372,6 +7083,19 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.dragontigernoodle.com/",
+        "price_source": "https://www.seamless.com/menu/dragon-tiger-noodle-co--3578-st-rose-pkwy-101-henderson/2672476",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ramen",
+          "Asian"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -5388,6 +7112,19 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.dragontigernoodle.com/",
+        "price_source": "https://www.grubhub.com/restaurant/dragon-tiger-noodle-co-6580-s-rainbow-blvd-las-vegas/3317622",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Ramen",
+          "Asian"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -5404,6 +7141,19 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://www.victorysocialeatery.com/risethyme/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Café",
+          "Breakfast"
+        ]
       }
     },
     {
@@ -5426,6 +7176,19 @@ THIS SOFTWARE.
         "url": "https://www.barroccony.com/reservations/",
         "source": "https://www.barroccony.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/bar-rocco-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     },
     {
@@ -5448,6 +7211,23 @@ THIS SOFTWARE.
         "url": "https://www.ellason2nd.com/reservations/",
         "source": "https://www.ellason2nd.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/ellas-on-2nd-nashville-tn",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Counter seating"
+        ]
       }
     },
     {
@@ -5470,6 +7250,19 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/restaurant/profile/1536913",
         "source": "https://www.alphabetpalisades.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1536913",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -5486,6 +7279,19 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://eatatovereasy.com/locations/scottsdale",
+        "price_source": "https://toast.app/r/over-easy-scottsdale/order",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Breakfast",
+          "Brunch"
+        ]
       }
     },
     {
@@ -5502,6 +7308,19 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://www.bumblebirdsdc.com/",
+        "price_source": "https://washingtonian.com/2026/05/22/reivew-chicken-spots-bumblebirds-and-little-engine-dc/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Fried chicken",
+          "American"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
       }
     },
     {
@@ -5518,6 +7337,19 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://mapcarta.com/26610212",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.flysfo.com/passengers/shop-dine-relax/cat-cora",
+        "price_source": "https://restaurantguru.com/Cat-Cora-San-Francisco",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mediterranean",
+          "American"
+        ],
+        "experiences": [
+          "Airport dining"
+        ]
       }
     },
     {
@@ -5596,6 +7428,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/1123-miami-reservations-miami",
         "source": "https://www.1123miami.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/1123-miami-reservations-miami",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "West African",
+          "Asian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -5626,6 +7473,18 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://mapcarta.com/W1241492462",
         "reviewed_on": "2026-12-29"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.san.org/shop-dine/?location=terminal-1&type=dine",
+        "price_source": "https://northcountysd.com/san-diego-airports-new-terminal-1-serves-up-local-flavor-with-just-one-golden-arches-exception/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Airport dining"
+        ]
       }
     },
     {
@@ -5697,6 +7556,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/charleston-sc/venues/sorelle",
         "source": "https://resy.com/cities/charleston-sc/venues/sorelle",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/charleston-sc/venues/sorelle",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Brunch",
+          "Family style"
+        ]
       }
     },
     {
@@ -5719,6 +7591,24 @@ THIS SOFTWARE.
         "url": "https://redroosterovertown.getbento.com/reservations-redroosterovertown",
         "source": "https://redroosterovertown.getbento.com/reservations-redroosterovertown",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/red-rooster-overtown-miami",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -5874,6 +7764,19 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/quello/reservations/create/search/",
         "source": "https://www.quellogreenwich.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.quellogreenwich.com/",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Italian",
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
       }
     },
     {
@@ -5896,6 +7799,21 @@ THIS SOFTWARE.
         "url": "https://www.opentable.com/r/bourbon-steak-washington-dc-washington",
         "source": "https://www.bourbonsteak.com/location/washington-dc/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/bourbon-steak-washington-dc-washington",
+        "price_source": "https://www.bourbonsteakdc.com/menu/dinner/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch",
+          "Outdoor dining"
+        ]
       }
     },
     {
@@ -5918,6 +7836,20 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/bourbonsteaknewyork/reservations/create/search",
         "source": "https://www.bourbonsteak.com/location/new-york/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/bourbon-steak-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
       }
     },
     {
@@ -5947,6 +7879,22 @@ THIS SOFTWARE.
         "url": "https://www.sevenrooms.com/explore/warfield/reservations/create/search",
         "source": "https://dinewarfield.com/contact/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/warfield-distillery-and-brewery",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brewpub",
+          "Outdoor dining",
+          "Happy hour",
+          "Chef’s table"
+        ]
       }
     },
     {
@@ -5990,6 +7938,18 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-york-ny/venues/empellon",
         "source": "https://www.empellon.com/restaurants/empellon/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://resy.com/cities/new-york-ny/venues/empellon",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Cocktails"
+        ]
       }
     },
     {
@@ -6012,6 +7972,19 @@ THIS SOFTWARE.
         "url": "https://resy.com/cities/new-orleans-la/venues/peche",
         "source": "https://www.pecherestaurant.com/",
         "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://resy.com/cities/new-orleans-la/venues/peche",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Live fire"
+        ]
       }
     }
   ],
@@ -9841,6 +11814,58 @@ $('booking').onchange=()=>{
   if ($('booking').value && ['former','review'].includes($('status').value)) $('status').value='all';
   render();
 };
+// Match all three choices against the same branch, even for multi-venue chefs.
+const dining = (() => {
+  const fields = ['cuisine','price','experience'];
+  const details = d.venues.flatMap(v => v.dining ? [v.dining] : []);
+  for (const field of ['cuisine','experience']) {
+    const tags = new Set(details.flatMap(row => row[field+'s']));
+    for (const tag of [...tags].sort((a,b)=>a.localeCompare(b))) {
+      $(field).add(new Option(tag,tag));
+    }
+  }
+  const tiers = {'$':'Budget','$$':'Moderate','$$$':'Upscale','$$$$':'Splurge'};
+  for (const [price,label] of Object.entries(tiers)) {
+    $('price').add(new Option(price+' · '+label,price));
+  }
+  if (details.some(row=>!row.price)) $('price').add(new Option('Price unlisted','unknown'));
+  for (const id of fields) {
+    $(id).onchange=()=>{
+      if ($(id).value && ['former','review'].includes($('status').value)) $('status').value='all';
+      render();
+    };
+  }
+
+  function filter() {
+    const [cuisine,price,experience] = fields.map(id=>$(id).value);
+    $('priceGuide').hidden=!price || price==='unknown';
+    if (!cuisine && !price && !experience) return null;
+    return ({dining: row}) => row &&
+      (!cuisine || row.cuisines.includes(cuisine)) &&
+      (!price || (row.price || 'unknown')===price) &&
+      (!experience || row.experiences.includes(experience));
+  }
+
+  function info(venue,full=false) {
+    const row=venue.dining;
+    if (!row) return '';
+    const price=row.price
+      ? `<span class="price-tier" aria-label="${tiers[row.price]} estimate">${row.price}</span>`
+      : 'Price unlisted';
+    const selected = $('experience').value;
+    const experiences = full ? row.experiences :
+      [row.experiences.includes(selected) ? selected : row.experiences[0]];
+    const tags = [...row.cuisines,...experiences].map(esc).join(' · ');
+    const sources = full ? `<div class="dining-sources">
+      ${link(row.source,'Dining details')} ${row.price_source?link(row.price_source,'Price source'):''}
+      <span>${row.price?'Estimated price · ':''}Reviewed ${esc(row.reviewed_on)}</span>
+    </div>` : '';
+    return `<div class="dining-info">${price} · ${tags}</div>${sources}`;
+  }
+
+  return {fields,filter,info,clear(){for (const id of fields) $(id).value=''}};
+})();
+
 // Only catalog keys cross the sharing boundary. Names and planned visits stay local.
 const trips = (() => {
   const storageKey = 'chefHubTrips.v1';
@@ -9993,7 +12018,7 @@ const trips = (() => {
     return `<article class="trip-stop">
       <div class="stop-index">${String(i+1).padStart(2,'0')}</div>
       <div class="stop-body"><div class="stop-tag">${esc(kind)} · ${esc(row.place)}</div>
-      <h3>${esc(row.title)}</h3><p>${esc(row.people.join(' · '))}</p>
+      <h3>${esc(row.title)}</h3>${v?dining.info(v):''}<p>${esc(row.people.join(' · '))}</p>
       <p class="stop-location">${esc(v?v.location?.address||row.place:e.location)}</p>
       ${e && e.date.length!==10?`<p>${dateLabel(e.date)} · Check dates with the host.</p>`:''}
       <div class="trip-actions">${v?reserveLink(v,true)+link(v.source,'Venue source')+mapLink(v):link(e.source,'Organizer details')}</div></div>
@@ -10646,7 +12671,7 @@ const restaurantMap = (() => {
     const details = point ? `<p class="meta">${esc(point.address)}</p>
       <details><summary>Location sources</summary>Checked ${esc(point.reviewed_on)} · ${precision[point.precision]}<br>
       ${link(point.source,'Address')}${point.source !== point.pin_source ? ' · '+link(point.pin_source,'Coordinates') : ''}</details>` : '';
-    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${chefsHere}${details}
+    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${dining.info(venue)}${chefsHere}${details}
       <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')} ${diningActions(venue)}</div></article>`;
   }
 
@@ -10806,6 +12831,7 @@ const mobileDirectory = (() => {
     if(category!=='All chefs' && category!=='Saved') add('show',label(category));
     if($('state').value) add('state',stateNames[$('state').value] || $('state').value);
     if($('city').value) add('city',$('city').value);
+    for(const id of dining.fields) if($(id).value) add(id,$(id).selectedOptions[0].text);
     if($('booking').value) add('booking',$('booking').selectedOptions[0].text);
     if(view!=='map' && $('status').selectedIndex>0) add('status',$('status').selectedOptions[0].text);
     if(view==='chefs' && $('sort').selectedIndex>0) add('sort',$('sort').selectedOptions[0].text);
@@ -10836,15 +12862,17 @@ $('cards').hidden=mapping;
 $('sort').hidden=view!=='chefs';
 document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;
 const booking=$('booking').value;
+const foodFilter=dining.filter();
 const filterLink=a=>{
   const v=venues.get(a.venue_id);
+  if(foodFilter && (a.status!=='listed' || !foodFilter(v))) return false;
   if(booking && (a.status!=='listed' || !v.reservation || (booking!=='any' && v.reservation.provider!==booking))) return false;
   return (!st||v.state===st) && (!city||cityLabel(v)===city) &&
     (stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat));
 };
 const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
 // Event results belong to chef cards only. Keep restaurant filters and pins independent.
-const events = !booking && view==='chefs' && stat==='all' ? liveEvents().filter(event => {
+const events = !booking && !foodFilter && view==='chefs' && stat==='all' ? liveEvents().filter(event => {
   if (!city && !st) return true;
   const destination = city || st;
   return event.location.split(' · ').some(part => part===destination || part.endsWith(', '+destination));
@@ -10854,7 +12882,7 @@ let selected = d.chefs.filter(matchesCat).map(c => {
   const a = all.filter(row => filterLink(row) && searchText(c,row));
   const chefMatch = searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q);
   const appearance = all.some(x=>x.status==='listed') ? '' : cardEvent(c.id,events,q,chefMatch);
-  const pending = !booking && !st && !city && ['all','review'].includes(stat) && chefMatch &&
+  const pending = !booking && !foodFilter && !st && !city && ['all','review'].includes(stat) && chefMatch &&
     !all.some(x=>['listed','review','planned'].includes(x.status));
   return {c,a,appearance,pending};
 }).filter(row => row.a.length || row.appearance || row.pending);
@@ -10865,7 +12893,7 @@ if(view==='chefs'){
     const v=venues.get(x.venue_id);
     const address=x.status==='listed' && v.location ? v.location.address : cityLabel(v);
     return `<div class="venue">
-      <div><strong>${esc(v.name)}</strong>${awards(v)}
+      <div><strong>${esc(v.name)}</strong>${awards(v)}${x.status==='listed'?dining.info(v):''}
         <div class="meta">${esc(address)} · ${esc(x.role)}</div>
         ${x.note?`<div class="note">${esc(x.note)}</div>`:''}
       </div>
@@ -10910,12 +12938,12 @@ if(view==='chefs'){
   $('count').textContent=`${out.length} chef${out.length===1?'':'s'}`;
 }
 else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));if(mapping){restaurantMap.update(tripMap || byVenue);return;}
-out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v)+diningActions(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
+out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}${rows.some(r=>r.x.status==='listed')?dining.info(v):''}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v)+diningActions(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
 $('cards').innerHTML=out.join('')||'<div class="empty">No matches. Try a different search or filter.</div>'}
 $('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',()=>{
- if (['former','review'].includes($('status').value)) $('booking').value='';
+ if (['former','review'].includes($('status').value)) { $('booking').value=''; dining.clear(); }
  render();
-});$('clear').onclick=()=>{$('booking').value='';$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
+});$('clear').onclick=()=>{dining.clear();$('booking').value='';$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
 $('mapFilters').onclick=()=>{
  mobileDirectory.expand(!$('directory').classList.contains('expanded'));
 };
@@ -10984,7 +13012,7 @@ function showProfile(){
  }
  const a=allLinks(c), p=d.portraits?.[id], initials=esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
- const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+diningActions(v,true):'')+'</div>'+(status==='listed' && v.reservation?'<p class="booking-review">Reservation link reviewed '+esc(v.reservation.reviewed_on)+'</p>':'')+'</article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
+ const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+(status==='listed'?dining.info(v,true):'')+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+diningActions(v,true):'')+'</div>'+(status==='listed' && v.reservation?'<p class="booking-review">Reservation link reviewed '+esc(v.reservation.reviewed_on)+'</p>':'')+'</article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
  $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+profileUpdates(id)+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(eventCalendar.returnRoute(id)){
   const back=$('profile').querySelector('.profile-back');

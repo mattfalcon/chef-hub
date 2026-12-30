@@ -10,6 +10,66 @@ const listed = data.affiliations.filter(row => row.status === 'listed');
 const distinct = rows => new Set(rows.map(row => row.venue_id)).size;
 const locationOf = venue => venue.city + ', ' + venue.state;
 
+async function checkDining(page) {
+  await page.route('https://**/*',route=>
+    new URL(route.request().url()).origin===new URL(url).origin?route.continue():route.abort());
+  page.setDefaultTimeout(5000);
+  await page.goto(url);
+  await page.click('#venueView');
+  const names=async selector=>(await page.locator(selector).allTextContents()).sort();
+  const cards=()=>names('#cards h3');
+  const venues=data.venues.filter(v=>v.dining);
+  assert.equal(venues.length,distinct(listed));
+  for (const [id,field] of [['cuisine','cuisines'],['experience','experiences'],['price','price']]) {
+    const values=[...new Set(venues.flatMap(v=>v.dining[field] || 'unknown'))].sort();
+    assert.deepEqual(await page.locator('#'+id+' option').evaluateAll(opts=>opts.slice(1).map(o=>o.value).sort()),values);
+    for (const value of values) {
+      await page.selectOption('#'+id,value);
+      const matches=venues.filter(v=>id==='price' ? (v.dining.price || 'unknown')===value :
+        v.dining[field].includes(value));
+      assert.deepEqual(await cards(),matches.map(v=>v.name).sort(),id+' '+value);
+    }
+    await page.selectOption('#'+id,'');
+  }
+  await page.selectOption('#status','former');
+  assert.equal(await page.locator('#cards .dining-info').count(),0);
+  await page.selectOption('#cuisine','Mexican');
+  assert.equal(await page.inputValue('#status'),'all');
+  await page.selectOption('#city','Houston, TX');
+  await page.selectOption('#price','$$$');
+  await page.selectOption('#experience','Brunch');
+  await page.selectOption('#booking','SevenRooms');
+  const houston=['Caracol','Hugo’s','Xochi'];
+  assert.deepEqual(await cards(),houston);
+  await page.click('#chefView');
+  assert.deepEqual(await names('#cards .venue strong'),houston);
+  assert.equal(await page.locator('#cards .chef-event').count(),0);
+  // Caracol has seafood, Xochi has a tasting menu. No single branch matches both.
+  await page.selectOption('#cuisine','Seafood');
+  await page.selectOption('#experience','Tasting menu');
+  assert.equal(await page.locator('#cards .empty').count(),1);
+  await page.setViewportSize({width:320,height:780});
+  await page.click('#mapFilters');
+  await page.selectOption('#experience','Brunch');
+  await page.click('#mapFilters');
+  await page.click('#mapView');
+  await page.waitForSelector('#places .map-venue');
+  assert.deepEqual(await names('#places h4'),['Caracol']);
+  await page.click('[data-remove="cuisine"]');
+  assert.deepEqual(await names('#places h4'),houston);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.click('[data-remove="price"]');
+  assert.ok(await page.isHidden('#priceGuide'));
+  await page.click('#clear');
+  for (const id of ['cuisine','price','experience']) assert.equal(await page.inputValue('#'+id),'');
+  await page.click('#venueView');
+  await page.click('#mapFilters');
+  await page.selectOption('#experience','Brunch');
+  await page.selectOption('#status','former');
+  assert.equal(await page.inputValue('#experience'),'');
+  console.log(venues.length,'dining records, all tag and price filters, same-venue matching and mobile map passed.');
+}
+
 async function checkBookings(page) {
   await page.route('https://**/*',route=>
     new URL(route.request().url()).origin===new URL(url).origin?route.continue():route.abort());
@@ -493,6 +553,9 @@ async function check(page) {
     for (const row of rows) {
       const venue = data.venues.find(v => v.id === row.venue_id);
       const sources = [...(venue.awards || []).map(a => a.source), row.source, venue.source];
+      if (row.status === 'listed' && venue.dining) {
+        sources.splice((venue.awards || []).length,0,venue.dining.source,...[venue.dining.price_source].filter(Boolean));
+      }
       if (row.status === 'listed' && venue.location) sources.push('#map/' + venue.id);
       if (row.status === 'listed') sources.push('https://www.google.com/maps/search/?api=1&query=' +
         encodeURIComponent(venue.name + ' ' + (venue.location?.address || locationOf(venue)) + ' USA'));
@@ -630,6 +693,7 @@ async function check(page) {
   try {
     await checkEvents(await browser.newPage());
     await checkMobile(await browser.newPage());
+    await checkDining(await browser.newPage());
     await checkBookings(await browser.newPage());
     await check(await browser.newPage());
   } finally {
