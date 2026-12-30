@@ -57,6 +57,9 @@ async function run(browser){
   assert.equal(await p.innerText('.trip-banner h2'),'Private weekend <TX> & LA');
   assert.equal(await p.locator('.trip-stop h3').first().innerText(),'Jūn');
   assert.match(await p.innerText('#tripsHub'),/United Cardmembers only/);
+  assert.deepEqual(await p.locator('#tripsHub .reserve-link').evaluateAll(links=>links.map(a=>a.href)),
+    ['https://www.opentable.com/restaurant/profile/1250380','https://resy.com/cities/new-orleans-la/venues/peche']);
+  assert.equal(await p.locator('.trip-stop:has-text("Buboy") .reserve-link').count(),0);
   for (const width of [320,375,760,768,1200]) await layout(width);
   const [download]=await Promise.all([p.waitForEvent('download'),p.click('#exportTrip')]);
   const ics=require('node:fs').readFileSync(await download.path(),'utf8');
@@ -131,7 +134,7 @@ async function run(browser){
   assert.deepEqual(await p.evaluate(()=>JSON.parse(localStorage.chefHubFavorites)),['ryan-prewitt']);
   if(url.startsWith('http')){
     const second=await p.context().newPage();
-    await second.route("https://**/*",r=>r.abort());
+    await second.route('https://**/*',r=>new URL(r.request().url()).origin===new URL(url).origin?r.continue():r.abort());
     await second.goto(url+'#trips');
     await second.click('#newTrip');
     await second.fill('#tripName','Synced');

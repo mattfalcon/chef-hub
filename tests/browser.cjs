@@ -10,6 +10,54 @@ const listed = data.affiliations.filter(row => row.status === 'listed');
 const distinct = rows => new Set(rows.map(row => row.venue_id)).size;
 const locationOf = venue => venue.city + ', ' + venue.state;
 
+async function checkBookings(page) {
+  await page.route('https://**/*',route=>
+    new URL(route.request().url()).origin===new URL(url).origin?route.continue():route.abort());
+  page.setDefaultTimeout(5000);
+  await page.goto(url);
+  const venues = data.venues.filter(v=>v.reservation);
+  const targets = subset=>subset.map(v=>v.reservation.url).sort();
+  const links = async area=>page.locator(area+' .reserve-link').evaluateAll(nodes=>
+    nodes.map(a=>a.getAttribute('href')).sort());
+  await page.click('#venueView');
+  assert.deepEqual(await links('#cards'),targets(venues));
+  assert.ok(await page.locator('#cards .reserve-link').evaluateAll(nodes=>nodes.every(a=>
+    a.target==='_blank' && a.relList.contains('noopener') && a.relList.contains('noreferrer'))));
+  await page.selectOption('#booking','any');
+  assert.equal(await page.locator('#cards article').count(),venues.length);
+  for (const provider of new Set(venues.map(v=>v.reservation.provider))) {
+    await page.selectOption('#booking',provider);
+    assert.deepEqual(await links('#cards'),targets(venues.filter(v=>v.reservation.provider===provider)));
+  }
+  await page.selectOption('#status','former');
+  assert.equal(await page.inputValue('#booking'),'');
+  assert.deepEqual(await links('#cards'),[]);
+  await page.selectOption('#booking','any');
+  await page.click('#chefView');
+  assert.ok(await page.locator('#cards article').evaluateAll(cards=>cards.length>0 && cards.every(c=>
+    c.querySelector('.reserve-link') && !c.querySelector('.chef-event'))));
+  await page.setViewportSize({width:320,height:780});
+  await page.click('#mapFilters');
+  await page.selectOption('#city','Houston, TX');
+  await page.selectOption('#booking','SevenRooms');
+  await page.click('#mapFilters');
+  const houston=venues.filter(v=>v.city==='Houston' && v.reservation.provider==='SevenRooms');
+  assert.equal(houston.length,3);
+  assert.deepEqual(await links('#cards'),targets(houston));
+  await page.click('#mapView');
+  await page.waitForSelector('#places .map-venue');
+  assert.deepEqual(await links('#places'),targets(houston));
+  await page.click('[data-remove="booking"]');
+  assert.deepEqual(await links('#places'),targets(venues.filter(v=>v.city==='Houston')));
+  await page.click('#clear');
+  await page.goto(url+'#chef/evelyn');
+  await page.waitForSelector('#profile .reserve-link');
+  assert.equal(await page.getAttribute('#profile .reserve-link','href'),'https://www.opentable.com/restaurant/profile/1250380');
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  console.log(venues.length,'reservation targets, provider filters, mobile map and external links passed.');
+}
+
+
 async function checkMobile(page) {
   await page.clock.setFixedTime(new Date('2026-12-30T12:00:00Z'));
   page.setDefaultTimeout(4500);
@@ -448,6 +496,7 @@ async function check(page) {
       if (row.status === 'listed' && venue.location) sources.push('#map/' + venue.id);
       if (row.status === 'listed') sources.push('https://www.google.com/maps/search/?api=1&query=' +
         encodeURIComponent(venue.name + ' ' + (venue.location?.address || locationOf(venue)) + ' USA'));
+      if (row.status === 'listed' && venue.reservation) sources.push(venue.reservation.url);
       assert.ok(actual.some(card => card.venue === venue.name && card.status === row.status &&
         JSON.stringify(card.sources) === JSON.stringify(sources)), chef.name + ' / ' + venue.name);
     }
@@ -472,6 +521,8 @@ async function check(page) {
     await page.click('[data-place="' + name + '"]');
     const records = expected.get(name);
     assert.deepEqual((await page.locator('.map-venue h4').allTextContents()).sort(), records.map(v => v.name).sort());
+    const reservations = await page.locator('.map-venue .reserve-link').evaluateAll(nodes => nodes.map(a => a.href));
+    assert.deepEqual(reservations.sort(),records.flatMap(v => v.reservation ? [v.reservation.url] : []).sort());
     const chefs = listed.filter(a => records.some(v => v.id === a.venue_id)).map(a => '#chef/' + a.chef_id);
     const links = await page.locator('.map-venue .profile-link').evaluateAll(nodes => nodes.map(n => n.hash));
     assert.deepEqual(links.sort(), chefs.sort());
@@ -579,6 +630,7 @@ async function check(page) {
   try {
     await checkEvents(await browser.newPage());
     await checkMobile(await browser.newPage());
+    await checkBookings(await browser.newPage());
     await check(await browser.newPage());
   } finally {
     await browser.close();

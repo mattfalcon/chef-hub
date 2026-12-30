@@ -193,6 +193,48 @@ def updates(kind, chef_ids, as_of):
         return sorted(rows, key=lambda r: r["date"], reverse=True)
     return sorted(rows, key=lambda r: (r["date"] or "9999-12-31", r["start_time"] or "24:00"))
 
+# Reviewed, branch-specific links only. Never generate a provider URL from a name.
+RESERVATION_HOSTS = {
+    "OpenTable": ("www.opentable.com", r"/(?:r/[a-z0-9-]+|restaurant/profile/[0-9]+)"),
+    "Resy": ("resy.com", r"/cities/[a-z0-9-]+/venues/[a-z0-9-]+"),
+    "SevenRooms": ("www.sevenrooms.com", r"/(?:explore/[a-z0-9-]+/reservations/create/search|reservations/[a-z0-9-]+)"),
+    "Tock": ("www.exploretock.com", r"/[a-z0-9-]+"),
+    "CAKE": ("book.w8li.st", r"/reservations/[a-z0-9-]+"),
+    "Wisely": ("reservations.getwisely.com", r"/[a-z0-9-]+"),
+}
+
+
+def attach_reservations(venues, affiliations, rows, as_of):
+    by_id = {v["id"]: v for v in venues}
+    listed = {a["venue_id"] for a in affiliations if a["status"] == "listed"}
+    unique(rows, "venue_id")
+    destinations = set()
+    for row in rows:
+        key = row["venue_id"]
+        require(key in listed and key in by_id, "Reservation requires a listed venue: " + key)
+        require(date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
+                "Future reservation review: " + key)
+        source, target = (urlparse(row[k]) for k in ("source", "url"))
+        for u in (source, target):
+            require(u.scheme == "https" and u.hostname and u.netloc == u.hostname
+                    and not re.search(r"[\s\\]", u.geturl()), "Invalid reservation URL for " + key)
+        require(not target.query and not target.params and target.path.strip("/"),
+                "Use a stable reservation page without search parameters: " + key)
+        provider = row["provider"]
+        if provider == "Restaurant":
+            require(source.hostname.removeprefix("www.") == target.hostname.removeprefix("www.")
+                    and "reserv" in (target.path + target.fragment).lower(),
+                    "Expected the restaurant's reservation page: " + key)
+        else:
+            host, path = RESERVATION_HOSTS.get(provider, ("", ""))
+            require(target.hostname == host and not target.fragment
+                    and re.fullmatch(path, target.path.rstrip("/")), "Invalid booking provider or path: " + key)
+        destination = (target.hostname, target.path.rstrip("/"))
+        require(destination not in destinations, "Duplicate reservation destination: " + key)
+        destinations.add(destination)
+        by_id[key]["reservation"] = {k: row[k] for k in ("provider", "url", "source", "reviewed_on")}
+
+
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
     for c in chefs:
@@ -238,6 +280,7 @@ def main():
         require(photo["url"] != portraits[chef_id]["url"], "Duplicate profile photo")
     points = map_points(venues, affiliations)
     attach_locations(venues, affiliations, points, meta["as_of"])
+    attach_reservations(venues, affiliations, read("reservations"), meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
              portraits=portraits, additional_portraits=additional, photo_pages=pages,
              destinations=points, news=news, events=events)

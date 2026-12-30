@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.16 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.17 (development).
 
 ## Run locally
 
@@ -172,7 +172,7 @@ Open **Events calendar** from the news panel, choose **Events** alongside Chefs,
 - The mobile calendar shows selected places, event types and date ranges even when the filter controls are closed. For a chef without a listed restaurant, **Upcoming appearances** opens the relevant calendar tab. A matching pop-up takes priority when searched by name.
 - [December 30 review](research/2026-12-30-v015.md) adds five scheduled listings in Houston, three in New Orleans, and a New York dinner by Houston’s Jūn team. Ryan Prewitt joins the directory with Pêche Seafood Grill and a shared James Beard award. The snapshot has 119 chefs, 141 mapped venues, 35 scheduled listings and four flexible listings. Event counts decline as dates expire.
 
-## v0.16 development · My Trips
+## v0.16 · My Trips
 
 Open **My Trips** in the header or choose **+ Add to trip** on a listed restaurant or event. Create a named trip or select one you already have. The header count is the number of stops in the active trip. Each listing can appear once per trip. Set visit dates for restaurants. Scheduled events use their published dates, and flexible appearances stay under **Dates to decide**. **Map restaurants** limits the map to listed venues in the trip.
 
@@ -181,3 +181,11 @@ Open **My Trips** in the header or choose **+ Add to trip** on a listed restaura
 - **Calendar file** downloads an iCalendar snapshot. Confirmed event times use the venue time zone and are converted to UTC at build time. Without a confirmed time, exact dates and personal restaurant visits use all-day reminders. No duration is assumed. Recurring appearances, undated stops, expired events and unavailable listings are omitted. Downloads do not book a table or track schedule changes.
 - Keep IDs in `data/events.csv` and `data/venues.csv` stable across edits. Assign a new lowercase, hyphenated ID for every new occurrence. Never reuse a removed ID. Saved trips flag missing entries and show expired appearances as past.
 - Run `tests/trips.cjs` with the same Playwright setup as the directory checks. Pass a local HTTP URL to also exercise link copying fallback and storage updates across tabs. A [sample Gulf Coast trip](index.html#trips?stops=v-jun,v-peche,e-united-bludorn27,e-smoke-symposium27,e-buboy) opens without writing to storage.
+
+## v0.17 development · Restaurant reservations
+
+Choose **With booking links** or a specific provider in the reservation filter. On phones, open **Filters** first. Use **Reserve** from a listed restaurant in the directory, a profile, map results or My Trips. Restaurant bookings and event tickets are separate. Pick your date and party size on the external site.
+
+- Maintain one row per reviewed venue in [data/reservations.csv](data/reservations.csv). Verify the restaurant and street address, record the restaurant or provider evidence and use the general branch booking URL. Omit tracking codes, referral IDs, temporary event pages, dates and guest counts.
+- The builder rejects duplicate branch links, unlisted venues, future review dates, mismatched provider hosts and unsupported URL formats. Add new formats to the checks only after confirming the provider and branch.
+- The monthly research job flags pages to review. It never places a reservation. [Review notes and coverage](research/2026-12-30-v017.md) include the locations needing follow-up.

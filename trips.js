@@ -153,7 +153,7 @@ const trips = (() => {
       <h3>${esc(row.title)}</h3><p>${esc(row.people.join(' · '))}</p>
       <p class="stop-location">${esc(v?v.location?.address||row.place:e.location)}</p>
       ${e && e.date.length!==10?`<p>${dateLabel(e.date)} · Check dates with the host.</p>`:''}
-      <div class="trip-actions">${v?link(v.source,'Venue source')+mapLink(v):link(e.source,'Organizer details')}</div></div>
+      <div class="trip-actions">${v?reserveLink(v,true)+link(v.source,'Venue source')+mapLink(v):link(e.source,'Organizer details')}</div></div>
       <div class="stop-controls">${v && !shared?`<label>Visit date<input type="date" data-visit="${s.key}" value="${esc(s.day||'')}"></label>`:''}${controls}</div>
     </article>`;
   }
@@ -188,7 +188,7 @@ const trips = (() => {
         <p>${shared?'Ask the sender for an updated trip.':'Browse restaurants or upcoming events and choose + Add to trip.'}</p></div>`}`}
       ${shared?'':`<div class="trip-actions trip-browse"><button id="tripVenues">Browse restaurants →</button><a href="#events">Find events →</a></div>`}
       <p class="trip-foot">${shared?'Shared listings are read-only until you save a copy.':'Trips stay in this browser. Sharing leaves out your trip name and personal dates.'}
-      ${dated.length?'Calendar files include dated stops only. Restaurant dates are all-day reminders.':''} Confirm availability with the host. Saving a stop does not make a reservation.</p>`;
+      ${dated.length?'Calendar files include dated stops only. Restaurant dates are all-day reminders.':''} Choose your date and party size on the booking site. Saving a stop does not make a reservation.</p>`;
   }
 
   function share(){

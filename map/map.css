@@ -61,9 +61,8 @@
  .on-map #mapFilters{display:block;padding:8px 12px;background:var(--green);color:#fffdf9;border:0;border-radius:7px}
  .on-map .search{min-width:0;grid-column:1}
  .on-map #state{grid-row:2}
- .on-map #clear{grid-row:2;grid-column:2}
  .on-map #city{grid-column:1/-1;grid-row:3}
- .on-map #directory:not(.expanded) :is(#state,#city,#tabs,#clear){display:none}
+ .on-map #directory:not(.expanded) :is(#state,#city,#tabs){display:none}
  .on-map .results{margin-top:16px}
  .on-map .switch{display:flex;gap:5px;width:100%}
  .on-map .switch button{flex:1}

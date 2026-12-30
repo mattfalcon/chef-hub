@@ -1,4 +1,4 @@
-# Chef Hub priorities after v0.15
+# Chef Hub priorities after v0.16
 
 ## 1. Events and appearances · v0.14 released
 
@@ -15,11 +15,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Chefs without listed venues have an **Upcoming appearances** shortcut when an event is available. Profiles display events before restaurant research notes.
 - Next, try larger text sizes and VoiceOver on an iPhone. Hugo’s and Compère Lapin dates were checked on December 30. Confirm the Merchant Hall address when the organizer reconciles its ticket listing.
 
-## 3. My Trips · v0.16 preview
+## 3. My Trips · v0.16 released
 
 - Named browser-local trips hold restaurants, scheduled events and flexible appearances. Existing chef favorites are separate. Restaurants accept visit dates and can be viewed together on the map.
 - Read-only links include the selected public stops. Personal visit dates and trip names remain local. Importing creates an independent copy. Calendar downloads include dated stops only.
-- Next, test calendar imports in Apple Calendar and Google Calendar, review official reservation links, and consider optional meal times and a way to plan more than one visit to the same restaurant.
+- Next, test calendar imports in Apple Calendar and Google Calendar, and consider optional meal times and a way to plan more than one visit to the same restaurant.
+
+## 4. Restaurant reservations · v0.17 preview
+
+- [Reviewed booking destinations](research/2026-12-30-v017.md) cover 120 of 141 mapped restaurants. Filter by booking link or provider, then open the restaurant’s page directly from the directory, profile, map results or trip.
+- Next, check phone-only and walk-in policies for the remaining venues and confirm reopening dates for temporary closures. Keep temporary dining events in the calendar.
+- During the monthly review, open any flagged booking pages, check the branch address and update the evidence and date. Remove old links when a venue changes providers.
 
 ## Editorial and maintenance checklist
 

@@ -1944,6 +1944,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/frederick-md/food-drink/wye-oak-tavern",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.wyeoaktavern.com/reserve",
+        "source": "https://www.wyeoaktavern.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -1960,6 +1966,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/national-harbor-md/food-drink/voltaggio-brothers-steak-house",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/341935",
+        "source": "https://www.opentable.com/restaurant/profile/341935",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -1990,6 +2002,12 @@
         "precision": "venue",
         "pin_source": "https://www.duchessatthenobleman.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/dallas-fort-worth-tx/venues/duchess-tx",
+        "source": "https://www.duchessatthenobleman.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2006,6 +2024,12 @@
         "precision": "venue",
         "pin_source": "https://www.playaprovisions.com/contactinfo",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
+        "source": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2022,6 +2046,12 @@
         "precision": "venue",
         "pin_source": "https://aroundus.com/p/172009897-chauhan-ale-and-masala-house",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.chauhannashville.com/reservations",
+        "source": "https://www.chauhannashville.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2052,6 +2082,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/venice-ca/food-drink/scopa-italian-roots",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/scopa-italian-roots-marina-del-rey",
+        "source": "https://scopaitalianroots.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2068,6 +2104,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/black-market-liquor-and-bar-studio-city",
+        "source": "https://blackmarketliquorbar.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2084,6 +2126,12 @@
         "precision": "venue",
         "pin_source": "https://www.latlong.net/poi/dama-309529",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/dama-los-angeles",
+        "source": "https://damafashiondistrict.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2100,6 +2148,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/girl-the-goat",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/girl-and-the-goat-reservations-chicago",
+        "source": "https://www.girlandthegoat.com/chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2116,6 +2170,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/girl-the-goat-los-angeles",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1099237",
+        "source": "https://www.girlandthegoat.com/los-angeles",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2132,6 +2192,12 @@
         "precision": "venue",
         "pin_source": "https://www.littlegoatchicago.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/little-goat-southport-chicago",
+        "source": "https://www.opentable.com/r/little-goat-southport-chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2148,6 +2214,12 @@
         "precision": "venue",
         "pin_source": "https://mapcarta.com/N5441374473",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://duckduckgoatchicago.com/reservation",
+        "source": "https://duckduckgoatchicago.com/contact",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2164,6 +2236,12 @@
         "precision": "venue",
         "pin_source": "https://www.cabrachicago.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.cabrachicago.com/reservation",
+        "source": "https://www.cabrachicago.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2180,6 +2258,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/sunnyvale-ca/food-drink/valley-goat",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/valleygoat/reservations/create/search",
+        "source": "https://www.valleygoatsv.com/contact",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2196,6 +2280,12 @@
         "precision": "venue",
         "pin_source": "https://www.sandiegorestaurantweek.com/restaurants/?neighborhoods=Carlsbad",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/16159",
+        "source": "https://parkhyattaviara.com/resort-dining/ember-and-rye/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2212,6 +2302,12 @@
         "precision": "venue",
         "pin_source": "https://fourflamingosorlando.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/four-flamingos-a-richard-blais-florida-kitchen-orlando",
+        "source": "https://fourflamingosorlando.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2228,6 +2324,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/indian-wells-ca/food-drink/kestrel-kitchen",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1381171",
+        "source": "https://www.opentable.com/restaurant/profile/1381171",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2244,6 +2346,12 @@
         "precision": "venue",
         "pin_source": "https://gunshowatl.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/atlanta-ga/venues/gunshow",
+        "source": "https://resy.com/cities/atlanta-ga/venues/gunshow",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2260,6 +2368,12 @@
         "precision": "venue",
         "pin_source": "https://aroundus.com/p/172364478-gordon-ramsay-s-hell-s-kitchen",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
+        "source": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2276,6 +2390,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/chicago-il/food-drink/gordon-ramsay-chicago",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
+        "source": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2292,6 +2412,12 @@
         "precision": "property",
         "pin_source": "https://maps.roadtrippers.com/us/lake-charles-la/accommodation/horseshoe-lake-charles-hotel-casino-a-caesars-rewards-destination-lake-charles-la--0",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
+        "source": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2315,6 +2441,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/yountville/restaurant/the-french-laundry",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/tfl/",
+        "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2338,6 +2470,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/per-se",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/perse",
+        "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2361,6 +2499,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/alinea",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/alinea",
+        "source": "https://www.alinearestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2384,6 +2528,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/daniel",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/daniel",
+        "source": "https://www.danielnyc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2407,6 +2557,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-pavillon-1192744",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/le-pavillon",
+        "source": "https://www.lepavillonnyc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2423,6 +2579,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/la-tete-d-or",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/la-tete-dor",
+        "source": "https://www.latetedorbydaniel.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2446,6 +2608,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/huso-1218089",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/huso-nyc",
+        "source": "https://husony.com/contact-us/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2462,6 +2630,12 @@
         "precision": "venue",
         "pin_source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1012651",
+        "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2478,6 +2652,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/canoehouse-reservations-kamuela",
+        "source": "https://auberge.com/mauna-lani/dine/canoe-house/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2501,6 +2681,12 @@
         "precision": "venue",
         "pin_source": "https://api2.roadtrippers.com/us/paducah-ky/food-drink/freight-house-paducah",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://freighthousefood.com/reservations/",
+        "source": "https://freighthousefood.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2517,6 +2703,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1250380",
+        "source": "https://www.opentable.com/restaurant/profile/1250380",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2540,6 +2732,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/fiammasunvalley/",
+        "source": "https://fiammasunvalley.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2556,6 +2754,12 @@
         "precision": "venue",
         "pin_source": "https://www.foxandtheknife.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/fox-and-the-knife-reservations-south-boston",
+        "source": "https://www.foxandtheknife.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2563,7 +2767,7 @@
       "name": "Bar Volpe",
       "city": "Boston",
       "state": "MA",
-      "source": "https://www.karenakunowicz.com/about",
+      "source": "https://www.barvolpe.com/",
       "location": {
         "address": "170 W Broadway, Boston, MA 02127",
         "source": "https://www.barvolpe.com/",
@@ -2588,6 +2792,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/washington-dc/food-drink/elmina-washington",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/elmina-reservations-washington",
+        "source": "https://www.elminarestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2604,6 +2814,12 @@
         "precision": "venue",
         "pin_source": "https://www.goosefeatherny.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/goosefeather",
+        "source": "https://www.goosefeatherny.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2636,6 +2852,12 @@
         "precision": "venue",
         "pin_source": "https://www.eatkbc.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "CAKE",
+        "url": "https://book.w8li.st/reservations/kbc",
+        "source": "https://www.eatkbc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2652,6 +2874,12 @@
         "precision": "venue",
         "pin_source": "https://www.latlong.net/poi/blackbelly-market-319874",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.blackbelly.com/reservations",
+        "source": "https://www.blackbelly.com/home-boulder",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2668,6 +2896,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.morsoboulder.com/reservation",
+        "source": "https://www.morsoboulder.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2691,6 +2925,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/Rose-Mary",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/rosemary/reservations/create/search/",
+        "source": "https://www.rosemarychicago.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2707,6 +2947,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/florida/miami-beach/restaurant/stubborn-seed",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/stubbornseed/reservations/create/search/",
+        "source": "https://www.stubbornseed.com/miami",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2723,6 +2969,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/nevada/las-vegas_2935077/restaurant/stubborn-seed-las-vegas",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/stubbornseedlv/reservations/create/search/",
+        "source": "https://www.stubbornseed.com/las-vegas",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2739,6 +2991,12 @@
         "precision": "venue",
         "pin_source": "https://dandanmke.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/265018",
+        "source": "https://www.opentable.com/restaurant/profile/265018",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2755,6 +3013,12 @@
         "precision": "venue",
         "pin_source": "https://www.esterev.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/349300",
+        "source": "https://www.esterev.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2771,6 +3035,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/fort-worth-tx/food-drink/the-lonesome-dove-western-bistro",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/lonesome-dove-fort-worth",
+        "source": "https://www.lonesomedovefortworth.com/hours-location",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2787,6 +3057,12 @@
         "precision": "venue",
         "pin_source": "https://directindex.org/r/lonesomedoveaustin.com",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/lonesome-dove-austin",
+        "source": "https://www.lonesomedoveaustin.com/hours-location",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2803,6 +3079,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/oklahoma-city-ok/food-drink/maht-oklahoma-city-ok--0",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1474669",
+        "source": "https://www.mahtokc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2819,6 +3101,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/hawkeye-and-huckleberry-lounge-bend",
+        "source": "https://www.hawkeyeandhuckleberrylounge.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2835,6 +3123,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/old-bridge-nj/shopping/heirloom-kitchen-old-bridge",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/old-bridge-nj/venues/heirloom-kitchen",
+        "source": "https://www.heirloomkitchen.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2867,6 +3161,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/new-york-ny/food-drink/butter-midtown-new-york",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/112261",
+        "source": "https://www.butterrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2883,6 +3183,12 @@
         "precision": "venue",
         "pin_source": "https://www.kindlingchicago.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1273309",
+        "source": "https://www.opentable.com/restaurant/profile/1273309",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2915,6 +3221,12 @@
         "precision": "venue",
         "pin_source": "https://www.rootssoutherntable.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/roots-southern-table-reservations-farmers-branch",
+        "source": "https://www.rootssoutherntable.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2931,6 +3243,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/farmers-branch-tx/food-drink/radici-woodfired-grill",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/radici-farmers-branch",
+        "source": "https://www.radiciwoodfiredgrill.com/farmers-branch",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2947,6 +3265,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/austin-tx/food-drink/sushi-by-scratch-restaurants-austin",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/sushibyscratchaustin/reservations/create/search/",
+        "source": "https://www.sushibyscratchrestaurants.com/austin",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2963,6 +3287,12 @@
         "precision": "property",
         "pin_source": "https://www.findlatitudeandlongitude.com/l/Hyatt%2BRegency%2BLost%2BPines%2BResort%2B%26%2BSpa%2C%2B575%2C%2BHyatt%2BLost%2BPines%2BRoad%2C%2BCedar%2BCreek%2C%2BBastrop%2BCounty%2C%2BTexas%2C%2B78612%2C%2BUSA/6935769/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/sushibyscratchcedarcreek/reservations/create/search/",
+        "source": "https://www.sushibyscratchrestaurants.com/cedarcreek",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2979,6 +3309,12 @@
         "precision": "venue",
         "pin_source": "https://www.balaboostanyc.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/balaboosta",
+        "source": "https://www.balaboostanyc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3011,6 +3347,12 @@
         "precision": "venue",
         "pin_source": "https://www.sparrowpizzabar.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Wisely",
+        "url": "https://reservations.getwisely.com/sparrow",
+        "source": "https://www.sparrowpizzabar.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3027,6 +3369,12 @@
         "precision": "venue",
         "pin_source": "https://directindex.org/r/pigandkhao.com",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.pigandkhao.com/uwsreservations",
+        "source": "https://www.pigandkhao.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3050,6 +3398,12 @@
         "precision": "venue",
         "pin_source": "https://kannrestaurant.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/portland-or/venues/kann",
+        "source": "https://kannrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3082,6 +3436,12 @@
         "precision": "venue",
         "pin_source": "https://opentravelguide.com/united-states/kentucky/louisville/restaurants/610-magnolia/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/610-magnolia-louisville",
+        "source": "https://610magnolia.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3098,6 +3458,12 @@
         "precision": "venue",
         "pin_source": "https://www.marcforgione.com/location/marc-forgione/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/marc-forgione",
+        "source": "https://www.marcforgione.com/location/marc-forgione/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3121,6 +3487,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/atelier-crenn",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/atelier-crenn",
+        "source": "https://www.ateliercrenn.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3153,6 +3525,12 @@
         "precision": "venue",
         "pin_source": "https://www.thelovelylita.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.thelovelylita.com/make-a-reservation",
+        "source": "https://www.thelovelylita.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3169,6 +3547,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+        "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3185,6 +3569,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
+        "source": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3201,6 +3591,12 @@
         "precision": "venue",
         "pin_source": "https://www.morimotoasia.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/185596",
+        "source": "https://www.morimotoasia.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3217,6 +3613,12 @@
         "precision": "venue",
         "pin_source": "https://www.redroosterharlem.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.redroosterharlem.com/reservations",
+        "source": "https://www.redroosterharlem.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3240,6 +3642,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-bernardin",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/le-bernardin",
+        "source": "https://www.le-bernardin.com/reservations/hours-and-information",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3263,6 +3671,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/osteria-mozza",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/14410",
+        "source": "https://www.opentable.com/restaurant/profile/14410",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3279,6 +3693,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/san-francisco-ca/food-drink/bourbon-steak-san-francisco-ca--0",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/bourbonsteaksanfrancisco/reservations/create/search",
+        "source": "https://www.bourbonsteak.com/location/san-francisco/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3295,6 +3715,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/new-york-ny/food-drink/barbuto-new-york",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/barbuto",
+        "source": "https://www.barbutonyc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3311,6 +3737,12 @@
         "precision": "venue",
         "pin_source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/barbutobrooklyn/reservations/create/search",
+        "source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3327,6 +3759,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/gwen-reservations-los-angeles",
+        "source": "https://www.gwenla.com/contact",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3350,6 +3788,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/saint-helena/restaurant/press",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/4374",
+        "source": "https://pressnapavalley.com/food/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3382,6 +3826,12 @@
         "precision": "venue",
         "pin_source": "https://www.eatjoon.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.eatjoon.com/reservations",
+        "source": "https://www.eatjoon.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3398,6 +3848,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/anelya",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/anelya-reservations-chicago",
+        "source": "https://www.anelyarestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3430,6 +3886,12 @@
         "precision": "venue",
         "pin_source": "https://www.themugsusa.com/catalog/texas/houston/restaurant/hugos",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/hugos/reservations/create/search/",
+        "source": "https://www.hugosrestaurant.net/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3446,6 +3908,12 @@
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/houston-tx/food-drink/caracol-houston-tx",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/caracol/reservations/create/search/",
+        "source": "https://www.caracol.net/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3462,6 +3930,12 @@
         "precision": "venue",
         "pin_source": "https://www.latlong.net/poi/xochi-101352",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/xochi/reservations/create/search/",
+        "source": "https://www.xochihouston.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3478,6 +3952,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/theodore-rex",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://trexhouston.com/reservations/",
+        "source": "https://trexhouston.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3494,6 +3974,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/bludorn",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bludorn-houston",
+        "source": "https://www.opentable.com/r/bludorn-houston",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3510,6 +3996,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/navy-blue-houston",
+        "source": "https://www.opentable.com/r/navy-blue-houston",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3526,6 +4018,12 @@
         "precision": "venue",
         "pin_source": "https://www.theblindgoat.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/the-blind-goat-spring-branch-houston",
+        "source": "https://www.theblindgoat.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3549,6 +4047,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/emeril-s",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-orleans-la/venues/emerils",
+        "source": "https://emerilsrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3565,6 +4069,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/compere-lapin",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/compere-lapin-reservations-new-orleans",
+        "source": "https://comperelapin.com/reservations.html",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3581,6 +4091,12 @@
         "precision": "venue",
         "pin_source": "https://toupsmeatery.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://toupsmeatery.com/reservations/",
+        "source": "https://toupsmeatery.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3597,6 +4113,12 @@
         "precision": "venue",
         "pin_source": "https://cochonrestaurant.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-orleans-la/venues/cochon",
+        "source": "https://cochonrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3613,6 +4135,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/herbsaint",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-orleans-la/venues/herbsaint-bar-and-restaurant",
+        "source": "https://herbsaint.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3629,6 +4157,12 @@
         "precision": "venue",
         "pin_source": "https://www.commanderspalace.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/commanderspalace",
+        "source": "https://www.commanderspalace.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3645,6 +4179,12 @@
         "precision": "venue",
         "pin_source": "https://www.parishrestaurant.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/monroe-la/venues/parish-restaurant-and-bar",
+        "source": "https://www.parishrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3675,6 +4215,12 @@
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/bar-bludorn",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
+        "source": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3691,6 +4237,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
+        "source": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3707,6 +4259,12 @@
         "precision": "property",
         "pin_source": "https://all.accor.com/hotel/B5Q3/index.es.shtml",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1550950",
+        "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/delmonico-steakhouse.restaurant.html",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3723,6 +4281,12 @@
         "precision": "property",
         "pin_source": "https://all.accor.com/hotel/B5Q3/index.es.shtml",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
+        "source": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3769,6 +4333,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/philadelphia-pa/venues/lark-bala-cynwyd",
+        "source": "https://www.larkpa.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3785,6 +4355,12 @@
         "precision": "venue",
         "pin_source": "https://www.opentable.com/restaurant/profile/1402141",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1402141",
+        "source": "https://www.opentable.com/restaurant/profile/1402141",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3801,6 +4377,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/koko-head-cafe-honolulu",
+        "source": "https://www.kokoheadcafe.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3817,6 +4399,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.amadarestaurant.com/reservations/",
+        "source": "https://www.amadarestaurant.com/amada-philadelphia/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3833,6 +4421,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/marc179",
+        "source": "https://chefmarcmurphy.com/marc-179",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3881,6 +4475,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/paofaena",
+        "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3897,6 +4497,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.cindysrooftop.com/menu#reservation",
+        "source": "https://cindysrooftop.com/contact",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3929,6 +4535,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/siena-tavern-reservations-chicago",
+        "source": "https://www.sienatavern.com/location/siena-tavern/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3945,6 +4557,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
+        "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3961,6 +4579,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.toro-restaurant.com/reservations",
+        "source": "https://www.toro-restaurant.com/hours-location-index",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3977,6 +4601,12 @@
         "precision": "venue",
         "pin_source": "https://www.latlong.net/poi/cafe-la-trova-177175",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.cafelatrova.com/reservations/",
+        "source": "https://www.cafelatrova.com/about/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3993,6 +4623,12 @@
         "precision": "property",
         "pin_source": "https://mapcarta.com/W268403538",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/the-americano-atlanta",
+        "source": "https://www.theamericanoatlanta.com/home",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4009,6 +4645,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.bordergrill.com/reservations",
+        "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4041,6 +4683,12 @@
         "precision": "property",
         "pin_source": "https://mapcarta.com/N7936233348",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/angelineborgata/reservations/create/search",
+        "source": "https://www.sevenrooms.com/explore/angelineborgata/reservations/create/search",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4105,6 +4753,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.barroccony.com/reservations/",
+        "source": "https://www.barroccony.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4121,6 +4775,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.ellason2nd.com/reservations/",
+        "source": "https://www.ellason2nd.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4137,6 +4797,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1536913",
+        "source": "https://www.alphabetpalisades.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4257,6 +4923,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/1123-miami-reservations-miami",
+        "source": "https://www.1123miami.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4352,6 +5024,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/charleston-sc/venues/sorelle",
+        "source": "https://resy.com/cities/charleston-sc/venues/sorelle",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4368,6 +5046,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://redroosterovertown.getbento.com/reservations-redroosterovertown",
+        "source": "https://redroosterovertown.getbento.com/reservations-redroosterovertown",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4517,6 +5201,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/quello/reservations/create/search/",
+        "source": "https://www.quellogreenwich.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4533,6 +5223,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bourbon-steak-washington-dc-washington",
+        "source": "https://www.bourbonsteak.com/location/washington-dc/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4549,6 +5245,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/bourbonsteaknewyork/reservations/create/search",
+        "source": "https://www.bourbonsteak.com/location/new-york/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4571,6 +5273,12 @@
         "longitude": -114.36404,
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/warfield/reservations/create/search",
+        "source": "https://dinewarfield.com/contact/",
         "reviewed_on": "2026-12-30"
       }
     },
@@ -4609,6 +5317,12 @@
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/empellon",
+        "source": "https://www.empellon.com/restaurants/empellon/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4624,6 +5338,12 @@
         "longitude": -90.069133,
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-orleans-la/venues/peche",
+        "source": "https://www.pecherestaurant.com/",
         "reviewed_on": "2026-12-30"
       }
     }
@@ -5055,7 +5775,7 @@
       "role": "Chef / owner",
       "source": "https://www.karenakunowicz.com/about",
       "status": "listed",
-      "note": "",
+      "note": "Temporary closure after a fire reported on the restaurant website as of Dec 30. Confirm reopening before visiting.",
       "event_date": "",
       "reviewed_on": "2026-12-28"
     },

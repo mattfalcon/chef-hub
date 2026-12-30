@@ -175,6 +175,7 @@ class Review:
         self.cities = {normalize(v["city"]) for v in self.venues.values()}
         self.source_venues = defaultdict(set)
         self.feeds = {url: city for city, url in FEEDS.items()}
+        self.booking_pages = set()
         self.events = defaultdict(list)
         for event in read("events"):
             value = event["date"]
@@ -213,6 +214,12 @@ class Review:
                 self.age(address, subject, "Address")
                 if address["precision"] != "venue":
                     self.flag(3, "Check pin", subject, address["precision"] + " level only", address["source"])
+        for booking in read("reservations"):
+            venue = self.venues[booking["venue_id"]]
+            subject = f'{venue["name"]} ({venue["city"]}) / {booking["provider"]}'
+            self.age(booking, subject, "Reservation link")
+            self.booking_pages.add(booking["url"])
+            self.sources[booking["url"]].add(subject)
         for chef in self.chefs.values():
             self.sources[chef["source"]].add(chef["name"])
             if chef["id"] not in listed:
@@ -306,6 +313,14 @@ class Review:
                 text = page.text
                 if CHALLENGE.search(text[:200]) or len(text) < 35:
                     raise ValueError("No readable page or access challenge")
+                if url in self.booking_pages and re.search(
+                        r"not available on opentable|no longer (?:takes?|accepts?|accepting) reservations|"
+                        r"not currently accepting (?:online )?reservations", text, re.I):
+                    self.flag(1, "Check reservation link", subject, "Confirm current booking method.", url)
+                if url in self.booking_pages and url not in self.source_venues and url not in self.events:
+                    # Provider pages can list nearby venues. Do not attribute their news to this chef.
+                    self.reached += 1
+                    return
                 self.event_leads(page, url, subject)
                 entries = list(named_items(page.schemas, ("Restaurant", "FoodEstablishment", "CafeOrCoffeeShop", "BarOrPub")))
                 # Editorial lists provide leads, but one restaurant's news or ownership
