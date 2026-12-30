@@ -103,6 +103,31 @@ async function check(page) {
       liveEvents(new Date(t)).some(e => e.date === '2027-02' && e.chef_ids.includes('mei')))
   ]), ['Through Feb 2027', true, false]);
   await page.click('#schedule summary');
+  for (const [state, city, query, chef, source] of [
+    ['LA','New Orleans, LA','Dac Biet','Nini Nguyen','https://chefnininguyen.com/dacbietsupperclub'],
+    ['TX','Houston, TX','Buboy','Tristen Epps','https://www.opentable.com/r/buboy-houston']
+  ]) {
+    await page.selectOption('#state', state);
+    await page.selectOption('#city', city);
+    const event = cards.filter({hasText:chef}).locator('.chef-event');
+    assert.equal(await event.locator('a').getAttribute('href'), source);
+    await page.fill('#q', query);
+    assert.deepEqual(await names(), [chef]);
+    if (state==='LA') {
+      assert.match(await event.innerText(), /Members only/);
+      assert.equal(await cards.locator('.venue').count(), 0);
+      await page.selectOption('#state', 'TX');
+      assert.equal(await cards.count(), 0);
+    }
+    await page.selectOption('#status','listed');
+    assert.equal(await cards.count(), 0);
+    await page.click('#clear');
+  }
+  if (upcoming.some(e => e.source==='https://www.malibufoodandwine.com/founders')) {
+    await page.fill('#q', 'Malibu Food');
+    assert.deepEqual(await names(), ['Marcel Vigneron']);
+    await page.click('#clear');
+  }
   await page.fill('#q','South Carolina');
   assert.ok((await names()).includes('Michael Mina'));
   await page.selectOption('#status','listed');

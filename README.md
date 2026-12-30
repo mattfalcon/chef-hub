@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.10 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.11 (development).
 
 ## Run locally
 
@@ -122,8 +122,14 @@ The [December review](research/2026-12-29.md) covers the 19 profiles still lacki
 - Extra affiliations expand in place. A text search or a single matching chef opens additional current results automatically. Former affiliations keep their own control.
 - Preserve the full frame, author credit and license link in both placements for the GFDL photograph.
 
-## v0.10 development
+## v0.10
 
 - [Research notes](research/2026-12-29-v010.md) cover all 17 outstanding profiles. New pins for Sorelle in Charleston and Red Rooster Overtown in Miami show only the source-listed chefs.
 - When a chef lacks a source-listed restaurant, the unfiltered card can show a verified event. Recurring local bookings take priority. Profiles retain the full schedule. Event links never create restaurant pins.
 - Five more photos bring the total to 60. CC BY-ND photos must keep their full frame on cards and profiles. Preserve the original credit, source, title, and license URL. The online photo test checks for cropping and transformations.
+
+## v0.11 development
+
+- The [latest review](research/2026-12-29-v011.md) adds ten former affiliations, the dates for Malibu Food & Wine and membership restrictions for Đặc Biệt Supper Club. All 17 chefs without a confirmed current restaurant remain under review.
+- In Chefs with all statuses selected, search by event title or place to find chefs without a listed restaurant. For state and city filtering, include the destination as `City, ST` or `Venue, City, ST` in a location segment separated by ` · `. Events never create restaurant pins.
+- The two new photos bring coverage to 62 profiles. Only use photos whose terms allow commercial reuse. Check the original page for identity, creator, rights and required credits before adding metadata. The builder checks recognized license labels against their canonical links. Set `full_frame` to true to preserve an entire image in both placements. GFDL and CC BY-ND entries already use this display automatically.

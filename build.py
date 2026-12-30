@@ -18,6 +18,24 @@ def require(ok, message):
     if not ok:
         raise ValueError(message)
 
+PORTRAIT_LICENSES = {
+    f"CC {code} {version}": f"https://creativecommons.org/licenses/{code.lower()}/{version}"
+    for code in ("BY", "BY-SA", "BY-ND")
+    for version in ("2.0", "2.5", "3.0", "4.0")
+}
+PORTRAIT_LICENSES.update({
+    "CC0": "https://creativecommons.org/publicdomain/zero/1.0",
+    "CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0",
+    "Public domain": "https://creativecommons.org/publicdomain/mark/1.0",
+    "GFDL 1.2": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+})
+
+def validate_portrait_license(photo):
+    # Editors still verify the original file page and any display requirements.
+    expected = PORTRAIT_LICENSES.get(photo["license"])
+    require(expected and expected == photo["license_url"].rstrip("/"),
+            "Unapproved commercial reuse license or mismatched URL: " + photo["source"])
+
 def unique(rows, key):
     values = [r[key] for r in rows]
     require(all(values) and len(values) == len(set(values)), "Missing or duplicate " + key)
@@ -161,6 +179,7 @@ def main():
             u = urlparse(photo[key])
             require(u.scheme == "https" and bool(u.netloc), "Invalid portrait URL")
         require(all(photo.get(k) for k in ("credit", "license", "changes")), "Missing portrait attribution")
+        validate_portrait_license(photo)
     points = map_points(venues, affiliations)
     attach_locations(venues, affiliations, points, meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
