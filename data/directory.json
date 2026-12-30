@@ -7705,6 +7705,7 @@
   ],
   "events": [
     {
+      "id": "goat-nye26",
       "date": "2026-12-31",
       "chef_ids": [
         "christine-ha"
@@ -7716,9 +7717,11 @@
       "destination": "Houston, TX",
       "kind": "Dinner",
       "start_time": "17:00",
-      "access": "Prepaid · Restaurant event · Chef attendance unconfirmed"
+      "access": "Prepaid · Restaurant event · Chef attendance unconfirmed",
+      "start_utc": "20261231T230000Z"
     },
     {
+      "id": "hugos-ny27",
       "date": "2027-01-01",
       "chef_ids": [
         "hugo-ortega"
@@ -7730,9 +7733,11 @@
       "destination": "Houston, TX",
       "kind": "Brunch",
       "start_time": "10:00",
-      "access": "Restaurant event · Chef attendance unconfirmed"
+      "access": "Restaurant event · Chef attendance unconfirmed",
+      "start_utc": "20270101T160000Z"
     },
     {
+      "id": "cayman-bbq27",
       "date": "2027-01-14",
       "chef_ids": [
         "eric-ripert"
@@ -7744,9 +7749,11 @@
       "destination": "Grand Cayman",
       "kind": "Festival",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270115T000000Z"
     },
     {
+      "id": "united-bludorn27",
       "date": "2027-01-19",
       "chef_ids": [
         "aaron-bludorn"
@@ -7758,9 +7765,11 @@
       "destination": "Houston, TX",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": "United Cardmembers only · 21+ · Waitlist at review (Dec 30, 2026)"
+      "access": "United Cardmembers only · 21+ · Waitlist at review (Dec 30, 2026)",
+      "start_utc": "20270120T003000Z"
     },
     {
+      "id": "mohegan-market27",
       "date": "2027-01-22",
       "chef_ids": [
         "shota",
@@ -7775,9 +7784,11 @@
       "destination": "Uncasville, CT",
       "kind": "Festival",
       "start_time": "18:00",
-      "access": "21+"
+      "access": "21+",
+      "start_utc": "20270122T230000Z"
     },
     {
+      "id": "mohegan-dine27",
       "date": "2027-01-23",
       "chef_ids": [
         "maneet",
@@ -7795,9 +7806,11 @@
       "destination": "Uncasville, CT",
       "kind": "Tasting",
       "start_time": "20:00",
-      "access": "21+"
+      "access": "21+",
+      "start_utc": "20270124T010000Z"
     },
     {
+      "id": "smoke-symposium27",
       "date": "2027-01-25",
       "chef_ids": [
         "ryan-prewitt"
@@ -7809,9 +7822,11 @@
       "destination": "New Orleans, LA",
       "kind": "Conference",
       "start_time": "09:00",
-      "access": "Ticket required · Confirm venue address with organizer"
+      "access": "Ticket required · Confirm venue address with organizer",
+      "start_utc": "20270125T150000Z"
     },
     {
+      "id": "sun-mina27",
       "date": "2027-01-28",
       "chef_ids": [
         "michael-mina"
@@ -7823,9 +7838,11 @@
       "destination": "Sun Valley area, ID",
       "kind": "Lunch",
       "start_time": "11:30",
-      "access": ""
+      "access": "",
+      "start_utc": "20270128T183000Z"
     },
     {
+      "id": "sun-winter27",
       "date": "2027-01-28",
       "chef_ids": [
         "britt",
@@ -7839,9 +7856,11 @@
       "destination": "Sun Valley area, ID",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": ""
+      "access": "",
+      "start_utc": "20270129T013000Z"
     },
     {
+      "id": "only-goods27",
       "date": "2027-01-28",
       "chef_ids": [
         "danny"
@@ -7853,9 +7872,11 @@
       "destination": "New York, NY",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270129T000000Z"
     },
     {
+      "id": "sun-empower27",
       "date": "2027-01-30",
       "chef_ids": [
         "britt",
@@ -7870,9 +7891,11 @@
       "destination": "Sun Valley area, ID",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": "Private dinner · Sold out at review (Dec 30, 2026)"
+      "access": "Private dinner · Sold out at review (Dec 30, 2026)",
+      "start_utc": "20270131T013000Z"
     },
     {
+      "id": "chain-mei27",
       "date": "2027-02",
       "chef_ids": [
         "mei"
@@ -7887,6 +7910,7 @@
       "access": ""
     },
     {
+      "id": "jun-lunar27",
       "date": "2027-02-04",
       "chef_ids": [
         "evelyn",
@@ -7899,9 +7923,11 @@
       "destination": "New York, NY",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": "21+ · Advance reservations required"
+      "access": "21+ · Advance reservations required",
+      "start_utc": "20270204T233000Z"
     },
     {
+      "id": "lapin-history27",
       "date": "2027-02-22",
       "chef_ids": [
         "nina-compton"
@@ -7916,6 +7942,7 @@
       "access": "Prepaid · Restaurant event · Chef attendance unconfirmed"
     },
     {
+      "id": "miami-izard27",
       "date": "2027-02-25",
       "chef_ids": [
         "stephanie",
@@ -7929,9 +7956,11 @@
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": "Capital One cardholders only"
+      "access": "Capital One cardholders only",
+      "start_utc": "20270226T000000Z"
     },
     {
+      "id": "miami-frost27",
       "date": "2027-02-25",
       "chef_ids": [
         "maneet"
@@ -7943,9 +7972,11 @@
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270226T000000Z"
     },
     {
+      "id": "miami-shota27",
       "date": "2027-02-25",
       "chef_ids": [
         "shota"
@@ -7957,9 +7988,11 @@
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": "21+"
+      "access": "21+",
+      "start_utc": "20270226T000000Z"
     },
     {
+      "id": "omaha27",
       "date": "2027-02-25",
       "chef_ids": [
         "melissa"
@@ -7974,6 +8007,7 @@
       "access": ""
     },
     {
+      "id": "miami-pauline27",
       "date": "2027-02-26",
       "chef_ids": [
         "richard"
@@ -7985,9 +8019,11 @@
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270227T000000Z"
     },
     {
+      "id": "miami-rocco27",
       "date": "2027-02-26",
       "chef_ids": [
         "rocco"
@@ -7999,9 +8035,11 @@
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270227T000000Z"
     },
     {
+      "id": "miami-network27",
       "date": "2027-02-27",
       "chef_ids": [
         "alex",
@@ -8019,9 +8057,11 @@
       "destination": "Miami area, FL",
       "kind": "Festival",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270228T000000Z"
     },
     {
+      "id": "miami-after27",
       "date": "2027-02-27",
       "chef_ids": [
         "alex",
@@ -8034,9 +8074,11 @@
       "destination": "Miami area, FL",
       "kind": "Festival",
       "start_time": "23:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270228T040000Z"
     },
     {
+      "id": "miami-brunch27",
       "date": "2027-02-28",
       "chef_ids": [
         "geoffrey"
@@ -8048,9 +8090,11 @@
       "destination": "Miami area, FL",
       "kind": "Brunch",
       "start_time": "11:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270228T160000Z"
     },
     {
+      "id": "ojai-opening27",
       "date": "2027-03-04",
       "chef_ids": [
         "aaron-bludorn",
@@ -8066,9 +8110,11 @@
       "destination": "Ojai, CA",
       "kind": "Festival",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270305T030000Z"
     },
     {
+      "id": "caribbean-table27",
       "date": "2027-03-04",
       "chef_ids": [
         "tristen"
@@ -8080,9 +8126,11 @@
       "destination": "Sullivan’s Island, SC",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270305T000000Z"
     },
     {
+      "id": "ojai-stars27",
       "date": "2027-03-06",
       "chef_ids": [
         "mei"
@@ -8094,9 +8142,11 @@
       "destination": "Ojai, CA",
       "kind": "Lunch",
       "start_time": "12:00",
-      "access": "Platinum package"
+      "access": "Platinum package",
+      "start_utc": "20270306T200000Z"
     },
     {
+      "id": "ojai-tradicion27",
       "date": "2027-03-06",
       "chef_ids": [
         "claudette"
@@ -8108,9 +8158,11 @@
       "destination": "Ojai, CA",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270307T030000Z"
     },
     {
+      "id": "ojai-king27",
       "date": "2027-03-07",
       "chef_ids": [
         "melissa"
@@ -8122,9 +8174,11 @@
       "destination": "Ojai, CA",
       "kind": "Book signing",
       "start_time": "10:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270307T180000Z"
     },
     {
+      "id": "ojai-tasting27",
       "date": "2027-03-07",
       "chef_ids": [
         "joe-sasto",
@@ -8139,9 +8193,11 @@
       "destination": "Ojai, CA",
       "kind": "Tasting",
       "start_time": "12:30",
-      "access": ""
+      "access": "",
+      "start_utc": "20270307T203000Z"
     },
     {
+      "id": "cater-keynote27",
       "date": "2027-03-24",
       "chef_ids": [
         "emeril"
@@ -8153,9 +8209,11 @@
       "destination": "New Orleans, LA",
       "kind": "Conference",
       "start_time": "10:00",
-      "access": "Conference registration"
+      "access": "Conference registration",
+      "start_utc": "20270324T150000Z"
     },
     {
+      "id": "smoke-dinners27",
       "date": "2027-04-01",
       "chef_ids": [
         "david-chang",
@@ -8168,9 +8226,11 @@
       "destination": "Houston, TX",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": "Admiral’s Club tables only · Both sold at review (Dec 30, 2026)"
+      "access": "Admiral’s Club tables only · Both sold at review (Dec 30, 2026)",
+      "start_utc": "20270401T233000Z"
     },
     {
+      "id": "smoke-reception27",
       "date": "2027-04-03",
       "chef_ids": [
         "ryan-prewitt"
@@ -8182,9 +8242,11 @@
       "destination": "Houston, TX",
       "kind": "Fundraiser",
       "start_time": "13:00",
-      "access": "21+ · Advance tickets required"
+      "access": "21+ · Advance tickets required",
+      "start_utc": "20270403T180000Z"
     },
     {
+      "id": "waves-turks27",
       "date": "2027-04-20",
       "chef_ids": [
         "carla",
@@ -8202,6 +8264,7 @@
       "access": ""
     },
     {
+      "id": "malibu27",
       "date": "2027-09-10",
       "chef_ids": [
         "marcel"
@@ -8216,6 +8279,7 @@
       "access": "Individual appearances to be announced"
     },
     {
+      "id": "waves-alaska27",
       "date": "2027-09-21",
       "chef_ids": [
         "shota",
@@ -8238,6 +8302,7 @@
       "access": ""
     },
     {
+      "id": "piedmont27",
       "date": "2027-10-10",
       "chef_ids": [
         "elizabeth"
@@ -8252,6 +8317,7 @@
       "access": ""
     },
     {
+      "id": "marc179",
       "date": "",
       "chef_ids": [
         "marc"
@@ -8266,6 +8332,7 @@
       "access": ""
     },
     {
+      "id": "buboy",
       "date": "",
       "chef_ids": [
         "tristen"
@@ -8280,6 +8347,7 @@
       "access": ""
     },
     {
+      "id": "dac-biet",
       "date": "",
       "chef_ids": [
         "nini"

@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.15 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.16 (development).
 
 ## Run locally
 
@@ -21,6 +21,7 @@ Run `python3 build.py` first. These optional checks use Node.js, Playwright and 
 npm install --prefix .cache/qa --no-save playwright@1.61.1
 .cache/qa/node_modules/.bin/playwright install chromium
 NODE_PATH=.cache/qa/node_modules node tests/browser.cjs
+NODE_PATH=.cache/qa/node_modules node tests/trips.cjs
 ```
 
 The test opens the generated file in a fresh browser. To check a served build against the same local dataset, append its URL, for example `http://localhost:8000/`. It checks page startup, filters, favorites, responsive layouts, every profile and the affiliation links. It blocks Wikimedia and Flickr images to test the initials fallback and substitutes a local response for the street map iframe to check each marker without repeated tile requests. Run the optional online check with `NODE_PATH=.cache/qa/node_modules node tests/portraits.cjs` to load each real photo and verify its profile credits and license links. The tests compare link targets with the directory data and do not verify restaurant operations.
@@ -165,8 +166,18 @@ Open **Events calendar** from the news panel, choose **Events** alongside Chefs,
 - Set `start_time` to a 24-hour local time such as `18:30` for chronological sorting. Leave it blank for unconfirmed times and flexible dates. The date and IANA zone determine expiry. Guest appearances never create restaurant map pins.
 - Edit `events.js`, `events.css` and `template.html`, then run the builder. Browser checks cover Sun Valley, mobile filters, favorite chefs, link targets and expired dates. No live ticket inventory is fetched.
 
-## v0.15 development
+## v0.15
 
 - At 760 px and below, choose **Filters** beside search for destinations, grouped competition categories, states, cities, affiliation status and sorting. Remove individual selections with ×. Saved and Reset are available with the filters closed. The same controls preserve selections when resizing. Edit `mobile.css` and `mobile.js` and run the builder.
 - The mobile calendar shows selected places, event types and date ranges even when the filter controls are closed. For a chef without a listed restaurant, **Upcoming appearances** opens the relevant calendar tab. A matching pop-up takes priority when searched by name.
 - [December 30 review](research/2026-12-30-v015.md) adds five scheduled listings in Houston, three in New Orleans, and a New York dinner by Houston’s Jūn team. Ryan Prewitt joins the directory with Pêche Seafood Grill and a shared James Beard award. The snapshot has 119 chefs, 141 mapped venues, 35 scheduled listings and four flexible listings. Event counts decline as dates expire.
+
+## v0.16 development · My Trips
+
+Open **My Trips** in the header or choose **+ Add to trip** on a listed restaurant or event. Create a named trip or select one you already have. The header count is the number of stops in the active trip. Each listing can appear once per trip. Set visit dates for restaurants. Scheduled events use their published dates, and flexible appearances stay under **Dates to decide**. **Map restaurants** limits the map to listed venues in the trip.
+
+- Trips use the browser key `chefHubTrips.v1`, separate from chef favorites. Changes are local to the browser and site. If storage is blocked the page warns that edits last only for the session. File previews and the public site use separate storage.
+- **Share trip** builds a read-only link from the public listing IDs. The link omits your trip name, visit dates, favorites, expired events and unavailable listings. Anyone with the link can see those public selections. Saving a copy creates a separate local trip. File previews provide a local preview link only, to avoid copying a local file path.
+- **Calendar file** downloads an iCalendar snapshot. Confirmed event times use the venue time zone and are converted to UTC at build time. Without a confirmed time, exact dates and personal restaurant visits use all-day reminders. No duration is assumed. Recurring appearances, undated stops, expired events and unavailable listings are omitted. Downloads do not book a table or track schedule changes.
+- Keep IDs in `data/events.csv` and `data/venues.csv` stable across edits. Assign a new lowercase, hyphenated ID for every new occurrence. Never reuse a removed ID. Saved trips flag missing entries and show expired appearances as past.
+- Run `tests/trips.cjs` with the same Playwright setup as the directory checks. Pass a local HTTP URL to also exercise link copying fallback and storage updates across tabs. A [sample Gulf Coast trip](index.html#trips?stops=v-jun,v-peche,e-united-bludorn27,e-smoke-symposium27,e-buboy) opens without writing to storage.

@@ -425,7 +425,91 @@ body:has(.post-preview[open]){overflow:hidden}
  }
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.15</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+nav .eyebrow{margin-left:auto}
+.trip-nav,#tripCount,.trip-add,.trip-actions,.trip-top,#tripMapBar{display:flex;align-items:center}
+.trip-nav{gap:8px;min-height:44px;padding:6px 14px;border-radius:24px;border:1px solid #ffffff60;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+.trip-nav:hover,.on-trips .trip-nav{background:#ffffff21}
+#tripCount{justify-content:center;min-width:21px;padding:1px 5px;background:#f4dfb6;color:var(--green);font-size:12px;border-radius:14px}
+.trip-add{display:inline-flex;justify-content:center;min-height:34px;padding:5px 10px;background:#eaf0e4;color:#274a36;border:1px solid transparent;border-radius:20px;font-size:13px;font-weight:600;white-space:nowrap}
+.trip-add:hover{border-color:#79987f}
+.chef-card .venue-actions{align-items:center}
+#profile .appearances li{grid-template-columns:106px 1fr auto auto}
+.on-trips header{padding-bottom:16px}
+.on-trips nav{padding:0;border:0}
+.on-trips .hero,.trip-map :is(.bar,#tabs,#activeChoices,#quickTools){display:none!important}
+#tripsHub{max-width:1080px;color:var(--green);overflow-wrap:anywhere}
+.trip-actions,.trip-top,#tripMapBar{flex-wrap:wrap;gap:8px 12px}
+.trip-top,#tripMapBar{justify-content:space-between;margin-bottom:22px}
+.trip-top h1{font:normal clamp(37px,6vw,58px)/1.1 Georgia,serif;margin:0}
+#tripsHub :is(input,select,button),#tripDialog :is(input,select,button),#fullMap,.trip-browse a{
+  border:1px solid #cbcfc1;border-radius:9px;background:#fffdf8;padding:8px 13px;
+  color:var(--green);min-height:44px;max-width:100%;font:600 14px system-ui,sans-serif
+}
+#tripsHub input,#tripDialog :is(input,select),#tripsHub select{font-size:16px;font-weight:400;min-width:0}
+#tripSelect{width:265px}
+#tripsHub .trip-primary,#tripDialog .trip-primary{background:var(--green);border-color:var(--green);color:white}
+#tripsHub button:hover,#tripDialog button:hover,#fullMap:hover,.trip-browse a:hover{box-shadow:0 0 0 1px var(--green)}
+.trip-browse a{display:inline-flex;align-items:center;text-decoration:none}
+.trip-banner,.trip-empty{padding:26px 30px;border-radius:15px}
+.trip-banner{background:radial-gradient(ellipse at 90% 0%,#496a54,transparent 75%),#233a2e;color:var(--paper)}
+.stop-tag{color:#785425;font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.trip-banner .stop-tag{color:#f7dda8}
+.trip-banner h2,.trip-empty h2{margin:6px 0 18px;font:normal 34px/1.1 Georgia,serif}
+#tripsHub .trip-banner button{background:transparent;color:white;border:1px solid #ffffff69}
+#tripsHub .trip-banner button:first-child{background:#fff9e9;color:var(--green)}
+#tripsHub .trip-banner button:hover{border-color:white}
+#tripsHub #renameTrip{margin-left:auto}
+.trip-empty{text-align:center;background:#ece9dc;margin:22px 0;padding-block:44px}
+.trip-empty p{max-width:475px;margin:auto}
+.trip-day{font:normal 24px/1.2 Georgia,serif;margin:26px 0 12px}
+.trip-stop{background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;align-items:start;margin:10px 0;gap:18px}
+.stop-index{background:#e4ebdc;padding:10px;border-radius:10px;font:normal 23px Georgia,serif}
+.stop-body{flex:1;min-width:0}
+.stop-body h3{font:normal 24px/1.2 Georgia,serif;margin:4px 0}
+.stop-location,.trip-foot{font-size:14px;color:var(--muted);margin-top:5px}
+.stop-body .source,.trip-actions .source{display:inline-flex;align-items:center;min-height:40px;font-size:14px}
+.stop-controls{text-align:right}
+#tripsHub [data-remove-stop]{background:none;border:0;padding:0 4px;color:#83431e;text-decoration:underline;text-underline-offset:3px}
+.trip-browse{margin:24px 0 16px}
+#tripDialog{padding:24px;color:var(--green);border:none;width:min(430px,94vw);border-radius:16px;background:#fffdf8}
+#tripDialog::backdrop{background:#11231894}
+#tripDialog h2{font:normal 30px/1.12 Georgia,serif;margin-bottom:12px}
+#tripDialog label,.stop-controls label{display:grid;gap:4px;text-align:left;font-size:13px;font-weight:600}
+#tripDialog label,#tripDialog .trip-actions{margin-top:16px}
+#tripDialog .trip-actions{justify-content:end}
+#tripDialog :is(input,select){width:100%}
+#tripDialog p{margin:6px 0;overflow-wrap:anywhere}
+.trip-warning,#tripError{color:#913916}
+#tripNotice:not(:empty){position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:20;background:#21372b;color:white;padding:12px 18px;border-radius:10px;width:max-content;max-width:92vw;overflow-wrap:anywhere;pointer-events:none}
+@media(max-width:760px){
+ .trip-nav{padding:5px 10px;font-size:13px;gap:5px}
+ .trip-add{min-height:44px}
+ #cards .venue-actions{gap:4px 12px}
+ #profile .appearances li{grid-template-columns:1fr;justify-items:start}
+ #tripsHub{padding-top:8px}
+ .trip-top{gap:14px;margin-bottom:14px}
+ .trip-top .trip-actions{width:100%;flex-wrap:nowrap}
+ #tripSelect{flex:1;width:0}
+ .trip-banner,.trip-empty,.trip-stop{padding:16px}
+ .trip-banner h2,.trip-empty h2{font-size:28px}
+ .trip-actions{gap:8px}
+ #tripsHub .trip-banner button{font-size:13px;padding:7px 10px}
+ #tripsHub #renameTrip{margin:0}
+ .trip-stop{display:block;position:relative}
+ .stop-index{display:none}
+ .stop-controls{display:flex;align-items:end;justify-content:space-between;gap:6px}
+ .stop-body h3{font-size:21px}
+ #tripsHub [data-visit]{width:162px}
+ #tripDialog{padding:18px}
+ #tripMapBar{gap:8px}
+}
+@media(max-width:370px){
+ nav{gap:4px}
+ .trip-nav svg{display:none}
+}
+
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.16</span></div><div class="eyebrow">Independent culinary directory</div>
+<a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
@@ -438,6 +522,7 @@ body:has(.post-preview[open]){overflow:hidden}
 </div>
 <div class="switch" role="group" aria-label="Explore Chef Hub"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button> <button id="eventsView">Events</button></div></div>
 <div id="activeChoices" aria-label="Active filters"></div>
+<div id="tripMapBar" hidden><a href="#trips">← My Trips</a><strong></strong><button id="fullMap">Show all venues</button></div>
 <section id="mapPanel" hidden aria-label="Restaurant map">
  <div class="atlas">
   <section id="street" aria-label="Street map" hidden></section>
@@ -564,7 +649,10 @@ THIS SOFTWARE.
     </section>
   </div>
 </main>
-<main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites are stored only in this browser when supported.</footer><script id="data" type="application/json">{
+<main id="tripsHub" hidden aria-label="My Trips"></main>
+<dialog id="tripDialog" aria-labelledby="tripPrompt"></dialog>
+<div id="tripNotice" role="status"></div>
+<main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites and trips are stored only in this browser when supported.</footer><script id="data" type="application/json">{
   "as_of": "2026-12-30",
   "chefs": [
     {
@@ -8271,6 +8359,7 @@ THIS SOFTWARE.
   ],
   "events": [
     {
+      "id": "goat-nye26",
       "date": "2026-12-31",
       "chef_ids": [
         "christine-ha"
@@ -8282,9 +8371,11 @@ THIS SOFTWARE.
       "destination": "Houston, TX",
       "kind": "Dinner",
       "start_time": "17:00",
-      "access": "Prepaid · Restaurant event · Chef attendance unconfirmed"
+      "access": "Prepaid · Restaurant event · Chef attendance unconfirmed",
+      "start_utc": "20261231T230000Z"
     },
     {
+      "id": "hugos-ny27",
       "date": "2027-01-01",
       "chef_ids": [
         "hugo-ortega"
@@ -8296,9 +8387,11 @@ THIS SOFTWARE.
       "destination": "Houston, TX",
       "kind": "Brunch",
       "start_time": "10:00",
-      "access": "Restaurant event · Chef attendance unconfirmed"
+      "access": "Restaurant event · Chef attendance unconfirmed",
+      "start_utc": "20270101T160000Z"
     },
     {
+      "id": "cayman-bbq27",
       "date": "2027-01-14",
       "chef_ids": [
         "eric-ripert"
@@ -8310,9 +8403,11 @@ THIS SOFTWARE.
       "destination": "Grand Cayman",
       "kind": "Festival",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270115T000000Z"
     },
     {
+      "id": "united-bludorn27",
       "date": "2027-01-19",
       "chef_ids": [
         "aaron-bludorn"
@@ -8324,9 +8419,11 @@ THIS SOFTWARE.
       "destination": "Houston, TX",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": "United Cardmembers only · 21+ · Waitlist at review (Dec 30, 2026)"
+      "access": "United Cardmembers only · 21+ · Waitlist at review (Dec 30, 2026)",
+      "start_utc": "20270120T003000Z"
     },
     {
+      "id": "mohegan-market27",
       "date": "2027-01-22",
       "chef_ids": [
         "shota",
@@ -8341,9 +8438,11 @@ THIS SOFTWARE.
       "destination": "Uncasville, CT",
       "kind": "Festival",
       "start_time": "18:00",
-      "access": "21+"
+      "access": "21+",
+      "start_utc": "20270122T230000Z"
     },
     {
+      "id": "mohegan-dine27",
       "date": "2027-01-23",
       "chef_ids": [
         "maneet",
@@ -8361,9 +8460,11 @@ THIS SOFTWARE.
       "destination": "Uncasville, CT",
       "kind": "Tasting",
       "start_time": "20:00",
-      "access": "21+"
+      "access": "21+",
+      "start_utc": "20270124T010000Z"
     },
     {
+      "id": "smoke-symposium27",
       "date": "2027-01-25",
       "chef_ids": [
         "ryan-prewitt"
@@ -8375,9 +8476,11 @@ THIS SOFTWARE.
       "destination": "New Orleans, LA",
       "kind": "Conference",
       "start_time": "09:00",
-      "access": "Ticket required · Confirm venue address with organizer"
+      "access": "Ticket required · Confirm venue address with organizer",
+      "start_utc": "20270125T150000Z"
     },
     {
+      "id": "sun-mina27",
       "date": "2027-01-28",
       "chef_ids": [
         "michael-mina"
@@ -8389,9 +8492,11 @@ THIS SOFTWARE.
       "destination": "Sun Valley area, ID",
       "kind": "Lunch",
       "start_time": "11:30",
-      "access": ""
+      "access": "",
+      "start_utc": "20270128T183000Z"
     },
     {
+      "id": "sun-winter27",
       "date": "2027-01-28",
       "chef_ids": [
         "britt",
@@ -8405,9 +8510,11 @@ THIS SOFTWARE.
       "destination": "Sun Valley area, ID",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": ""
+      "access": "",
+      "start_utc": "20270129T013000Z"
     },
     {
+      "id": "only-goods27",
       "date": "2027-01-28",
       "chef_ids": [
         "danny"
@@ -8419,9 +8526,11 @@ THIS SOFTWARE.
       "destination": "New York, NY",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270129T000000Z"
     },
     {
+      "id": "sun-empower27",
       "date": "2027-01-30",
       "chef_ids": [
         "britt",
@@ -8436,9 +8545,11 @@ THIS SOFTWARE.
       "destination": "Sun Valley area, ID",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": "Private dinner · Sold out at review (Dec 30, 2026)"
+      "access": "Private dinner · Sold out at review (Dec 30, 2026)",
+      "start_utc": "20270131T013000Z"
     },
     {
+      "id": "chain-mei27",
       "date": "2027-02",
       "chef_ids": [
         "mei"
@@ -8453,6 +8564,7 @@ THIS SOFTWARE.
       "access": ""
     },
     {
+      "id": "jun-lunar27",
       "date": "2027-02-04",
       "chef_ids": [
         "evelyn",
@@ -8465,9 +8577,11 @@ THIS SOFTWARE.
       "destination": "New York, NY",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": "21+ · Advance reservations required"
+      "access": "21+ · Advance reservations required",
+      "start_utc": "20270204T233000Z"
     },
     {
+      "id": "lapin-history27",
       "date": "2027-02-22",
       "chef_ids": [
         "nina-compton"
@@ -8482,6 +8596,7 @@ THIS SOFTWARE.
       "access": "Prepaid · Restaurant event · Chef attendance unconfirmed"
     },
     {
+      "id": "miami-izard27",
       "date": "2027-02-25",
       "chef_ids": [
         "stephanie",
@@ -8495,9 +8610,11 @@ THIS SOFTWARE.
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": "Capital One cardholders only"
+      "access": "Capital One cardholders only",
+      "start_utc": "20270226T000000Z"
     },
     {
+      "id": "miami-frost27",
       "date": "2027-02-25",
       "chef_ids": [
         "maneet"
@@ -8509,9 +8626,11 @@ THIS SOFTWARE.
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270226T000000Z"
     },
     {
+      "id": "miami-shota27",
       "date": "2027-02-25",
       "chef_ids": [
         "shota"
@@ -8523,9 +8642,11 @@ THIS SOFTWARE.
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": "21+"
+      "access": "21+",
+      "start_utc": "20270226T000000Z"
     },
     {
+      "id": "omaha27",
       "date": "2027-02-25",
       "chef_ids": [
         "melissa"
@@ -8540,6 +8661,7 @@ THIS SOFTWARE.
       "access": ""
     },
     {
+      "id": "miami-pauline27",
       "date": "2027-02-26",
       "chef_ids": [
         "richard"
@@ -8551,9 +8673,11 @@ THIS SOFTWARE.
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270227T000000Z"
     },
     {
+      "id": "miami-rocco27",
       "date": "2027-02-26",
       "chef_ids": [
         "rocco"
@@ -8565,9 +8689,11 @@ THIS SOFTWARE.
       "destination": "Miami area, FL",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270227T000000Z"
     },
     {
+      "id": "miami-network27",
       "date": "2027-02-27",
       "chef_ids": [
         "alex",
@@ -8585,9 +8711,11 @@ THIS SOFTWARE.
       "destination": "Miami area, FL",
       "kind": "Festival",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270228T000000Z"
     },
     {
+      "id": "miami-after27",
       "date": "2027-02-27",
       "chef_ids": [
         "alex",
@@ -8600,9 +8728,11 @@ THIS SOFTWARE.
       "destination": "Miami area, FL",
       "kind": "Festival",
       "start_time": "23:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270228T040000Z"
     },
     {
+      "id": "miami-brunch27",
       "date": "2027-02-28",
       "chef_ids": [
         "geoffrey"
@@ -8614,9 +8744,11 @@ THIS SOFTWARE.
       "destination": "Miami area, FL",
       "kind": "Brunch",
       "start_time": "11:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270228T160000Z"
     },
     {
+      "id": "ojai-opening27",
       "date": "2027-03-04",
       "chef_ids": [
         "aaron-bludorn",
@@ -8632,9 +8764,11 @@ THIS SOFTWARE.
       "destination": "Ojai, CA",
       "kind": "Festival",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270305T030000Z"
     },
     {
+      "id": "caribbean-table27",
       "date": "2027-03-04",
       "chef_ids": [
         "tristen"
@@ -8646,9 +8780,11 @@ THIS SOFTWARE.
       "destination": "Sullivan’s Island, SC",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270305T000000Z"
     },
     {
+      "id": "ojai-stars27",
       "date": "2027-03-06",
       "chef_ids": [
         "mei"
@@ -8660,9 +8796,11 @@ THIS SOFTWARE.
       "destination": "Ojai, CA",
       "kind": "Lunch",
       "start_time": "12:00",
-      "access": "Platinum package"
+      "access": "Platinum package",
+      "start_utc": "20270306T200000Z"
     },
     {
+      "id": "ojai-tradicion27",
       "date": "2027-03-06",
       "chef_ids": [
         "claudette"
@@ -8674,9 +8812,11 @@ THIS SOFTWARE.
       "destination": "Ojai, CA",
       "kind": "Dinner",
       "start_time": "19:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270307T030000Z"
     },
     {
+      "id": "ojai-king27",
       "date": "2027-03-07",
       "chef_ids": [
         "melissa"
@@ -8688,9 +8828,11 @@ THIS SOFTWARE.
       "destination": "Ojai, CA",
       "kind": "Book signing",
       "start_time": "10:00",
-      "access": ""
+      "access": "",
+      "start_utc": "20270307T180000Z"
     },
     {
+      "id": "ojai-tasting27",
       "date": "2027-03-07",
       "chef_ids": [
         "joe-sasto",
@@ -8705,9 +8847,11 @@ THIS SOFTWARE.
       "destination": "Ojai, CA",
       "kind": "Tasting",
       "start_time": "12:30",
-      "access": ""
+      "access": "",
+      "start_utc": "20270307T203000Z"
     },
     {
+      "id": "cater-keynote27",
       "date": "2027-03-24",
       "chef_ids": [
         "emeril"
@@ -8719,9 +8863,11 @@ THIS SOFTWARE.
       "destination": "New Orleans, LA",
       "kind": "Conference",
       "start_time": "10:00",
-      "access": "Conference registration"
+      "access": "Conference registration",
+      "start_utc": "20270324T150000Z"
     },
     {
+      "id": "smoke-dinners27",
       "date": "2027-04-01",
       "chef_ids": [
         "david-chang",
@@ -8734,9 +8880,11 @@ THIS SOFTWARE.
       "destination": "Houston, TX",
       "kind": "Dinner",
       "start_time": "18:30",
-      "access": "Admiral’s Club tables only · Both sold at review (Dec 30, 2026)"
+      "access": "Admiral’s Club tables only · Both sold at review (Dec 30, 2026)",
+      "start_utc": "20270401T233000Z"
     },
     {
+      "id": "smoke-reception27",
       "date": "2027-04-03",
       "chef_ids": [
         "ryan-prewitt"
@@ -8748,9 +8896,11 @@ THIS SOFTWARE.
       "destination": "Houston, TX",
       "kind": "Fundraiser",
       "start_time": "13:00",
-      "access": "21+ · Advance tickets required"
+      "access": "21+ · Advance tickets required",
+      "start_utc": "20270403T180000Z"
     },
     {
+      "id": "waves-turks27",
       "date": "2027-04-20",
       "chef_ids": [
         "carla",
@@ -8768,6 +8918,7 @@ THIS SOFTWARE.
       "access": ""
     },
     {
+      "id": "malibu27",
       "date": "2027-09-10",
       "chef_ids": [
         "marcel"
@@ -8782,6 +8933,7 @@ THIS SOFTWARE.
       "access": "Individual appearances to be announced"
     },
     {
+      "id": "waves-alaska27",
       "date": "2027-09-21",
       "chef_ids": [
         "shota",
@@ -8804,6 +8956,7 @@ THIS SOFTWARE.
       "access": ""
     },
     {
+      "id": "piedmont27",
       "date": "2027-10-10",
       "chef_ids": [
         "elizabeth"
@@ -8818,6 +8971,7 @@ THIS SOFTWARE.
       "access": ""
     },
     {
+      "id": "marc179",
       "date": "",
       "chef_ids": [
         "marc"
@@ -8832,6 +8986,7 @@ THIS SOFTWARE.
       "access": ""
     },
     {
+      "id": "buboy",
       "date": "",
       "chef_ids": [
         "tristen"
@@ -8846,6 +9001,7 @@ THIS SOFTWARE.
       "access": ""
     },
     {
+      "id": "dac-biet",
       "date": "",
       "chef_ids": [
         "nini"
@@ -8934,6 +9090,357 @@ const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culi
 const searchKey=value=>value.replace(/runners?[ -]?up/gi,"runner-up").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d').replaceAll('’',"'").toLowerCase();
 const pinLink=v=>v.location ? `<a class="pin-link" href="#map/${esc(v.id)}">Show pin</a>` : '';
 const mapRoute=()=>location.hash==='#map'||location.hash.startsWith('#map/');
+// Only catalog keys cross the sharing boundary. Names and planned visits stay local.
+const trips = (() => {
+  const storageKey = 'chefHubTrips.v1';
+  const hub = $('tripsHub'), dialog = $('tripDialog');
+  const isOpen = () => location.hash==='#trips' || location.hash.startsWith('#trips?');
+  const restaurants = new Map();
+  for (const row of d.affiliations) {
+    if (row.status!=='listed') continue;
+    if (!restaurants.has(row.venue_id)) restaurants.set(row.venue_id,[]);
+    restaurants.get(row.venue_id).push({c:chefs.get(row.chef_id),x:row});
+  }
+  const catalog = new Map();
+  for (const [id,rows] of restaurants) {
+    const v = venues.get(id);
+    catalog.set('v-'+id, {v,title:v.name,place:cityLabel(v),people:rows.map(r=>r.c.name)});
+  }
+  for (const e of d.events) catalog.set('e-'+e.id,
+    {e,title:e.title,place:e.destination,people:e.chef_ids.map(id=>chefs.get(id).name)});
+
+  const validKey = key => typeof key==='string' && /^[ve]-[a-z0-9-]+$/.test(key);
+  let plans = [], current = 0, temporary = false, shared, mapOnly = false, origin = '#';
+  function readPlans(raw){
+    const state = JSON.parse(raw);
+    plans=[];
+    current=0;
+    if (state) {
+      if (!Array.isArray(state.plans) || !state.plans.every(p=>
+        typeof p.name==='string' && Array.isArray(p.stops) && p.stops.every(s=>
+          validKey(s.key) && (!s.day || /^\d{4}-\d{2}-\d{2}$/.test(s.day))))) throw Error();
+      plans = state.plans;
+      if (Number.isInteger(state.current) && plans[state.current]) current=state.current;
+    }
+  }
+  try {readPlans(localStorage.getItem(storageKey))} catch {temporary=true}
+  // An imported copy in a second tab should survive the next edit here.
+  window.addEventListener('storage',ev=>{
+    if(temporary || (ev.key!==storageKey && ev.key!==null)) return;
+    const before={plans,current};
+    try {readPlans(localStorage.getItem(storageKey))}
+    catch {plans=before.plans;current=before.current;return}
+    if(dialog.open) dialog.close();
+    sync();
+    if(isOpen()) draw();
+    if(mapOnly && mapRoute()) render();
+    notice('Trips updated in another tab');
+  });
+  const selected = () => plans[current];
+  const contains = (plan,key) => plan?.stops.some(s=>s.key===key);
+  const label = key => contains(selected(),key) ? '✓ In trip' : '+ Add to trip';
+  const addButton = key => `<button class="trip-add" data-trip-add="${esc(key)}"
+    aria-haspopup="dialog" aria-label="${label(key)} · ${esc(catalog.get(key).title)}">${label(key)}</button>`;
+  const warning = () => temporary ? '<p class="trip-warning">Browser storage unavailable. Changes will last only while this page stays open.</p>' : '';
+  function sync(){
+    $('tripCount').hidden=!selected()?.stops.length;
+    $('tripCount').textContent=selected()?.stops.length || '';
+    for (const b of document.querySelectorAll('[data-trip-add]')) {
+      const key=b.dataset.tripAdd;
+      b.textContent=label(key);
+      b.setAttribute('aria-label',label(key)+' · '+catalog.get(key).title);
+    }
+  }
+  function commit(){
+    if (!temporary) {
+      try {localStorage.setItem(storageKey,JSON.stringify({plans,current}))}
+      catch {temporary=true}
+    }
+    sync();
+    if (isOpen()) draw();
+  }
+  let timer;
+  function notice(text){
+    clearTimeout(timer);
+    $('tripNotice').textContent=text;
+    timer=setTimeout(()=>$('tripNotice').textContent='',3500);
+  }
+  function options(){
+    return plans.map((p,i)=>`<option value="${i}" ${i===current?'selected':''}>${esc(p.name)}</option>`).join('');
+  }
+  function modal(title,body,action,submit){
+    dialog.innerHTML=`<form><h2 id="tripPrompt">${title}</h2>${body}
+      <div class="trip-actions"><button type="button" data-cancel>Cancel</button>
+      <button class="trip-primary" type="submit">${action}</button></div></form>`;
+    dialog.querySelector('[data-cancel]').onclick=()=>dialog.close();
+    dialog.querySelector('form').onsubmit=ev=>{ev.preventDefault();submit()};
+    dialog.showModal();
+  }
+  function edit(mode,key){
+    const item=catalog.get(key);
+    const choose=!!item && plans.length>0;
+    const title=item?'Add to trip':mode==='rename'?'Rename trip':mode==='copy'?'Save a copy':'New trip';
+    modal(title,`${item?`<p>${esc(item.title)} · ${esc(item.place)}</p>`:''}
+      ${choose?`<label>Trip<select id="tripPicker">${options()}<option value="new">+ New trip</option></select></label>`:''}
+      <label id="tripNameLabel">Trip name<input id="tripName" maxlength="64" autocomplete="off"
+        placeholder="A weekend in New Orleans" value="${mode==='rename'?esc(selected().name):''}"></label>
+      <p id="tripError" role="alert"></p>${warning()}`,item?'Save stop':'Save trip',()=>{
+      const name=$('tripName').value.trim();
+      const create=!choose || $('tripPicker').value==='new';
+      if (create) {
+        if (!name || plans.some((p,i)=>!(mode==='rename' && i===current) && p.name.toLowerCase()===name.toLowerCase())) {
+          $('tripError').textContent=name?'Choose a different trip name.':'Enter a name for this trip.';
+          $('tripName').focus();
+          return;
+        }
+        if (mode==='rename') selected().name=name;
+        else current=plans.push({name,stops:mode==='copy'?shared.stops.map(s=>({...s})):[]})-1;
+      } else current=Number($('tripPicker').value);
+      const alreadySaved=item && contains(selected(),key);
+      if (item && !alreadySaved) selected().stops.push({key});
+      dialog.close();
+      commit();
+      if (mode==='copy' || alreadySaved) {
+        if (alreadySaved) origin=location.hash || '#';
+        location.hash='trips';
+      } else if (mapOnly && !isOpen()) render();
+      notice(temporary?'Saved for this session only.':'Saved to '+selected().name);
+    });
+    if (choose) {
+      const pick=$('tripPicker');
+      pick.onchange=()=>{
+        const create=pick.value==='new';
+        $('tripNameLabel').hidden=!create;
+        $('tripError').textContent='';
+        dialog.querySelector('[type=submit]').textContent=!create && contains(plans[pick.value],key)?'View trip':'Save stop';
+        if(create) $('tripName').focus();
+      };
+      pick.onchange();
+      pick.focus();
+    } else $('tripName').focus();
+  }
+
+  // Scheduled appearances keep their published date. Only restaurants accept a personal date.
+  const dateOf = s => {
+    const row=catalog.get(s.key);
+    return row?.v ? s.day || '' : row?.e.date.length===10 ? row.e.date : '';
+  };
+  const timeOf = s => catalog.get(s.key)?.e?.start_time || '24:00';
+  const order = plan => [...plan.stops].sort((a,b)=>
+    (dateOf(a)||'9999').localeCompare(dateOf(b)||'9999') || timeOf(a).localeCompare(timeOf(b)));
+  const expired = e => !!e.date && e.date<calendarDate(new Date(),e.timezone).slice(0,e.date.length);
+  const available = s => {
+    const row=catalog.get(s.key);
+    return row && (!row.e || !expired(row.e));
+  };
+  function card(s,i){
+    const row=catalog.get(s.key);
+    const controls=shared?'':`<button data-remove-stop="${s.key}" aria-label="Remove ${esc(row?.title||'unavailable stop')}">Remove</button>`;
+    if (!row) return `<article class="trip-stop"><h3>Listing no longer available</h3>${controls}</article>`;
+    const {e,v}=row;
+    const kind=v?'Restaurant':expired(e)?'Past event':e.kind;
+    return `<article class="trip-stop">
+      <div class="stop-index">${String(i+1).padStart(2,'0')}</div>
+      <div class="stop-body"><div class="stop-tag">${esc(kind)} · ${esc(row.place)}</div>
+      <h3>${esc(row.title)}</h3><p>${esc(row.people.join(' · '))}</p>
+      <p class="stop-location">${esc(v?v.location?.address||row.place:e.location)}</p>
+      ${e && e.date.length!==10?`<p>${dateLabel(e.date)} · Check dates with the host.</p>`:''}
+      <div class="trip-actions">${v?link(v.source,'Venue source')+mapLink(v):link(e.source,'Organizer details')}</div></div>
+      <div class="stop-controls">${v && !shared?`<label>Visit date<input type="date" data-visit="${s.key}" value="${esc(s.day||'')}"></label>`:''}${controls}</div>
+    </article>`;
+  }
+  function draw(){
+    const plan=shared||selected(), stops=plan?order(plan):[];
+    const places=[...new Set(stops.map(s=>catalog.get(s.key)?.place).filter(Boolean))];
+    const venueCount=stops.filter(s=>catalog.get(s.key)?.v).length;
+    const dated=stops.filter(s=>available(s) && dateOf(s));
+    let previous;
+    const list=stops.map((s,i)=>{
+      const date=dateOf(s);
+      const section=previous===date?'':`<h3 class="trip-day">${date?dateLabel(date):'Dates to decide'}</h3>`;
+      previous=date;
+      return section+card(s,i);
+    }).join('');
+    hub.innerHTML=`<a class="profile-back" href="${esc(shared?'#trips':origin)}">← ${shared?'My Trips':'Back to browsing'}</a>
+      <div class="trip-top"><h1>${shared?'Shared trip':'My Trips'}</h1>
+      ${shared?'':`<div class="trip-actions">${plans.length?`<select id="tripSelect" aria-label="Choose trip">${options()}</select>`:''}
+      <button id="newTrip" class="trip-primary">+ New trip</button></div>`}</div>
+      ${warning()}
+      ${!plan?`<section class="trip-empty"><div class="stop-tag">Plan your next meal</div><h2>Where are you headed?</h2>
+        <p>Create a trip, then choose <b>+ Add to trip</b> on a restaurant or event. Pick dining dates and bring the plan along on your phone.</p></section>`:
+      `<section class="trip-banner">
+        <div class="stop-tag">${stops.length} stop${stops.length===1?'':'s'}${places.length?' · '+esc(places.join(' / ')):''}</div>
+        <h2>${esc(plan.name)}</h2>
+        <div class="trip-actions">${shared?(stops.length?'<button id="copyTrip">Save a copy</button>':''):
+        `${venueCount?'<button id="tripMap">Map restaurants</button>':''}
+         ${stops.some(available)?'<button id="shareTrip">Share trip</button>':''}`}
+         ${dated.length?'<button id="exportTrip">Calendar file ↓</button>':''}
+         ${shared?'':'<button id="renameTrip">Rename</button><button id="deleteTrip">Delete</button>'}</div></section>
+      ${list || `<div class="trip-empty"><h2>${shared?'These listings are unavailable.':'Pick your first stop'}</h2>
+        <p>${shared?'Ask the sender for an updated trip.':'Browse restaurants or upcoming events and choose + Add to trip.'}</p></div>`}`}
+      ${shared?'':`<div class="trip-actions trip-browse"><button id="tripVenues">Browse restaurants →</button><a href="#events">Find events →</a></div>`}
+      <p class="trip-foot">${shared?'Shared listings are read-only until you save a copy.':'Trips stay in this browser. Sharing leaves out your trip name and personal dates.'}
+      ${dated.length?'Calendar files include dated stops only. Restaurant dates are all-day reminders.':''} Confirm availability with the host. Saving a stop does not make a reservation.</p>`;
+  }
+
+  function share(){
+    const keys=selected().stops.filter(available).map(s=>s.key);
+    const hash='#trips?stops='+keys.join(',');
+    // Never copy a local file path or a previous page's query string.
+    const local=location.protocol==='file:';
+    const url=local?hash:location.origin+location.pathname+hash;
+    modal('Share trip',`<p>${keys.length} public listings. Your trip name, visit dates, favorites and expired listings stay out of this link.</p>
+      ${local?'<p>Open the preview on this device. Copyable web links are available on the hosted site.</p>':
+        `<label>Trip link<input id="shareURL" readonly value="${esc(url)}"></label>`}
+      <a href="${esc(url)}" target="_blank" rel="noopener">Preview shared trip ↗</a>
+      <p id="shareMessage" role="status"></p>`,local?'Done':'Copy link',async()=>{
+      if(local) return dialog.close();
+      try {
+        await navigator.clipboard.writeText(url);
+        dialog.close();
+        notice('Trip link copied');
+      } catch {
+        $('shareURL').select();
+        $('shareMessage').textContent='Copy the selected link to share it.';
+      }
+    });
+  }
+
+  // Fold iCalendar lines on UTF-8 boundaries, including the continuation space.
+  function fold(line){
+    const bytes=new TextEncoder();
+    let width=0, result='';
+    for (const ch of line) {
+      const size=bytes.encode(ch).length;
+      if (width+size>75) {result+='\r\n ';width=1}
+      result+=ch;
+      width+=size;
+    }
+    return result;
+  }
+  function downloadCalendar(plan){
+    const quote = s => s.replaceAll('\\','\\\\').replace(/\r\n?|\n/g,'\\n').replace(/[,;]/g,'\\$&');
+    const now=new Date().toISOString().slice(0,19).replace(/[-:]/g,'')+'Z';
+    const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Chef Hub//My Trips//EN','CALSCALE:GREGORIAN'];
+    for(const s of order(plan).filter(s=>available(s) && dateOf(s))) {
+      const {title,v,e,place}=catalog.get(s.key);
+      const day=dateOf(s).replaceAll('-','');
+      const where=v?v.location?.address||place:e.location.split(' · ')[0];
+      const details=v?'Planned visit only. Confirm availability with the restaurant.':e.location;
+      const url=(v||e).source;
+      lines.push('BEGIN:VEVENT','UID:'+s.key+'-'+day+'@mattfalcon.github.io','DTSTAMP:'+now,
+        e?.start_utc?'DTSTART:'+e.start_utc:'DTSTART;VALUE=DATE:'+day,
+        'SUMMARY:'+quote(title),'LOCATION:'+quote(where),'DESCRIPTION:'+quote(details+'\n'+url),
+        'URL:'+url,'END:VEVENT');
+    }
+    lines.push('END:VCALENDAR');
+    const blob=new Blob([lines.map(fold).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'});
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='chef-hub-trip.ics';
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+  }
+
+  function route(){
+    if (dialog.open) dialog.close();
+    const open=isOpen();
+    hub.hidden=!open;
+    document.body.classList.toggle('on-trips',open);
+    if (!open) {
+      hub.replaceChildren();
+      shared=null;
+      return false;
+    }
+    $('directory').hidden=$('profile').hidden=$('eventsHub').hidden=true;
+    document.body.classList.remove('on-profile','on-events','on-map');
+    document.title='My Trips — Chef Hub';
+    shared=null;
+    if(location.hash.startsWith('#trips?')){
+      const ids=new URLSearchParams(location.hash.slice(7)).get('stops') || '';
+      const keys=[...new Set(ids.split(',').filter(key=>validKey(key) && catalog.has(key)))];
+      shared={name:'Dining itinerary',stops:keys.map(key=>({key}))};
+    }
+    draw();
+    return true;
+  }
+  function mapFilter(mapping){
+    if (!mapping || !selected()?.stops.some(s=>catalog.get(s.key)?.v)) mapOnly=false;
+    $('tripMapBar').hidden=!mapOnly;
+    $('directory').classList.toggle('trip-map',mapOnly);
+    if (!mapOnly) return null;
+    $('tripMapBar').querySelector('strong').textContent=selected().name+' · Restaurants only';
+    const rows=new Map();
+    for (const s of selected().stops) {
+      const v=catalog.get(s.key)?.v;
+      if (v) rows.set(v.id,restaurants.get(v.id));
+    }
+    return rows;
+  }
+  function mapChanged(mapping){
+    if (!mapping) return false;
+    if (mapOnly && location.hash.startsWith('#map/') && !contains(selected(),'v-'+location.hash.slice(5))) mapOnly=false;
+    return mapOnly || !$('tripMapBar').hidden || !document.body.classList.contains('on-map');
+  }
+  $('fullMap').onclick=()=>{mapOnly=false;$('clear').click()};
+  hub.onchange=ev=>{
+    const target=ev.target;
+    if(target.id==='tripSelect') {
+      current=Number(target.value);
+      commit();
+      $('tripSelect').focus({preventScroll:true});
+    } else if(target.dataset.visit && target.validity.valid){
+      const key=target.dataset.visit;
+      selected().stops.find(s=>s.key===key).day=target.value;
+      commit();
+      hub.querySelector('[data-visit="'+key+'"]').focus();
+    }
+  };
+  hub.onclick=ev=>{
+    const b=ev.target.closest('button');
+    if (!b) return;
+    switch(b.id){
+      case 'newTrip': edit('new'); break;
+      case 'renameTrip': edit('rename'); break;
+      case 'copyTrip': edit('copy'); break;
+      case 'deleteTrip':
+        modal('Delete trip?',`<p>Remove “${esc(selected().name)}” and its stops from this browser? Your chef favorites will stay saved.</p>`,'Delete trip',()=>{
+          plans.splice(current,1);
+          current=0;
+          dialog.close();
+          commit();
+          $('newTrip').focus();
+        });
+        break;
+      case 'shareTrip': share(); break;
+      case 'exportTrip': downloadCalendar(shared||selected()); break;
+      case 'tripMap': mapOnly=true;location.hash='map';break;
+      case 'tripVenues':
+        mapOnly=false;
+        $('clear').click();
+        switchView('venues');
+        location.hash='';
+        break;
+      default:
+        if (b.dataset.removeStop) {
+          selected().stops=selected().stops.filter(s=>s.key!==b.dataset.removeStop);
+          commit();
+          notice('Stop removed');
+        }
+    }
+  };
+  document.addEventListener('click',ev=>{
+    if(ev.target.closest('.trip-nav') && !isOpen()) origin=location.hash || '#';
+    const button=ev.target.closest('[data-trip-add]');
+    if (button) edit('add',button.dataset.tripAdd);
+  });
+  sync();
+  return {isOpen,route,mapFilter,mapChanged,
+    venue:v=>addButton('v-'+v.id),event:e=>addButton('e-'+e.id)};
+})();
+
 // Event filters are separate from restaurant filters. Keep the current trip in the URL.
 const eventCalendar = (() => {
   const fields = {q:$('eventSearch'),place:$('eventPlace'),type:$('eventKind'),
@@ -9022,7 +9529,7 @@ const eventCalendar = (() => {
         <p class="event-location">${esc(clean(e.location))}</p>
         ${e.access?`<p class="event-access">${esc(e.access)}</p>`:''}
         <div class="event-chefs">${participants.join(' · ')}</div>
-        ${link(e.source,details)}
+        <div class="trip-actions">${link(e.source,details)} ${trips.event(e)}</div>
       </div></article>`;
   }
 
@@ -9134,7 +9641,7 @@ const eventCalendar = (() => {
       const origin=location.hash || '#';
       previous=null;
       $('eventBack').href=origin;
-      $('eventBack').textContent=origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
+      $('eventBack').textContent=origin==='#trips'?'← Back to My Trips':origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
     } else if(e.target.closest('#directory a[href^="#chef/"]')) previous=null;
   },true);
   function restore(){
@@ -9170,7 +9677,7 @@ function appearances(events, profile=false) {
     const people = e.chef_ids.map(id => `<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`);
     return `<li><b>${dateLabel(e.date)}</b><div><strong>${esc(e.title)}</strong>
       <div>${esc(e.location)}</div>${profile?'':`<small>${people.join(' · ')}</small>`}</div>
-      ${link(e.source,e.date.length === 10?'Event details':'Check dates')}</li>`;
+      ${link(e.source,e.date.length === 10?'Event details':'Check dates')}${profile?trips.event(e):''}</li>`;
   }).join('');
 }
 // With no listed kitchen, point diners to an organizer instead of inventing a map location.
@@ -9186,7 +9693,7 @@ function cardEvent(id, events, query, chefMatch) {
     <strong>${esc(event.title)}</strong>
     <div class="meta">${esc(event.location)}</div>
     <div class="event-links">${link(event.source,event.date.length === 10 ? 'Event details' : 'Check dates')}
-      <a class="source" href="${calendarLink(id,event.date.length!==10)}">Upcoming appearances →</a>
+      <a class="source" href="${calendarLink(id,event.date.length!==10)}">Upcoming appearances →</a>${trips.event(event)}
     </div>
   </div>`;
 }
@@ -9245,7 +9752,8 @@ function profileUpdates(id) {
     if(document.hidden) return;
     if(liveEvents().length !== eventCount) {
       fill();
-      if(eventCalendar.isOpen()) eventCalendar.refresh();
+      if(trips.isOpen()) trips.route();
+      else if(eventCalendar.isOpen()) eventCalendar.refresh();
       else if(view==='chefs') render();
       if(!$('profile').hidden) showProfile();
       return;
@@ -9388,7 +9896,7 @@ const restaurantMap = (() => {
       <details><summary>Location sources</summary>Checked ${esc(point.reviewed_on)} · ${precision[point.precision]}<br>
       ${link(point.source,'Address')}${point.source !== point.pin_source ? ' · '+link(point.pin_source,'Coordinates') : ''}</details>` : '';
     return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${chefsHere}${details}
-      <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')}</div></article>`;
+      <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')} ${trips.venue(venue)}</div></article>`;
   }
 
   function select(list, focus = true) {
@@ -9566,6 +10074,7 @@ const mobileDirectory = (() => {
 
 function render(){
 const mapping=view==='map';
+const tripMap=trips.mapFilter(mapping);
 mobileDirectory.sync();
 document.body.classList.toggle('on-map',mapping);
 $('mapView').setAttribute('aria-pressed',mapping);
@@ -9604,7 +10113,7 @@ if(view==='chefs'){
         <div class="review-line"><span class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</span>
           ${x.reviewed_on?`<span class="meta">Reviewed ${esc(x.reviewed_on)}</span>`:''}
         </div>
-        <div class="venue-actions">${link(x.source,'Source')} ${x.status==='listed'?mapLink(v):''}</div>
+        <div class="venue-actions">${link(x.source,'Source')} ${x.status==='listed'?mapLink(v)+' '+trips.venue(v):''}</div>
       </div>
     </div>`;
   };
@@ -9640,8 +10149,8 @@ if(view==='chefs'){
   });
   $('count').textContent=`${out.length} chef${out.length===1?'':'s'}`;
 }
-else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));if(mapping){restaurantMap.update(byVenue);return;}
-out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
+else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));if(mapping){restaurantMap.update(tripMap || byVenue);return;}
+out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v)+trips.venue(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
 $('cards').innerHTML=out.join('')||'<div class="empty">No matches. Try a different search or filter.</div>'}
 $('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',render);$('clear').onclick=()=>{$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
 $('mapFilters').onclick=()=>{
@@ -9680,6 +10189,7 @@ $('profile').addEventListener('click', e => {
 });
 function showProfile(){
  if (preview.open) preview.close();
+ if (trips.route()) return;
  const calendar = eventCalendar.isOpen();
  $('eventsHub').hidden=!calendar;
  document.body.classList.toggle('on-events',calendar);
@@ -9695,7 +10205,7 @@ function showProfile(){
  $('directory').hidden=!!c;$('profile').hidden=!c;
  if(!c){
   const mapping=mapRoute();
-  if(mapping!==(view==='map')){view=mapping?'map':'chefs';render()}
+  if(mapping!==(view==='map') || trips.mapChanged(mapping)){view=mapping?'map':'chefs';render()}
   document.title=mapping?'Restaurant map — Chef Hub':'Chef Hub — Follow the talent';
   if(mapping){
    const venue=venues.get(location.hash.slice(5));
@@ -9711,7 +10221,7 @@ function showProfile(){
  }
  const a=allLinks(c), p=d.portraits?.[id], initials=esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
- const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
+ const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+trips.venue(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
  $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+profileUpdates(id)+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(eventCalendar.returnRoute(id)){
   const back=$('profile').querySelector('.profile-back');
@@ -9748,6 +10258,7 @@ $('directory').addEventListener('click',e=>{
 });
 window.addEventListener('hashchange',()=>{
  showProfile();
+ if(trips.isOpen()){window.scrollTo(0,0);return}
  if(eventCalendar.isOpen()){
   eventCalendar.restore();
   return;
