@@ -173,12 +173,18 @@ def updates(kind, chef_ids, as_of):
         else:
             require(row["title"].strip() and row["location"].strip(), "Missing event details")
             ZoneInfo(row["timezone"])
+            require(row["destination"].strip() and row["kind"].strip(), "Missing event destination or type")
+            if row["start_time"]:
+                require(len(row["date"]) == 10 and re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", row["start_time"]),
+                        "Event time needs an exact date and local HH:MM time")
             if row["date"]:  # An empty date is reserved for recurring events.
                 value = row["date"]
                 # A month alone means the last advertised month of a pop-up.
                 day = value + "-01" if len(value) == 7 else value
                 require(date.fromisoformat(day).isoformat() == day, "Invalid event date")
-    return sorted(rows, key=lambda r: r["date"] or "9999-12-31", reverse=kind == "news")
+    if kind == "news":
+        return sorted(rows, key=lambda r: r["date"], reverse=True)
+    return sorted(rows, key=lambda r: (r["date"] or "9999-12-31", r["start_time"] or "24:00"))
 
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
@@ -230,8 +236,10 @@ def main():
              destinations=points, news=news, events=events)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
-    require(template.count("__updates.js__") == 1, "Expected one updates script")
-    template = template.replace("__updates.js__", (ROOT / "updates.js").read_text(encoding="utf-8"))
+    for name in ("updates.js", "events.js", "events.css"):
+        marker = f"__{name}__"
+        require(template.count(marker) == 1, f"Expected one {marker}")
+        template = template.replace(marker, (ROOT / name).read_text(encoding="utf-8"))
     for name in ("map.css", "map.js", "states.svg", "LICENSE-us-atlas.txt"):
         marker = f"__{name}__"
         require(template.count(marker) == 1, f"Expected one {marker}")

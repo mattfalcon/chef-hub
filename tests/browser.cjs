@@ -10,6 +10,94 @@ const listed = data.affiliations.filter(row => row.status === 'listed');
 const distinct = rows => new Set(rows.map(row => row.venue_id)).size;
 const locationOf = venue => venue.city + ', ' + venue.state;
 
+async function checkEvents(page) {
+  // Use a fixed date so the release fixtures keep testing event expiry and trip planning.
+  await page.clock.setFixedTime(new Date('2026-12-30T12:00:00Z'));
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  page.setDefaultTimeout(5000);
+  await page.route('https://**/*', route => route.abort());
+  await page.goto(url);
+  await page.click('#eventsView');
+  await page.waitForSelector('#agenda .event-entry');
+  const entries = page.locator('#agenda .event-entry');
+  const titles = () => entries.locator('h3').allTextContents();
+  const checkWidth = async width => {
+    await page.setViewportSize({width,height:800});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth), 'Calendar overflow at '+width);
+  };
+  assert.equal(await page.getAttribute('#eventBack','href'),'#');
+  for (const width of [320,375,600,760,768,1024,1280]) await checkWidth(width);
+  const sources = () => entries.locator('.source').evaluateAll(nodes=>nodes.map(n=>n.href));
+  assert.deepEqual(await sources(),data.events.filter(e=>e.date.length===10).map(e=>e.source));
+  await page.click('#monthNext');
+  assert.match(await page.innerText('#monthName'), /February 2027/);
+  assert.equal(await page.inputValue('#eventTo'),'2027-02-28');
+  assert.ok((await entries.locator('time').evaluateAll(nodes=>nodes.map(n=>n.dateTime))).every(d=>d.startsWith('2027-02')));
+  await page.click('#monthPrev');
+  await page.click('#allDates');
+  await page.selectOption('#eventPlace','Sun Valley area, ID');
+  assert.equal(await entries.count(),3);
+  assert.match(await entries.last().innerText(),/Private dinner · Sold out at review/);
+  await page.click('[data-day="2027-01-28"]');
+  assert.equal(await entries.count(),2);
+  const [lunch,dinner] = await titles();
+  assert.match(lunch,/Michael Mina/);
+  assert.match(dinner,/Wild Winter Feast/);
+  const trip = page.url();
+  await page.reload();
+  assert.deepEqual(await titles(),[lunch,dinner]);
+  await page.click('#agenda a[href="#chef/joe-sasto"]');
+  await page.waitForSelector('#profile:not([hidden])');
+  assert.match(await page.innerText('.profile-back'),/Back to events/);
+  await page.click('.profile-save');
+  await page.click('.profile-back');
+  await page.waitForSelector('#eventsHub:not([hidden])');
+  assert.equal(page.url(),trip);
+  await page.click('#savedEvents');
+  assert.deepEqual(await titles(),[dinner]);
+  await page.click('#resetEvents');
+  await page.fill('#eventFrom','2027-01-30');
+  await page.fill('#eventTo','2027-01-28');
+  assert.match(await page.innerText('#eventSummary'),/end date/);
+  assert.equal(await entries.count(),0);
+  await page.fill('#eventTo','2027-02-25');
+  await page.selectOption('#eventKind','Dinner');
+  await page.fill('#eventSearch','Shota');
+  assert.equal(await entries.count(),1);
+  assert.match(await entries.innerText(),/21\+/);
+  await page.click('#resetEvents');
+  await page.click('#flexEvents');
+  assert.deepEqual(await sources(),data.events.filter(e=>e.date.length!==10).map(e=>e.source));
+  await checkWidth(320);
+  await page.click('#moreEvents');
+  await page.selectOption('#eventPlace','New Orleans, LA');
+  assert.match(await entries.innerText(),/Members only/);
+  await page.click('#eventBack');
+  await page.click('.event-open');
+  await page.click('#moreEvents');
+  await page.selectOption('#eventPlace','Houston, TX');
+  assert.equal(await entries.count(),0);
+  await page.click('#altDates');
+  assert.match(await entries.innerText(),/Buboy/);
+  await page.goto(url+'#chef/nini');
+  await page.click('#profile a[href^="#events?"]');
+  await page.waitForSelector('#eventsHub:not([hidden])');
+  assert.match(await entries.innerText(),/Ojai/);
+  await page.click('#flexEvents');
+  assert.match(await entries.innerText(),/Supper Club/);
+  await page.click('#eventBack');
+  await page.waitForSelector('[data-profile-save="nini"]');
+  await page.clock.setFixedTime(new Date('2028-01-01T12:00:00Z'));
+  await page.goto(url+'#events');
+  await page.waitForSelector('#eventsHub:not([hidden])');
+  assert.equal(await entries.count(),0);
+  await page.click('#flexEvents');
+  assert.equal(await entries.count(),data.events.filter(e=>!e.date).length);
+  assert.deepEqual(errors,[]);
+  console.log('Calendar dates, source links, flexible dates, trip filters, saved chefs, mobile layout and return routes passed.');
+}
+
 async function check(page) {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
@@ -427,6 +515,7 @@ async function check(page) {
 (async () => {
   const browser = await chromium.launch();
   try {
+    await checkEvents(await browser.newPage());
     await check(await browser.newPage());
   } finally {
     await browser.close();

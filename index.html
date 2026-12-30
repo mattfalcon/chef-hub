@@ -249,12 +249,117 @@ body:has(.post-preview[open]){overflow:hidden}
  .map-venue .links{gap:8px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.13</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+.schedule-bar{border-top:1px solid #dcd4c1;display:flow-root}
+.schedule-bar #schedule{border:0}
+.schedule-bar .event-open{display:inline-flex;align-items:center;gap:7px;float:right;margin:7px 16px 6px 8px;color:var(--green);font-size:13px;font-weight:700;text-underline-offset:3px;padding:3px}
+.on-events .hero{display:none}
+.on-events header{padding-bottom:20px}
+.on-events nav{padding-bottom:0;border:0}
+#eventsHub{max-width:1240px}
+#eventBack{display:inline-block;color:#385d46;font-size:14px;margin-bottom:24px;text-underline-offset:3px}
+#moreEvents{display:none}
+.no-calendar .month-panel{display:none}
+@media(min-width:761px){
+ .no-calendar .event-layout{grid-template-columns:1fr;gap:12px}
+ .no-calendar .event-layout aside{position:static;grid-row:2}
+ .no-calendar #agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));column-gap:14px}
+}
+.flex-date{overflow-wrap:anywhere}
+#eventsHub button{color:var(--green);border:0;background:transparent;font-weight:600}
+#eventsHub button:hover:not(:disabled){text-decoration:underline;text-underline-offset:4px}
+#eventsHub :focus-visible{outline:3px solid #a0682d;outline-offset:2px}
+.event-intro{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.event-intro h1{color:var(--green);font-size:clamp(36px,5vw,58px);margin:0 0 10px}
+.event-intro p,.event-note,#eventSummary{font-size:14px;color:#5c6359}
+#eventsHub #savedEvents{border:1px solid #bbc3b6;padding:9px 16px;white-space:nowrap;font-size:14px;border-radius:24px}
+#savedEvents span{font-size:18px;vertical-align:middle}
+#eventsHub #savedEvents[aria-pressed=true]{background:var(--green);color:white}
+.event-filters{display:grid;grid-template-columns:1.4fr 1.15fr 1fr 1fr 1fr auto;align-items:end;gap:12px;margin:24px 0;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.event-filters label{min-width:0;font-size:12px;color:#475543;font-weight:650}
+.event-filters :is(input,select){display:block;width:100%;min-width:0;max-width:100%;height:44px;margin-top:5px;background:#fffdf9;color:var(--ink);border:1px solid #d5d2c7;border-radius:8px;padding:0 10px;font-size:14px;font-weight:400}
+.event-filters button{height:44px;font-size:13px;text-decoration:underline;text-underline-offset:4px}
+.event-layout{display:grid;grid-template-columns:minmax(285px,32%) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.event-layout aside{position:sticky;top:20px}
+.month-panel,.event-entry,.agenda-empty{background:#fffdf9;border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 12px #263c2b06}
+.month-panel{padding:16px}
+.month-bar,.date-legend{display:flex;align-items:center;justify-content:space-between}
+.month-bar h2,.agenda-month{font:normal 24px Georgia,serif;color:var(--green)}
+#eventsHub .month-bar button{height:38px;width:38px;background:#f3f1e9;border-radius:50%;font-size:19px}
+.month-bar button:disabled{opacity:.36;cursor:default}
+#monthDays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px 3px;text-align:center;margin:14px 0}
+#monthDays>*{display:grid;place-items:center;font-size:14px;height:39px;color:#747871;font-variant-numeric:tabular-nums}
+#monthDays b{height:26px;font-size:11px;color:#546153;text-transform:uppercase}
+#eventsHub [data-day]{background:#e0e9dc;border-radius:9px;font-weight:750}
+#eventsHub [data-day][aria-pressed=true]{background:var(--green);color:#fff}
+.date-legend{border-top:1px solid var(--line);padding-top:10px;font-size:12px}
+.date-legend span:before{content:'';display:inline-block;width:12px;height:12px;margin-right:7px;border-radius:3px;background:#e0e9dc;vertical-align:-1px}
+.date-legend button{padding:6px 0;text-decoration:underline;text-underline-offset:3px}
+.event-note{font-size:13px;margin:16px 4px;line-height:1.65}
+.agenda-tabs{display:flex;gap:20px;border-bottom:1px solid var(--line)}
+#eventsHub .agenda-tabs button{display:flex;align-items:center;gap:7px;font-size:15px;padding:7px 0 13px;border-bottom:3px solid transparent}
+#eventsHub .agenda-tabs button[aria-pressed=true]{border-color:var(--green)}
+.agenda-tabs span{padding:2px 8px;font-size:12px;border-radius:16px;background:#e9e5d9}
+.agenda-tabs [aria-pressed=true] span{background:var(--green);color:#fff}
+#eventSummary{margin:14px 0;scroll-margin-top:14px}
+.agenda-month{margin:24px 0 12px}
+.event-entry{display:grid;grid-template-columns:78px minmax(0,1fr);gap:20px;padding:21px;margin-bottom:14px}
+.event-entry time,.flex-date{align-self:start;display:block;padding:12px 5px;border-radius:10px;background:#edf1e6;text-align:center;color:var(--green);font-weight:700;font-size:12px}
+.event-entry time{text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+.event-entry time strong{display:block;font:36px/1.14 Georgia,serif;letter-spacing:0}
+.event-entry h3{font:normal clamp(21px,2.2vw,26px)/1.18 Georgia,serif;margin:4px 0 7px;color:var(--green);text-wrap:pretty}
+.event-kind{font-size:11px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:#805627}
+.event-location{font-size:14px;color:#535c50}
+.event-access{display:inline-block;margin-top:10px;border-radius:5px;background:#f6e8cc;padding:4px 9px;color:#704820;font-size:12px;font-weight:650}
+.event-chefs{font-size:13px;margin:10px 0;color:#456548}
+.event-chefs a{text-underline-offset:3px;text-decoration-color:#bac7b8}
+.event-entry .source{display:inline-block;font-weight:650;font-size:14px;margin-top:4px}
+.agenda-empty{padding:26px}
+#altDates{margin-top:16px;text-decoration:underline}
+@media(max-width:1020px){.event-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+ #eventsHub{padding-top:15px}
+ #eventBack{margin-bottom:16px}
+ .event-layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .event-results,.event-layout aside{display:contents}
+ .month-panel{grid-row:2;margin-top:12px}
+ .event-note{grid-row:5;margin:12px 0;font-size:12px}
+ .event-intro{align-items:stretch;flex-direction:column}
+ .event-intro p{font-size:13px}
+ .event-tools{display:flex;justify-content:space-between}
+ #eventsHub #savedEvents,#eventsHub #moreEvents{display:block;border:1px solid #bbc3b6;border-radius:22px;padding:6px 14px;font-size:13px}
+ .more-filters #moreEvents{background:#e0e9dc}
+ #eventsHub:not(.more-filters) .event-filters label:not(:first-child){display:none}
+ #eventsHub:not(.more-filters) .event-filters{display:flex;align-items:end;margin:10px 0 12px;border:0;padding:0}
+ #eventsHub:not(.more-filters) .event-filters label:first-child{flex:1;font-size:0}
+ #eventsHub:not(.more-filters) #resetEvents{height:44px}
+ .month-panel{padding:12px}
+ #monthDays{margin:6px 0 12px}
+ .event-filters{margin:15px 0;gap:10px;padding-bottom:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .event-filters label:first-child,.event-filters button{grid-column:1/-1}
+ .event-filters button{height:34px}
+ .event-filters :is(input,select){font-size:16px;padding:0 6px}
+ .event-entry{padding:15px;gap:13px;grid-template-columns:60px minmax(0,1fr)}
+ .agenda-month{margin-top:10px}
+ .event-entry time strong{font-size:29px}
+ .agenda-tabs{gap:14px}
+ #eventsHub .agenda-tabs button{font-size:13px}
+ .results{flex-wrap:wrap}
+ .switch{display:flex;width:100%;gap:4px}
+ .switch button{flex:1;padding:9px 6px}
+}
+@media(max-width:500px){
+ .schedule-bar .event-open{float:none;margin:6px 10px 0}
+ .schedule-bar #schedule{padding-top:4px}
+}
+
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.14</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
-<details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></section><section class="discover"><a href="#map" class="open-map">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city tabs">Filters</button><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button></div></div>
+<div class="schedule-bar"><a href="#events" class="event-open">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18m-14 5h3m3 0h3"/></svg>Events calendar →</a>
+<details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></div></section><section class="discover"><a href="#map" class="open-map">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city tabs">Filters</button><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button> <button id="eventsView">Events</button></div></div>
 <section id="mapPanel" hidden aria-label="Restaurant map">
  <div class="atlas">
   <section id="street" aria-label="Street map" hidden></section>
@@ -337,7 +442,50 @@ THIS SOFTWARE.
  <aside id="places" aria-label="Map results"></aside>
 </section>
 <p id="mapNote" hidden>Markers count source-listed venues by area. A + after a city name counts nearby destinations. Select a restaurant’s pin for a street map from OpenStreetMap. Directions use the street address where available. <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html" target="_blank" rel="noopener">Census locations</a> · <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener">US Atlas</a></p>
-<section class="grid" id="cards"></section></main><main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites are stored only in this browser when supported.</footer><script id="data" type="application/json">{
+<section class="grid" id="cards"></section></main>
+<main id="eventsHub" hidden aria-labelledby="eventTitle">
+  <a id="eventBack" href="#">← Back to the directory</a>
+  <div class="event-intro">
+    <div><h1 id="eventTitle">Events &amp; appearances</h1>
+      <p>Find guest dinners, festivals and pop-ups. Times are local to each venue.</p>
+    </div>
+    <div class="event-tools">
+      <button type="button" id="savedEvents" aria-pressed="false"><span aria-hidden="true">♡</span> Saved chefs</button>
+      <button type="button" id="moreEvents" aria-expanded="false" aria-controls="eventPlace eventKind eventFrom eventTo">Filters</button>
+    </div>
+  </div>
+  <div class="event-filters">
+    <label>Search<input type="search" id="eventSearch" placeholder="Chef, event or venue"></label>
+    <label>Destination<select id="eventPlace"><option value="">All destinations</option></select></label>
+    <label>Event type<select id="eventKind"><option value="">All types</option></select></label>
+    <label>From<input id="eventFrom" type="date"></label>
+    <label>Through<input id="eventTo" type="date"></label>
+    <button id="resetEvents" type="button">Reset filters</button>
+  </div>
+  <div class="event-layout">
+    <aside aria-label="Choose a date">
+      <section class="month-panel">
+        <div class="month-bar">
+          <button id="monthPrev" type="button" aria-label="Previous month with events">←</button>
+          <h2 id="monthName" aria-live="polite"></h2>
+          <button id="monthNext" type="button" aria-label="Next month with events">→</button>
+        </div>
+        <div id="monthDays" aria-labelledby="monthName" role="group"></div>
+        <div class="date-legend"><span>Event dates</span><button type="button" id="allDates">All dates</button></div>
+      </section>
+      <p class="event-note">Check the organizer’s page for tickets and schedule changes. For trips and multi-day festivals, the calendar shows the start date.</p>
+    </aside>
+    <section class="event-results" aria-label="Event results">
+      <div class="agenda-tabs">
+        <button id="fixedEvents" aria-pressed="true">Scheduled <span></span></button>
+        <button id="flexEvents" aria-pressed="false">Flexible dates <span></span></button>
+      </div>
+      <p id="eventSummary" role="status"></p>
+      <div id="agenda"></div>
+    </section>
+  </div>
+</main>
+<main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites are stored only in this browser when supported.</footer><script id="data" type="application/json">{
   "as_of": "2026-12-30",
   "chefs": [
     {
@@ -7996,7 +8144,11 @@ THIS SOFTWARE.
       "title": "Cayman Cookout’s Barefoot BBQ with Eric Ripert and guest chefs",
       "location": "The Ritz-Carlton Beach, Grand Cayman · 7 pm EST",
       "source": "https://www.caymancookout.com/exploreevents",
-      "timezone": "America/Cayman"
+      "timezone": "America/Cayman",
+      "destination": "Grand Cayman",
+      "kind": "Festival",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-01-22",
@@ -8009,7 +8161,11 @@ THIS SOFTWARE.
       "title": "Asian Market with Shota Nakajima, Jet Tila, Kevin Lee and Dale Talde",
       "location": "Mohegan Sun · Earth Ballroom, Uncasville, CT · 6–9 pm ET · 21+",
       "source": "https://mohegansun.com/events-and-promotions/schedule-of-events/swff-suntory-presents-asian-market-0122.html",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Uncasville, CT",
+      "kind": "Festival",
+      "start_time": "18:00",
+      "access": "21+"
     },
     {
       "date": "2027-01-23",
@@ -8025,17 +8181,11 @@ THIS SOFTWARE.
       "title": "Celebrity Chef Dine Around with Maneet Chauhan, Scott Conant and more",
       "location": "Mohegan Sun · Uncas Ballroom, Uncasville, CT · 8–10:30 pm ET · 21+",
       "source": "https://mohegansun.com/events-and-promotions/schedule-of-events/swff-celebrity-chef-dine-around-0123.html",
-      "timezone": "America/New_York"
-    },
-    {
-      "date": "2027-01-28",
-      "chef_ids": [
-        "danny"
-      ],
-      "title": "Only Goods preview dinner with Danny Garcia",
-      "location": "Meatpacking Collective, New York, NY · 7 pm ET",
-      "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Uncasville, CT",
+      "kind": "Tasting",
+      "start_time": "20:00",
+      "access": "21+"
     },
     {
       "date": "2027-01-28",
@@ -8045,7 +8195,11 @@ THIS SOFTWARE.
       "title": "Sun Valley Food & Wine lunch with Michael Mina",
       "location": "Warfield Alpine Tavern & Grill, Ketchum, ID · 11:30 am MT",
       "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=0f8ab4b4-cafd-478c-bc19-48ad081ca4b1&target=0f8ab4b4-cafd-478c-bc19-48ad081ca4b1",
-      "timezone": "America/Boise"
+      "timezone": "America/Boise",
+      "destination": "Sun Valley area, ID",
+      "kind": "Lunch",
+      "start_time": "11:30",
+      "access": ""
     },
     {
       "date": "2027-01-28",
@@ -8057,7 +8211,25 @@ THIS SOFTWARE.
       "title": "Britt’s Wild Winter Feast with Britt Rescigno, Joe Sasto, Jonathon Sawyer and guests",
       "location": "Trail Creek Cabin, Sun Valley, ID · 6:30 pm MT",
       "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=6f97ff4e-397d-4f15-865d-4f79118c9f02&target=6f97ff4e-397d-4f15-865d-4f79118c9f02",
-      "timezone": "America/Boise"
+      "timezone": "America/Boise",
+      "destination": "Sun Valley area, ID",
+      "kind": "Dinner",
+      "start_time": "18:30",
+      "access": ""
+    },
+    {
+      "date": "2027-01-28",
+      "chef_ids": [
+        "danny"
+      ],
+      "title": "Only Goods preview dinner with Danny Garcia",
+      "location": "Meatpacking Collective, New York, NY · 7 pm ET",
+      "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
+      "timezone": "America/New_York",
+      "destination": "New York, NY",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-01-30",
@@ -8068,9 +8240,13 @@ THIS SOFTWARE.
         "kaleena"
       ],
       "title": "Empower & Savor with Britt Rescigno, Lee Anne Wong, Crista Luedtke, Kaleena Bliss and guests",
-      "location": "Sun Valley, ID · Private dinner · 6:30 pm MT · Sold out at review",
+      "location": "Sun Valley, ID · Private dinner · 6:30 pm MT · Sold out at review (Dec 30, 2026)",
       "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=715edd72-c876-400d-bff6-85fccd8020ec&target=715edd72-c876-400d-bff6-85fccd8020ec",
-      "timezone": "America/Boise"
+      "timezone": "America/Boise",
+      "destination": "Sun Valley area, ID",
+      "kind": "Dinner",
+      "start_time": "18:30",
+      "access": "Private dinner · Sold out at review (Dec 30, 2026)"
     },
     {
       "date": "2027-02",
@@ -8080,7 +8256,11 @@ THIS SOFTWARE.
       "title": "Mei Lin’s mapo Wagyu special at Chain’s mall pop-up",
       "location": "Topanga Social, Westfield Topanga, Canoga Park, CA",
       "source": "https://eatatchain.com/pages/chain-at-the-mall",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Canoga Park, CA",
+      "kind": "Pop-up",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "2027-02-25",
@@ -8092,7 +8272,11 @@ THIS SOFTWARE.
       "title": "Dinner with Stephanie Izard, Mei Lin and Kenny Gilbert · Capital One cardholders only",
       "location": "Lido Bayside Grill, Miami Beach, FL · 7 pm ET",
       "source": "https://sobewff.org/events/izard/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": "Capital One cardholders only"
     },
     {
       "date": "2027-02-25",
@@ -8102,17 +8286,11 @@ THIS SOFTWARE.
       "title": "Dinner with Maneet Chauhan and guest chefs",
       "location": "Frost Museum of Science, Miami, FL · 7 pm ET",
       "source": "https://sobewff.org/events/frost/",
-      "timezone": "America/New_York"
-    },
-    {
-      "date": "2027-02-25",
-      "chef_ids": [
-        "melissa"
-      ],
-      "title": "Celebrity Chef fundraiser with Melissa King for Food Bank for the Heartland",
-      "location": "CHI Health Center, Omaha, NE",
-      "source": "https://foodbankheartland.org/celebrity-chef-2027/",
-      "timezone": "America/Chicago"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-02-25",
@@ -8122,7 +8300,25 @@ THIS SOFTWARE.
       "title": "Shota Nakajima joins Brian Nasajon and Hiroshi Shintaku for a Japanese dinner",
       "location": "Mottai Miami, Coral Gables, FL · 7–10 pm ET · 21+",
       "source": "https://sobewff.org/events/mottai/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": "21+"
+    },
+    {
+      "date": "2027-02-25",
+      "chef_ids": [
+        "melissa"
+      ],
+      "title": "Celebrity Chef fundraiser with Melissa King for Food Bank for the Heartland",
+      "location": "CHI Health Center, Omaha, NE",
+      "source": "https://foodbankheartland.org/celebrity-chef-2027/",
+      "timezone": "America/Chicago",
+      "destination": "Omaha, NE",
+      "kind": "Fundraiser",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "2027-02-26",
@@ -8132,7 +8328,11 @@ THIS SOFTWARE.
       "title": "Dinner with Richard Blais, José Enrique and Gian Morales",
       "location": "Pauline, Miami Beach, FL · 7 pm ET",
       "source": "https://sobewff.org/events/pauline/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-02-26",
@@ -8142,7 +8342,11 @@ THIS SOFTWARE.
       "title": "Dinner with Rocco DiSpirito and Nicolas Caicedo",
       "location": "Fisher Island, FL · 7 pm ET",
       "source": "https://sobewff.org/events/fisherisland/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-02-27",
@@ -8158,7 +8362,11 @@ THIS SOFTWARE.
       "title": "Food Network celebration with Alex Guarnaschelli, Marcus Samuelsson and more",
       "location": "Loews Miami Beach Hotel, Miami Beach, FL · 7 pm ET",
       "source": "https://sobewff.org/events/foodnetwork/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Festival",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-02-27",
@@ -8169,7 +8377,11 @@ THIS SOFTWARE.
       "title": "Food Network dinner after-party with Alex Guarnaschelli and Jet Tila",
       "location": "Loews Miami Beach Hotel, Miami Beach, FL · 11 pm ET",
       "source": "https://sobewff.org/events/afterparty/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Festival",
+      "start_time": "23:00",
+      "access": ""
     },
     {
       "date": "2027-02-28",
@@ -8179,7 +8391,11 @@ THIS SOFTWARE.
       "title": "Fashion show and brunch with Geoffrey and Margaret Zakarian",
       "location": "Bal Harbour Shops, Bal Harbour, FL · 11 am ET",
       "source": "https://sobewff.org/events/fashion/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Brunch",
+      "start_time": "11:00",
+      "access": ""
     },
     {
       "date": "2027-03-04",
@@ -8193,7 +8409,11 @@ THIS SOFTWARE.
       "title": "Ojai Food + Wine opening reception with Mei Lin, Nini Nguyen and more",
       "location": "Ojai Valley Inn, Ojai, CA · 7 pm PT",
       "source": "https://www.ojaifoodandwine.com/thursday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Festival",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-03-04",
@@ -8203,7 +8423,11 @@ THIS SOFTWARE.
       "title": "The Caribbean Table with Tristen Epps and guest chefs",
       "location": "The Longboard, Sullivan’s Island, SC · 7 pm ET",
       "source": "https://chswf.org/events/the-caribbean-table/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Sullivan’s Island, SC",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-03-06",
@@ -8213,7 +8437,11 @@ THIS SOFTWARE.
       "title": "The Stars of California lunch with Mei Lin and fellow California chefs",
       "location": "Ojai Valley Inn, Ojai, CA · Noon PT · Platinum package",
       "source": "https://www.ojaifoodandwine.com/saturday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Lunch",
+      "start_time": "12:00",
+      "access": "Platinum package"
     },
     {
       "date": "2027-03-06",
@@ -8223,7 +8451,11 @@ THIS SOFTWARE.
       "title": "The New Tradición dinner with Claudette Zepeda and guest chefs",
       "location": "Ojai Valley Inn, Ojai, CA · 7 pm PT",
       "source": "https://www.ojaifoodandwine.com/saturday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-03-07",
@@ -8233,7 +8465,11 @@ THIS SOFTWARE.
       "title": "The Girl Who Became King · Conversation and book signing with Melissa King",
       "location": "Ojai Valley Inn, Ojai, CA · 10 am PT",
       "source": "https://www.ojaifoodandwine.com/sunday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Book signing",
+      "start_time": "10:00",
+      "access": ""
     },
     {
       "date": "2027-03-07",
@@ -8246,7 +8482,11 @@ THIS SOFTWARE.
       "title": "Ojai Food + Wine grand tasting with Joe Sasto, Nancy Silverton and more",
       "location": "The Farmhouse at Ojai Valley Inn, Ojai, CA · 12:30 pm PT",
       "source": "https://www.ojaifoodandwine.com/sunday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Tasting",
+      "start_time": "12:30",
+      "access": ""
     },
     {
       "date": "2027-04-20",
@@ -8259,7 +8499,11 @@ THIS SOFTWARE.
       "title": "Chefs Making Waves departs for Grand Turk with Carla Hall, Tiffany Derry and more",
       "location": "Miami, FL · Norwegian Jewel · April 20–24",
       "source": "https://www.chefsmakingwaves.com/talent/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Cruise",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "2027-09-10",
@@ -8269,7 +8513,11 @@ THIS SOFTWARE.
       "title": "Malibu Food & Wine opens with Marcel Vigneron as culinary director",
       "location": "Malibu, CA · September 10–12 · Save the date · Individual appearances to be announced",
       "source": "https://www.malibufoodandwine.com/founders",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Malibu, CA",
+      "kind": "Festival",
+      "start_time": "",
+      "access": "Individual appearances to be announced"
     },
     {
       "date": "2027-09-21",
@@ -8287,7 +8535,11 @@ THIS SOFTWARE.
       "title": "Chefs Making Waves departs for Alaska with Shota Nakajima, David Chang and more",
       "location": "Seattle, WA · Norwegian Jade · September 21–28",
       "source": "https://alaska.chefsmakingwaves.com/talent/",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Seattle, WA",
+      "kind": "Cruise",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "2027-10-10",
@@ -8297,7 +8549,11 @@ THIS SOFTWARE.
       "title": "Elizabeth Falkner’s culinary cycling tour begins in Piedmont",
       "location": "Piedmont, Italy · October 10–16",
       "source": "https://www.tourissimo.travel/chef-tours/piedmont",
-      "timezone": "Europe/Rome"
+      "timezone": "Europe/Rome",
+      "destination": "Piedmont, Italy",
+      "kind": "Tour",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "",
@@ -8307,7 +8563,11 @@ THIS SOFTWARE.
       "title": "Marc Murphy’s monthly Marc179 pop-up",
       "location": "Tribeca, New York, NY · Check the chef’s calendar for dates",
       "source": "https://chefmarcmurphy.com/marc-179",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "New York, NY",
+      "kind": "Pop-up",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "",
@@ -8317,7 +8577,11 @@ THIS SOFTWARE.
       "title": "Buboy pop-ups with Tristen Epps",
       "location": "Houston, TX · Location varies by seating",
       "source": "https://www.opentable.com/r/buboy-houston",
-      "timezone": "America/Chicago"
+      "timezone": "America/Chicago",
+      "destination": "Houston, TX",
+      "kind": "Pop-up",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "",
@@ -8327,7 +8591,11 @@ THIS SOFTWARE.
       "title": "Đặc Biệt Supper Club with Nini Nguyen",
       "location": "New Orleans, LA · Members only · New memberships paused",
       "source": "https://chefnininguyen.com/dacbietsupperclub",
-      "timezone": "America/Chicago"
+      "timezone": "America/Chicago",
+      "destination": "New Orleans, LA",
+      "kind": "Supper club",
+      "start_time": "",
+      "access": "Members only · New memberships paused"
     }
   ]
 }</script><script>
@@ -8404,6 +8672,217 @@ const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culi
 const searchKey=value=>value.replace(/runners?[ -]?up/gi,"runner-up").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d').replaceAll('’',"'").toLowerCase();
 const pinLink=v=>v.location ? `<a class="pin-link" href="#map/${esc(v.id)}">Show pin</a>` : '';
 const mapRoute=()=>location.hash==='#map'||location.hash.startsWith('#map/');
+// Event filters are separate from restaurant filters. Keep the current trip in the URL.
+const eventCalendar = (() => {
+  const fields = {q:$('eventSearch'),place:$('eventPlace'),type:$('eventKind'),
+    from:$('eventFrom'),to:$('eventTo')};
+  const savedOnly = () => $('savedEvents').getAttribute('aria-pressed') === 'true';
+  const isOpen = () => location.hash === '#events' || location.hash.startsWith('#events?');
+  const monthLabel = month => new Date(month+'-01T12:00:00').toLocaleDateString('en-US',
+    {month:'long',year:'numeric'});
+  const eventNames = event => event.chef_ids.map(id=>chefs.get(id).name);
+  let month = '', months = [], flexible = false, previous;
+
+  function saveFilters() {
+    const params = new URLSearchParams();
+    for (const [key, field] of Object.entries(fields)) {
+      if (field.value) params.set(key,field.value);
+    }
+    if (savedOnly()) params.set('saved','1');
+    if (flexible) params.set('flex','1');
+    if (month && !flexible) params.set('month',month);
+    history.replaceState(null,'','#events'+(params.toString()?'?'+params:''));
+  }
+
+  function open() {
+    const params = new URLSearchParams(location.hash.split('?')[1]);
+    for (const [field,key] of [[fields.place,'destination'],[fields.type,'kind']]) {
+      field.options.length = 1;
+      const options = [...new Set(liveEvents().map(e=>e[key]))].sort();
+      for (const option of options) field.add(new Option(option,option));
+    }
+    for (const [key, field] of Object.entries(fields)) {
+      field.value = params.get(key) || '';
+      if (field.selectedIndex === -1) field.selectedIndex = 0;
+    }
+    $('savedEvents').setAttribute('aria-pressed',params.get('saved')==='1');
+    month = params.get('month') || '';
+    flexible = params.get('flex')==='1';
+    expandFilters(false);
+    refresh();
+  }
+
+  function drawMonth(dated) {
+    const counts = new Map();
+    for (const event of dated) counts.set(event.date, (counts.get(event.date)||0)+1);
+    months = [...new Set(dated.map(e=>e.date.slice(0,7)))];
+    if (!months.includes(month)) {
+      const lower = fields.from.value.slice(0,7);
+      month = months.find(value=>value>=lower) || months.at(-1) || '';
+    }
+    const panel = document.querySelector('.month-panel');
+    panel.hidden = !month;
+    if (!month) return;
+    $('monthPrev').disabled = month===months[0];
+    $('monthNext').disabled = month===months.at(-1);
+    $('monthName').textContent = monthLabel(month);
+    const [year,m] = month.split('-').map(Number);
+    const first = new Date(year,m-1,1).getDay();
+    const total = new Date(year,m,0).getDate();
+    const days = ['Su','Mo','Tu','We','Th','Fr','Sa'].map(s=>`<b aria-hidden="true">${s}</b>`);
+    for(let i=1;i<=total;i++){
+      const date = month+'-'+String(i).padStart(2,'0');
+      const count = counts.get(date);
+      const selected = !flexible && (fields.from.value || fields.to.value) &&
+        (!fields.from.value || date>=fields.from.value) && (!fields.to.value || date<=fields.to.value);
+      days.push(count
+        ? `<button data-day="${date}" aria-pressed="${!!selected}" aria-label="${dateLabel(date)}, ${count} event${count===1?'':'s'}">${i}</button>`
+        : `<span>${i}</span>`);
+    }
+    $('monthDays').innerHTML = days.join('');
+    $('monthDays').children[7].style.gridColumnStart = first+1;
+  }
+
+  function entry(e) {
+    const date = e.date.length===10 ? new Date(e.date+'T12:00:00') : null;
+    const stamp = date ? `<time datetime="${e.date}">
+      ${date.toLocaleDateString('en-US',{month:'short'})}
+      <strong>${date.getDate()}</strong>${date.toLocaleDateString('en-US',{weekday:'short'})}</time>`
+      : `<span class="flex-date">${dateLabel(e.date)}</span>`;
+    const participants = e.chef_ids.map(id=>`<a href="#chef/${esc(id)}">${saved.has(id)?'♥ ':''}${esc(chefs.get(id).name)}</a>`);
+    const tags = e.access.split(' · ').filter(Boolean);
+    const clean = text => text.split(' · ').filter(part=>!tags.includes(part)).join(' · ');
+    const details = e.access.includes('Sold out') ? 'Organizer details' : date ? 'Event details' : 'Check dates';
+    return `<article class="event-entry">
+      ${stamp}
+      <div><div class="event-kind">${esc(e.kind)}</div>
+        <h3>${esc(clean(e.title))}</h3>
+        <p class="event-location">${esc(clean(e.location))}</p>
+        ${e.access?`<p class="event-access">${esc(e.access)}</p>`:''}
+        <div class="event-chefs">${participants.join(' · ')}</div>
+        ${link(e.source,details)}
+      </div></article>`;
+  }
+
+  function refresh() {
+    const q = searchKey(fields.q.value.trim());
+    const matches = liveEvents().filter(e=>
+      (!fields.place.value || e.destination===fields.place.value) &&
+      (!fields.type.value || e.kind===fields.type.value) &&
+      (!savedOnly() || e.chef_ids.some(id=>saved.has(id))) &&
+      searchKey([e.title,e.location,e.destination,e.kind,...eventNames(e)].join(' ')).includes(q));
+    const exact = matches.filter(e=>e.date.length===10);
+    const loose = matches.filter(e=>e.date.length!==10);
+    const start = fields.from.value, end = fields.to.value;
+    const invalid = !flexible && start && end && start>end;
+    const dated = exact.filter(e=>(!start || e.date>=start) && (!end || e.date<=end));
+    const shown = flexible ? loose : dated;
+    drawMonth(exact);
+    const active = [fields.place,fields.type,fields.from,fields.to].filter(field=>field.value);
+    $('moreEvents').textContent = active.length ? 'Filters ('+active.length+')' : 'Filters';
+    $('eventsHub').classList.toggle('no-calendar',flexible || !exact.length);
+    for(const [id,pressed,count] of [['fixedEvents',!flexible,dated.length],['flexEvents',flexible,loose.length]]) {
+      $(id).setAttribute('aria-pressed',pressed);
+      $(id).querySelector('span').textContent=count;
+    }
+    $('savedEvents').querySelector('span').textContent=savedOnly()?'♥':'♡';
+    const range = start && start===end ? ' on '+dateLabel(start) :
+      (start?' from '+dateLabel(start):'')+(end?' through '+dateLabel(end):'');
+    $('eventSummary').textContent = invalid ? 'Choose an end date on or after the start date.' :
+      flexible ? 'Recurring and limited-run events. Check with the organizer for specific dates.' :
+      shown.length+' scheduled event'+(shown.length===1?'':'s')+range;
+    let last = '';
+    $('agenda').innerHTML = shown.map(e=>{
+      const key = flexible ? '' : e.date.slice(0,7);
+      const group = key===last?'':`<h2 class="agenda-month">${monthLabel(key)}</h2>`;
+      last=key;
+      return group + entry(e);
+    }).join('');
+    if (!shown.length && !invalid) {
+      const alternative = flexible ? dated.length : loose.length;
+      const message = savedOnly() && !saved.size ? 'Save a chef on their profile to see their appearances here.' :
+        'No matching events. Try another destination or reset the filters.';
+      $('agenda').innerHTML = `<div class="agenda-empty"><p>${message}</p>${alternative?
+        `<button id="altDates">See ${flexible?'scheduled events':'flexible dates'} (${alternative})</button>`:''}</div>`;
+    }
+  }
+
+  function change(focusDay) {
+    refresh();
+    saveFilters();
+    if (focusDay) {
+      $('monthDays').querySelector('[data-day="'+focusDay+'"]')?.focus({preventScroll:true});
+      if (matchMedia('(max-width: 760px)').matches) $('eventSummary').scrollIntoView({block:'start'});
+    }
+  }
+  function setDates(from='',to='') {
+    fields.from.value=from;
+    fields.to.value=to;
+    flexible=false;
+    month=from.slice(0,7);
+    change(from===to ? from : '');
+  }
+  function expandFilters(open) {
+    $('eventsHub').classList.toggle('more-filters', open);
+    $('moreEvents').setAttribute('aria-expanded',open);
+  }
+  $('moreEvents').onclick=()=>expandFilters($('moreEvents').getAttribute('aria-expanded')!=='true');
+  for (const field of Object.values(fields)) field.addEventListener('input',()=>{
+    if (field.type==='date') flexible=false;
+    month=(fields.from.value || fields.to.value).slice(0,7);
+    change();
+  });
+  $('savedEvents').onclick=()=>{
+    $('savedEvents').setAttribute('aria-pressed',!savedOnly());
+    month='';
+    change();
+  };
+  $('resetEvents').onclick=()=>{
+    for(const field of Object.values(fields)) field.value='';
+    $('savedEvents').setAttribute('aria-pressed','false');
+    setDates();
+  };
+  $('fixedEvents').onclick=()=>{flexible=false;change()};
+  $('flexEvents').onclick=()=>{
+    fields.from.value=fields.to.value='';
+    flexible=true;
+    change();
+  };
+  $('allDates').onclick=()=>setDates();
+  $('monthDays').onclick=e=>{
+    const day=e.target.dataset.day;
+    if(day) setDates(day,day);
+  };
+  for(const [id,offset] of [['monthPrev',-1],['monthNext',1]]) $(id).onclick=()=>{
+    const next=months[months.indexOf(month)+offset];
+    const [year,m]=next.split('-').map(Number);
+    setDates(next+'-01',next+'-'+new Date(year,m,0).getDate());
+  };
+  $('agenda').addEventListener('click',e=>{
+    if(e.target.id==='altDates') $(flexible?'fixedEvents':'flexEvents').click();
+    const a=e.target.closest('a[href^="#chef/"]');
+    if(a) previous={id:a.hash.slice(6),url:location.hash,y:scrollY,
+      index:[...$('agenda').querySelectorAll('.event-chefs a')].indexOf(a)};
+  });
+  $('eventsView').onclick=()=>{location.hash='events'};
+  document.addEventListener('click', e=>{
+    if(e.target.closest('a[href^="#events"]:not(.profile-back),#eventsView')){
+      const origin=location.hash || '#';
+      previous=null;
+      $('eventBack').href=origin;
+      $('eventBack').textContent=origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
+    } else if(e.target.closest('#directory a[href^="#chef/"]')) previous=null;
+  },true);
+  function restore(){
+    if(previous?.url===location.hash){
+      const link=$('agenda').querySelectorAll('.event-chefs a')[previous.index];
+      if(link?.hash==='#chef/'+previous.id) link.focus({preventScroll:true});
+      window.scrollTo(0,previous.y);
+    }else window.scrollTo(0,0);
+  }
+  return {open,isOpen,refresh,restore,returnRoute:id=>previous?.id===id?previous.url:null};
+})();
+
 // Only reviewed headlines and appearances are bundled. Event dates are local to the venue.
 const zones = new Map();
 const calendarDate = (value, zone) => {
@@ -8448,6 +8927,7 @@ function profileUpdates(id) {
   const events = liveEvents().filter(e => e.chef_ids.includes(id));
   const news = d.news.filter(n => n.chef_ids.includes(id));
   return (events.length ? `<section class="profile-section"><h2>Pop-ups &amp; events</h2>
+    <a class="source" href="#events?q=${encodeURIComponent(chefs.get(id).name)}${events.some(e=>e.date.length===10)?'':'&amp;flex=1'}">View in calendar →</a>
     <ul class="appearances">${appearances(events,true)}</ul></section>` : '') +
     (news.length ? `<section class="profile-section"><h2>Chef news</h2>${news.map(n =>
       `<p>${dateLabel(n.date)} · ${link(n.source,n.headline)}</p>`).join('')}</section>` : '');
@@ -8495,7 +8975,8 @@ function profileUpdates(id) {
     if(document.hidden) return;
     if(liveEvents().length !== eventCount) {
       fill();
-      if(view==='chefs') render();
+      if(eventCalendar.isOpen()) eventCalendar.refresh();
+      else if(view==='chefs') render();
       if(!$('profile').hidden) showProfile();
       return;
     }
@@ -8834,6 +9315,16 @@ $('profile').addEventListener('click', e => {
 });
 function showProfile(){
  if (preview.open) preview.close();
+ const calendar = eventCalendar.isOpen();
+ $('eventsHub').hidden=!calendar;
+ document.body.classList.toggle('on-events',calendar);
+ if(calendar){
+  document.title='Events & appearances — Chef Hub';
+  $('directory').hidden=$('profile').hidden=true;
+  document.body.classList.remove('on-profile');
+  eventCalendar.open();
+  return;
+ }
  const id=window.location.hash.startsWith('#chef/')?window.location.hash.slice(6):'', c=chefs.get(id);
  document.body.classList.toggle('on-profile',!!c);
  $('directory').hidden=!!c;$('profile').hidden=!c;
@@ -8857,7 +9348,11 @@ function showProfile(){
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
  const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
  $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+profileUpdates(id)+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
- if(view==='map'){
+ if(eventCalendar.returnRoute(id)){
+  const back=$('profile').querySelector('.profile-back');
+  back.href=eventCalendar.returnRoute(id);
+  back.textContent='← Back to events';
+ }else if(view==='map'){
   const back=$('profile').querySelector('.profile-back');
   back.href=restaurantMap.route();
   back.textContent='← Back to the map';
@@ -8887,6 +9382,10 @@ $('directory').addEventListener('click',e=>{
 });
 window.addEventListener('hashchange',()=>{
  showProfile();
+ if(eventCalendar.isOpen()){
+  eventCalendar.restore();
+  return;
+ }
  if(location.hash.startsWith('#map/') && !$('street').hidden){
   returnTo=null;
   $('street').scrollIntoView({block:'center'});

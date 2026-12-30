@@ -147,12 +147,15 @@ body:has(.post-preview[open]){overflow:hidden}
 }
 @media(max-width:380px){.results{flex-wrap:wrap}.stats{gap:8px}.stats div{padding-left:8px}}
 __map.css__
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.13</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+__events.css__
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.14</span></div><div class="eyebrow">Independent culinary directory</div></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
-<details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></section><section class="discover"><a href="#map" class="open-map">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city tabs">Filters</button><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button></div></div>
+<div class="schedule-bar"><a href="#events" class="event-open">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18m-14 5h3m3 0h3"/></svg>Events calendar →</a>
+<details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></div></section><section class="discover"><a href="#map" class="open-map">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city tabs">Filters</button><select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div class="switch"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button> <button id="eventsView">Events</button></div></div>
 <section id="mapPanel" hidden aria-label="Restaurant map">
  <div class="atlas">
   <section id="street" aria-label="Street map" hidden></section>
@@ -169,7 +172,50 @@ __LICENSE-us-atlas.txt__ -->
  <aside id="places" aria-label="Map results"></aside>
 </section>
 <p id="mapNote" hidden>Markers count source-listed venues by area. A + after a city name counts nearby destinations. Select a restaurant’s pin for a street map from OpenStreetMap. Directions use the street address where available. <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html" target="_blank" rel="noopener">Census locations</a> · <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener">US Atlas</a></p>
-<section class="grid" id="cards"></section></main><main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites are stored only in this browser when supported.</footer><script id="data" type="application/json">__CHEF_DATA__</script><script>
+<section class="grid" id="cards"></section></main>
+<main id="eventsHub" hidden aria-labelledby="eventTitle">
+  <a id="eventBack" href="#">← Back to the directory</a>
+  <div class="event-intro">
+    <div><h1 id="eventTitle">Events &amp; appearances</h1>
+      <p>Find guest dinners, festivals and pop-ups. Times are local to each venue.</p>
+    </div>
+    <div class="event-tools">
+      <button type="button" id="savedEvents" aria-pressed="false"><span aria-hidden="true">♡</span> Saved chefs</button>
+      <button type="button" id="moreEvents" aria-expanded="false" aria-controls="eventPlace eventKind eventFrom eventTo">Filters</button>
+    </div>
+  </div>
+  <div class="event-filters">
+    <label>Search<input type="search" id="eventSearch" placeholder="Chef, event or venue"></label>
+    <label>Destination<select id="eventPlace"><option value="">All destinations</option></select></label>
+    <label>Event type<select id="eventKind"><option value="">All types</option></select></label>
+    <label>From<input id="eventFrom" type="date"></label>
+    <label>Through<input id="eventTo" type="date"></label>
+    <button id="resetEvents" type="button">Reset filters</button>
+  </div>
+  <div class="event-layout">
+    <aside aria-label="Choose a date">
+      <section class="month-panel">
+        <div class="month-bar">
+          <button id="monthPrev" type="button" aria-label="Previous month with events">←</button>
+          <h2 id="monthName" aria-live="polite"></h2>
+          <button id="monthNext" type="button" aria-label="Next month with events">→</button>
+        </div>
+        <div id="monthDays" aria-labelledby="monthName" role="group"></div>
+        <div class="date-legend"><span>Event dates</span><button type="button" id="allDates">All dates</button></div>
+      </section>
+      <p class="event-note">Check the organizer’s page for tickets and schedule changes. For trips and multi-day festivals, the calendar shows the start date.</p>
+    </aside>
+    <section class="event-results" aria-label="Event results">
+      <div class="agenda-tabs">
+        <button id="fixedEvents" aria-pressed="true">Scheduled <span></span></button>
+        <button id="flexEvents" aria-pressed="false">Flexible dates <span></span></button>
+      </div>
+      <p id="eventSummary" role="status"></p>
+      <div id="agenda"></div>
+    </section>
+  </div>
+</main>
+<main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites are stored only in this browser when supported.</footer><script id="data" type="application/json">__CHEF_DATA__</script><script>
 const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef runner-up','Top Chef alum','24 in 24 winner','24 in 24 runner-up','TOC champion','TOC alum','TOC qualifier','TOC judge','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t.endsWith('winner')?t+'s':t.endsWith('runner-up')?t.replace('runner-up','runners-up'):t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
 const awards = row => (row.awards || []).map(a =>
   `<a class="award" href="${esc(a.source)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span>${esc(a.award)} · ${a.year} ↗</a>`).join('');
@@ -243,6 +289,7 @@ const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culi
 const searchKey=value=>value.replace(/runners?[ -]?up/gi,"runner-up").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d').replaceAll('’',"'").toLowerCase();
 const pinLink=v=>v.location ? `<a class="pin-link" href="#map/${esc(v.id)}">Show pin</a>` : '';
 const mapRoute=()=>location.hash==='#map'||location.hash.startsWith('#map/');
+__events.js__
 __updates.js__
 __map.js__
 function render(){
@@ -362,6 +409,16 @@ $('profile').addEventListener('click', e => {
 });
 function showProfile(){
  if (preview.open) preview.close();
+ const calendar = eventCalendar.isOpen();
+ $('eventsHub').hidden=!calendar;
+ document.body.classList.toggle('on-events',calendar);
+ if(calendar){
+  document.title='Events & appearances — Chef Hub';
+  $('directory').hidden=$('profile').hidden=true;
+  document.body.classList.remove('on-profile');
+  eventCalendar.open();
+  return;
+ }
  const id=window.location.hash.startsWith('#chef/')?window.location.hash.slice(6):'', c=chefs.get(id);
  document.body.classList.toggle('on-profile',!!c);
  $('directory').hidden=!!c;$('profile').hidden=!c;
@@ -385,7 +442,11 @@ function showProfile(){
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
  const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
  $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+profileUpdates(id)+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
- if(view==='map'){
+ if(eventCalendar.returnRoute(id)){
+  const back=$('profile').querySelector('.profile-back');
+  back.href=eventCalendar.returnRoute(id);
+  back.textContent='← Back to events';
+ }else if(view==='map'){
   const back=$('profile').querySelector('.profile-back');
   back.href=restaurantMap.route();
   back.textContent='← Back to the map';
@@ -415,6 +476,10 @@ $('directory').addEventListener('click',e=>{
 });
 window.addEventListener('hashchange',()=>{
  showProfile();
+ if(eventCalendar.isOpen()){
+  eventCalendar.restore();
+  return;
+ }
  if(location.hash.startsWith('#map/') && !$('street').hidden){
   returnTo=null;
   $('street').scrollIntoView({block:'center'});

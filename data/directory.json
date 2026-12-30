@@ -7657,7 +7657,11 @@
       "title": "Cayman Cookout’s Barefoot BBQ with Eric Ripert and guest chefs",
       "location": "The Ritz-Carlton Beach, Grand Cayman · 7 pm EST",
       "source": "https://www.caymancookout.com/exploreevents",
-      "timezone": "America/Cayman"
+      "timezone": "America/Cayman",
+      "destination": "Grand Cayman",
+      "kind": "Festival",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-01-22",
@@ -7670,7 +7674,11 @@
       "title": "Asian Market with Shota Nakajima, Jet Tila, Kevin Lee and Dale Talde",
       "location": "Mohegan Sun · Earth Ballroom, Uncasville, CT · 6–9 pm ET · 21+",
       "source": "https://mohegansun.com/events-and-promotions/schedule-of-events/swff-suntory-presents-asian-market-0122.html",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Uncasville, CT",
+      "kind": "Festival",
+      "start_time": "18:00",
+      "access": "21+"
     },
     {
       "date": "2027-01-23",
@@ -7686,17 +7694,11 @@
       "title": "Celebrity Chef Dine Around with Maneet Chauhan, Scott Conant and more",
       "location": "Mohegan Sun · Uncas Ballroom, Uncasville, CT · 8–10:30 pm ET · 21+",
       "source": "https://mohegansun.com/events-and-promotions/schedule-of-events/swff-celebrity-chef-dine-around-0123.html",
-      "timezone": "America/New_York"
-    },
-    {
-      "date": "2027-01-28",
-      "chef_ids": [
-        "danny"
-      ],
-      "title": "Only Goods preview dinner with Danny Garcia",
-      "location": "Meatpacking Collective, New York, NY · 7 pm ET",
-      "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Uncasville, CT",
+      "kind": "Tasting",
+      "start_time": "20:00",
+      "access": "21+"
     },
     {
       "date": "2027-01-28",
@@ -7706,7 +7708,11 @@
       "title": "Sun Valley Food & Wine lunch with Michael Mina",
       "location": "Warfield Alpine Tavern & Grill, Ketchum, ID · 11:30 am MT",
       "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=0f8ab4b4-cafd-478c-bc19-48ad081ca4b1&target=0f8ab4b4-cafd-478c-bc19-48ad081ca4b1",
-      "timezone": "America/Boise"
+      "timezone": "America/Boise",
+      "destination": "Sun Valley area, ID",
+      "kind": "Lunch",
+      "start_time": "11:30",
+      "access": ""
     },
     {
       "date": "2027-01-28",
@@ -7718,7 +7724,25 @@
       "title": "Britt’s Wild Winter Feast with Britt Rescigno, Joe Sasto, Jonathon Sawyer and guests",
       "location": "Trail Creek Cabin, Sun Valley, ID · 6:30 pm MT",
       "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=6f97ff4e-397d-4f15-865d-4f79118c9f02&target=6f97ff4e-397d-4f15-865d-4f79118c9f02",
-      "timezone": "America/Boise"
+      "timezone": "America/Boise",
+      "destination": "Sun Valley area, ID",
+      "kind": "Dinner",
+      "start_time": "18:30",
+      "access": ""
+    },
+    {
+      "date": "2027-01-28",
+      "chef_ids": [
+        "danny"
+      ],
+      "title": "Only Goods preview dinner with Danny Garcia",
+      "location": "Meatpacking Collective, New York, NY · 7 pm ET",
+      "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
+      "timezone": "America/New_York",
+      "destination": "New York, NY",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-01-30",
@@ -7729,9 +7753,13 @@
         "kaleena"
       ],
       "title": "Empower & Savor with Britt Rescigno, Lee Anne Wong, Crista Luedtke, Kaleena Bliss and guests",
-      "location": "Sun Valley, ID · Private dinner · 6:30 pm MT · Sold out at review",
+      "location": "Sun Valley, ID · Private dinner · 6:30 pm MT · Sold out at review (Dec 30, 2026)",
       "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=715edd72-c876-400d-bff6-85fccd8020ec&target=715edd72-c876-400d-bff6-85fccd8020ec",
-      "timezone": "America/Boise"
+      "timezone": "America/Boise",
+      "destination": "Sun Valley area, ID",
+      "kind": "Dinner",
+      "start_time": "18:30",
+      "access": "Private dinner · Sold out at review (Dec 30, 2026)"
     },
     {
       "date": "2027-02",
@@ -7741,7 +7769,11 @@
       "title": "Mei Lin’s mapo Wagyu special at Chain’s mall pop-up",
       "location": "Topanga Social, Westfield Topanga, Canoga Park, CA",
       "source": "https://eatatchain.com/pages/chain-at-the-mall",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Canoga Park, CA",
+      "kind": "Pop-up",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "2027-02-25",
@@ -7753,7 +7785,11 @@
       "title": "Dinner with Stephanie Izard, Mei Lin and Kenny Gilbert · Capital One cardholders only",
       "location": "Lido Bayside Grill, Miami Beach, FL · 7 pm ET",
       "source": "https://sobewff.org/events/izard/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": "Capital One cardholders only"
     },
     {
       "date": "2027-02-25",
@@ -7763,17 +7799,11 @@
       "title": "Dinner with Maneet Chauhan and guest chefs",
       "location": "Frost Museum of Science, Miami, FL · 7 pm ET",
       "source": "https://sobewff.org/events/frost/",
-      "timezone": "America/New_York"
-    },
-    {
-      "date": "2027-02-25",
-      "chef_ids": [
-        "melissa"
-      ],
-      "title": "Celebrity Chef fundraiser with Melissa King for Food Bank for the Heartland",
-      "location": "CHI Health Center, Omaha, NE",
-      "source": "https://foodbankheartland.org/celebrity-chef-2027/",
-      "timezone": "America/Chicago"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-02-25",
@@ -7783,7 +7813,25 @@
       "title": "Shota Nakajima joins Brian Nasajon and Hiroshi Shintaku for a Japanese dinner",
       "location": "Mottai Miami, Coral Gables, FL · 7–10 pm ET · 21+",
       "source": "https://sobewff.org/events/mottai/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": "21+"
+    },
+    {
+      "date": "2027-02-25",
+      "chef_ids": [
+        "melissa"
+      ],
+      "title": "Celebrity Chef fundraiser with Melissa King for Food Bank for the Heartland",
+      "location": "CHI Health Center, Omaha, NE",
+      "source": "https://foodbankheartland.org/celebrity-chef-2027/",
+      "timezone": "America/Chicago",
+      "destination": "Omaha, NE",
+      "kind": "Fundraiser",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "2027-02-26",
@@ -7793,7 +7841,11 @@
       "title": "Dinner with Richard Blais, José Enrique and Gian Morales",
       "location": "Pauline, Miami Beach, FL · 7 pm ET",
       "source": "https://sobewff.org/events/pauline/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-02-26",
@@ -7803,7 +7855,11 @@
       "title": "Dinner with Rocco DiSpirito and Nicolas Caicedo",
       "location": "Fisher Island, FL · 7 pm ET",
       "source": "https://sobewff.org/events/fisherisland/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-02-27",
@@ -7819,7 +7875,11 @@
       "title": "Food Network celebration with Alex Guarnaschelli, Marcus Samuelsson and more",
       "location": "Loews Miami Beach Hotel, Miami Beach, FL · 7 pm ET",
       "source": "https://sobewff.org/events/foodnetwork/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Festival",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-02-27",
@@ -7830,7 +7890,11 @@
       "title": "Food Network dinner after-party with Alex Guarnaschelli and Jet Tila",
       "location": "Loews Miami Beach Hotel, Miami Beach, FL · 11 pm ET",
       "source": "https://sobewff.org/events/afterparty/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Festival",
+      "start_time": "23:00",
+      "access": ""
     },
     {
       "date": "2027-02-28",
@@ -7840,7 +7904,11 @@
       "title": "Fashion show and brunch with Geoffrey and Margaret Zakarian",
       "location": "Bal Harbour Shops, Bal Harbour, FL · 11 am ET",
       "source": "https://sobewff.org/events/fashion/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Brunch",
+      "start_time": "11:00",
+      "access": ""
     },
     {
       "date": "2027-03-04",
@@ -7854,7 +7922,11 @@
       "title": "Ojai Food + Wine opening reception with Mei Lin, Nini Nguyen and more",
       "location": "Ojai Valley Inn, Ojai, CA · 7 pm PT",
       "source": "https://www.ojaifoodandwine.com/thursday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Festival",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-03-04",
@@ -7864,7 +7936,11 @@
       "title": "The Caribbean Table with Tristen Epps and guest chefs",
       "location": "The Longboard, Sullivan’s Island, SC · 7 pm ET",
       "source": "https://chswf.org/events/the-caribbean-table/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Sullivan’s Island, SC",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-03-06",
@@ -7874,7 +7950,11 @@
       "title": "The Stars of California lunch with Mei Lin and fellow California chefs",
       "location": "Ojai Valley Inn, Ojai, CA · Noon PT · Platinum package",
       "source": "https://www.ojaifoodandwine.com/saturday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Lunch",
+      "start_time": "12:00",
+      "access": "Platinum package"
     },
     {
       "date": "2027-03-06",
@@ -7884,7 +7964,11 @@
       "title": "The New Tradición dinner with Claudette Zepeda and guest chefs",
       "location": "Ojai Valley Inn, Ojai, CA · 7 pm PT",
       "source": "https://www.ojaifoodandwine.com/saturday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Dinner",
+      "start_time": "19:00",
+      "access": ""
     },
     {
       "date": "2027-03-07",
@@ -7894,7 +7978,11 @@
       "title": "The Girl Who Became King · Conversation and book signing with Melissa King",
       "location": "Ojai Valley Inn, Ojai, CA · 10 am PT",
       "source": "https://www.ojaifoodandwine.com/sunday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Book signing",
+      "start_time": "10:00",
+      "access": ""
     },
     {
       "date": "2027-03-07",
@@ -7907,7 +7995,11 @@
       "title": "Ojai Food + Wine grand tasting with Joe Sasto, Nancy Silverton and more",
       "location": "The Farmhouse at Ojai Valley Inn, Ojai, CA · 12:30 pm PT",
       "source": "https://www.ojaifoodandwine.com/sunday",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Ojai, CA",
+      "kind": "Tasting",
+      "start_time": "12:30",
+      "access": ""
     },
     {
       "date": "2027-04-20",
@@ -7920,7 +8012,11 @@
       "title": "Chefs Making Waves departs for Grand Turk with Carla Hall, Tiffany Derry and more",
       "location": "Miami, FL · Norwegian Jewel · April 20–24",
       "source": "https://www.chefsmakingwaves.com/talent/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Cruise",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "2027-09-10",
@@ -7930,7 +8026,11 @@
       "title": "Malibu Food & Wine opens with Marcel Vigneron as culinary director",
       "location": "Malibu, CA · September 10–12 · Save the date · Individual appearances to be announced",
       "source": "https://www.malibufoodandwine.com/founders",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Malibu, CA",
+      "kind": "Festival",
+      "start_time": "",
+      "access": "Individual appearances to be announced"
     },
     {
       "date": "2027-09-21",
@@ -7948,7 +8048,11 @@
       "title": "Chefs Making Waves departs for Alaska with Shota Nakajima, David Chang and more",
       "location": "Seattle, WA · Norwegian Jade · September 21–28",
       "source": "https://alaska.chefsmakingwaves.com/talent/",
-      "timezone": "America/Los_Angeles"
+      "timezone": "America/Los_Angeles",
+      "destination": "Seattle, WA",
+      "kind": "Cruise",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "2027-10-10",
@@ -7958,7 +8062,11 @@
       "title": "Elizabeth Falkner’s culinary cycling tour begins in Piedmont",
       "location": "Piedmont, Italy · October 10–16",
       "source": "https://www.tourissimo.travel/chef-tours/piedmont",
-      "timezone": "Europe/Rome"
+      "timezone": "Europe/Rome",
+      "destination": "Piedmont, Italy",
+      "kind": "Tour",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "",
@@ -7968,7 +8076,11 @@
       "title": "Marc Murphy’s monthly Marc179 pop-up",
       "location": "Tribeca, New York, NY · Check the chef’s calendar for dates",
       "source": "https://chefmarcmurphy.com/marc-179",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "destination": "New York, NY",
+      "kind": "Pop-up",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "",
@@ -7978,7 +8090,11 @@
       "title": "Buboy pop-ups with Tristen Epps",
       "location": "Houston, TX · Location varies by seating",
       "source": "https://www.opentable.com/r/buboy-houston",
-      "timezone": "America/Chicago"
+      "timezone": "America/Chicago",
+      "destination": "Houston, TX",
+      "kind": "Pop-up",
+      "start_time": "",
+      "access": ""
     },
     {
       "date": "",
@@ -7988,7 +8104,11 @@
       "title": "Đặc Biệt Supper Club with Nini Nguyen",
       "location": "New Orleans, LA · Members only · New memberships paused",
       "source": "https://chefnininguyen.com/dacbietsupperclub",
-      "timezone": "America/Chicago"
+      "timezone": "America/Chicago",
+      "destination": "New Orleans, LA",
+      "kind": "Supper club",
+      "start_time": "",
+      "access": "Members only · New memberships paused"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.13 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.14 (development).
 
 ## Run locally
 
@@ -140,7 +140,7 @@ The [December review](research/2026-12-29.md) covers the 19 profiles still lacki
 - Michael Mina’s Washington and New York Bourbon Steak branches have separate pins. Adam Sobel’s previous roles remain in the history section. Shota Nakajima’s Mottai dinner appears in the calendar.
 - Paul Qui and David Viana bring photo coverage to 64 profiles. Keep the share-alike credit for Qui’s card crop. Preserve Viana’s publisher notice in both placements. The online portrait test checks notice display, credits and license links.
 
-## v0.13 development
+## v0.13
 
 - The [December 30 review](research/2026-12-30-v013.md) covers the 16 chefs without a confirmed current kitchen. It adds Michael Mina’s Warfield in Ketchum, three Sun Valley events and three former affiliations.
 - In `data/meta.json`, `additional_portraits` provides a second full-frame photo on four profiles. Use the same commercial reuse and credit checks as for the primary photo. The online test checks both images and their credits.
@@ -154,3 +154,13 @@ Use `data/results.csv` for each season finish. The builder adds filter tags to t
 Use `data/instagram.csv` for a confirmed public account. Enter the lowercase handle without @, a supporting URL and the review date. Check that the account still belongs to the chef. If a personal account cannot be confirmed, omit the row. The profile loads Instagram’s own preview only after a visitor selects **Instagram posts**. Closing it removes the frame. The direct link also works independently. Instagram chooses which posts appear and may restrict embedding. No feed, images or tokens are stored.
 
 The offline browser check substitutes a test frame. During release review, open real previews on mobile and desktop, try Escape and check that the direct link works when embedded content is unavailable.
+
+## v0.14 development
+
+Open **Events calendar** from the news panel, choose **Events** alongside Chefs, Venues and Map, or load `index.html#events`. A profile’s **View in calendar** link searches its chef. The back link returns to the filtered schedule after visiting a participant.
+
+- The default agenda lists exact dates. Select a highlighted day or set an inclusive From and Through range. Month arrows jump to months with matching events. **All dates** clears the date range. Filters are in the URL and independent of the directory. Saved chefs uses the current browser’s favorites.
+- **Flexible dates** lists recurring appearances and limited runs whose exact seatings need confirmation. A blank date means recurring. A month means the final advertised month. These entries never imply availability on a specific day. Trips and festivals appear on their start dates only.
+- In `data/events.csv`, use `destination` for the city or regional trip grouping and `kind` for the event type. Keep the venue, local time with zone and access notes in the existing public title or location. Copy restrictions to `access` using the same wording separated by ` · ` for calendar highlights. Record when a sold-out status was checked. Keep private addresses out of the data.
+- Set `start_time` to a 24-hour local time such as `18:30` for chronological sorting. Leave it blank for unconfirmed times and flexible dates. The date and IANA zone determine expiry. Guest appearances never create restaurant map pins.
+- Edit `events.js`, `events.css` and `template.html`, then run the builder. Browser checks cover Sun Valley, mobile filters, favorite chefs, link targets and expired dates. No live ticket inventory is fetched.
