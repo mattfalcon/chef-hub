@@ -42,6 +42,7 @@ function profileUpdates(id) {
   const events = liveEvents().filter(e => e.chef_ids.includes(id));
   const news = d.news.filter(n => n.chef_ids.includes(id));
   return (events.length ? `<section class="profile-section"><h2>Pop-ups &amp; events</h2>
+    <a class="source" href="#events?q=${encodeURIComponent(chefs.get(id).name)}${events.some(e=>e.date.length===10)?'':'&amp;flex=1'}">View in calendar →</a>
     <ul class="appearances">${appearances(events,true)}</ul></section>` : '') +
     (news.length ? `<section class="profile-section"><h2>Chef news</h2>${news.map(n =>
       `<p>${dateLabel(n.date)} · ${link(n.source,n.headline)}</p>`).join('')}</section>` : '');
@@ -89,7 +90,8 @@ function profileUpdates(id) {
     if(document.hidden) return;
     if(liveEvents().length !== eventCount) {
       fill();
-      if(view==='chefs') render();
+      if(eventCalendar.isOpen()) eventCalendar.refresh();
+      else if(view==='chefs') render();
       if(!$('profile').hidden) showProfile();
       return;
     }

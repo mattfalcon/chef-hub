@@ -1,10 +1,12 @@
 # Chef Hub priorities after v0.13
 
-## 1. Help people find a meal on a particular date
+## 1. Events and appearances · v0.14 preview
 
-- Add an **Events** view alongside Chefs, Venues and Map. Start with city, date range, Saved chefs, and a toggle for recurring appearances.
-- Show the time zone, ticket link and access restrictions before the click. Keep private locations private. Label availability with the last check date.
-- Start with the Sun Valley weekend as a test case. Someone planning a January 28 visit should find Michael Mina’s lunch and Britt’s Wild Winter Feast together, with no permanent restaurant pin for a guest chef.
+The Events view includes a calendar, trip date filters, destination groups, event types, Saved chefs, flexible schedules and organizer links. The Sun Valley weekend test covers both January 28 appearances and the private January 30 dinner.
+
+- Next, review upcoming ticket availability against the organizer pages. Record the date for any sold-out status.
+- Add more confirmed events near Houston and New Orleans. Keep undated pop-ups under Flexible dates.
+- Consider calendar export once start times, duration and cancellation updates can be kept accurate.
 
 ## 2. Simplify browsing on a phone
 
