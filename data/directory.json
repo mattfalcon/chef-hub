@@ -1,17 +1,37 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "chefs": [
     {
       "id": "bryan",
       "name": "Bryan Voltaggio",
       "tags": [
         "Top Chef alum",
-        "TOC champion"
+        "TOC champion",
+        "24 in 24 runner-up",
+        "Top Chef runner-up"
       ],
       "distinction": "TOC VII champion · Top Chef finalist",
       "source": "https://press.wbd.com/us/media-release/food-networks-tournament-champions-crowns-new-winner",
       "note": "",
-      "featured": true
+      "featured": true,
+      "results": [
+        {
+          "tag": "24 in 24 runner-up",
+          "season": 2,
+          "source": "https://parade.com/news/who-won-24-in-24-last-chef-standing-season-2"
+        },
+        {
+          "tag": "Top Chef runner-up",
+          "season": 6,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        },
+        {
+          "tag": "Top Chef runner-up",
+          "season": 17,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "bryanvoltaggio"
     },
     {
       "id": "michael",
@@ -23,7 +43,15 @@
       "distinction": "Top Chef S6 winner",
       "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers",
       "note": "",
-      "featured": true
+      "featured": true,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 6,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "mvoltaggio"
     },
     {
       "id": "mei",
@@ -35,31 +63,62 @@
       "distinction": "Top Chef S12 · TOC IV winner",
       "source": "https://www.meihlin.com/about",
       "note": "Left both prior restaurant partnerships in April 2026; no new permanent venue established in this review.",
-      "featured": true
+      "featured": true,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 12,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "meilin21"
     },
     {
       "id": "casey",
       "name": "Casey Thompson",
       "tags": [
         "Top Chef alum",
-        "TOC alum"
+        "TOC alum",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef fan favorite",
       "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/",
       "note": "",
-      "featured": true
+      "featured": true,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 3,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "chefcaseyt"
     },
     {
       "id": "brooke",
       "name": "Brooke Williamson",
       "tags": [
         "Top Chef winner",
-        "TOC champion"
+        "TOC champion",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef S14 · TOC I winner",
       "source": "https://www.chefbrookewilliamson.com/bio",
       "note": "",
-      "featured": true
+      "featured": true,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 10,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        },
+        {
+          "tag": "Top Chef winner",
+          "season": 14,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "chefbrookew"
     },
     {
       "id": "maneet",
@@ -70,19 +129,29 @@
       "distinction": "TOC II & V winner",
       "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027",
       "note": "",
-      "featured": true
+      "featured": true,
+      "instagram": "maneetchauhan"
     },
     {
       "id": "tiffani",
       "name": "Tiffani Faison",
       "tags": [
         "Top Chef alum",
-        "TOC champion"
+        "TOC champion",
+        "Top Chef runner-up"
       ],
       "distinction": "TOC III winner",
       "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027",
       "note": "",
-      "featured": true
+      "featured": true,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 1,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "tiffanifaison"
     },
     {
       "id": "antonia",
@@ -94,7 +163,8 @@
       "distinction": "TOC VI winner",
       "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027",
       "note": "",
-      "featured": true
+      "featured": true,
+      "instagram": "chefantonia"
     },
     {
       "id": "stephanie",
@@ -107,6 +177,14 @@
       "source": "https://stephanieizard.com/about/",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 4,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "stephanieizard",
       "awards": [
         {
           "year": 2013,
@@ -119,12 +197,26 @@
       "id": "richard",
       "name": "Richard Blais",
       "tags": [
-        "Top Chef winner"
+        "Top Chef winner",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef S8 winner",
       "source": "https://www.richardblais.net/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 4,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        },
+        {
+          "tag": "Top Chef winner",
+          "season": 8,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "richardblais"
     },
     {
       "id": "melissa",
@@ -136,6 +228,14 @@
       "source": "https://www.chefmelissaking.com/",
       "note": "King’s cookbook Cook Like a King, written with JJ Goode, won a James Beard Book Award in 2026.",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 17,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "chefmelissaking",
       "awards": [
         {
           "year": 2026,
@@ -148,12 +248,21 @@
       "id": "kevin",
       "name": "Kevin Gillespie",
       "tags": [
-        "Top Chef alum"
+        "Top Chef alum",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef S6 fan favorite",
       "source": "https://www.bravotv.com/people/kevin-gillespie",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 6,
+          "source": "https://www.bravotv.com/people/kevin-gillespie"
+        }
+      ],
+      "instagram": "chefkevingillespie"
     },
     {
       "id": "gordon",
@@ -164,7 +273,8 @@
       "distinction": "International restaurant group",
       "source": "https://www.gordonramsayrestaurants.com/en/us/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "gordongram"
     },
     {
       "id": "thomas",
@@ -175,7 +285,8 @@
       "distinction": "Fine dining restaurateur",
       "source": "https://thomaskeller.com/biography/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefthomaskeller"
     },
     {
       "id": "grant",
@@ -187,6 +298,7 @@
       "source": "https://www.alinearestaurant.com/",
       "note": "",
       "featured": false,
+      "instagram": "grant_achatz",
       "awards": [
         {
           "year": 2008,
@@ -204,7 +316,8 @@
       "distinction": "International fine dining group",
       "source": "https://www.danielboulud.com/team",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "danielboulud"
     },
     {
       "id": "buddha",
@@ -216,7 +329,20 @@
       "distinction": "Top Chef S19 & S20 winner",
       "source": "https://husony.com/our-team/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 19,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-19-winner-finale-recap"
+        },
+        {
+          "tag": "Top Chef winner",
+          "season": 20,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-20-winner-revealed-details"
+        }
+      ],
+      "instagram": "buddha__lo"
     },
     {
       "id": "kristen",
@@ -227,7 +353,15 @@
       "distinction": "Top Chef S10 winner & host",
       "source": "https://www.bravotv.com/people/kristen-kish",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 10,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "kristenlkish"
     },
     {
       "id": "rhoda",
@@ -238,7 +372,15 @@
       "distinction": "Top Chef S23 winner",
       "source": "https://auberge.com/press/rhoda-magbitang-winner-top-chef-season-23/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 23,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-23-winner-revealed-details-spoilers"
+        }
+      ],
+      "instagram": "rockyrhodakill"
     },
     {
       "id": "tristen",
@@ -249,30 +391,61 @@
       "distinction": "Top Chef S22 winner",
       "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-22-winner-revealed-details",
       "note": "Buboy hosts pop-ups around Houston. Check the event listing for each location.",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 22,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-22-winner-revealed-details"
+        }
+      ],
+      "instagram": "cheftristenepps"
     },
     {
       "id": "sara",
       "name": "Sara Bradley",
       "tags": [
         "Top Chef alum",
-        "TOC alum"
+        "TOC alum",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef and TOC finalist",
       "source": "https://freighthousefood.com/about-freight-house/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 16,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        },
+        {
+          "tag": "Top Chef runner-up",
+          "season": 20,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-20-winner-revealed-details"
+        }
+      ],
+      "instagram": "chefsarabradley"
     },
     {
       "id": "evelyn",
       "name": "Evelyn García",
       "tags": [
-        "Top Chef alum"
+        "Top Chef alum",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef finalist · Houston",
       "source": "https://www.houston.org/news/houston-chefs-bring-home-two-james-beard-awards/",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 19,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-19-winner-finale-recap"
+        }
+      ],
+      "instagram": "chefevelyngarcia",
       "awards": [
         {
           "year": 2026,
@@ -286,12 +459,21 @@
       "name": "Shota Nakajima",
       "tags": [
         "Top Chef alum",
-        "TOC alum"
+        "TOC alum",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef S18 fan favorite",
       "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/",
       "note": "Taku closed in 2025.",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 18,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "chefshota"
     },
     {
       "id": "britt",
@@ -302,7 +484,8 @@
       "distinction": "Recurring TOC semifinalist",
       "source": "https://www.foodnetwork.com/profiles/talent/britt-rescigno/bio",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chef_rescigno"
     },
     {
       "id": "karen",
@@ -315,6 +498,7 @@
       "source": "https://www.foxandtheknife.com/chef-karen",
       "note": "",
       "featured": false,
+      "instagram": "chefkarenakunowicz",
       "awards": [
         {
           "year": 2018,
@@ -332,7 +516,8 @@
       "distinction": "Top Chef finalist",
       "source": "https://www.elminarestaurant.com/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefericadjepong"
     },
     {
       "id": "dale",
@@ -344,7 +529,8 @@
       "distinction": "Top Chef alum · restaurateur",
       "source": "https://www.daletalde.com/bio",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "daletalde"
     },
     {
       "id": "jet",
@@ -355,7 +541,8 @@
       "distinction": "Food Network mainstay",
       "source": "https://www.foodnetwork.com/profiles/talent/jet-tila",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "jettila"
     },
     {
       "id": "amanda",
@@ -366,7 +553,8 @@
       "distinction": "Chopped judge · TOC contender",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/meet-the-chefs-competing-in-tournament-of-champions-season-six",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefamandaf"
     },
     {
       "id": "tobias",
@@ -377,7 +565,8 @@
       "distinction": "TOC contender · restaurateur",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/meet-the-chefs-competing-in-tournament-of-champions-season-six",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "tobiasdorzon"
     },
     {
       "id": "claudette",
@@ -389,7 +578,8 @@
       "distinction": "James Beard semifinalist",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "claudetteazepeda"
     },
     {
       "id": "kelsey",
@@ -401,7 +591,15 @@
       "distinction": "Top Chef S16 winner",
       "source": "https://chefkbc.com/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 16,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "kelseybarnardclark"
     },
     {
       "id": "hosea",
@@ -412,7 +610,15 @@
       "distinction": "Top Chef S5 winner",
       "source": "https://www.blackbelly.com/restaurant",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 5,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "chefhosea"
     },
     {
       "id": "nicholas",
@@ -423,7 +629,15 @@
       "distinction": "Top Chef S11 winner",
       "source": "https://www.larkpa.com/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 11,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "nicholaselmi"
     },
     {
       "id": "joe-flamm",
@@ -434,7 +648,15 @@
       "distinction": "Top Chef S15 winner",
       "source": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 15,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "insta.flamm"
     },
     {
       "id": "jeremy",
@@ -445,7 +667,15 @@
       "distinction": "Top Chef S13 winner",
       "source": "https://www.stubbornseed.com/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 13,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "chefjeremyford"
     },
     {
       "id": "danny",
@@ -456,19 +686,36 @@
       "distinction": "Top Chef S21 winner",
       "source": "https://www.bravotv.com/the-daily-dish/who-got-eliminated-top-chef-season-21",
       "note": "Garcia is developing Only Goods. A permanent restaurant location has yet to be confirmed.",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 21,
+          "source": "https://www.bravotv.com/the-daily-dish/who-got-eliminated-top-chef-season-21"
+        }
+      ],
+      "instagram": "chef.dannygarcia"
     },
     {
       "id": "dan-jacobs",
       "name": "Dan Jacobs",
       "tags": [
         "Top Chef alum",
-        "TOC qualifier"
+        "TOC qualifier",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef finalist",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 21,
+          "source": "https://bittmanproject.substack.com/p/food-with-mark-bittman-dan-jacobs"
+        }
+      ],
+      "instagram": "chefdanjacobs"
     },
     {
       "id": "tim-love",
@@ -479,7 +726,8 @@
       "distinction": "Restaurateur and Iron Chef competitor",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "cheftimlove"
     },
     {
       "id": "kevin-lee",
@@ -490,18 +738,28 @@
       "distinction": "Food Network competition winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefkleeokc"
     },
     {
       "id": "carlos",
       "name": "Carlos Anthony",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "24 in 24 runner-up"
       ],
       "distinction": "Cutthroat Kitchen winner",
       "source": "https://www.hawkeyeandhuckleberrylounge.com/our-story",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "24 in 24 runner-up",
+          "season": 1,
+          "source": "https://en.wikipedia.org/wiki/24_in_24%3A_Last_Chef_Standing_series_1"
+        }
+      ],
+      "instagram": "chefcarlosanthony"
     },
     {
       "id": "brian-malarkey",
@@ -513,7 +771,8 @@
       "distinction": "Top Chef finalist",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "brianmalarkey"
     },
     {
       "id": "david-viana",
@@ -525,7 +784,8 @@
       "distinction": "Chef and restaurateur",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefdaveviana"
     },
     {
       "id": "viet",
@@ -536,31 +796,56 @@
       "distinction": "Iron Chef America competitor",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefvietpham"
     },
     {
       "id": "marcel",
       "name": "Marcel Vigneron",
       "tags": [
         "Top Chef alum",
-        "TOC alum"
+        "TOC alum",
+        "24 in 24 winner",
+        "Top Chef runner-up"
       ],
       "distinction": "24 in 24 inaugural winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "24 in 24 winner",
+          "season": 1,
+          "source": "https://en.wikipedia.org/wiki/24_in_24%3A_Last_Chef_Standing_series_1"
+        },
+        {
+          "tag": "Top Chef runner-up",
+          "season": 2,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "marcelvigneron"
     },
     {
       "id": "shirley",
       "name": "Shirley Chung",
       "tags": [
         "Top Chef alum",
-        "TOC alum"
+        "TOC alum",
+        "Top Chef runner-up"
       ],
       "distinction": "House of Knives winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 14,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "chfshirleychung"
     },
     {
       "id": "nini",
@@ -572,7 +857,8 @@
       "distinction": "Chef and cookbook author",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "Nguyen hosts the Đặc Biệt Supper Club at a private New Orleans studio. Members can request reservations. Check the club page for membership updates.",
-      "featured": false
+      "featured": false,
+      "instagram": "chefnininguyen"
     },
     {
       "id": "joe-sasto",
@@ -584,19 +870,29 @@
       "distinction": "Television competition veteran",
       "source": "https://www.joesasto.com/about",
       "note": "Sasto works on menu development and consulting. No current public dining room has been confirmed.",
-      "featured": false
+      "featured": false,
+      "instagram": "chef.joe.sasto"
     },
     {
       "id": "lee-anne",
       "name": "Lee Anne Wong",
       "tags": [
         "Top Chef alum",
-        "TOC alum"
+        "TOC alum",
+        "24 in 24 winner"
       ],
       "distinction": "Chef and culinary producer",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "24 in 24 winner",
+          "season": 3,
+          "source": "https://www.foodnetwork.com/shows/24-in-24-last-chef-standing/photos/winner-feature"
+        }
+      ],
+      "instagram": "leeannewong"
     },
     {
       "id": "rocco",
@@ -607,7 +903,8 @@
       "distinction": "Television chef and author",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "roccodispirito"
     },
     {
       "id": "alex",
@@ -619,7 +916,8 @@
       "distinction": "The Next Iron Chef winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "guarnaschelli"
     },
     {
       "id": "jose",
@@ -630,7 +928,8 @@
       "distinction": "Iron Chef and restaurateur",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefjosegarces"
     },
     {
       "id": "marc",
@@ -641,7 +940,8 @@
       "distinction": "Chopped judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefmarcmurphy"
     },
     {
       "id": "chris-cosentino",
@@ -652,18 +952,28 @@
       "distinction": "Chef and competition veteran",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefchriscosentino"
     },
     {
       "id": "jonathon",
       "name": "Jonathon Sawyer",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "24 in 24 winner"
       ],
       "distinction": "24 in 24 S2 winner",
       "source": "https://chefjonathonsawyer.com/",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "24 in 24 winner",
+          "season": 2,
+          "source": "https://parade.com/news/who-won-24-in-24-last-chef-standing-season-2"
+        }
+      ],
+      "instagram": "chefsawyer",
       "awards": [
         {
           "year": 2015,
@@ -682,7 +992,8 @@
       "distinction": "James Beard media award recipient",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "foodordeath_"
     },
     {
       "id": "harold",
@@ -693,7 +1004,15 @@
       "distinction": "Top Chef S1 winner",
       "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 1,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "harolddieterle"
     },
     {
       "id": "ilan",
@@ -705,7 +1024,15 @@
       "distinction": "Top Chef S2 winner",
       "source": "https://ramenhood.com/chef",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 2,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "ilanhall"
     },
     {
       "id": "hung",
@@ -716,7 +1043,15 @@
       "distinction": "Top Chef S3 winner",
       "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 3,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "chefhunghuynh"
     },
     {
       "id": "paul",
@@ -728,6 +1063,14 @@
       "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 9,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "pqui",
       "awards": [
         {
           "year": 2012,
@@ -745,7 +1088,15 @@
       "distinction": "Top Chef S18 winner",
       "source": "https://www.gabeerales.com/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef winner",
+          "season": 18,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
+        }
+      ],
+      "instagram": "g_erales"
     },
     {
       "id": "tiffany-derry",
@@ -757,7 +1108,8 @@
       "distinction": "Restaurateur and television chef",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "mastercheftd"
     },
     {
       "id": "phillip",
@@ -768,7 +1120,8 @@
       "distinction": "Scratch Restaurants co-founder",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "phillipfranklandlee"
     },
     {
       "id": "einat",
@@ -779,7 +1132,8 @@
       "distinction": "Restaurateur and Chopped champion",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefeinat"
     },
     {
       "id": "crista",
@@ -790,7 +1144,8 @@
       "distinction": "Guy’s Grocery Games champion",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefcristaluedtke"
     },
     {
       "id": "kenny",
@@ -802,7 +1157,8 @@
       "distinction": "TOC VII competitor",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/tournament-of-champion-vii-episodic-updates",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefkennygilbert"
     },
     {
       "id": "adam-greenberg",
@@ -813,7 +1169,8 @@
       "distinction": "Chopped competition veteran",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefadamgreenberg"
     },
     {
       "id": "adam-sobel",
@@ -824,7 +1181,8 @@
       "distinction": "Chef and hospitality entrepreneur",
       "source": "https://www.chefadamsobel.com/about",
       "note": "Sobel founded Aether Group.",
-      "featured": false
+      "featured": false,
+      "instagram": "asobel"
     },
     {
       "id": "kaleena",
@@ -835,7 +1193,8 @@
       "distinction": "Chopped: Casino Royale winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "kaleenabliss"
     },
     {
       "id": "christian",
@@ -846,7 +1205,8 @@
       "distinction": "Food Network competitor",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "christianpetroni"
     },
     {
       "id": "timothy",
@@ -857,7 +1217,8 @@
       "distinction": "Competition chef and restaurateur",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "cheftimhollingsworth"
     },
     {
       "id": "darnell",
@@ -868,7 +1229,8 @@
       "distinction": "Food Network competitor",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "superchef_23"
     },
     {
       "id": "madison",
@@ -877,9 +1239,10 @@
         "TOC alum"
       ],
       "distinction": "Food Network competitor",
-      "source": "https://www.madisoncowan.com/?page_id=2",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-30",
       "note": "Cowan’s work includes private dining and consulting. No public dining room has been confirmed.",
-      "featured": false
+      "featured": false,
+      "instagram": "madisoncowaninnit"
     },
     {
       "id": "elizabeth",
@@ -890,7 +1253,8 @@
       "distinction": "Competition chef",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "cheffalkner"
     },
     {
       "id": "leah",
@@ -902,7 +1266,8 @@
       "distinction": "Chef and restaurateur",
       "source": "https://www.chefleahcohen.com/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "leahscohen"
     },
     {
       "id": "aaron-may",
@@ -913,7 +1278,8 @@
       "distinction": "Food Network competitor",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefaaronmay"
     },
     {
       "id": "aaron-sanchez",
@@ -925,18 +1291,28 @@
       "distinction": "TOC VII competitor and Chopped judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/tournament-of-champion-vii-episodic-updates",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefaaronsanchez"
     },
     {
       "id": "gregory",
       "name": "Gregory Gourdet",
       "tags": [
-        "Top Chef alum"
+        "Top Chef alum",
+        "Top Chef runner-up"
       ],
       "distinction": "Two-time Top Chef finalist",
       "source": "https://www.bravotv.com/people/gregory-gourdet",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 12,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "gg30000",
       "awards": [
         {
           "year": 2024,
@@ -954,7 +1330,8 @@
       "distinction": "Two-time Top Chef fan favorite",
       "source": "https://www.bravotv.com/top-chef/season-14/blogs/sheldon-simeon/fan-favorite-sheldon-simeon-reflects-on-top-chef-season-14",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefwonder"
     },
     {
       "id": "fabio",
@@ -965,19 +1342,29 @@
       "distinction": "Top Chef S5 fan favorite",
       "source": "https://www.bravotv.com/people/fabio-viviani",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "fabioviviani"
     },
     {
       "id": "carla",
       "name": "Carla Hall",
       "tags": [
         "Top Chef alum",
-        "TOC judge"
+        "TOC judge",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef All-Stars fan favorite",
       "source": "https://www.bravotv.com/the-daily-dish/richard-grabs-top-chef-title-but-carla-crowned-fan-favorite",
       "note": "",
-      "featured": false
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 5,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "carlaphall"
     },
     {
       "id": "edward",
@@ -988,7 +1375,8 @@
       "distinction": "James Beard writing award winner",
       "source": "https://www.bravotv.com/people/edward-lee",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefedwardlee"
     },
     {
       "id": "bobby",
@@ -1000,7 +1388,8 @@
       "distinction": "Iron Chef and television host",
       "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "bobbyflay"
     },
     {
       "id": "symon",
@@ -1012,7 +1401,8 @@
       "distinction": "The Next Iron Chef S1 winner",
       "source": "https://www.foodnetwork.com/profiles/talent/michael-symon",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefsymon"
     },
     {
       "id": "morimoto",
@@ -1024,7 +1414,8 @@
       "distinction": "Iron Chef America",
       "source": "https://www.foodnetwork.com/shows/iron-chef-america",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chef_morimoto"
     },
     {
       "id": "cat",
@@ -1037,7 +1428,8 @@
       "distinction": "Iron Chef America",
       "source": "https://www.foodnetwork.com/shows/iron-chef-america",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "catcora"
     },
     {
       "id": "geoffrey",
@@ -1050,7 +1442,8 @@
       "distinction": "Iron Chef America",
       "source": "https://www.foodnetwork.com/shows/iron-chef-america",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "geoffreyzakarian"
     },
     {
       "id": "forgione",
@@ -1062,7 +1455,8 @@
       "distinction": "The Next Iron Chef winner",
       "source": "https://www.marcforgione.com/ourstory/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "marcforgione"
     },
     {
       "id": "dominique",
@@ -1075,6 +1469,7 @@
       "source": "https://www.ateliercrenn.com/",
       "note": "",
       "featured": false,
+      "instagram": "dominiquecrenn",
       "awards": [
         {
           "year": 2018,
@@ -1093,7 +1488,8 @@
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "curtisstone"
     },
     {
       "id": "david-chang",
@@ -1106,6 +1502,7 @@
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
       "featured": false,
+      "instagram": "davidchang",
       "awards": [
         {
           "year": 2013,
@@ -1124,7 +1521,8 @@
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "kenoringer"
     },
     {
       "id": "marcus",
@@ -1136,7 +1534,8 @@
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "marcuscooks"
     },
     {
       "id": "michelle",
@@ -1149,6 +1548,7 @@
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
       "featured": false,
+      "instagram": "chefmichy",
       "awards": [
         {
           "year": 2008,
@@ -1167,7 +1567,8 @@
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "nancysilverton"
     },
     {
       "id": "scott",
@@ -1179,7 +1580,8 @@
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "conantnyc"
     },
     {
       "id": "susan",
@@ -1191,7 +1593,8 @@
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "susanfeniger"
     },
     {
       "id": "eric-ripert",
@@ -1203,7 +1606,8 @@
       "distinction": "Fine dining chef and TOC judge",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "ericripert"
     },
     {
       "id": "michael-mina",
@@ -1215,7 +1619,8 @@
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefmichaelmina"
     },
     {
       "id": "jonathan",
@@ -1228,6 +1633,7 @@
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-5",
       "note": "",
       "featured": false,
+      "instagram": "chefjwaxman",
       "awards": [
         {
           "year": 2016,
@@ -1245,7 +1651,8 @@
       "distinction": "Culinary Cup finalist · Bocuse d’Or gold medalist",
       "source": "https://chefmattpeters.com/",
       "note": "His Austin lounge Prélude closed. No new permanent venue has been confirmed.",
-      "featured": false
+      "featured": false,
+      "instagram": "chefmattpeters"
     },
     {
       "id": "philip-tessier",
@@ -1256,7 +1663,8 @@
       "distinction": "Bocuse d’Or silver medalist · Napa Valley chef",
       "source": "https://under-study.com/team/philip-tessier/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "philiptessier"
     },
     {
       "id": "chris-morgan",
@@ -1267,7 +1675,8 @@
       "distinction": "Culinary Cup finalist · Joon co-owner",
       "source": "https://tasteofnova.com/talent/chris-morgan/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chefchrismorgan"
     },
     {
       "id": "beverly-kim",
@@ -1280,6 +1689,7 @@
       "source": "https://www.bravotv.com/people/beverly-kim",
       "note": "",
       "featured": false,
+      "instagram": "chefbeverlykim",
       "awards": [
         {
           "year": 2019,
@@ -1297,7 +1707,8 @@
       "distinction": "America’s Culinary Cup season 1 winner",
       "source": "https://www.pressherald.com/2026/05/14/maine-chef-wins-1m-grand-prize-on-cooking-competition-show-2/",
       "note": "Her former Maine restaurants are closed. A new public dining location has yet to be confirmed.",
-      "featured": false
+      "featured": false,
+      "instagram": "carastadler"
     },
     {
       "id": "christine-ha",
@@ -1308,7 +1719,8 @@
       "distinction": "MasterChef season 3 winner · The Blind Goat",
       "source": "https://www.theblindgoat.com/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "theblindcook"
     },
     {
       "id": "hugo-ortega",
@@ -1320,6 +1732,7 @@
       "source": "https://www.hugosrestaurant.net/",
       "note": "",
       "featured": false,
+      "instagram": "chef_hugo65",
       "awards": [
         {
           "year": 2017,
@@ -1338,6 +1751,7 @@
       "source": "https://trexhouston.com/team/",
       "note": "",
       "featured": false,
+      "instagram": "tetsujustin",
       "awards": [
         {
           "year": 2016,
@@ -1355,18 +1769,28 @@
       "distinction": "Houston chef · French and Gulf Coast cooking",
       "source": "https://www.bludornrestaurant.com/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "aaronbludorn"
     },
     {
       "id": "nina-compton",
       "name": "Nina Compton",
       "tags": [
-        "Top Chef alum"
+        "Top Chef alum",
+        "Top Chef runner-up"
       ],
       "distinction": "Top Chef New Orleans runner-up",
       "source": "https://www.bravotv.com/people/nina-compton?page=0",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef runner-up",
+          "season": 11,
+          "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
+        }
+      ],
+      "instagram": "ninacompton",
       "awards": [
         {
           "year": 2018,
@@ -1384,7 +1808,8 @@
       "distinction": "Top Chef season 13 finalist · Cajun cooking",
       "source": "https://www.bravotv.com/top-chef/season-14/blogs/5-things-you-need-to-know-about-top-chefs-isaac-toups",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "toupsmeatery"
     },
     {
       "id": "emeril",
@@ -1395,7 +1820,8 @@
       "distinction": "Chef and owner of Emeril’s in New Orleans",
       "source": "https://emerilsrestaurant.com/the-team/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "emeril"
     },
     {
       "id": "ej-lagasse",
@@ -1406,7 +1832,8 @@
       "distinction": "Chef and co-owner of Emeril’s",
       "source": "https://emerilsrestaurant.com/the-team/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "ejlagasse"
     },
     {
       "id": "donald-link",
@@ -1417,7 +1844,8 @@
       "distinction": "Louisiana chef · Link Restaurant Group",
       "source": "https://cochonrestaurant.com/about/team/donald-link/",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "chef_link"
     },
     {
       "id": "meg-bickford",
@@ -1428,7 +1856,8 @@
       "distinction": "Executive chef of Commander’s Palace",
       "source": "https://www.commanderspalace.com/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "megbickford"
     },
     {
       "id": "cory-bahr",
@@ -1439,7 +1868,8 @@
       "distinction": "Food Network Star finalist · Monroe restaurateur",
       "source": "https://www.chefcorybahr.com/about",
       "note": "",
-      "featured": false
+      "featured": false,
+      "instagram": "corybahr"
     },
     {
       "id": "henry-lu",
@@ -1451,6 +1881,7 @@
       "source": "https://www.bravotv.com/people/henry-lu",
       "note": "",
       "featured": false,
+      "instagram": "chefhenrylu",
       "awards": [
         {
           "year": 2026,
@@ -1458,6 +1889,26 @@
           "source": "https://web.jamesbeard.org/stories/james-beard-award-winners-2026"
         }
       ]
+    },
+    {
+      "id": "alex-stupak",
+      "name": "Alex Stupak",
+      "tags": [
+        "Restaurateur",
+        "24 in 24 runner-up"
+      ],
+      "distinction": "Chef and co-owner of Empellón",
+      "source": "https://www.empellon.com/alex-stupak/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "24 in 24 runner-up",
+          "season": 3,
+          "source": "https://www.foodnetwork.com/shows/24-in-24-last-chef-standing/photos/winner-feature"
+        }
+      ],
+      "instagram": "alexstupak"
     }
   ],
   "venues": [
@@ -4088,6 +4539,59 @@
       "city": "San Francisco",
       "state": "CA",
       "source": "https://sf.eater.com/2015/9/23/9381019/rn74-new-executive-chef-michael-lee-rafidi-san-francisco"
+    },
+    {
+      "id": "warfield",
+      "name": "Warfield Alpine Tavern & Grill",
+      "city": "Ketchum",
+      "state": "ID",
+      "source": "https://dinewarfield.com/contact/",
+      "location": {
+        "address": "280 N Main St, Ketchum, ID 83340",
+        "source": "https://dinewarfield.com/contact/",
+        "latitude": 43.680562,
+        "longitude": -114.36404,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "lio",
+      "name": "Lio",
+      "city": "Portland",
+      "state": "ME",
+      "source": "https://www.portlandfoodmap.com/lio-has-permanently-closed/"
+    },
+    {
+      "id": "krescendo",
+      "name": "Krescendo",
+      "city": "Brooklyn",
+      "state": "NY",
+      "source": "https://ny.eater.com/2013/6/3/6426101/krescendo-announces-successor-to-elizabeth-falkner"
+    },
+    {
+      "id": "corvo-bianco",
+      "name": "Corvo Bianco",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://ny.eater.com/2014/2/11/6281171/runaway-chef-elizabeth-falkner-out-at-corvo-bianco"
+    },
+    {
+      "id": "empellon-midtown",
+      "name": "Empellón Midtown",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.empellon.com/restaurants/empellon/",
+      "location": {
+        "address": "510 Madison Ave, New York, NY 10022",
+        "source": "https://www.empellon.com/restaurants/empellon/",
+        "latitude": 40.759718,
+        "longitude": -73.974326,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      }
     }
   ],
   "affiliations": [
@@ -6080,6 +6584,56 @@
       "note": "Sobel helped develop the 2024 opening at JW Marriott Essex House.",
       "event_date": "",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "michael-mina",
+      "venue_id": "warfield",
+      "role": "Chef concept",
+      "source": "https://theminagroup.com/restaurants/warfield-ketchum/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "lio",
+      "role": "Co-founder",
+      "source": "https://canopyfarms.org/our-team/",
+      "status": "former",
+      "note": "Cara and Cecile Stadler opened Lio in 2018. The restaurant closed in 2020.",
+      "event_date": "2020",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "elizabeth",
+      "venue_id": "krescendo",
+      "role": "Opening chef / partner",
+      "source": "https://ny.eater.com/2013/6/3/6426101/krescendo-announces-successor-to-elizabeth-falkner",
+      "status": "former",
+      "note": "Falkner left the Brooklyn pizzeria in 2013.",
+      "event_date": "2013",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "elizabeth",
+      "venue_id": "corvo-bianco",
+      "role": "Executive chef",
+      "source": "https://ny.eater.com/2014/2/11/6281171/runaway-chef-elizabeth-falkner-out-at-corvo-bianco",
+      "status": "former",
+      "note": "Falkner left the Upper West Side kitchen in 2014.",
+      "event_date": "2014",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "alex-stupak",
+      "venue_id": "empellon-midtown",
+      "role": "Chef / co-owner",
+      "source": "https://www.empellon.com/alex-stupak/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
     }
   ],
   "portraits": {
@@ -6621,6 +7175,103 @@
       "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
     }
   },
+  "additional_portraits": {
+    "marcel": {
+      "url": "https://live.staticflickr.com/7004/6843316465_b32fd9d14c_z.jpg",
+      "source": "https://www.flickr.com/photos/54036389@N04/6843316465/",
+      "title": "DSC_0225",
+      "credit": "Tara Griffith / TEDxSantaMonica",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "changes": "Marcel Vigneron speaking at TEDxSantaMonica. Shown in full.",
+      "full_frame": true
+    },
+    "geoffrey": {
+      "url": "https://live.staticflickr.com/8114/8701573081_12ce244437_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8701573081/",
+      "title": "Margaret and Chef Geoffrey Zakarian, Chef Michael Schlow_5933264905_l",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Geoffrey Zakarian, center, with Margaret Zakarian and Michael Schlow. Shown in full.",
+      "full_frame": true
+    },
+    "beverly-kim": {
+      "url": "https://live.staticflickr.com/7715/17511710893_a22323f520.jpg",
+      "source": "https://www.flickr.com/photos/62558987@N07/17511710893/",
+      "title": "Beverly Kim and husband-partner Jon Clark",
+      "credit": "Kurman Communications LLC",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Beverly Kim, left, with Johnny Clark. Shown in full.",
+      "full_frame": true
+    },
+    "kevin": {
+      "url": "https://live.staticflickr.com/4050/4538936884_9a7a71c5f6_z.jpg",
+      "source": "https://www.flickr.com/photos/75921150@N00/4538936884/",
+      "title": "Top Chef Cooking Demo @ JCT",
+      "credit": "AVID Vines",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Kevin Gillespie, left, and Richard Blais giving a cooking demonstration in Atlanta. Shown in full.",
+      "full_frame": true
+    }
+  },
+  "photo_pages": {
+    "melissa": "https://www.bravotv.com/people/melissa-king",
+    "antonia": "https://www.bravotv.com/people/antonia-lofaso",
+    "rhoda": "https://www.bravotv.com/people/rhoda-magbitang",
+    "britt": "https://www.foodnetwork.com/profiles/talent/britt-rescigno/bio",
+    "dale": "https://www.bravotv.com/people/dale-talde",
+    "kelsey": "https://www.bravotv.com/people/kelsey-barnard-clark",
+    "alex": "https://www.foodnetwork.com/profiles/talent/alex-guarnaschelli/bio",
+    "gregory": "https://www.bravotv.com/people/gregory-gourdet",
+    "chris-morgan": "https://tasteofnova.com/talent/chris-morgan/",
+    "isaac-toups": "https://www.bravotv.com/people/isaac-toups",
+    "brian-malarkey": "https://www.bravotv.com/people/brian-malarkey",
+    "casey": "https://www.bravotv.com/people/casey-thompson",
+    "dan-jacobs": "https://www.bravotv.com/people/dan-jacobs",
+    "henry-lu": "https://www.bravotv.com/people/henry-lu",
+    "jeremy": "https://www.bravotv.com/people/jeremy-ford",
+    "kenny": "https://www.bravotv.com/people/kenny-gilbert",
+    "lee-anne": "https://www.bravotv.com/people/lee-anne-wong",
+    "nicholas": "https://www.bravotv.com/people/nicholas-elmi",
+    "phillip": "https://www.bravotv.com/people/phillip-frankland-lee",
+    "sheldon": "https://www.bravotv.com/people/sheldon-simeon",
+    "shirley": "https://www.bravotv.com/people/shirley-chung",
+    "buddha": "https://husony.com/our-team/",
+    "joe-flamm": "https://www.rosemarychicago.com/team-member/chef-joe-flamm/",
+    "leah": "https://www.chefleahcohen.com/about",
+    "tristen": "https://chswf.org/participants/tristen-epps/",
+    "gabe": "https://www.gabeerales.com/about",
+    "joe-sasto": "https://www.joesasto.com/about",
+    "danny": "https://www.bravotv.com/people/danny-garcia",
+    "cara-stadler": "https://canopyfarms.org/our-team/",
+    "christian": "https://www.foodnetwork.com/profiles/talent/christian-petroni",
+    "kevin-lee": "https://www.foodnetwork.com/profiles/talent/kevin-lee",
+    "claudette": "https://www.bravotv.com/people/claudette-zepeda-wilkins",
+    "harold": "https://www.quellogreenwich.com/",
+    "mei": "https://www.bravotv.com/people/mei-lin",
+    "matt-peters": "https://www.mentorbkb.org/usa_team/2017-2/",
+    "tobias": "https://www.levelman.com/chef-tobias-dorzon-interview/",
+    "tim-love": "https://www.cheftimlove.com/",
+    "adam-greenberg": "https://www.sparrowpizzabar.com/the-chef",
+    "einat": "https://www.chefeinat.com/about-me",
+    "michelle": "https://sobewff.org/personality/bernstein-michelle/",
+    "kaleena": "https://www.bravotv.com/people/kaleena-bliss",
+    "forgione": "https://nycwff.org/personality/marc-forgione/",
+    "aaron-bludorn": "https://www.barbludorn.com/team",
+    "madison": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-30",
+    "crista": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-15",
+    "carlos": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-9",
+    "justin-yu": "https://trexhouston.com/team/",
+    "hosea": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hosea%20Rosenberg%20in%20his%20Top%20Chef%20Season",
+    "hung": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hung%20Huynh%20in%20his%20Top%20Chef%20Season",
+    "ken": "https://www.starchefs.com/profiles/ken-oringer",
+    "meg-bickford": "https://www.starchefs.com/on-the-ground/meg-bickford",
+    "cory-bahr": "https://www.parishrestaurant.com/about",
+    "alex-stupak": "https://www.empellon.com/alex-stupak/"
+  },
   "destinations": {
     "Aberdeen Township, NJ": [
       867.55,
@@ -7046,6 +7697,41 @@
       "location": "Meatpacking Collective, New York, NY · 7 pm ET",
       "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
       "timezone": "America/New_York"
+    },
+    {
+      "date": "2027-01-28",
+      "chef_ids": [
+        "michael-mina"
+      ],
+      "title": "Sun Valley Food & Wine lunch with Michael Mina",
+      "location": "Warfield Alpine Tavern & Grill, Ketchum, ID · 11:30 am MT",
+      "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=0f8ab4b4-cafd-478c-bc19-48ad081ca4b1&target=0f8ab4b4-cafd-478c-bc19-48ad081ca4b1",
+      "timezone": "America/Boise"
+    },
+    {
+      "date": "2027-01-28",
+      "chef_ids": [
+        "britt",
+        "joe-sasto",
+        "jonathon"
+      ],
+      "title": "Britt’s Wild Winter Feast with Britt Rescigno, Joe Sasto, Jonathon Sawyer and guests",
+      "location": "Trail Creek Cabin, Sun Valley, ID · 6:30 pm MT",
+      "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=6f97ff4e-397d-4f15-865d-4f79118c9f02&target=6f97ff4e-397d-4f15-865d-4f79118c9f02",
+      "timezone": "America/Boise"
+    },
+    {
+      "date": "2027-01-30",
+      "chef_ids": [
+        "britt",
+        "lee-anne",
+        "crista",
+        "kaleena"
+      ],
+      "title": "Empower & Savor with Britt Rescigno, Lee Anne Wong, Crista Luedtke, Kaleena Bliss and guests",
+      "location": "Sun Valley, ID · Private dinner · 6:30 pm MT · Sold out at review",
+      "source": "https://event.auctria.com/e2e8c8ec-1f00-48a4-a465-09fc87b0484c/?event=item&item=715edd72-c876-400d-bff6-85fccd8020ec&target=715edd72-c876-400d-bff6-85fccd8020ec",
+      "timezone": "America/Boise"
     },
     {
       "date": "2027-02",

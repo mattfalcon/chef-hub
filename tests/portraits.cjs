@@ -67,8 +67,28 @@ async function check(page) {
     }
     assert.deepEqual(await figure.locator('figcaption a').evaluateAll(nodes => nodes.map(a => a.getAttribute('href'))),
       [photo.source, photo.license_url], chef.name);
+    const extra = data.additional_portraits[id];
+    const toggle = figure.locator('[data-switch-photo]');
+    assert.equal(await toggle.count(), extra ? 1 : 0);
+    if (extra) {
+      await toggle.click();
+      await img.evaluate(n => n.decode());
+      assert.equal(await img.getAttribute('src'), extra.url);
+      assert.equal(await figure.locator('a:has(img)').getAttribute('href'), extra.source);
+      assert.equal(await img.evaluate(n => getComputedStyle(n).objectFit), 'contain');
+      const second = await figure.locator('figcaption').textContent();
+      for (const value of [extra.credit, extra.title, extra.license, extra.changes]) assert.ok(second.includes(value), id);
+      assert.deepEqual(await figure.locator('figcaption a').evaluateAll(nodes => nodes.map(a => a.getAttribute('href'))),
+        [extra.source, extra.license_url]);
+      assert.ok(await toggle.evaluate(b => b === document.activeElement));
+      await toggle.press('Enter');
+      await img.evaluate(n => n.decode());
+      assert.equal(await img.getAttribute('src'), photo.url);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    }
   }
-  console.log(portraits.length, 'portraits loaded with matching card, profile, credit and license links.');
+  console.log(portraits.length, 'primary and', Object.keys(data.additional_portraits).length,
+    'additional portraits loaded with matching credits and license links.');
 }
 
 (async () => {
