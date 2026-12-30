@@ -18,6 +18,11 @@ async function check(page) {
   await page.route('https://*.wikimedia.org/**', route => route.abort());
   await page.route('https://live.staticflickr.com/**', route => route.abort());
   await page.route('https://*.cloudfront.net/thumbs/photos/**', route => route.abort());
+  const instagramRequests = [];
+  await page.route('https://www.instagram.com/**', route => {
+    instagramRequests.push(route.request().url());
+    return route.fulfill({contentType:'text/html', body:'<p>Instagram preview</p>'});
+  });
   // Verify the requested marker without loading external maps for every restaurant.
   await page.route('https://www.openstreetmap.org/export/embed.html*', route =>
     route.fulfill({contentType:'text/html', body:'<p>Street map</p>'}));
@@ -163,13 +168,21 @@ async function check(page) {
   await page.click('#clear');
   console.log('Directory, totals, venue grouping, status filters and responsive widths passed.');
 
-  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'America’s Culinary Cup', 'Iron Chef', 'Top Chef winner', 'Top Chef alum', 'Culinary icon']) {
+  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'America’s Culinary Cup', 'Iron Chef', 'Top Chef winner', 'Top Chef runner-up', '24 in 24 winner', '24 in 24 runner-up', 'Top Chef alum', 'Culinary icon']) {
     await page.click('[data-cat="' + tag + '"]');
     const expected = data.chefs.filter(c => c.tags.includes(tag) ||
       (tag === 'TOC alum' && c.tags.includes('TOC champion')) ||
       (tag === 'Top Chef alum' && c.tags.includes('Top Chef winner')));
     assert.deepEqual((await names()).sort(), expected.map(c => c.name).sort(), tag);
   }
+  await page.click('#clear');
+  await page.fill('#q', '24 in 24 runners up');
+  assert.deepEqual((await names()).sort(), ['Alex Stupak','Bryan Voltaggio','Carlos Anthony']);
+  await page.fill('#q', '@leeannewong');
+  assert.deepEqual(await names(), ['Lee Anne Wong']);
+  await page.fill('#q', 'Brooke Williamson');
+  assert.ok(await cards.locator('.chip.runner').isVisible());
+  assert.ok(await cards.locator('.chip.champ').filter({hasText:'Top Chef winner'}).isVisible());
   await page.click('#clear');
   await page.selectOption('#sort', 'alpha');
   const sorted = await names();
@@ -235,6 +248,14 @@ async function check(page) {
   await page.goto(url + '#chef/tiffany-derry');
   await page.reload();
   assert.equal(await page.textContent('.profile-name'), 'Tiffany Derry');
+  assert.deepEqual(instagramRequests, []);
+  await page.click('.posts');
+  await page.frameLocator('.post-preview iframe').getByText('Instagram preview').waitFor();
+  assert.deepEqual(instagramRequests, ['https://www.instagram.com/mastercheftd/embed/']);
+  assert.equal(await page.getAttribute('.post-preview .source','href'), 'https://www.instagram.com/mastercheftd/');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('.post-preview iframe', {state:'detached'});
+  assert.ok(await page.locator('.posts').evaluate(n => n === document.activeElement));
   for (const chef of data.chefs) {
     await page.goto(url + '#chef/' + chef.id);
     await page.waitForSelector('[data-profile-save="' + chef.id + '"]');
@@ -244,6 +265,15 @@ async function check(page) {
     assert.deepEqual(await page.locator('.profile-hero .award').evaluateAll(a => a.map(n => n.href)),
       (chef.awards || []).map(a => a.source));
     assert.equal(await page.title(), chef.name + ' — Chef Hub');
+    const hero = page.locator('.profile-hero');
+    assert.equal(await hero.locator('.posts').count(), chef.instagram ? 1 : 0);
+    assert.deepEqual(await hero.locator('.instagram').evaluateAll(nodes => nodes.map(n=>n.href)),
+      chef.instagram ? ['https://www.instagram.com/' + chef.instagram + '/'] : []);
+    for (const result of chef.results || []) {
+      const stamp = hero.getByRole('link', {name: result.tag + ', season ' + result.season + ', view source'});
+      assert.equal(await stamp.getAttribute('href'), result.source);
+      assert.ok(await stamp.isVisible());
+    }
     assert.ok(await page.isHidden('.hero'));
     await page.waitForSelector('.profile-portrait .placeholder:visible');
     const bio = page.locator('.photo-bio a');

@@ -18,6 +18,31 @@ body.on-profile .hero{display:none}
 .monogram img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .monogram.full-frame,.profile-portrait.full-frame img{border-radius:0}
 .monogram.full-frame img{object-fit:contain;background:var(--paper);transform:none}
+.chip.runner{background:#e2e8eb;color:#344b5b}
+.profile-hero a.chip{display:inline-flex;gap:5px;align-items:center;text-decoration:none;font-size:12px}
+.profile-hero a.chip:hover{text-decoration:underline}
+.chip .season{border-left:1px solid currentColor;padding-left:5px;white-space:nowrap}
+.profile-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.profile-actions a,.profile-actions button{font:600 14px/1.5 system-ui,sans-serif;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:8px;padding:9px 13px}
+.instagram{background:var(--green);color:white;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.instagram svg{flex:none}
+.instagram:hover{background:#365644}
+.profile-actions .posts{background:#e7ede3;color:var(--green);border:1px solid transparent}
+@media(max-width:700px){
+  .profile-actions{display:grid;grid-template-columns:auto auto;gap:8px}
+  .profile-actions .instagram{grid-column:1/-1}
+  .profile-actions button{padding-inline:6px;font-size:13px}
+}
+.post-preview{padding:0;width:min(440px,94vw);max-width:none;max-height:94dvh;border:0;border-radius:14px;background:#fff;color:var(--green);box-shadow:0 20px 65px #182b2050;container-type:inline-size}
+.post-preview::backdrop{background:#122219a8}
+.post-preview form{display:flex;align-items:center;justify-content:space-between;padding:9px 12px 9px 18px;background:var(--paper);position:sticky;top:0}
+.post-preview h2{font:normal 22px Georgia,serif}
+.post-preview button{color:inherit;background:transparent;font-size:26px;width:44px;height:44px;border:0;border-radius:50%}
+.post-preview iframe{border:none;display:block;width:100%;height:500px;height:calc(200px + 67cqw)}
+.post-preview .source{display:block;padding:14px;text-align:center;background:var(--paper)}
+body:has(.post-preview[open]){overflow:hidden}
+.profile-actions button:hover{box-shadow:0 0 0 1px var(--green)}
+.profile-hero>div{min-width:0}
 .photo-nav{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:8px;font-size:12px}
 .photo-nav button{font:inherit;font-weight:650;color:var(--green);padding:6px 10px;background:var(--paper);border:1px solid var(--line);border-radius:6px;cursor:pointer}
 .photo-nav button:hover{border-color:currentColor}
@@ -145,7 +170,7 @@ __LICENSE-us-atlas.txt__ -->
 </section>
 <p id="mapNote" hidden>Markers count source-listed venues by area. A + after a city name counts nearby destinations. Select a restaurant’s pin for a street map from OpenStreetMap. Directions use the street address where available. <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2024.html" target="_blank" rel="noopener">Census locations</a> · <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener">US Atlas</a></p>
 <section class="grid" id="cards"></section></main><main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites are stored only in this browser when supported.</footer><script id="data" type="application/json">__CHEF_DATA__</script><script>
-const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef alum','TOC champion','TOC alum','TOC qualifier','TOC judge','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Top Chef winner'?'Top Chef winners':t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
+const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef runner-up','Top Chef alum','24 in 24 winner','24 in 24 runner-up','TOC champion','TOC alum','TOC qualifier','TOC judge','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t.endsWith('winner')?t+'s':t.endsWith('runner-up')?t.replace('runner-up','runners-up'):t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
 const awards = row => (row.awards || []).map(a =>
   `<a class="award" href="${esc(a.source)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span>${esc(a.award)} · ${a.year} ↗</a>`).join('');
 const awardText = row => (row.awards || []).map(a => a.award+' '+a.year).join(' ');
@@ -192,11 +217,30 @@ $('cards').addEventListener('error', e => {
   placeholder.textContent = avatar.textContent;
   avatar.replaceWith(placeholder);
 },true);
-const chips=c=>c.tags.map(t=>`<span class="chip ${t.includes('champion')||t.includes('winner')?'champ':''}">${esc(t)}</span>`).join('') + awards(c);
+function chips(c, profile=false) {
+  const results = c.results || [];
+  const tags = c.tags.filter(t => t!=='Top Chef alum' || !results.some(r=>r.tag.startsWith('Top Chef ')));
+  return tags.map(t=>{
+    const tone = t.endsWith('runner-up') ? 'runner' : /champion|winner/.test(t) ? 'champ' : '';
+    const rows = results.filter(r=>r.tag===t);
+    if (!profile || !rows.length) return `<span class="chip ${tone}">${esc(t)}</span>`;
+    return rows.map(r=>`<a class="chip ${tone}" href="${esc(r.source)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t)}, season ${r.season}, view source">${esc(t)}<span class="season">S${r.season} ↗</span></a>`).join('');
+  }).join('') + awards(c);
+}
+
+function profileActions(c) {
+  const handle = esc(c.instagram);
+  const instagram = c.instagram ? `<a class="instagram" href="https://www.instagram.com/${handle}/" target="_blank" rel="noopener noreferrer" aria-label="${esc(c.name)} on Instagram, @${handle}">
+    <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+    <span>@${handle} ↗</span></a>
+    <button type="button" class="posts" aria-haspopup="dialog" data-posts="${esc(c.id)}">Instagram posts</button>` : '';
+  const active = saved.has(c.id);
+  return `<div class="profile-actions">${instagram}<button class="profile-save" data-profile-save="${esc(c.id)}" aria-pressed="${active}">${active?'♥ Saved':'♡ Save chef'}</button></div>`;
+}
 const stateNames = {AL:'Alabama',AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',NC:'North Carolina',NJ:'New Jersey',NV:'Nevada',NY:'New York',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',SC:'South Carolina',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',WA:'Washington',WI:'Wisconsin'};
-const chefAliases={'philip-tessier':'Phillip Tessler Philip Tessler Phillip Tessier', 'matt-peters':'Mathew Peters','chris-morgan':'Christopher Morgan'};
+const chefAliases={'lee-anne':'Le Anne Wong','philip-tessier':'Phillip Tessler Philip Tessler Phillip Tessier', 'matt-peters':'Mathew Peters','chris-morgan':'Christopher Morgan'};
 const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culinary-cup-cast-chefs-cbs/';
-const searchKey=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d').replaceAll('’',"'").toLowerCase();
+const searchKey=value=>value.replace(/runners?[ -]?up/gi,"runner-up").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d').replaceAll('’',"'").toLowerCase();
 const pinLink=v=>v.location ? `<a class="pin-link" href="#map/${esc(v.id)}">Show pin</a>` : '';
 const mapRoute=()=>location.hash==='#map'||location.hash.startsWith('#map/');
 __updates.js__
@@ -211,7 +255,7 @@ $('status').hidden=mapping;
 $('mapPanel').hidden=$('mapNote').hidden=!mapping;
 $('cards').hidden=mapping;
 $('sort').hidden=view!=='chefs';
-document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(!city||cityLabel(v)===city)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
+document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(!city||cityLabel(v)===city)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
 // Event results belong to chef cards only. Keep restaurant filters and pins independent.
 const events = view==='chefs' && stat==='all' ? liveEvents().filter(event => {
   if (!city && !st) return true;
@@ -221,7 +265,7 @@ const events = view==='chefs' && stat==='all' ? liveEvents().filter(event => {
 let selected = d.chefs.filter(matchesCat).map(c => {
   const all = allLinks(c);
   const a = all.filter(row => filterLink(row) && searchText(c,row));
-  const chefMatch = searchKey([c.name,c.distinction,c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q);
+  const chefMatch = searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q);
   const appearance = all.some(x=>x.status==='listed') ? '' : cardEvent(c.id,events,chefMatch ? '' : q);
   const pending = !st && !city && ['all','review'].includes(stat) && chefMatch &&
     !all.some(x=>['listed','review','planned'].includes(x.status));
@@ -297,7 +341,27 @@ $('venueView').onclick=()=>switchView('venues');
 $('mapView').onclick=()=>{if(view!=='map')location.hash='map'};
 if(mapRoute())view='map';
 render();
+// Let Instagram render its own public profile only when requested.
+const preview = document.createElement('dialog');
+preview.className = 'post-preview';
+preview.setAttribute('aria-labelledby', 'post-heading');
+document.body.append(preview);
+preview.addEventListener('close', () => preview.replaceChildren());
+preview.addEventListener('click', e => { if (e.target === preview) preview.close(); });
+$('profile').addEventListener('click', e => {
+  const button = e.target.closest('[data-posts]');
+  if (!button) return;
+  const chef = chefs.get(button.dataset.posts);
+  const url = 'https://www.instagram.com/' + chef.instagram + '/';
+  preview.innerHTML = `<form method="dialog">
+    <h2 id="post-heading">${esc(chef.name)}</h2>
+    <button autofocus aria-label="Close Instagram posts">×</button></form>
+    <iframe title="Instagram posts by ${esc(chef.name)}" referrerpolicy="no-referrer" src="${esc(url)}embed/"></iframe>
+    ${link(url,'Open @'+chef.instagram+' on Instagram')}`;
+  preview.showModal();
+});
 function showProfile(){
+ if (preview.open) preview.close();
  const id=window.location.hash.startsWith('#chef/')?window.location.hash.slice(6):'', c=chefs.get(id);
  document.body.classList.toggle('on-profile',!!c);
  $('directory').hidden=!!c;$('profile').hidden=!c;
@@ -320,7 +384,7 @@ function showProfile(){
  const a=allLinks(c), p=d.portraits?.[id], initials=esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
  const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
- $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+' <button class="profile-save" data-profile-save="'+esc(id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Saved':'♡ Save chef')+'</button></div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+profileUpdates(id)+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
+ $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+profileUpdates(id)+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(view==='map'){
   const back=$('profile').querySelector('.profile-back');
   back.href=restaurantMap.route();

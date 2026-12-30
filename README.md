@@ -144,4 +144,13 @@ The [December review](research/2026-12-29.md) covers the 19 profiles still lacki
 
 - The [December 30 review](research/2026-12-30-v013.md) covers the 16 chefs without a confirmed current kitchen. It adds Michael Mina’s Warfield in Ketchum, three Sun Valley events and three former affiliations.
 - In `data/meta.json`, `additional_portraits` provides a second full-frame photo on four profiles. Use the same commercial reuse and credit checks as for the primary photo. The online test checks both images and their credits.
-- For 52 chefs with initials, `photo_pages` links to a biography or gallery on the publisher’s website. Only use a link after checking the page shows the chef. Remove the link when adding a licensed portrait.
+- For 53 chefs with initials, `photo_pages` links to a biography or gallery on the publisher’s website. Only use a link after checking the page shows the chef. Remove the link when adding a licensed portrait.
+- Competition results and Instagram bring the preview to 118 chefs, 140 listed restaurants and 204 affiliations. See the [research notes](research/2026-12-30-competitions.md) and [priorities and checks](ROADMAP.md).
+
+### Competition stamps and Instagram
+
+Use `data/results.csv` for each season finish. The builder adds filter tags to the chef data. The card combines repeated finishes, while the profile links each season to its source. Use `runner-up` for a documented runner-up, including shared placements. Keep semifinals, fan favorites, and separate competition series distinct.
+
+Use `data/instagram.csv` for a confirmed public account. Enter the lowercase handle without @, a supporting URL and the review date. Check that the account still belongs to the chef. If a personal account cannot be confirmed, omit the row. The profile loads Instagram’s own preview only after a visitor selects **Instagram posts**. Closing it removes the frame. The direct link also works independently. Instagram chooses which posts appear and may restrict embedding. No feed, images or tokens are stored.
+
+The offline browser check substitutes a test frame. During release review, open real previews on mobile and desktop, try Escape and check that the direct link works when embedded content is unavailable.

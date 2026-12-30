@@ -1,6 +1,7 @@
 """Build Chef Hub from canonical CSVs; standard library only."""
 import csv
 import json
+import re
 from math import radians, sin, cos, sqrt, hypot
 from pathlib import Path
 from urllib.parse import urlparse
@@ -124,6 +125,37 @@ def attach_awards(chefs, venues, awards, as_of):
         seen.add(key)
         recipient.setdefault("awards", []).append(dict(year=year, award=award, source=row["source"]))
 
+def attach_profiles(chefs, results, social, as_of):
+    people = {c["id"]: c for c in chefs}
+    seen = set()
+    winners = set()
+    for row in results:
+        chef, show, season, result = (row[k] for k in ("chef_id", "show", "season", "result"))
+        require(chef in people and show in ("Top Chef", "24 in 24"), "Unknown chef or show")
+        require(re.fullmatch(r"[1-9][0-9]*", season) and result in ("winner", "runner-up"),
+                "Invalid competition result")
+        key = chef, show, season
+        require(key not in seen, "Multiple results in one season")
+        seen.add(key)
+        if result == "winner":
+            require((show, season) not in winners, "Multiple winners in one season")
+            winners.add((show, season))
+        person = people[chef]
+        tag = show + " " + result
+        if tag not in person["tags"]:
+            person["tags"].append(tag)
+        person.setdefault("results", []).append(dict(tag=tag, season=int(season), source=row["source"]))
+
+    unique(social, "chef_id")
+    unique(social, "handle")
+    for row in social:
+        chef, handle = row["chef_id"], row["handle"]
+        require(chef in people and re.fullmatch(r"[a-z0-9_](?:[a-z0-9_.]{0,28}[a-z0-9_])?", handle)
+                and ".." not in handle, "Invalid Instagram profile: " + chef)
+        require(date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
+                "Instagram review date after dataset revision")
+        people[chef]["instagram"] = handle
+
 def updates(kind, chef_ids, as_of):
     rows = read(kind)
     seen = set()
@@ -165,10 +197,12 @@ def main():
             date.fromisoformat(a["reviewed_on"])
     meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
     awards = read("awards")
+    results, social = read("results"), read("instagram")
+    attach_profiles(chefs, results, social, meta["as_of"])
     attach_awards(chefs, venues, awards, meta["as_of"])
     news = updates("news", ci, meta["as_of"])
     events = updates("events", ci, meta["as_of"])
-    for row in chefs + venues + affiliations + awards + news + events:
+    for row in chefs + venues + affiliations + awards + news + events + results + social:
         url = urlparse(row["source"])
         require(url.scheme == "https" and bool(url.netloc), "Invalid source URL")
     date.fromisoformat(meta["as_of"])
