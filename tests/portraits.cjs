@@ -19,6 +19,13 @@ async function check(page) {
   assert.deepEqual(unavailable, [], 'Directory portraits failed to load');
   // Check visible directory credits before navigating to the first profile.
   for (const [id, photo] of portraits) {
+    if (photo.license.startsWith('CC BY-ND ')) {
+      const thumbnail = page.locator('.monogram[data-portrait="' + id + '"] img');
+      assert.deepEqual(await thumbnail.evaluate(n => {
+        const css = getComputedStyle(n);
+        return [css.objectFit, css.transform, getComputedStyle(n.parentElement).borderRadius];
+      }), ['contain', 'none', '0px'], id);
+    }
     if (photo.license === 'GFDL 1.2') {
       const card = page.locator('article:has([data-save="' + id + '"])');
       assert.ok(await card.locator('.card-credit').isVisible());
@@ -41,6 +48,10 @@ async function check(page) {
     assert.equal(await img.getAttribute('src'), photo.url);
     await img.evaluate(n => n.decode());
     assert.ok(await img.isVisible(), chef.name);
+    if (photo.license.startsWith('CC BY-ND ')) {
+      assert.deepEqual(await img.evaluate(n => [getComputedStyle(n).objectFit,
+        getComputedStyle(n).borderRadius]), ['contain','0px'], id);
+    }
     const caption = await figure.locator('figcaption').textContent();
     for (const value of [photo.credit, photo.license, photo.changes]) assert.ok(caption.includes(value), id);
     if (flickr) {
