@@ -21,7 +21,7 @@ function appearances(events, profile=false) {
     const people = e.chef_ids.map(id => `<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`);
     return `<li><b>${dateLabel(e.date)}</b><div><strong>${esc(e.title)}</strong>
       <div>${esc(e.location)}</div>${profile?'':`<small>${people.join(' · ')}</small>`}</div>
-      ${link(e.source,e.date.length === 10?'Event details':'Check dates')}</li>`;
+      ${link(e.source,e.date.length === 10?'Event details':'Check dates')}${profile?trips.event(e):''}</li>`;
   }).join('');
 }
 // With no listed kitchen, point diners to an organizer instead of inventing a map location.
@@ -37,7 +37,7 @@ function cardEvent(id, events, query, chefMatch) {
     <strong>${esc(event.title)}</strong>
     <div class="meta">${esc(event.location)}</div>
     <div class="event-links">${link(event.source,event.date.length === 10 ? 'Event details' : 'Check dates')}
-      <a class="source" href="${calendarLink(id,event.date.length!==10)}">Upcoming appearances →</a>
+      <a class="source" href="${calendarLink(id,event.date.length!==10)}">Upcoming appearances →</a>${trips.event(event)}
     </div>
   </div>`;
 }
@@ -96,7 +96,8 @@ function profileUpdates(id) {
     if(document.hidden) return;
     if(liveEvents().length !== eventCount) {
       fill();
-      if(eventCalendar.isOpen()) eventCalendar.refresh();
+      if(trips.isOpen()) trips.route();
+      else if(eventCalendar.isOpen()) eventCalendar.refresh();
       else if(view==='chefs') render();
       if(!$('profile').hidden) showProfile();
       return;

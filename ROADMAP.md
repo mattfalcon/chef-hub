@@ -1,25 +1,25 @@
-# Chef Hub priorities after v0.14
+# Chef Hub priorities after v0.15
 
 ## 1. Events and appearances · v0.14 released
 
 The Events view includes a calendar, trip date filters, destination groups, event types, Saved chefs, flexible schedules and organizer links. The Sun Valley weekend test covers both January 28 appearances and the private January 30 dinner.
 
 - Next, review upcoming ticket availability against the organizer pages. Record the date for any sold-out status.
-- The [v0.15 preview](research/2026-12-30-v015.md) adds Houston and New Orleans dates. Look for upcoming events in Lafayette and Baton Rouge next. Keep undated pop-ups under Flexible dates.
-- Consider calendar export once start times, duration and cancellation updates can be kept accurate.
+- The [v0.15 release](research/2026-12-30-v015.md) adds Houston and New Orleans dates. Look for upcoming events in Lafayette and Baton Rouge next. Keep undated pop-ups under Flexible dates.
+- Calendar downloads are snapshots. Check for cancellations and rescheduled appearances before publishing.
 
-## 2. Simplify browsing on a phone · v0.15 preview
+## 2. Simplify browsing on a phone · v0.15 released
 
 - The mobile navigation keeps search near the top and groups competition filters by show. The directory displays removable selections, the result count, Saved and Reset. Browser tests cover keyboard operation and 320 px screens.
 - Cards lead with a current restaurant when available and fold extra affiliations into expandable sections. Visitors can return to the same place after opening a profile from a map pin.
 - Chefs without listed venues have an **Upcoming appearances** shortcut when an event is available. Profiles display events before restaurant research notes.
-- Next, try larger text sizes and VoiceOver on an iPhone. Recheck the Houston and New Orleans booking links before release.
+- Next, try larger text sizes and VoiceOver on an iPhone. Hugo’s and Compère Lapin dates were checked on December 30. Confirm the Merchant Hall address when the organizer reconciles its ticket listing.
 
-## 3. Make a saved list useful for a trip
+## 3. My Trips · v0.16 preview
 
-- Let visitors save venues and events as well as chefs. Start with local browser storage and preserve existing chef favorites.
-- Offer a shareable itinerary link containing only explicitly selected public entries. Add calendar export for dated events and official reservation links where confirmed.
-- Filter the map to that list and separate a restaurant pin from a temporary guest event. Avoid exposing private addresses.
+- Named browser-local trips hold restaurants, scheduled events and flexible appearances. Existing chef favorites are separate. Restaurants accept visit dates and can be viewed together on the map.
+- Read-only links include the selected public stops. Personal visit dates and trip names remain local. Importing creates an independent copy. Calendar downloads include dated stops only.
+- Next, test calendar imports in Apple Calendar and Google Calendar, review official reservation links, and consider optional meal times and a way to plan more than one visit to the same restaurant.
 
 ## Editorial and maintenance checklist
 

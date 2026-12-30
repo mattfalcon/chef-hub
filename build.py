@@ -5,7 +5,7 @@ import re
 from math import radians, sin, cos, sqrt, hypot
 from pathlib import Path
 from urllib.parse import urlparse
-from datetime import date
+from datetime import date, datetime, timezone
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
@@ -158,6 +158,9 @@ def attach_profiles(chefs, results, social, as_of):
 
 def updates(kind, chef_ids, as_of):
     rows = read(kind)
+    if kind == "events":
+        for event_id in unique(rows, "id"):
+            require(re.fullmatch(r"[a-z0-9-]+", event_id), "Invalid event ID")
     seen = set()
     for row in rows:
         # A festival may publish several different sessions on the same page.
@@ -182,6 +185,10 @@ def updates(kind, chef_ids, as_of):
                 # A month alone means the last advertised month of a pop-up.
                 day = value + "-01" if len(value) == 7 else value
                 require(date.fromisoformat(day).isoformat() == day, "Invalid event date")
+                if row["start_time"]:
+                    local = datetime.fromisoformat(day + "T" + row["start_time"])
+                    instant = local.replace(tzinfo=ZoneInfo(row["timezone"])).astimezone(timezone.utc)
+                    row["start_utc"] = instant.strftime("%Y%m%dT%H%M%SZ")
     if kind == "news":
         return sorted(rows, key=lambda r: r["date"], reverse=True)
     return sorted(rows, key=lambda r: (r["date"] or "9999-12-31", r["start_time"] or "24:00"))
@@ -236,7 +243,7 @@ def main():
              destinations=points, news=news, events=events)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
-    for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css"):
+    for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css", "trips.js", "trips.css"):
         marker = f"__{name}__"
         require(template.count(marker) == 1, f"Expected one {marker}")
         template = template.replace(marker, (ROOT / name).read_text(encoding="utf-8"))

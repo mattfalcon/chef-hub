@@ -1,0 +1,82 @@
+nav .eyebrow{margin-left:auto}
+.trip-nav,#tripCount,.trip-add,.trip-actions,.trip-top,#tripMapBar{display:flex;align-items:center}
+.trip-nav{gap:8px;min-height:44px;padding:6px 14px;border-radius:24px;border:1px solid #ffffff60;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+.trip-nav:hover,.on-trips .trip-nav{background:#ffffff21}
+#tripCount{justify-content:center;min-width:21px;padding:1px 5px;background:#f4dfb6;color:var(--green);font-size:12px;border-radius:14px}
+.trip-add{display:inline-flex;justify-content:center;min-height:34px;padding:5px 10px;background:#eaf0e4;color:#274a36;border:1px solid transparent;border-radius:20px;font-size:13px;font-weight:600;white-space:nowrap}
+.trip-add:hover{border-color:#79987f}
+.chef-card .venue-actions{align-items:center}
+#profile .appearances li{grid-template-columns:106px 1fr auto auto}
+.on-trips header{padding-bottom:16px}
+.on-trips nav{padding:0;border:0}
+.on-trips .hero,.trip-map :is(.bar,#tabs,#activeChoices,#quickTools){display:none!important}
+#tripsHub{max-width:1080px;color:var(--green);overflow-wrap:anywhere}
+.trip-actions,.trip-top,#tripMapBar{flex-wrap:wrap;gap:8px 12px}
+.trip-top,#tripMapBar{justify-content:space-between;margin-bottom:22px}
+.trip-top h1{font:normal clamp(37px,6vw,58px)/1.1 Georgia,serif;margin:0}
+#tripsHub :is(input,select,button),#tripDialog :is(input,select,button),#fullMap,.trip-browse a{
+  border:1px solid #cbcfc1;border-radius:9px;background:#fffdf8;padding:8px 13px;
+  color:var(--green);min-height:44px;max-width:100%;font:600 14px system-ui,sans-serif
+}
+#tripsHub input,#tripDialog :is(input,select),#tripsHub select{font-size:16px;font-weight:400;min-width:0}
+#tripSelect{width:265px}
+#tripsHub .trip-primary,#tripDialog .trip-primary{background:var(--green);border-color:var(--green);color:white}
+#tripsHub button:hover,#tripDialog button:hover,#fullMap:hover,.trip-browse a:hover{box-shadow:0 0 0 1px var(--green)}
+.trip-browse a{display:inline-flex;align-items:center;text-decoration:none}
+.trip-banner,.trip-empty{padding:26px 30px;border-radius:15px}
+.trip-banner{background:radial-gradient(ellipse at 90% 0%,#496a54,transparent 75%),#233a2e;color:var(--paper)}
+.stop-tag{color:#785425;font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.trip-banner .stop-tag{color:#f7dda8}
+.trip-banner h2,.trip-empty h2{margin:6px 0 18px;font:normal 34px/1.1 Georgia,serif}
+#tripsHub .trip-banner button{background:transparent;color:white;border:1px solid #ffffff69}
+#tripsHub .trip-banner button:first-child{background:#fff9e9;color:var(--green)}
+#tripsHub .trip-banner button:hover{border-color:white}
+#tripsHub #renameTrip{margin-left:auto}
+.trip-empty{text-align:center;background:#ece9dc;margin:22px 0;padding-block:44px}
+.trip-empty p{max-width:475px;margin:auto}
+.trip-day{font:normal 24px/1.2 Georgia,serif;margin:26px 0 12px}
+.trip-stop{background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;align-items:start;margin:10px 0;gap:18px}
+.stop-index{background:#e4ebdc;padding:10px;border-radius:10px;font:normal 23px Georgia,serif}
+.stop-body{flex:1;min-width:0}
+.stop-body h3{font:normal 24px/1.2 Georgia,serif;margin:4px 0}
+.stop-location,.trip-foot{font-size:14px;color:var(--muted);margin-top:5px}
+.stop-body .source,.trip-actions .source{display:inline-flex;align-items:center;min-height:40px;font-size:14px}
+.stop-controls{text-align:right}
+#tripsHub [data-remove-stop]{background:none;border:0;padding:0 4px;color:#83431e;text-decoration:underline;text-underline-offset:3px}
+.trip-browse{margin:24px 0 16px}
+#tripDialog{padding:24px;color:var(--green);border:none;width:min(430px,94vw);border-radius:16px;background:#fffdf8}
+#tripDialog::backdrop{background:#11231894}
+#tripDialog h2{font:normal 30px/1.12 Georgia,serif;margin-bottom:12px}
+#tripDialog label,.stop-controls label{display:grid;gap:4px;text-align:left;font-size:13px;font-weight:600}
+#tripDialog label,#tripDialog .trip-actions{margin-top:16px}
+#tripDialog .trip-actions{justify-content:end}
+#tripDialog :is(input,select){width:100%}
+#tripDialog p{margin:6px 0;overflow-wrap:anywhere}
+.trip-warning,#tripError{color:#913916}
+#tripNotice:not(:empty){position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:20;background:#21372b;color:white;padding:12px 18px;border-radius:10px;width:max-content;max-width:92vw;overflow-wrap:anywhere;pointer-events:none}
+@media(max-width:760px){
+ .trip-nav{padding:5px 10px;font-size:13px;gap:5px}
+ .trip-add{min-height:44px}
+ #cards .venue-actions{gap:4px 12px}
+ #profile .appearances li{grid-template-columns:1fr;justify-items:start}
+ #tripsHub{padding-top:8px}
+ .trip-top{gap:14px;margin-bottom:14px}
+ .trip-top .trip-actions{width:100%;flex-wrap:nowrap}
+ #tripSelect{flex:1;width:0}
+ .trip-banner,.trip-empty,.trip-stop{padding:16px}
+ .trip-banner h2,.trip-empty h2{font-size:28px}
+ .trip-actions{gap:8px}
+ #tripsHub .trip-banner button{font-size:13px;padding:7px 10px}
+ #tripsHub #renameTrip{margin:0}
+ .trip-stop{display:block;position:relative}
+ .stop-index{display:none}
+ .stop-controls{display:flex;align-items:end;justify-content:space-between;gap:6px}
+ .stop-body h3{font-size:21px}
+ #tripsHub [data-visit]{width:162px}
+ #tripDialog{padding:18px}
+ #tripMapBar{gap:8px}
+}
+@media(max-width:370px){
+ nav{gap:4px}
+ .trip-nav svg{display:none}
+}

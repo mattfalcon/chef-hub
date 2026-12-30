@@ -86,7 +86,7 @@ const eventCalendar = (() => {
         <p class="event-location">${esc(clean(e.location))}</p>
         ${e.access?`<p class="event-access">${esc(e.access)}</p>`:''}
         <div class="event-chefs">${participants.join(' · ')}</div>
-        ${link(e.source,details)}
+        <div class="trip-actions">${link(e.source,details)} ${trips.event(e)}</div>
       </div></article>`;
   }
 
@@ -198,7 +198,7 @@ const eventCalendar = (() => {
       const origin=location.hash || '#';
       previous=null;
       $('eventBack').href=origin;
-      $('eventBack').textContent=origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
+      $('eventBack').textContent=origin==='#trips'?'← Back to My Trips':origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
     } else if(e.target.closest('#directory a[href^="#chef/"]')) previous=null;
   },true);
   function restore(){
