@@ -209,9 +209,8 @@ body:has(.post-preview[open]){overflow:hidden}
  .on-map #mapFilters{display:block;padding:8px 12px;background:var(--green);color:#fffdf9;border:0;border-radius:7px}
  .on-map .search{min-width:0;grid-column:1}
  .on-map #state{grid-row:2}
- .on-map #clear{grid-row:2;grid-column:2}
  .on-map #city{grid-column:1/-1;grid-row:3}
- .on-map #directory:not(.expanded) :is(#state,#city,#tabs,#clear){display:none}
+ .on-map #directory:not(.expanded) :is(#state,#city,#tabs){display:none}
  .on-map .results{margin-top:16px}
  .on-map .switch{display:flex;gap:5px;width:100%}
  .on-map .switch button{flex:1}
@@ -508,7 +507,21 @@ nav .eyebrow{margin-left:auto}
  .trip-nav svg{display:none}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.16</span></div><div class="eyebrow">Independent culinary directory</div>
+.dining-actions{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;flex-basis:100%}
+.reserve-link{display:inline-flex;align-items:center;justify-content:center;min-height:35px;padding:6px 13px;border-radius:22px;background:var(--green);color:#fffdf8;font-size:13px;font-weight:600;text-decoration:none}
+.reserve-link:hover{background:#385d46}
+.chef-card .venue-actions .dining-actions{margin-top:2px}
+.cardfooter .dining-actions,.map-venue .dining-actions{margin-top:6px}
+#profile .cardfooter{justify-content:flex-start;align-items:center;gap:10px 18px}
+#profile .booking-review{font-size:12px;color:var(--muted)}
+#profile .cardfooter .dining-actions{flex-basis:auto;margin:0 0 0 auto}
+@media(max-width:760px){
+ .reserve-link{min-height:44px}
+ #profile .cardfooter .dining-actions{flex-basis:100%;margin:0}
+ #cards .venue-actions .dining-actions{margin-bottom:6px}
+}
+
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.17</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -516,8 +529,8 @@ nav .eyebrow{margin-left:auto}
 <div class="schedule-bar"><a href="#events" class="event-open">
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18m-14 5h3m3 0h3"/></svg>Events calendar →</a>
 <details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></div></section><section class="discover"><a href="#map" class="open-map">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city showFilter sort status">Filters</button><select id="showFilter" aria-label="Show or chef category"></select>
-<select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div class="result-name"><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div id="quickTools">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city showFilter booking sort status">Filters</button><select id="showFilter" aria-label="Show or chef category"></select>
+<select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="booking" aria-label="Reservation links"><option value="">All booking options</option><option value="any">With booking links</option></select><select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Needs review / planned / no venue</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div class="result-name"><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div id="quickTools">
   <button id="quickSaved" aria-pressed="false"><span aria-hidden="true">♡</span> Saved</button>
 </div>
 <div class="switch" role="group" aria-label="Explore Chef Hub"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button> <button id="eventsView">Events</button></div></div>
@@ -652,7 +665,7 @@ THIS SOFTWARE.
 <main id="tripsHub" hidden aria-label="My Trips"></main>
 <dialog id="tripDialog" aria-labelledby="tripPrompt"></dialog>
 <div id="tripNotice" role="status"></div>
-<main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. No live tracking, official show affiliation, or booking integration. Favorites and trips are stored only in this browser when supported.</footer><script id="data" type="application/json">{
+<main id="profile" hidden aria-label="Chef profile"></main><footer>Dataset updated <span id="asOf"></span>. Individual affiliation review dates are shown where available. Selected public professional affiliations, not a complete restaurant portfolio. “Listed” means the linked source describes an affiliation; it does not guarantee a chef is on site or that the venue is open today. Reservation links open external sites. Confirm dates, availability and terms there. Chef Hub does not take bookings or track chefs in real time and is independent of the shows. Favorites and trips are stored only in this browser when supported.</footer><script id="data" type="application/json">{
   "as_of": "2026-12-30",
   "chefs": [
     {
@@ -2598,6 +2611,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/frederick-md/food-drink/wye-oak-tavern",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.wyeoaktavern.com/reserve",
+        "source": "https://www.wyeoaktavern.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2614,6 +2633,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/national-harbor-md/food-drink/voltaggio-brothers-steak-house",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/341935",
+        "source": "https://www.opentable.com/restaurant/profile/341935",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2644,6 +2669,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.duchessatthenobleman.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/dallas-fort-worth-tx/venues/duchess-tx",
+        "source": "https://www.duchessatthenobleman.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2660,6 +2691,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.playaprovisions.com/contactinfo",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
+        "source": "https://resy.com/cities/los-angeles-ca/venues/playa-provisions",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2676,6 +2713,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://aroundus.com/p/172009897-chauhan-ale-and-masala-house",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.chauhannashville.com/reservations",
+        "source": "https://www.chauhannashville.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2706,6 +2749,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/venice-ca/food-drink/scopa-italian-roots",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/scopa-italian-roots-marina-del-rey",
+        "source": "https://scopaitalianroots.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2722,6 +2771,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/black-market-liquor-and-bar-studio-city",
+        "source": "https://blackmarketliquorbar.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2738,6 +2793,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.latlong.net/poi/dama-309529",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/dama-los-angeles",
+        "source": "https://damafashiondistrict.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2754,6 +2815,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/girl-the-goat",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/girl-and-the-goat-reservations-chicago",
+        "source": "https://www.girlandthegoat.com/chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2770,6 +2837,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/girl-the-goat-los-angeles",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1099237",
+        "source": "https://www.girlandthegoat.com/los-angeles",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2786,6 +2859,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.littlegoatchicago.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/little-goat-southport-chicago",
+        "source": "https://www.opentable.com/r/little-goat-southport-chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2802,6 +2881,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://mapcarta.com/N5441374473",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://duckduckgoatchicago.com/reservation",
+        "source": "https://duckduckgoatchicago.com/contact",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2818,6 +2903,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.cabrachicago.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.cabrachicago.com/reservation",
+        "source": "https://www.cabrachicago.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2834,6 +2925,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/sunnyvale-ca/food-drink/valley-goat",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/valleygoat/reservations/create/search",
+        "source": "https://www.valleygoatsv.com/contact",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2850,6 +2947,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.sandiegorestaurantweek.com/restaurants/?neighborhoods=Carlsbad",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/16159",
+        "source": "https://parkhyattaviara.com/resort-dining/ember-and-rye/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2866,6 +2969,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://fourflamingosorlando.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/four-flamingos-a-richard-blais-florida-kitchen-orlando",
+        "source": "https://fourflamingosorlando.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2882,6 +2991,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/indian-wells-ca/food-drink/kestrel-kitchen",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1381171",
+        "source": "https://www.opentable.com/restaurant/profile/1381171",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2898,6 +3013,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://gunshowatl.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/atlanta-ga/venues/gunshow",
+        "source": "https://resy.com/cities/atlanta-ga/venues/gunshow",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2914,6 +3035,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://aroundus.com/p/172364478-gordon-ramsay-s-hell-s-kitchen",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
+        "source": "https://www.opentable.com/r/hells-kitchen-caesars-palace-las-vegas",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2930,6 +3057,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/chicago-il/food-drink/gordon-ramsay-chicago",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
+        "source": "https://www.opentable.com/r/gordon-ramsay-burger-chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2946,6 +3079,12 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://maps.roadtrippers.com/us/lake-charles-la/accommodation/horseshoe-lake-charles-hotel-casino-a-caesars-rewards-destination-lake-charles-la--0",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
+        "source": "https://www.opentable.com/r/gordon-ramsay-steak-horseshoe-lake-charles-westlake",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2969,6 +3108,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/yountville/restaurant/the-french-laundry",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/tfl/",
+        "source": "https://thomaskeller.com/yountville-california/french-laundry/info-directions/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2992,6 +3137,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/per-se",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/perse",
+        "source": "https://thomaskeller.com/new-york-new-york/per-se/map-directions/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3015,6 +3166,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/alinea",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/alinea",
+        "source": "https://www.alinearestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3038,6 +3195,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/daniel",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/daniel",
+        "source": "https://www.danielnyc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3061,6 +3224,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-pavillon-1192744",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/le-pavillon",
+        "source": "https://www.lepavillonnyc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3077,6 +3246,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/la-tete-d-or",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/la-tete-dor",
+        "source": "https://www.latetedorbydaniel.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3100,6 +3275,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/huso-1218089",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/huso-nyc",
+        "source": "https://husony.com/contact-us/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3116,6 +3297,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1012651",
+        "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3132,6 +3319,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/canoehouse-reservations-kamuela",
+        "source": "https://auberge.com/mauna-lani/dine/canoe-house/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3155,6 +3348,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://api2.roadtrippers.com/us/paducah-ky/food-drink/freight-house-paducah",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://freighthousefood.com/reservations/",
+        "source": "https://freighthousefood.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3171,6 +3370,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1250380",
+        "source": "https://www.opentable.com/restaurant/profile/1250380",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3194,6 +3399,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/fiammasunvalley/",
+        "source": "https://fiammasunvalley.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3210,6 +3421,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.foxandtheknife.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/fox-and-the-knife-reservations-south-boston",
+        "source": "https://www.foxandtheknife.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3217,7 +3434,7 @@ THIS SOFTWARE.
       "name": "Bar Volpe",
       "city": "Boston",
       "state": "MA",
-      "source": "https://www.karenakunowicz.com/about",
+      "source": "https://www.barvolpe.com/",
       "location": {
         "address": "170 W Broadway, Boston, MA 02127",
         "source": "https://www.barvolpe.com/",
@@ -3242,6 +3459,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/washington-dc/food-drink/elmina-washington",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/elmina-reservations-washington",
+        "source": "https://www.elminarestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3258,6 +3481,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.goosefeatherny.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/goosefeather",
+        "source": "https://www.goosefeatherny.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3290,6 +3519,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.eatkbc.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "CAKE",
+        "url": "https://book.w8li.st/reservations/kbc",
+        "source": "https://www.eatkbc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3306,6 +3541,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.latlong.net/poi/blackbelly-market-319874",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.blackbelly.com/reservations",
+        "source": "https://www.blackbelly.com/home-boulder",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3322,6 +3563,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.morsoboulder.com/reservation",
+        "source": "https://www.morsoboulder.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3345,6 +3592,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/Rose-Mary",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/rosemary/reservations/create/search/",
+        "source": "https://www.rosemarychicago.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3361,6 +3614,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/florida/miami-beach/restaurant/stubborn-seed",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/stubbornseed/reservations/create/search/",
+        "source": "https://www.stubbornseed.com/miami",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3377,6 +3636,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/nevada/las-vegas_2935077/restaurant/stubborn-seed-las-vegas",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/stubbornseedlv/reservations/create/search/",
+        "source": "https://www.stubbornseed.com/las-vegas",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3393,6 +3658,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://dandanmke.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/265018",
+        "source": "https://www.opentable.com/restaurant/profile/265018",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3409,6 +3680,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.esterev.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/349300",
+        "source": "https://www.esterev.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3425,6 +3702,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/fort-worth-tx/food-drink/the-lonesome-dove-western-bistro",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/lonesome-dove-fort-worth",
+        "source": "https://www.lonesomedovefortworth.com/hours-location",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3441,6 +3724,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://directindex.org/r/lonesomedoveaustin.com",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/lonesome-dove-austin",
+        "source": "https://www.lonesomedoveaustin.com/hours-location",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3457,6 +3746,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/oklahoma-city-ok/food-drink/maht-oklahoma-city-ok--0",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1474669",
+        "source": "https://www.mahtokc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3473,6 +3768,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/hawkeye-and-huckleberry-lounge-bend",
+        "source": "https://www.hawkeyeandhuckleberrylounge.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3489,6 +3790,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/old-bridge-nj/shopping/heirloom-kitchen-old-bridge",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/old-bridge-nj/venues/heirloom-kitchen",
+        "source": "https://www.heirloomkitchen.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3521,6 +3828,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/new-york-ny/food-drink/butter-midtown-new-york",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/112261",
+        "source": "https://www.butterrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3537,6 +3850,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.kindlingchicago.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1273309",
+        "source": "https://www.opentable.com/restaurant/profile/1273309",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3569,6 +3888,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.rootssoutherntable.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/roots-southern-table-reservations-farmers-branch",
+        "source": "https://www.rootssoutherntable.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3585,6 +3910,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/farmers-branch-tx/food-drink/radici-woodfired-grill",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/radici-farmers-branch",
+        "source": "https://www.radiciwoodfiredgrill.com/farmers-branch",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3601,6 +3932,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/austin-tx/food-drink/sushi-by-scratch-restaurants-austin",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/sushibyscratchaustin/reservations/create/search/",
+        "source": "https://www.sushibyscratchrestaurants.com/austin",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3617,6 +3954,12 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://www.findlatitudeandlongitude.com/l/Hyatt%2BRegency%2BLost%2BPines%2BResort%2B%26%2BSpa%2C%2B575%2C%2BHyatt%2BLost%2BPines%2BRoad%2C%2BCedar%2BCreek%2C%2BBastrop%2BCounty%2C%2BTexas%2C%2B78612%2C%2BUSA/6935769/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/sushibyscratchcedarcreek/reservations/create/search/",
+        "source": "https://www.sushibyscratchrestaurants.com/cedarcreek",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3633,6 +3976,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.balaboostanyc.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/balaboosta",
+        "source": "https://www.balaboostanyc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3665,6 +4014,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.sparrowpizzabar.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Wisely",
+        "url": "https://reservations.getwisely.com/sparrow",
+        "source": "https://www.sparrowpizzabar.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3681,6 +4036,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://directindex.org/r/pigandkhao.com",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.pigandkhao.com/uwsreservations",
+        "source": "https://www.pigandkhao.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3704,6 +4065,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://kannrestaurant.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/portland-or/venues/kann",
+        "source": "https://kannrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3736,6 +4103,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://opentravelguide.com/united-states/kentucky/louisville/restaurants/610-magnolia/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/610-magnolia-louisville",
+        "source": "https://610magnolia.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3752,6 +4125,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.marcforgione.com/location/marc-forgione/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/marc-forgione",
+        "source": "https://www.marcforgione.com/location/marc-forgione/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3775,6 +4154,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/atelier-crenn",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/atelier-crenn",
+        "source": "https://www.ateliercrenn.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3807,6 +4192,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.thelovelylita.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.thelovelylita.com/make-a-reservation",
+        "source": "https://www.thelovelylita.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3823,6 +4214,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+        "source": "https://www.opentable.com/r/amalfi-caesars-palace-las-vegas",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3839,6 +4236,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
+        "source": "https://www.opentable.com/r/brasserie-b-parisian-steakhouse-by-bobby-flay-at-caesars-palace-las-vegas",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3855,6 +4258,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.morimotoasia.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/185596",
+        "source": "https://www.morimotoasia.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3871,6 +4280,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.redroosterharlem.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.redroosterharlem.com/reservations",
+        "source": "https://www.redroosterharlem.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3894,6 +4309,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-bernardin",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/le-bernardin",
+        "source": "https://www.le-bernardin.com/reservations/hours-and-information",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3917,6 +4338,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/osteria-mozza",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/14410",
+        "source": "https://www.opentable.com/restaurant/profile/14410",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3933,6 +4360,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/san-francisco-ca/food-drink/bourbon-steak-san-francisco-ca--0",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/bourbonsteaksanfrancisco/reservations/create/search",
+        "source": "https://www.bourbonsteak.com/location/san-francisco/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3949,6 +4382,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/new-york-ny/food-drink/barbuto-new-york",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/barbuto",
+        "source": "https://www.barbutonyc.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3965,6 +4404,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/barbutobrooklyn/reservations/create/search",
+        "source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3981,6 +4426,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/gwen-reservations-los-angeles",
+        "source": "https://www.gwenla.com/contact",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4004,6 +4455,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/california/saint-helena/restaurant/press",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/4374",
+        "source": "https://pressnapavalley.com/food/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4036,6 +4493,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.eatjoon.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.eatjoon.com/reservations",
+        "source": "https://www.eatjoon.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4052,6 +4515,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/illinois/chicago/restaurant/anelya",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/anelya-reservations-chicago",
+        "source": "https://www.anelyarestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4084,6 +4553,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.themugsusa.com/catalog/texas/houston/restaurant/hugos",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/hugos/reservations/create/search/",
+        "source": "https://www.hugosrestaurant.net/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4100,6 +4575,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://maps.roadtrippers.com/us/houston-tx/food-drink/caracol-houston-tx",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/caracol/reservations/create/search/",
+        "source": "https://www.caracol.net/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4116,6 +4597,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.latlong.net/poi/xochi-101352",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/xochi/reservations/create/search/",
+        "source": "https://www.xochihouston.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4132,6 +4619,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/theodore-rex",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://trexhouston.com/reservations/",
+        "source": "https://trexhouston.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4148,6 +4641,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/bludorn",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bludorn-houston",
+        "source": "https://www.opentable.com/r/bludorn-houston",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4164,6 +4663,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/navy-blue-houston",
+        "source": "https://www.opentable.com/r/navy-blue-houston",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4180,6 +4685,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.theblindgoat.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/the-blind-goat-spring-branch-houston",
+        "source": "https://www.theblindgoat.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4203,6 +4714,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/emeril-s",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-orleans-la/venues/emerils",
+        "source": "https://emerilsrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4219,6 +4736,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/compere-lapin",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/compere-lapin-reservations-new-orleans",
+        "source": "https://comperelapin.com/reservations.html",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4235,6 +4758,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://toupsmeatery.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://toupsmeatery.com/reservations/",
+        "source": "https://toupsmeatery.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4251,6 +4780,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://cochonrestaurant.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-orleans-la/venues/cochon",
+        "source": "https://cochonrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4267,6 +4802,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/louisiana/new-orleans_2906000/restaurant/herbsaint",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-orleans-la/venues/herbsaint-bar-and-restaurant",
+        "source": "https://herbsaint.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4283,6 +4824,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.commanderspalace.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/commanderspalace",
+        "source": "https://www.commanderspalace.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4299,6 +4846,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.parishrestaurant.com/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/monroe-la/venues/parish-restaurant-and-bar",
+        "source": "https://www.parishrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4329,6 +4882,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://guide.michelin.com/us/en/texas/houston_2986624/restaurant/bar-bludorn",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
+        "source": "https://www.opentable.com/r/bar-bludorn-memorial-houston",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4345,6 +4904,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
+        "source": "https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4361,6 +4926,12 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://all.accor.com/hotel/B5Q3/index.es.shtml",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1550950",
+        "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/delmonico-steakhouse.restaurant.html",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4377,6 +4948,12 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://all.accor.com/hotel/B5Q3/index.es.shtml",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
+        "source": "https://www.opentable.com/r/cafe-by-emeril-new-orleans",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4423,6 +5000,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/philadelphia-pa/venues/lark-bala-cynwyd",
+        "source": "https://www.larkpa.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4439,6 +5022,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.opentable.com/restaurant/profile/1402141",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1402141",
+        "source": "https://www.opentable.com/restaurant/profile/1402141",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4455,6 +5044,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/koko-head-cafe-honolulu",
+        "source": "https://www.kokoheadcafe.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4471,6 +5066,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.amadarestaurant.com/reservations/",
+        "source": "https://www.amadarestaurant.com/amada-philadelphia/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4487,6 +5088,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/marc179",
+        "source": "https://chefmarcmurphy.com/marc-179",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4535,6 +5142,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/paofaena",
+        "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4551,6 +5164,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.cindysrooftop.com/menu#reservation",
+        "source": "https://cindysrooftop.com/contact",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4583,6 +5202,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/siena-tavern-reservations-chicago",
+        "source": "https://www.sienatavern.com/location/siena-tavern/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4599,6 +5224,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
+        "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4615,6 +5246,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.toro-restaurant.com/reservations",
+        "source": "https://www.toro-restaurant.com/hours-location-index",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4631,6 +5268,12 @@ THIS SOFTWARE.
         "precision": "venue",
         "pin_source": "https://www.latlong.net/poi/cafe-la-trova-177175",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.cafelatrova.com/reservations/",
+        "source": "https://www.cafelatrova.com/about/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4647,6 +5290,12 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://mapcarta.com/W268403538",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/the-americano-atlanta",
+        "source": "https://www.theamericanoatlanta.com/home",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4663,6 +5312,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.bordergrill.com/reservations",
+        "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4695,6 +5350,12 @@ THIS SOFTWARE.
         "precision": "property",
         "pin_source": "https://mapcarta.com/N7936233348",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/angelineborgata/reservations/create/search",
+        "source": "https://www.sevenrooms.com/explore/angelineborgata/reservations/create/search",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4759,6 +5420,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.barroccony.com/reservations/",
+        "source": "https://www.barroccony.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4775,6 +5442,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.ellason2nd.com/reservations/",
+        "source": "https://www.ellason2nd.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4791,6 +5464,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1536913",
+        "source": "https://www.alphabetpalisades.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4911,6 +5590,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/1123-miami-reservations-miami",
+        "source": "https://www.1123miami.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5006,6 +5691,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/charleston-sc/venues/sorelle",
+        "source": "https://resy.com/cities/charleston-sc/venues/sorelle",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5022,6 +5713,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://redroosterovertown.getbento.com/reservations-redroosterovertown",
+        "source": "https://redroosterovertown.getbento.com/reservations-redroosterovertown",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5171,6 +5868,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/quello/reservations/create/search/",
+        "source": "https://www.quellogreenwich.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5187,6 +5890,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bourbon-steak-washington-dc-washington",
+        "source": "https://www.bourbonsteak.com/location/washington-dc/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5203,6 +5912,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-29"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/bourbonsteaknewyork/reservations/create/search",
+        "source": "https://www.bourbonsteak.com/location/new-york/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5225,6 +5940,12 @@ THIS SOFTWARE.
         "longitude": -114.36404,
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/warfield/reservations/create/search",
+        "source": "https://dinewarfield.com/contact/",
         "reviewed_on": "2026-12-30"
       }
     },
@@ -5263,6 +5984,12 @@ THIS SOFTWARE.
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/empellon",
+        "source": "https://www.empellon.com/restaurants/empellon/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5278,6 +6005,12 @@ THIS SOFTWARE.
         "longitude": -90.069133,
         "precision": "street",
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-orleans-la/venues/peche",
+        "source": "https://www.pecherestaurant.com/",
         "reviewed_on": "2026-12-30"
       }
     }
@@ -5709,7 +6442,7 @@ THIS SOFTWARE.
       "role": "Chef / owner",
       "source": "https://www.karenakunowicz.com/about",
       "status": "listed",
-      "note": "",
+      "note": "Temporary closure after a fire reported on the restaurant website as of Dec 30. Confirm reopening before visiting.",
       "event_date": "",
       "reviewed_on": "2026-12-28"
     },
@@ -9090,6 +9823,24 @@ const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culi
 const searchKey=value=>value.replace(/runners?[ -]?up/gi,"runner-up").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d').replaceAll('’',"'").toLowerCase();
 const pinLink=v=>v.location ? `<a class="pin-link" href="#map/${esc(v.id)}">Show pin</a>` : '';
 const mapRoute=()=>location.hash==='#map'||location.hash.startsWith('#map/');
+function reserveLink(v, detailed=false) {
+  const r=v.reservation;
+  if (!r) return '';
+  const label=r.provider==='Restaurant'?'Reservations':'Reserve on '+r.provider;
+  const info=label+' · '+v.name+' · '+cityLabel(v)+' · Link reviewed '+r.reviewed_on;
+  return `<a class="reserve-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer"
+    aria-label="${esc(info)}" title="${esc(info)}">${esc(detailed?label:'Reserve')} ↗</a>`;
+}
+function diningActions(v, detailed=false) {
+  return `<div class="dining-actions">${reserveLink(v,detailed)}${trips.venue(v)}</div>`;
+}
+for (const name of [...new Set(d.venues.flatMap(v=>v.reservation?[v.reservation.provider]:[]))].sort()) {
+  $('booking').add(new Option(name==='Restaurant'?'Restaurant site':name,name));
+}
+$('booking').onchange=()=>{
+  if ($('booking').value && ['former','review'].includes($('status').value)) $('status').value='all';
+  render();
+};
 // Only catalog keys cross the sharing boundary. Names and planned visits stay local.
 const trips = (() => {
   const storageKey = 'chefHubTrips.v1';
@@ -9245,7 +9996,7 @@ const trips = (() => {
       <h3>${esc(row.title)}</h3><p>${esc(row.people.join(' · '))}</p>
       <p class="stop-location">${esc(v?v.location?.address||row.place:e.location)}</p>
       ${e && e.date.length!==10?`<p>${dateLabel(e.date)} · Check dates with the host.</p>`:''}
-      <div class="trip-actions">${v?link(v.source,'Venue source')+mapLink(v):link(e.source,'Organizer details')}</div></div>
+      <div class="trip-actions">${v?reserveLink(v,true)+link(v.source,'Venue source')+mapLink(v):link(e.source,'Organizer details')}</div></div>
       <div class="stop-controls">${v && !shared?`<label>Visit date<input type="date" data-visit="${s.key}" value="${esc(s.day||'')}"></label>`:''}${controls}</div>
     </article>`;
   }
@@ -9280,7 +10031,7 @@ const trips = (() => {
         <p>${shared?'Ask the sender for an updated trip.':'Browse restaurants or upcoming events and choose + Add to trip.'}</p></div>`}`}
       ${shared?'':`<div class="trip-actions trip-browse"><button id="tripVenues">Browse restaurants →</button><a href="#events">Find events →</a></div>`}
       <p class="trip-foot">${shared?'Shared listings are read-only until you save a copy.':'Trips stay in this browser. Sharing leaves out your trip name and personal dates.'}
-      ${dated.length?'Calendar files include dated stops only. Restaurant dates are all-day reminders.':''} Confirm availability with the host. Saving a stop does not make a reservation.</p>`;
+      ${dated.length?'Calendar files include dated stops only. Restaurant dates are all-day reminders.':''} Choose your date and party size on the booking site. Saving a stop does not make a reservation.</p>`;
   }
 
   function share(){
@@ -9896,7 +10647,7 @@ const restaurantMap = (() => {
       <details><summary>Location sources</summary>Checked ${esc(point.reviewed_on)} · ${precision[point.precision]}<br>
       ${link(point.source,'Address')}${point.source !== point.pin_source ? ' · '+link(point.pin_source,'Coordinates') : ''}</details>` : '';
     return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${chefsHere}${details}
-      <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')} ${trips.venue(venue)}</div></article>`;
+      <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')} ${diningActions(venue)}</div></article>`;
   }
 
   function select(list, focus = true) {
@@ -10055,6 +10806,7 @@ const mobileDirectory = (() => {
     if(category!=='All chefs' && category!=='Saved') add('show',label(category));
     if($('state').value) add('state',stateNames[$('state').value] || $('state').value);
     if($('city').value) add('city',$('city').value);
+    if($('booking').value) add('booking',$('booking').selectedOptions[0].text);
     if(view!=='map' && $('status').selectedIndex>0) add('status',$('status').selectedOptions[0].text);
     if(view==='chefs' && $('sort').selectedIndex>0) add('sort',$('sort').selectedOptions[0].text);
     $('activeChoices').innerHTML=active.map(([key,value])=>
@@ -10082,9 +10834,17 @@ $('status').hidden=mapping;
 $('mapPanel').hidden=$('mapNote').hidden=!mapping;
 $('cards').hidden=mapping;
 $('sort').hidden=view!=='chefs';
-document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;const filterLink=a=>{const v=venues.get(a.venue_id);return (!st||v.state===st)&&(!city||cityLabel(v)===city)&&(stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat))};const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
+document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;
+const booking=$('booking').value;
+const filterLink=a=>{
+  const v=venues.get(a.venue_id);
+  if(booking && (a.status!=='listed' || !v.reservation || (booking!=='any' && v.reservation.provider!==booking))) return false;
+  return (!st||v.state===st) && (!city||cityLabel(v)===city) &&
+    (stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat));
+};
+const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
 // Event results belong to chef cards only. Keep restaurant filters and pins independent.
-const events = view==='chefs' && stat==='all' ? liveEvents().filter(event => {
+const events = !booking && view==='chefs' && stat==='all' ? liveEvents().filter(event => {
   if (!city && !st) return true;
   const destination = city || st;
   return event.location.split(' · ').some(part => part===destination || part.endsWith(', '+destination));
@@ -10094,7 +10854,7 @@ let selected = d.chefs.filter(matchesCat).map(c => {
   const a = all.filter(row => filterLink(row) && searchText(c,row));
   const chefMatch = searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q);
   const appearance = all.some(x=>x.status==='listed') ? '' : cardEvent(c.id,events,q,chefMatch);
-  const pending = !st && !city && ['all','review'].includes(stat) && chefMatch &&
+  const pending = !booking && !st && !city && ['all','review'].includes(stat) && chefMatch &&
     !all.some(x=>['listed','review','planned'].includes(x.status));
   return {c,a,appearance,pending};
 }).filter(row => row.a.length || row.appearance || row.pending);
@@ -10113,7 +10873,7 @@ if(view==='chefs'){
         <div class="review-line"><span class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</span>
           ${x.reviewed_on?`<span class="meta">Reviewed ${esc(x.reviewed_on)}</span>`:''}
         </div>
-        <div class="venue-actions">${link(x.source,'Source')} ${x.status==='listed'?mapLink(v)+' '+trips.venue(v):''}</div>
+        <div class="venue-actions">${link(x.source,'Source')} ${x.status==='listed'?mapLink(v)+' '+diningActions(v):''}</div>
       </div>
     </div>`;
   };
@@ -10150,9 +10910,12 @@ if(view==='chefs'){
   $('count').textContent=`${out.length} chef${out.length===1?'':'s'}`;
 }
 else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));if(mapping){restaurantMap.update(tripMap || byVenue);return;}
-out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v)+trips.venue(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
+out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v)+diningActions(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
 $('cards').innerHTML=out.join('')||'<div class="empty">No matches. Try a different search or filter.</div>'}
-$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',render);$('clear').onclick=()=>{$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
+$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',()=>{
+ if (['former','review'].includes($('status').value)) $('booking').value='';
+ render();
+});$('clear').onclick=()=>{$('booking').value='';$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
 $('mapFilters').onclick=()=>{
  mobileDirectory.expand(!$('directory').classList.contains('expanded'));
 };
@@ -10221,7 +10984,7 @@ function showProfile(){
  }
  const a=allLinks(c), p=d.portraits?.[id], initials=esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
- const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+trips.venue(v):'')+'</div></article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
+ const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+diningActions(v,true):'')+'</div>'+(status==='listed' && v.reservation?'<p class="booking-review">Reservation link reviewed '+esc(v.reservation.reviewed_on)+'</p>':'')+'</article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
  $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+profileUpdates(id)+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(eventCalendar.returnRoute(id)){
   const back=$('profile').querySelector('.profile-back');

@@ -77,6 +77,7 @@ const mobileDirectory = (() => {
     if(category!=='All chefs' && category!=='Saved') add('show',label(category));
     if($('state').value) add('state',stateNames[$('state').value] || $('state').value);
     if($('city').value) add('city',$('city').value);
+    if($('booking').value) add('booking',$('booking').selectedOptions[0].text);
     if(view!=='map' && $('status').selectedIndex>0) add('status',$('status').selectedOptions[0].text);
     if(view==='chefs' && $('sort').selectedIndex>0) add('sort',$('sort').selectedOptions[0].text);
     $('activeChoices').innerHTML=active.map(([key,value])=>
