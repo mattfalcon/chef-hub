@@ -130,7 +130,7 @@ const restaurantMap = (() => {
     const details = point ? `<p class="meta">${esc(point.address)}</p>
       <details><summary>Location sources</summary>Checked ${esc(point.reviewed_on)} · ${precision[point.precision]}<br>
       ${link(point.source,'Address')}${point.source !== point.pin_source ? ' · '+link(point.pin_source,'Coordinates') : ''}</details>` : '';
-    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${chefsHere}${details}
+    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${dining.info(venue)}${chefsHere}${details}
       <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')} ${diningActions(venue)}</div></article>`;
   }
 

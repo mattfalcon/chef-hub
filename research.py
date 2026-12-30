@@ -214,6 +214,9 @@ class Review:
                 self.age(address, subject, "Address")
                 if address["precision"] != "venue":
                     self.flag(3, "Check pin", subject, address["precision"] + " level only", address["source"])
+        for row in read("dining"):
+            venue = self.venues[row["venue_id"]]
+            self.age(row, f'{venue["name"]} ({venue["city"]})', "Dining details")
         for booking in read("reservations"):
             venue = self.venues[booking["venue_id"]]
             subject = f'{venue["name"]} ({venue["city"]}) / {booking["provider"]}'

@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.17 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.18 (development).
 
 ## Run locally
 
@@ -182,10 +182,18 @@ Open **My Trips** in the header or choose **+ Add to trip** on a listed restaura
 - Keep IDs in `data/events.csv` and `data/venues.csv` stable across edits. Assign a new lowercase, hyphenated ID for every new occurrence. Never reuse a removed ID. Saved trips flag missing entries and show expired appearances as past.
 - Run `tests/trips.cjs` with the same Playwright setup as the directory checks. Pass a local HTTP URL to also exercise link copying fallback and storage updates across tabs. A [sample Gulf Coast trip](index.html#trips?stops=v-jun,v-peche,e-united-bludorn27,e-smoke-symposium27,e-buboy) opens without writing to storage.
 
-## v0.17 development · Restaurant reservations
+## v0.17 · Restaurant reservations
 
 Choose **With booking links** or a specific provider in the reservation filter. On phones, open **Filters** first. Use **Reserve** from a listed restaurant in the directory, a profile, map results or My Trips. Restaurant bookings and event tickets are separate. Pick your date and party size on the external site.
 
 - Maintain one row per reviewed venue in [data/reservations.csv](data/reservations.csv). Verify the restaurant and street address, record the restaurant or provider evidence and use the general branch booking URL. Omit tracking codes, referral IDs, temporary event pages, dates and guest counts.
 - The builder rejects duplicate branch links, unlisted venues, future review dates, mismatched provider hosts and unsupported URL formats. Add new formats to the checks only after confirming the provider and branch.
 - The monthly research job flags pages to review. It never places a reservation. [Review notes and coverage](research/2026-12-30-v017.md) include the locations needing follow-up.
+
+## v0.18 development · Dining filters
+
+Choose a cuisine, price range and dining experience in Chefs, Venues or Map. Open **Filters** first on a phone. Try **Houston, TX**, **Mexican** and **Brunch** together, then switch to the map. Add **Seafood** in place of **Mexican** to narrow the results to Caracol.
+
+All active filters must match one location. Chef profiles show the complete set of tags, sources and review dates. My Trips keeps each stop’s dining details even when the directory filters change.
+
+Maintain [data/dining.csv](data/dining.csv) by venue ID. Separate cuisines and experiences with a vertical bar and put the primary tag first. Use one to four dollar signs or leave the price empty. A separate price source is optional when the dining source supports the estimate. See the [review notes](research/2026-12-30-v018.md) for price bands, evidence and follow-up.

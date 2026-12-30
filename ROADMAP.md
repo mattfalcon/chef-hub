@@ -1,4 +1,4 @@
-# Chef Hub priorities after v0.16
+# Chef Hub priorities after v0.17
 
 ## 1. Events and appearances · v0.14 released
 
@@ -21,11 +21,16 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Read-only links include the selected public stops. Personal visit dates and trip names remain local. Importing creates an independent copy. Calendar downloads include dated stops only.
 - Next, test calendar imports in Apple Calendar and Google Calendar, and consider optional meal times and a way to plan more than one visit to the same restaurant.
 
-## 4. Restaurant reservations · v0.17 preview
+## 4. Restaurant reservations · v0.17 released
 
 - [Reviewed booking destinations](research/2026-12-30-v017.md) cover 120 of 141 mapped restaurants. Filter by booking link or provider, then open the restaurant’s page directly from the directory, profile, map results or trip.
 - Next, check phone-only and walk-in policies for the remaining venues and confirm reopening dates for temporary closures. Keep temporary dining events in the calendar.
 - During the monthly review, open any flagged booking pages, check the branch address and update the evidence and date. Remove old links when a venue changes providers.
+
+## 5. Dining filters · v0.18 preview
+
+- [Cuisine and dining experience tags](research/2026-12-30-v018.md) cover all 141 listed locations. Price estimates cover 138. Revisit the remaining three when branch menus are available.
+- Check seasonal patio service, brunch schedules and changes to set menus during review. The monthly report flags dining details at 90 days.
 
 ## Editorial and maintenance checklist
 

@@ -235,6 +235,30 @@ def attach_reservations(venues, affiliations, rows, as_of):
         by_id[key]["reservation"] = {k: row[k] for k in ("provider", "url", "source", "reviewed_on")}
 
 
+def attach_dining(venues, affiliations, rows, as_of):
+    by_id = {v["id"]: v for v in venues}
+    listed = {a["venue_id"] for a in affiliations if a["status"] == "listed"}
+    unique(rows, "venue_id")
+    for row in rows:
+        key = row["venue_id"]
+        require(key in listed and key in by_id, "Dining details require a listed venue: " + key)
+        require(date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
+                "Future dining review: " + key)
+        require(re.fullmatch(r"[$]{0,4}", row["price"]) and (row["price"] or not row["price_source"]),
+                "Invalid price estimate: " + key)
+        for source in [row["source"], row["price_source"] or row["source"]]:
+            url = urlparse(source)
+            require(url.scheme == "https" and url.hostname and url.netloc == url.hostname
+                    and not re.search(r"[\s\\]", source), "Invalid dining source: " + key)
+        details = {k: row[k] for k in ("price", "source", "price_source", "reviewed_on")}
+        for field in ("cuisines", "experiences"):
+            tags = row[field].split("|")
+            require(all(t and t == t.strip() for t in tags) and
+                    len(set(t.casefold() for t in tags)) == len(tags), "Invalid " + field + ": " + key)
+            details[field] = tags
+        by_id[key]["dining"] = details
+
+
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
     for c in chefs:
@@ -281,12 +305,14 @@ def main():
     points = map_points(venues, affiliations)
     attach_locations(venues, affiliations, points, meta["as_of"])
     attach_reservations(venues, affiliations, read("reservations"), meta["as_of"])
+    attach_dining(venues, affiliations, read("dining"), meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
              portraits=portraits, additional_portraits=additional, photo_pages=pages,
              destinations=points, news=news, events=events)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
-    for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css", "trips.js", "trips.css"):
+    for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css",
+                 "trips.js", "trips.css", "dining.js", "dining.css"):
         marker = f"__{name}__"
         require(template.count(marker) == 1, f"Expected one {marker}")
         template = template.replace(marker, (ROOT / name).read_text(encoding="utf-8"))
