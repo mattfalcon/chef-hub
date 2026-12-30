@@ -1,18 +1,19 @@
-# Chef Hub priorities after v0.13
+# Chef Hub priorities after v0.14
 
-## 1. Events and appearances · v0.14 preview
+## 1. Events and appearances · v0.14 released
 
 The Events view includes a calendar, trip date filters, destination groups, event types, Saved chefs, flexible schedules and organizer links. The Sun Valley weekend test covers both January 28 appearances and the private January 30 dinner.
 
 - Next, review upcoming ticket availability against the organizer pages. Record the date for any sold-out status.
-- Add more confirmed events near Houston and New Orleans. Keep undated pop-ups under Flexible dates.
+- The [v0.15 preview](research/2026-12-30-v015.md) adds Houston and New Orleans dates. Look for upcoming events in Lafayette and Baton Rouge next. Keep undated pop-ups under Flexible dates.
 - Consider calendar export once start times, duration and cancellation updates can be kept accurate.
 
-## 2. Simplify browsing on a phone
+## 2. Simplify browsing on a phone · v0.15 preview
 
-- Group the competition filters under show names. Keep an active filter summary, result count, Saved and Reset visible. Test at 320 px and with keyboard navigation.
-- Keep the first restaurant visible on short cards. Move long histories to profiles and preserve scroll position when returning from the map.
-- Give a chef with events but no listed venue an **Upcoming appearances** shortcut. Show the next booking above the restaurant research note.
+- The mobile navigation keeps search near the top and groups competition filters by show. The directory displays removable selections, the result count, Saved and Reset. Browser tests cover keyboard operation and 320 px screens.
+- Cards lead with a current restaurant when available and fold extra affiliations into expandable sections. Visitors can return to the same place after opening a profile from a map pin.
+- Chefs without listed venues have an **Upcoming appearances** shortcut when an event is available. Profiles display events before restaurant research notes.
+- Next, try larger text sizes and VoiceOver on an iPhone. Recheck the Houston and New Orleans booking links before release.
 
 ## 3. Make a saved list useful for a trip
 

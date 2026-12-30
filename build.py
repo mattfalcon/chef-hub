@@ -236,7 +236,7 @@ def main():
              destinations=points, news=news, events=events)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
-    for name in ("updates.js", "events.js", "events.css"):
+    for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css"):
         marker = f"__{name}__"
         require(template.count(marker) == 1, f"Expected one {marker}")
         template = template.replace(marker, (ROOT / name).read_text(encoding="utf-8"))

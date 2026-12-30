@@ -1909,6 +1909,24 @@
         }
       ],
       "instagram": "alexstupak"
+    },
+    {
+      "id": "ryan-prewitt",
+      "name": "Ryan Prewitt",
+      "tags": [
+        "Restaurateur"
+      ],
+      "distinction": "Chef and partner at Pêche Seafood Grill",
+      "source": "https://www.pecherestaurant.com/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2014,
+          "award": "James Beard · Best Chef, South (tie)",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-7"
+        }
+      ]
     }
   ],
   "venues": [
@@ -4592,6 +4610,22 @@
         "pin_source": "https://geocoding.geo.census.gov/geocoder/",
         "reviewed_on": "2026-12-30"
       }
+    },
+    {
+      "id": "peche",
+      "name": "Pêche Seafood Grill",
+      "city": "New Orleans",
+      "state": "LA",
+      "source": "https://www.pecherestaurant.com/",
+      "location": {
+        "address": "800 Magazine St, New Orleans, LA 70130",
+        "source": "https://www.pecherestaurant.com/",
+        "latitude": 29.945242,
+        "longitude": -90.069133,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      }
     }
   ],
   "affiliations": [
@@ -6634,6 +6668,26 @@
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "ryan-prewitt",
+      "venue_id": "peche",
+      "role": "Chef / partner",
+      "source": "https://www.pecherestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "donald-link",
+      "venue_id": "peche",
+      "role": "Co-founder",
+      "source": "https://www.pecherestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
     }
   ],
   "portraits": {
@@ -7270,7 +7324,8 @@
     "ken": "https://www.starchefs.com/profiles/ken-oringer",
     "meg-bickford": "https://www.starchefs.com/on-the-ground/meg-bickford",
     "cory-bahr": "https://www.parishrestaurant.com/about",
-    "alex-stupak": "https://www.empellon.com/alex-stupak/"
+    "alex-stupak": "https://www.empellon.com/alex-stupak/",
+    "ryan-prewitt": "https://www.southernsmoke.org/chef/ryan-prewitt/"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -7650,6 +7705,34 @@
   ],
   "events": [
     {
+      "date": "2026-12-31",
+      "chef_ids": [
+        "christine-ha"
+      ],
+      "title": "New Year’s Eve prix fixe by Christine Ha and The Blind Goat team",
+      "location": "The Blind Goat, Houston, TX · 5–10 pm CT · Prepaid · Restaurant event · Chef attendance unconfirmed",
+      "source": "https://www.theblindgoat.com/nye",
+      "timezone": "America/Chicago",
+      "destination": "Houston, TX",
+      "kind": "Dinner",
+      "start_time": "17:00",
+      "access": "Prepaid · Restaurant event · Chef attendance unconfirmed"
+    },
+    {
+      "date": "2027-01-01",
+      "chef_ids": [
+        "hugo-ortega"
+      ],
+      "title": "Vuelve a la Vida brunch buffet at Hugo’s",
+      "location": "Hugo’s, Houston, TX · 10 am–3 pm CT · Live music 11 am–2 pm · Restaurant event · Chef attendance unconfirmed",
+      "source": "https://www.htownrestaurantgroup.com/new-years",
+      "timezone": "America/Chicago",
+      "destination": "Houston, TX",
+      "kind": "Brunch",
+      "start_time": "10:00",
+      "access": "Restaurant event · Chef attendance unconfirmed"
+    },
+    {
       "date": "2027-01-14",
       "chef_ids": [
         "eric-ripert"
@@ -7662,6 +7745,20 @@
       "kind": "Festival",
       "start_time": "19:00",
       "access": ""
+    },
+    {
+      "date": "2027-01-19",
+      "chef_ids": [
+        "aaron-bludorn"
+      ],
+      "title": "United wine dinner with a welcome from Aaron Bludorn",
+      "location": "Bludorn, Houston, TX · 6:30–10 pm CT · United Cardmembers only · 21+ · Waitlist at review (Dec 30, 2026)",
+      "source": "https://exclusives.mileageplus.com/us/en/Listing/Details/12134155",
+      "timezone": "America/Chicago",
+      "destination": "Houston, TX",
+      "kind": "Dinner",
+      "start_time": "18:30",
+      "access": "United Cardmembers only · 21+ · Waitlist at review (Dec 30, 2026)"
     },
     {
       "date": "2027-01-22",
@@ -7699,6 +7796,20 @@
       "kind": "Tasting",
       "start_time": "20:00",
       "access": "21+"
+    },
+    {
+      "date": "2027-01-25",
+      "chef_ids": [
+        "ryan-prewitt"
+      ],
+      "title": "Southern Smoke Symposium with Ryan Prewitt and fellow hospitality professionals",
+      "location": "Merchant Hall, New Orleans, LA · 9 am–6 pm CT · Ticket required · Confirm venue address with organizer",
+      "source": "https://www.southernsmoke.org/southern-smoke-symposium-2027/",
+      "timezone": "America/Chicago",
+      "destination": "New Orleans, LA",
+      "kind": "Conference",
+      "start_time": "09:00",
+      "access": "Ticket required · Confirm venue address with organizer"
     },
     {
       "date": "2027-01-28",
@@ -7774,6 +7885,35 @@
       "kind": "Pop-up",
       "start_time": "",
       "access": ""
+    },
+    {
+      "date": "2027-02-04",
+      "chef_ids": [
+        "evelyn",
+        "henry-lu"
+      ],
+      "title": "Lunar New Year dinner with Jūn’s Evelyn García and Henry Lu",
+      "location": "James Beard Foundation, Pier 57, New York, NY · 6:30 pm ET · 21+ · Advance reservations required",
+      "source": "https://www.jamesbeard.org/events/dinner-celebrate-lunar-new-year",
+      "timezone": "America/New_York",
+      "destination": "New York, NY",
+      "kind": "Dinner",
+      "start_time": "18:30",
+      "access": "21+ · Advance reservations required"
+    },
+    {
+      "date": "2027-02-22",
+      "chef_ids": [
+        "nina-compton"
+      ],
+      "title": "Black History Month dinner honoring Paul Carmichael, Omar Tate and Kaitlin Guerin",
+      "location": "Compère Lapin, New Orleans, LA · Check seating times · Prepaid · Restaurant event · Chef attendance unconfirmed",
+      "source": "https://www.opentable.com/r/compere-lapin-reservations-new-orleans",
+      "timezone": "America/Chicago",
+      "destination": "New Orleans, LA",
+      "kind": "Dinner",
+      "start_time": "",
+      "access": "Prepaid · Restaurant event · Chef attendance unconfirmed"
     },
     {
       "date": "2027-02-25",
@@ -8000,6 +8140,49 @@
       "kind": "Tasting",
       "start_time": "12:30",
       "access": ""
+    },
+    {
+      "date": "2027-03-24",
+      "chef_ids": [
+        "emeril"
+      ],
+      "title": "Cater+Event opening keynote with Emeril Lagasse",
+      "location": "Ernest N. Morial Convention Center, New Orleans, LA · 10 am CT · Conference registration",
+      "source": "https://informaconnect.com/cater-event/openingkeynote/",
+      "timezone": "America/Chicago",
+      "destination": "New Orleans, LA",
+      "kind": "Conference",
+      "start_time": "10:00",
+      "access": "Conference registration"
+    },
+    {
+      "date": "2027-04-01",
+      "chef_ids": [
+        "david-chang",
+        "nancy"
+      ],
+      "title": "Southern Smoke Decanted · Separate in-home dinners by David Chang and Nancy Silverton",
+      "location": "Private homes, Houston, TX · 6:30 pm CT · Admiral’s Club tables only · Both sold at review (Dec 30, 2026)",
+      "source": "https://www.southernsmoke.org/southern-smoke-decanted-2027/",
+      "timezone": "America/Chicago",
+      "destination": "Houston, TX",
+      "kind": "Dinner",
+      "start_time": "18:30",
+      "access": "Admiral’s Club tables only · Both sold at review (Dec 30, 2026)"
+    },
+    {
+      "date": "2027-04-03",
+      "chef_ids": [
+        "ryan-prewitt"
+      ],
+      "title": "Southern Smoke Decanted vintner reception with Ryan Prewitt and guests",
+      "location": "Lott Hall at Hermann Park, Houston, TX · 1–6 pm CT · 21+ · Advance tickets required",
+      "source": "https://www.southernsmoke.org/southern-smoke-decanted-2027/",
+      "timezone": "America/Chicago",
+      "destination": "Houston, TX",
+      "kind": "Fundraiser",
+      "start_time": "13:00",
+      "access": "21+ · Advance tickets required"
     },
     {
       "date": "2027-04-20",

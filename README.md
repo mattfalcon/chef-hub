@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.14 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.15 (development).
 
 ## Run locally
 
@@ -155,7 +155,7 @@ Use `data/instagram.csv` for a confirmed public account. Enter the lowercase han
 
 The offline browser check substitutes a test frame. During release review, open real previews on mobile and desktop, try Escape and check that the direct link works when embedded content is unavailable.
 
-## v0.14 development
+## v0.14
 
 Open **Events calendar** from the news panel, choose **Events** alongside Chefs, Venues and Map, or load `index.html#events`. A profile’s **View in calendar** link searches its chef. The back link returns to the filtered schedule after visiting a participant.
 
@@ -164,3 +164,9 @@ Open **Events calendar** from the news panel, choose **Events** alongside Chefs,
 - In `data/events.csv`, use `destination` for the city or regional trip grouping and `kind` for the event type. Keep the venue, local time with zone and access notes in the existing public title or location. Copy restrictions to `access` using the same wording separated by ` · ` for calendar highlights. Record when a sold-out status was checked. Keep private addresses out of the data.
 - Set `start_time` to a 24-hour local time such as `18:30` for chronological sorting. Leave it blank for unconfirmed times and flexible dates. The date and IANA zone determine expiry. Guest appearances never create restaurant map pins.
 - Edit `events.js`, `events.css` and `template.html`, then run the builder. Browser checks cover Sun Valley, mobile filters, favorite chefs, link targets and expired dates. No live ticket inventory is fetched.
+
+## v0.15 development
+
+- At 760 px and below, choose **Filters** beside search for destinations, grouped competition categories, states, cities, affiliation status and sorting. Remove individual selections with ×. Saved and Reset are available with the filters closed. The same controls preserve selections when resizing. Edit `mobile.css` and `mobile.js` and run the builder.
+- The mobile calendar shows selected places, event types and date ranges even when the filter controls are closed. For a chef without a listed restaurant, **Upcoming appearances** opens the relevant calendar tab. A matching pop-up takes priority when searched by name.
+- [December 30 review](research/2026-12-30-v015.md) adds five scheduled listings in Houston, three in New Orleans, and a New York dinner by Houston’s Jūn team. Ryan Prewitt joins the directory with Pêche Seafood Grill and a shared James Beard award. The snapshot has 119 chefs, 141 mapped venues, 35 scheduled listings and four flexible listings. Event counts decline as dates expire.
