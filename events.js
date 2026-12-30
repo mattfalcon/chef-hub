@@ -78,7 +78,7 @@ const eventCalendar = (() => {
     const participants = e.chef_ids.map(id=>`<a href="#chef/${esc(id)}">${saved.has(id)?'♥ ':''}${esc(chefs.get(id).name)}</a>`);
     const tags = e.access.split(' · ').filter(Boolean);
     const clean = text => text.split(' · ').filter(part=>!tags.includes(part)).join(' · ');
-    const details = e.access.includes('Sold out') ? 'Organizer details' : date ? 'Event details' : 'Check dates';
+    const details = /sold|waitlist/i.test(e.access) ? 'Organizer details' : date ? 'Event details' : 'Check dates';
     return `<article class="event-entry">
       ${stamp}
       <div><div class="event-kind">${esc(e.kind)}</div>
@@ -114,6 +114,8 @@ const eventCalendar = (() => {
     $('savedEvents').querySelector('span').textContent=savedOnly()?'♥':'♡';
     const range = start && start===end ? ' on '+dateLabel(start) :
       (start?' from '+dateLabel(start):'')+(end?' through '+dateLabel(end):'');
+    $('eventChoices').textContent = [fields.place.value,fields.type.value,
+      !flexible && !invalid && range.trim()].filter(Boolean).join(' · ');
     $('eventSummary').textContent = invalid ? 'Choose an end date on or after the start date.' :
       flexible ? 'Recurring and limited-run events. Check with the organizer for specific dates.' :
       shown.length+' scheduled event'+(shown.length===1?'':'s')+range;

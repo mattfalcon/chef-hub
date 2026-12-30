@@ -25,24 +25,30 @@ function appearances(events, profile=false) {
   }).join('');
 }
 // With no listed kitchen, point diners to an organizer instead of inventing a map location.
-function cardEvent(id, events, query) {
-  const matches = events.filter(event => event.chef_ids.includes(id) &&
-    (!query || searchKey(event.title+' '+event.location).includes(query)));
-  // Surface ongoing local pop-ups ahead of one-off trips.
-  const event = matches.find(e => !e.date) || matches[0];
+function cardEvent(id, events, query, chefMatch) {
+  const appearances = events.filter(event => event.chef_ids.includes(id));
+  // A pop-up name can also match the chef's bio. Prefer the actual event in that case.
+  const direct = appearances.filter(event => searchKey(event.title+' '+event.location).includes(query));
+  const matches = direct.length || !chefMatch ? direct : appearances;
+  const event = matches.find(e => e.date.length===10) || matches[0];
   if (!event) return '';
   return `<div class="chef-event">
     <span class="event-label">Event · ${dateLabel(event.date)}</span>
     <strong>${esc(event.title)}</strong>
     <div class="meta">${esc(event.location)}</div>
-    ${link(event.source,event.date.length === 10 ? 'Event details' : 'Check dates')}
+    <div class="event-links">${link(event.source,event.date.length === 10 ? 'Event details' : 'Check dates')}
+      <a class="source" href="${calendarLink(id,event.date.length!==10)}">Upcoming appearances →</a>
+    </div>
   </div>`;
+}
+function calendarLink(id, flexible) {
+  return '#events?q='+encodeURIComponent(chefs.get(id).name)+(flexible?'&amp;flex=1':'');
 }
 function profileUpdates(id) {
   const events = liveEvents().filter(e => e.chef_ids.includes(id));
   const news = d.news.filter(n => n.chef_ids.includes(id));
   return (events.length ? `<section class="profile-section"><h2>Pop-ups &amp; events</h2>
-    <a class="source" href="#events?q=${encodeURIComponent(chefs.get(id).name)}${events.some(e=>e.date.length===10)?'':'&amp;flex=1'}">View in calendar →</a>
+    <a class="source" href="${calendarLink(id,!events.some(e=>e.date.length===10))}">View in calendar →</a>
     <ul class="appearances">${appearances(events,true)}</ul></section>` : '') +
     (news.length ? `<section class="profile-section"><h2>Chef news</h2>${news.map(n =>
       `<p>${dateLabel(n.date)} · ${link(n.source,n.headline)}</p>`).join('')}</section>` : '');

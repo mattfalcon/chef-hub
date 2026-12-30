@@ -10,13 +10,66 @@ const listed = data.affiliations.filter(row => row.status === 'listed');
 const distinct = rows => new Set(rows.map(row => row.venue_id)).size;
 const locationOf = venue => venue.city + ', ' + venue.state;
 
+async function checkMobile(page) {
+  await page.clock.setFixedTime(new Date('2026-12-30T12:00:00Z'));
+  page.setDefaultTimeout(4500);
+  await page.route('https://**/*', route =>
+    new URL(route.request().url()).origin===new URL(url).origin ? route.continue() : route.abort());
+  await page.setViewportSize({width:320,height:680});
+  await page.goto(url);
+  assert.ok(await page.isHidden('#showFilter'));
+  assert.ok((await page.locator('.chef-card .venue strong').first().boundingBox()).y<680);
+  const button=page.locator('#mapFilters');
+  const before=await button.boundingBox();
+  await button.click();
+  assert.equal((await button.boundingBox()).y,before.y);
+  await page.selectOption('#showFilter','Top Chef winner');
+  await page.selectOption('#sort','alpha');
+  await page.keyboard.press('Escape');
+  assert.equal(await button.getAttribute('aria-expanded'),'false');
+  assert.ok(await button.evaluate(el=>el===document.activeElement));
+  assert.equal(await page.locator('#activeChoices button').count(),2);
+  assert.equal(await page.locator('.chef-card').count(),data.chefs.filter(c=>c.tags.includes('Top Chef winner')).length);
+  await page.click('[data-remove="show"]');
+  await page.click('#mapFilters');
+  await page.selectOption('#state','LA');
+  await page.selectOption('#city','New Orleans, LA');
+  await page.click('#mapFilters');
+  assert.match(await page.innerText('[data-remove="city"]'),/New Orleans/);
+  await page.click('[data-save="ryan-prewitt"]');
+  await page.click('#quickSaved');
+  assert.equal(await page.locator('.chef-card').count(),1);
+  assert.equal(await page.innerText('.chef-card h3'),'Ryan Prewitt');
+  await page.setViewportSize({width:1024,height:800});
+  await page.waitForSelector('#tabs [data-cat="Saved"][aria-pressed=true]');
+  assert.equal(await page.inputValue('#state'),'LA');
+  await page.setViewportSize({width:375,height:740});
+  await page.click('#clear');
+  assert.equal(await page.locator('#activeChoices button').count(),0);
+  assert.equal(await page.locator('.chef-card').count(),data.chefs.length);
+  await page.evaluate(()=>window.scrollTo(0,2500));
+  await page.click('#venueView');
+  assert.ok((await page.locator('#q').boundingBox()).y>=60);
+  await page.click('#chefView');
+  await page.fill('#q','Buboy');
+  await page.click('.event-links a[href^="#events"]');
+  await page.waitForSelector('#agenda .event-entry');
+  assert.match(await page.innerText('#agenda'),/Buboy/);
+  await page.click('#eventBack');
+  await page.waitForSelector('#directory:not([hidden])');
+  assert.equal(await page.inputValue('#q'),'Buboy');
+  console.log('Mobile filter drawer, keyboard, favorites, navigation and appearance links passed.');
+}
+
+
 async function checkEvents(page) {
   // Use a fixed date so the release fixtures keep testing event expiry and trip planning.
   await page.clock.setFixedTime(new Date('2026-12-30T12:00:00Z'));
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.setDefaultTimeout(5000);
-  await page.route('https://**/*', route => route.abort());
+  await page.route('https://**/*', route =>
+    new URL(route.request().url()).origin === new URL(url).origin ? route.continue() : route.abort());
   await page.goto(url);
   await page.click('#eventsView');
   await page.waitForSelector('#agenda .event-entry');
@@ -30,6 +83,7 @@ async function checkEvents(page) {
   for (const width of [320,375,600,760,768,1024,1280]) await checkWidth(width);
   const sources = () => entries.locator('.source').evaluateAll(nodes=>nodes.map(n=>n.href));
   assert.deepEqual(await sources(),data.events.filter(e=>e.date.length===10).map(e=>e.source));
+  if ((await page.innerText('#monthName')).includes('December')) await page.click('#monthNext');
   await page.click('#monthNext');
   assert.match(await page.innerText('#monthName'), /February 2027/);
   assert.equal(await page.inputValue('#eventTo'),'2027-02-28');
@@ -73,12 +127,20 @@ async function checkEvents(page) {
   await page.click('#moreEvents');
   await page.selectOption('#eventPlace','New Orleans, LA');
   assert.match(await entries.innerText(),/Members only/);
+  await page.click('#fixedEvents');
+  assert.equal(await entries.count(),3);
+  assert.match(await entries.first().innerText(),/Ryan Prewitt/);
+  assert.match(await entries.last().innerText(),/Emeril Lagasse/);
   await page.click('#eventBack');
-  await page.click('.event-open');
+  await page.click('#eventsView');
   await page.click('#moreEvents');
   await page.selectOption('#eventPlace','Houston, TX');
-  assert.equal(await entries.count(),0);
-  await page.click('#altDates');
+  await page.click('#moreEvents');
+  assert.equal(await page.innerText('#eventChoices'),'Houston, TX');
+  assert.equal(await entries.count(),5);
+  assert.match(await entries.first().innerText(),/Chef attendance unconfirmed/);
+  assert.match(await entries.nth(2).innerText(),/United Cardmembers only/);
+  await page.click('#flexEvents');
   assert.match(await entries.innerText(),/Buboy/);
   await page.goto(url+'#chef/nini');
   await page.click('#profile a[href^="#events?"]');
@@ -194,7 +256,7 @@ async function check(page) {
   const expectedEvents = data.chefs.filter(c => !listed.some(a => a.chef_id === c.id))
     .map(c => {
       const events = upcoming.filter(e => e.chef_ids.includes(c.id));
-      return [c.id, (events.find(e => !e.date) || events[0])?.source];
+      return [c.id, (events.find(e => e.date.length===10) || events[0])?.source];
     }).filter(([,source]) => source);
   assert.deepEqual(eventCards.sort(), expectedEvents.sort());
   assert.deepEqual(await page.locator('#appearances li > a').evaluateAll(a => a.map(n => n.href)),
@@ -214,7 +276,7 @@ async function check(page) {
     await page.selectOption('#state', state);
     await page.selectOption('#city', city);
     const event = cards.filter({hasText:chef}).locator('.chef-event');
-    assert.equal(await event.locator('a').getAttribute('href'), source);
+    assert.equal(await event.locator('a[target=_blank]').getAttribute('href'), source);
     await page.fill('#q', query);
     assert.deepEqual(await names(), [chef]);
     if (state==='LA') {
@@ -516,6 +578,7 @@ async function check(page) {
   const browser = await chromium.launch();
   try {
     await checkEvents(await browser.newPage());
+    await checkMobile(await browser.newPage());
     await check(await browser.newPage());
   } finally {
     await browser.close();
