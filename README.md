@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.11 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.12 (development).
 
 ## Run locally
 
@@ -128,8 +128,14 @@ The [December review](research/2026-12-29.md) covers the 19 profiles still lacki
 - When a chef lacks a source-listed restaurant, the unfiltered card can show a verified event. Recurring local bookings take priority. Profiles retain the full schedule. Event links never create restaurant pins.
 - Five more photos bring the total to 60. CC BY-ND photos must keep their full frame on cards and profiles. Preserve the original credit, source, title, and license URL. The online photo test checks for cropping and transformations.
 
-## v0.11 development
+## v0.11
 
 - The [latest review](research/2026-12-29-v011.md) adds ten former affiliations, the dates for Malibu Food & Wine and membership restrictions for Đặc Biệt Supper Club. All 17 chefs without a confirmed current restaurant remain under review.
 - In Chefs with all statuses selected, search by event title or place to find chefs without a listed restaurant. For state and city filtering, include the destination as `City, ST` or `Venue, City, ST` in a location segment separated by ` · `. Events never create restaurant pins.
 - The two new photos bring coverage to 62 profiles. Only use photos whose terms allow commercial reuse. Check the original page for identity, creator, rights and required credits before adding metadata. The builder checks recognized license labels against their canonical links. Set `full_frame` to true to preserve an entire image in both placements. GFDL and CC BY-ND entries already use this display automatically.
+
+## v0.12 development
+
+- The [review of 17 chefs](research/2026-12-29-v012.md) confirms Harold Dieterle at Quello in Greenwich, Connecticut. 101 chefs have a current restaurant. The map now includes 138 restaurants in 64 destinations.
+- Michael Mina’s Washington and New York Bourbon Steak branches have separate pins. Adam Sobel’s previous roles remain in the history section. Shota Nakajima’s Mottai dinner appears in the calendar.
+- Paul Qui and David Viana bring photo coverage to 64 profiles. Keep the share-alike credit for Qui’s card crop. Preserve Viana’s publisher notice in both placements. The online portrait test checks notice display, credits and license links.

@@ -19,6 +19,12 @@ async function check(page) {
   assert.deepEqual(unavailable, [], 'Directory portraits failed to load');
   // Check visible directory credits before navigating to the first profile.
   for (const [id, photo] of portraits) {
+    if (photo.notice) {
+      const credit = page.locator('article:has([data-save="' + id + '"]) .card-credit');
+      assert.ok(await credit.isVisible());
+      assert.ok((await credit.textContent()).includes(photo.notice));
+      assert.equal(await credit.locator('a').getAttribute('href'), photo.source);
+    }
     if (photo.full_frame || photo.license.startsWith('CC BY-ND ')) {
       const thumbnail = page.locator('.monogram[data-portrait="' + id + '"] img');
       assert.deepEqual(await thumbnail.evaluate(n => {
@@ -54,6 +60,7 @@ async function check(page) {
     }
     const caption = await figure.locator('figcaption').textContent();
     for (const value of [photo.credit, photo.license, photo.changes]) assert.ok(caption.includes(value), id);
+    if (photo.notice) assert.ok(caption.includes(photo.notice), id);
     if (flickr) {
       assert.ok(caption.includes(photo.title));
       assert.equal(await figure.locator('a:has(img)').getAttribute('href'), photo.source);

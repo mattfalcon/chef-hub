@@ -17,6 +17,7 @@ async function check(page) {
   // Keep the check offline and exercise the broken-image fallback.
   await page.route('https://*.wikimedia.org/**', route => route.abort());
   await page.route('https://live.staticflickr.com/**', route => route.abort());
+  await page.route('https://*.cloudfront.net/thumbs/photos/**', route => route.abort());
   // Verify the requested marker without loading external maps for every restaurant.
   await page.route('https://www.openstreetmap.org/export/embed.html*', route =>
     route.fulfill({contentType:'text/html', body:'<p>Street map</p>'}));
@@ -78,6 +79,16 @@ async function check(page) {
   assert.match(await tiffany.locator('.venue strong').first().textContent(), /Radici/);
   await page.fill('#q', 'Gate 115');
   assert.deepEqual(await names(), ['Claudette Zepeda']);
+  await page.click('#clear');
+  await page.selectOption('#state', 'CT');
+  await page.selectOption('#city', 'Greenwich, CT');
+  assert.ok((await names()).includes('Harold Dieterle'));
+  await page.click('#clear');
+  await page.fill('#q', 'Bourbon Steak');
+  assert.ok((await names()).includes('Adam Sobel'));
+  await page.selectOption('#status', 'listed');
+  assert.ok((await names()).includes('Michael Mina'));
+  assert.ok(!(await names()).includes('Adam Sobel'));
   await page.click('#clear');
   await page.click('#nextNews');
   assert.equal(await page.textContent('#toggleNews'), 'Play');
