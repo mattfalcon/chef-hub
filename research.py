@@ -225,10 +225,16 @@ class Review:
             self.booking_pages.add(booking["url"])
             self.sources[booking["url"]].add(subject)
         memorials = json.loads((ROOT / "data/meta.json").read_text(encoding="utf-8")).get("memorials", [])
+        reviews = {row["chef_id"]: row for row in read("chef_reviews")}
         for chef in self.chefs.values():
             self.sources[chef["source"]].add(chef["name"])
+            review = reviews.get(chef["id"])
+            if review:
+                self.sources[review["source"]].add(chef["name"])
             if chef["id"] not in listed and chef["id"] not in memorials:
-                self.flag(3, "Find venue", chef["name"], "No source-listed venue.", chef["source"])
+                detail = (f'Reviewed {review["reviewed_on"]} · {chef["note"]}' if review
+                          else "No source-listed venue.")
+                self.flag(3, "Find venue", chef["name"], detail, (review or chef)["source"])
         for url, events in self.events.items():
             self.sources[url].update(event["title"] for event in events)
         for url, area in self.feeds.items():

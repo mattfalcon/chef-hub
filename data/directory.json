@@ -62,7 +62,7 @@
       ],
       "distinction": "Top Chef S12 · TOC IV winner",
       "source": "https://www.meihlin.com/about",
-      "note": "Left both prior restaurant partnerships in April 2026; no new permanent venue established in this review.",
+      "note": "Mei Lin left Daybird and 88 Club in April 2026. Look for limited collaborations on the events calendar.",
       "featured": true,
       "results": [
         {
@@ -71,7 +71,11 @@
           "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
         }
       ],
-      "instagram": "meilin21"
+      "instagram": "meilin21",
+      "review": {
+        "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "casey",
@@ -236,6 +240,10 @@
         }
       ],
       "instagram": "chefmelissaking",
+      "review": {
+        "source": "https://www.chefmelissaking.com/",
+        "reviewed_on": "2026-12-30"
+      },
       "awards": [
         {
           "year": 2026,
@@ -399,7 +407,11 @@
           "source": "https://www.bravotv.com/the-daily-dish/top-chef-season-22-winner-revealed-details"
         }
       ],
-      "instagram": "cheftristenepps"
+      "instagram": "cheftristenepps",
+      "review": {
+        "source": "https://www.opentable.com/r/buboy-houston",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "sara",
@@ -464,7 +476,7 @@
       ],
       "distinction": "Top Chef S18 fan favorite",
       "source": "https://www.pebblebeachfoodandwine.com/chef/shota-nakajima/",
-      "note": "Taku closed in 2025.",
+      "note": "Taku closed in 2025. Check individual event listings for Nakajima’s guest dinners.",
       "featured": false,
       "results": [
         {
@@ -473,7 +485,11 @@
           "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
         }
       ],
-      "instagram": "chefshota"
+      "instagram": "chefshota",
+      "review": {
+        "source": "https://seattle.eater.com/2025/3/12/24384135/seattle-chef-shota-nakajima-closes-taku-top-chef-food-network",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "britt",
@@ -685,7 +701,7 @@
       ],
       "distinction": "Top Chef S21 winner",
       "source": "https://www.bravotv.com/the-daily-dish/who-got-eliminated-top-chef-season-21",
-      "note": "Garcia is developing Only Goods. A permanent restaurant location has yet to be confirmed.",
+      "note": "Only Goods has announced a preview dinner in New York. Check the ticket for the host address.",
       "featured": false,
       "results": [
         {
@@ -694,7 +710,11 @@
           "source": "https://www.bravotv.com/the-daily-dish/who-got-eliminated-top-chef-season-21"
         }
       ],
-      "instagram": "chef.dannygarcia"
+      "instagram": "chef.dannygarcia",
+      "review": {
+        "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "dan-jacobs",
@@ -810,7 +830,7 @@
       ],
       "distinction": "24 in 24 inaugural winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "",
+      "note": "Vigneron co-founded Malibu Food & Wine. Check the festival schedule for individual appearances.",
       "featured": false,
       "results": [
         {
@@ -824,7 +844,11 @@
           "source": "https://en.wikipedia.org/wiki/Top_Chef#Seasons"
         }
       ],
-      "instagram": "marcelvigneron"
+      "instagram": "marcelvigneron",
+      "review": {
+        "source": "https://www.malibufoodandwine.com/founders",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "shirley",
@@ -858,7 +882,11 @@
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "Nguyen hosts the Đặc Biệt Supper Club at a private New Orleans studio. Members can request reservations. Check the club page for membership updates.",
       "featured": false,
-      "instagram": "chefnininguyen"
+      "instagram": "chefnininguyen",
+      "review": {
+        "source": "https://chefnininguyen.com/dacbietsupperclub",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "joe-sasto",
@@ -869,9 +897,13 @@
       ],
       "distinction": "Television competition veteran",
       "source": "https://www.joesasto.com/about",
-      "note": "Sasto works on menu development and consulting. No current public dining room has been confirmed.",
+      "note": "Sasto takes inquiries for private dinners. Check the events calendar for public tastings.",
       "featured": false,
-      "instagram": "chef.joe.sasto"
+      "instagram": "chef.joe.sasto",
+      "review": {
+        "source": "https://www.joesasto.com/privateevents",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "lee-anne",
@@ -1095,7 +1127,7 @@
       ],
       "distinction": "Top Chef S18 winner",
       "source": "https://www.gabeerales.com/about",
-      "note": "",
+      "note": "Rosso at Pearl in San Antonio is targeting early 2027. An opening date is still pending.",
       "featured": false,
       "results": [
         {
@@ -1104,7 +1136,11 @@
           "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
         }
       ],
-      "instagram": "g_erales"
+      "instagram": "g_erales",
+      "review": {
+        "source": "https://www.visitsanantonio.com/media/media-kit/whats-new-in-san-antonio/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "tiffany-derry",
@@ -1196,9 +1232,13 @@
       ],
       "distinction": "Chef and hospitality entrepreneur",
       "source": "https://www.chefadamsobel.com/about",
-      "note": "Sobel founded Aether Group.",
+      "note": "Sobel founded Aether Group. His opening projects are listed separately from ongoing kitchen roles.",
       "featured": false,
-      "instagram": "asobel"
+      "instagram": "asobel",
+      "review": {
+        "source": "https://aethergroup.net/meet-the-chef/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "kaleena",
@@ -1252,9 +1292,13 @@
       ],
       "distinction": "Food Network competitor",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
-      "note": "",
+      "note": "Ferguson sold the Superhero Chefs brand in 2023. Check the host for any guest appearances.",
       "featured": false,
-      "instagram": "superchef_23"
+      "instagram": "superchef_23",
+      "review": {
+        "source": "https://communitiesu.org/blog/2024/12/04/road-to-super-brand/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "madison",
@@ -1265,7 +1309,7 @@
       ],
       "distinction": "Food Network competitor",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-30",
-      "note": "Cowan’s work includes private dining and consulting. No public dining room has been confirmed.",
+      "note": "Cowan offers private dining and culinary consulting. No regular public service was confirmed.",
       "featured": false,
       "results": [
         {
@@ -1274,7 +1318,11 @@
           "source": "https://www.eater.com/2010/9/29/6717227/madison-cowan-wins-chopped-champions"
         }
       ],
-      "instagram": "madisoncowaninnit"
+      "instagram": "madisoncowaninnit",
+      "review": {
+        "source": "https://www.madisoncowan.com/?page_id=2",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "elizabeth",
@@ -1284,9 +1332,13 @@
       ],
       "distinction": "Competition chef",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
-      "note": "",
+      "note": "Falkner’s recent festival biography highlights her T’MARO spirits project. No permanent dining room was confirmed.",
       "featured": false,
-      "instagram": "cheffalkner"
+      "instagram": "cheffalkner",
+      "review": {
+        "source": "https://www.pebblebeachfoodandwine.com/chef/elizabeth-falkner/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "leah",
@@ -1473,9 +1525,13 @@
       ],
       "distinction": "Iron Chef America",
       "source": "https://www.foodnetwork.com/shows/iron-chef-america",
-      "note": "",
+      "note": "Zakarian is developing the flagship restaurant at the Central Hotel in St. Petersburg, Florida. Opening details are pending.",
       "featured": false,
-      "instagram": "geoffreyzakarian"
+      "instagram": "geoffreyzakarian",
+      "review": {
+        "source": "https://tampamagazines.com/geoffrey-zakarian/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "forgione",
@@ -1692,7 +1748,11 @@
       "source": "https://chefmattpeters.com/",
       "note": "His Austin lounge Prélude closed. No new permanent venue has been confirmed.",
       "featured": false,
-      "instagram": "chefmattpeters"
+      "instagram": "chefmattpeters",
+      "review": {
+        "source": "https://austin.eater.com/venue/104834/prelude-austin",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "philip-tessier",
@@ -1748,7 +1808,11 @@
       "source": "https://www.pressherald.com/2026/05/14/maine-chef-wins-1m-grand-prize-on-cooking-competition-show-2/",
       "note": "Her former Maine restaurants are closed. A new public dining location has yet to be confirmed.",
       "featured": false,
-      "instagram": "carastadler"
+      "instagram": "carastadler",
+      "review": {
+        "source": "https://spectrumlocalnews.com/me/maine/human-interest/2026/05/19/maine-celebrity-chef-cara-stadler-looks-to-the-future",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "christine-ha",
@@ -1976,7 +2040,7 @@
       ],
       "distinction": "Hell’s Kitchen S1 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Cooking instruction and knife making are among Wray’s projects. No current public dining room confirmed.",
+      "note": "Wray’s projects include knife making and cooking classes. No public restaurant was confirmed.",
       "featured": false,
       "results": [
         {
@@ -1984,7 +2048,11 @@
           "season": 1,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "heather-west",
@@ -1994,7 +2062,7 @@
       ],
       "distinction": "Hell’s Kitchen S2 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "No current restaurant confirmed in this review.",
+      "note": "West left Ciao Baby in Commack. No current public kitchen was confirmed.",
       "featured": false,
       "results": [
         {
@@ -2002,7 +2070,11 @@
           "season": 2,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://patch.com/new-york/commack/hells-kitchen-chef-leaving-commacks-ciao-baby",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "rock-harper",
@@ -2030,7 +2102,7 @@
       ],
       "distinction": "Hell’s Kitchen S4 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Private dining and wine country events. Check with the host for public dates.",
+      "note": "Machamer has hosted wine dinners in Napa Valley. Check winery calendars for individual dates.",
       "featured": false,
       "results": [
         {
@@ -2038,7 +2110,11 @@
           "season": 4,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.napavalley.com/event/winemaker-dinner-at-beringer-vineyards/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "danny-veltri",
@@ -2048,7 +2124,7 @@
       ],
       "distinction": "Hell’s Kitchen S5 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "A previous restaurant role has not been confirmed as current.",
+      "note": "Salt Life Food Shack was a previous lead. A current role at a specific Florida location remains unconfirmed.",
       "featured": false,
       "results": [
         {
@@ -2056,7 +2132,11 @@
           "season": 5,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "dave-levey",
@@ -2066,7 +2146,7 @@
       ],
       "distinction": "Hell’s Kitchen S6 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Previously cooked at Araxi in Whistler. No current public restaurant confirmed.",
+      "note": "Levey previously cooked at Araxi in Whistler. The New Jersey barbecue lead dates to 2024.",
       "featured": false,
       "results": [
         {
@@ -2074,7 +2154,11 @@
           "season": 6,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "holli-ugalde",
@@ -2084,7 +2168,7 @@
       ],
       "distinction": "Hell’s Kitchen S7 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "No current restaurant confirmed in this review.",
+      "note": "Ugalde has worked in organic farming. No current public restaurant was confirmed.",
       "featured": false,
       "results": [
         {
@@ -2092,7 +2176,11 @@
           "season": 7,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "nona-johnson",
@@ -2120,7 +2208,7 @@
       ],
       "distinction": "Hell’s Kitchen S9 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Past coverage of Salt7 does not establish a current role.",
+      "note": "",
       "featured": false,
       "results": [
         {
@@ -2138,7 +2226,7 @@
       ],
       "distinction": "Hell’s Kitchen S10 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Previously led kitchens for Gordon Ramsay. No current branch confirmed.",
+      "note": "Wilson launched a hospitality consulting firm after her work with Gordon Ramsay. Festival appearances are occasional.",
       "featured": false,
       "results": [
         {
@@ -2146,7 +2234,11 @@
           "season": 10,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.okanaresort.com/blog/hells-kitchen-champion-christina-wilson-to-headline-okanafest/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "janel-witt",
@@ -2156,7 +2248,7 @@
       ],
       "distinction": "Hell’s Kitchen S11 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Witt has worked in restaurant consulting. No current dining room confirmed.",
+      "note": "Witt formerly led Corner Table in Houston. No current public kitchen was confirmed.",
       "featured": false,
       "results": [
         {
@@ -2164,7 +2256,11 @@
           "season": 11,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.houstonchefchallenge.com/chef/janel-witt/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "scott-commings",
@@ -2192,7 +2288,7 @@
       ],
       "distinction": "Hell’s Kitchen S13 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Private catering. No public dining room confirmed.",
+      "note": "McCutchen’s Entertaining with Chef Tasha Mac offers private catering.",
       "featured": false,
       "results": [
         {
@@ -2200,7 +2296,11 @@
           "season": 13,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "meghan-gill",
@@ -2210,7 +2310,7 @@
       ],
       "distinction": "Hell’s Kitchen S14 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Known for private golf club dining. No public restaurant confirmed.",
+      "note": "Gill has led culinary work at Dormie Network golf clubs. Check with the club about guest access.",
       "featured": false,
       "results": [
         {
@@ -2218,7 +2318,11 @@
           "season": 14,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.dormienetwork.com/news/chef-spotlight-seven-questions-with-chef-meghan-gill",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "ariel-malone",
@@ -2228,7 +2332,7 @@
       ],
       "distinction": "Hell’s Kitchen S15 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "No current public dining room confirmed.",
+      "note": "Malone left BLT Steak in Las Vegas. No current public restaurant was confirmed.",
       "featured": false,
       "results": [
         {
@@ -2236,7 +2340,11 @@
           "season": 15,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "kimberly-ann-ryan",
@@ -2246,7 +2354,7 @@
       ],
       "distinction": "Hell’s Kitchen S16 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "No current restaurant confirmed in this review.",
+      "note": "Ryan has worked as an event chef in Traverse City. A permanent restaurant role remains unconfirmed.",
       "featured": false,
       "results": [
         {
@@ -2254,7 +2362,11 @@
           "season": 16,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "michelle-tribble",
@@ -2264,7 +2376,7 @@
       ],
       "distinction": "Hell’s Kitchen S17 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Her Las Vegas head chef role ended in 2020.",
+      "note": "Tribble’s head chef role at Hell’s Kitchen in Las Vegas has ended.",
       "featured": false,
       "results": [
         {
@@ -2272,7 +2384,11 @@
           "season": 17,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "ariel-fox",
@@ -2282,7 +2398,7 @@
       ],
       "distinction": "Hell’s Kitchen S18 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "A corporate culinary role does not establish a current kitchen at a specific location.",
+      "note": "Del Frisco’s credits Ariel Fox with developing its Double Eagle menu. Local chefs run each kitchen.",
       "featured": false,
       "results": [
         {
@@ -2290,7 +2406,11 @@
           "season": 18,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.delfriscos.com/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "kori-sutton",
@@ -2300,7 +2420,7 @@
       ],
       "distinction": "Hell’s Kitchen S19 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "The Lake Tahoe role was announced after her win. Her current affiliation needs confirmation.",
+      "note": "Sutton has described her work as a private chef in Beverly Hills. A regular public restaurant role is unconfirmed.",
       "featured": false,
       "results": [
         {
@@ -2308,7 +2428,11 @@
           "season": 19,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://voyagela.com/interview/conversations-kori-sutton/",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "trenton-garvey",
@@ -2354,7 +2478,7 @@
       ],
       "distinction": "Hell’s Kitchen S22 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Private club work and guest appearances. No permanent public dining room confirmed.",
+      "note": "O’Sullivan has cooked at Solstice at The Country Club at Mirasol. Check membership and guest rules before planning a visit.",
       "featured": false,
       "results": [
         {
@@ -2362,7 +2486,11 @@
           "season": 22,
           "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.linkedin.com/posts/ccatmirasol_mirasolpride-activity-7433263139212800000-fV-T",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "kyle-timpson",
@@ -2390,7 +2518,7 @@
       ],
       "distinction": "Hell’s Kitchen S24 winner",
       "source": "https://neon.reviewjournal.com/?p=3328338",
-      "note": "Foxwoods was the prize location. A current assignment there has not been independently confirmed.",
+      "note": "Parker won the Foxwoods position. The resort has yet to confirm her current assignment on its dining page.",
       "featured": false,
       "results": [
         {
@@ -2398,7 +2526,11 @@
           "season": 24,
           "source": "https://neon.reviewjournal.com/?p=3328338"
         }
-      ]
+      ],
+      "review": {
+        "source": "https://www.ctinsider.com/entertainment/article/ellie-parker-hells-kitchen-winner-foxwoods-21337594.php",
+        "reviewed_on": "2026-12-30"
+      }
     },
     {
       "id": "rick-bayless",
@@ -8437,6 +8569,255 @@
       "city": "New York",
       "state": "NY",
       "source": "https://ny.eater.com/2020/3/25/21193746/floyd-cardoz-chef-dies-covid-19"
+    },
+    {
+      "id": "buccaneer",
+      "name": "Buccaneer Waterfront Bar & Grill",
+      "city": "Palm Beach Shores",
+      "state": "FL",
+      "source": "https://www.buccgrill.com/",
+      "location": {
+        "address": "142 Lake Dr, Palm Beach Shores, FL 33404",
+        "source": "https://www.buccgrill.com/",
+        "latitude": 26.779078,
+        "longitude": -80.039163,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/buccaneer-bar-and-grill-riviera-beach",
+        "source": "https://www.buccgrill.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.buccgrill.com/menu",
+        "price_source": "https://www.opentable.com/r/buccaneer-bar-and-grill-riviera-beach",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Seafood",
+          "American",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch"
+        ]
+      }
+    },
+    {
+      "id": "circa69",
+      "name": "Circa69",
+      "city": "Jensen Beach",
+      "state": "FL",
+      "source": "https://www.circa69jbc.com/about",
+      "location": {
+        "address": "3750 NE Indian River Dr, Jensen Beach, FL 34957",
+        "source": "https://www.opentable.com/r/circa69-bar-and-grill-jensen-beach",
+        "latitude": 27.250187,
+        "longitude": -80.227853,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/circa69-bar-and-grill-jensen-beach",
+        "source": "https://www.circa69jbc.com/reservations",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.circa69jbc.com/menu",
+        "price_source": "https://www.opentable.com/r/circa69-bar-and-grill-jensen-beach",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      }
+    },
+    {
+      "id": "del-houston",
+      "name": "Del Frisco’s Double Eagle Steakhouse",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-houston-tx/",
+      "location": {
+        "address": "5061 Westheimer Rd, Suite 8060, Houston, TX 77056",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-houston-tx/",
+        "latitude": 29.740678,
+        "longitude": -95.461901,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/18298",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-houston-tx/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-houston-tx/",
+        "price_source": "https://www.opentable.com/restaurant/profile/18298",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Start with the jumbo lump crab cake with Cajun lobster cream at the Galleria location.",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-houston-tx/",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "del-nyc",
+      "name": "Del Frisco’s Double Eagle Steakhouse",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-new-york-ny/",
+      "location": {
+        "address": "1221 Ave of the Americas, New York, NY 10020",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-new-york-ny/",
+        "latitude": 40.758775,
+        "longitude": -73.981333,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/42265",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-new-york-ny/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-new-york-ny/",
+        "price_source": "https://www.opentable.com/restaurant/profile/42265",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for filet mignon bánh mì sliders with pickled cucumber and spicy mayonnaise on the Midtown menu.",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-new-york-ny/",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "del-fort-worth",
+      "name": "Del Frisco’s Double Eagle Steakhouse",
+      "city": "Fort Worth",
+      "state": "TX",
+      "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-fort-worth-tx/",
+      "location": {
+        "address": "812 Main St, Fort Worth, TX 76102",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-fort-worth-tx/",
+        "latitude": 32.752532,
+        "longitude": -97.32989,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/del-friscos-double-eagle-steak-house-ft-worth-fort-worth",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-fort-worth-tx/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-fort-worth-tx/",
+        "price_source": "https://www.opentable.com/r/del-friscos-double-eagle-steak-house-ft-worth-fort-worth",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      }
+    },
+    {
+      "id": "central-stpete",
+      "name": "Central Hotel flagship restaurant",
+      "city": "St. Petersburg",
+      "state": "FL",
+      "source": "https://stpetecatalyst.com/celebrity-chef-to-give-st-pete-a-taste-of-fame/"
+    },
+    {
+      "id": "ciao-baby",
+      "name": "Ciao Baby",
+      "city": "Commack",
+      "state": "NY",
+      "source": "https://patch.com/new-york/commack/hells-kitchen-chef-leaving-commacks-ciao-baby"
+    },
+    {
+      "id": "vince-carters",
+      "name": "Vince Carter’s Restaurant",
+      "city": "Daytona Beach",
+      "state": "FL",
+      "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564"
+    },
+    {
+      "id": "ramsay-steak-vegas",
+      "name": "Gordon Ramsay Steak",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://vegas.eater.com/2014/7/25/6181065/who-won-a-job-at-gordon-ramsay-pub-on-hells-kitchen"
+    },
+    {
+      "id": "burgr-vegas",
+      "name": "Gordon Ramsay BurGR",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.fb101.com/gordon-ramsay-burgr-welcomes-new-executive-chef"
+    },
+    {
+      "id": "corner-table",
+      "name": "Corner Table",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://www.houstonchefchallenge.com/chef/janel-witt/"
+    },
+    {
+      "id": "ramsay-pub-ac",
+      "name": "Gordon Ramsay Pub & Grill",
+      "city": "Atlantic City",
+      "state": "NJ",
+      "source": "https://www.gordonramsayrestaurants.com/news-and-press/gordon-ramsay-pub-and-grill-opens-in-atlantic-city/"
+    },
+    {
+      "id": "blt-vegas",
+      "name": "BLT Steak",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak"
+    },
+    {
+      "id": "main-st-provisions",
+      "name": "Main St. Provisions",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://podcasts.apple.com/us/podcast/main-st-provisions-new-chef/id1573608650?i=1000765336915"
     }
   ],
   "affiliations": [
@@ -10619,6 +11000,156 @@
       "note": "Closed in 2010.",
       "event_date": "2010",
       "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "paul-niedermann",
+      "venue_id": "buccaneer",
+      "role": "Executive chef",
+      "source": "https://www.buccgrill.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "paul-niedermann",
+      "venue_id": "circa69",
+      "role": "Culinary lead",
+      "source": "https://www.circa69jbc.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "ariel-fox",
+      "venue_id": "del-houston",
+      "role": "Menu development across the brand",
+      "source": "https://www.delfriscos.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "ariel-fox",
+      "venue_id": "del-nyc",
+      "role": "Menu development across the brand",
+      "source": "https://www.delfriscos.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "ariel-fox",
+      "venue_id": "del-fort-worth",
+      "role": "Menu development across the brand",
+      "source": "https://www.delfriscos.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "geoffrey",
+      "venue_id": "central-stpete",
+      "role": "Culinary lead",
+      "source": "https://tampamagazines.com/geoffrey-zakarian/",
+      "status": "planned",
+      "note": "Working description. The restaurant name and opening date remain unconfirmed.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "heather-west",
+      "venue_id": "ciao-baby",
+      "role": "Executive chef",
+      "source": "https://patch.com/new-york/commack/hells-kitchen-chef-leaving-commacks-ciao-baby",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "danny-veltri",
+      "venue_id": "vince-carters",
+      "role": "Executive chef",
+      "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "christina-wilson",
+      "venue_id": "ramsay-steak-vegas",
+      "role": "Chef at Paris Las Vegas",
+      "source": "https://vegas.eater.com/2014/7/25/6181065/who-won-a-job-at-gordon-ramsay-pub-on-hells-kitchen",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "christina-wilson",
+      "venue_id": "burgr-vegas",
+      "role": "Executive chef",
+      "source": "https://www.fb101.com/gordon-ramsay-burgr-welcomes-new-executive-chef",
+      "status": "former",
+      "note": "Planet Hollywood Resort.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "janel-witt",
+      "venue_id": "corner-table",
+      "role": "Executive chef",
+      "source": "https://www.houstonchefchallenge.com/chef/janel-witt/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "la-tasha-mccutchen",
+      "venue_id": "ramsay-pub-ac",
+      "role": "Opening head restaurant chef",
+      "source": "https://www.gordonramsayrestaurants.com/news-and-press/gordon-ramsay-pub-and-grill-opens-in-atlantic-city/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "ariel-malone",
+      "venue_id": "blt-vegas",
+      "role": "Head chef",
+      "source": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "ellie-parker",
+      "venue_id": "main-st-provisions",
+      "role": "Executive chef",
+      "source": "https://www.mainstprovisions.com/post/_news",
+      "status": "former",
+      "note": "The restaurant introduced a new executive chef in 2026.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "michelle-tribble",
+      "venue_id": "hell",
+      "role": "Head chef",
+      "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
+      "status": "former",
+      "note": "Caesars Palace.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
     }
   ],
   "portraits": {
@@ -11158,6 +11689,51 @@
       "changes": "David Viana demonstrating plating during the USO Celebrity Chef Tour in 2019. Cropped on directory cards.",
       "title": "Top Chefs discovered at DFAC",
       "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+    },
+    "rick-bayless": {
+      "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_in_2010.jpg",
+      "credit": "Ben Collins-Sussman",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Rick_Bayless_in_2010.jpg/500px-Rick_Bayless_in_2010.jpg",
+      "title": "Rick Bayless in 2010.jpg",
+      "changes": "Cropped to fit on directory cards. Full image on profile."
+    },
+    "floyd-cardoz": {
+      "source": "https://commons.wikimedia.org/wiki/File:Floyd_Cardoz_demonstrating_Indian_cuisine_(cropped).jpg",
+      "credit": "Gary Stevens",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Floyd_Cardoz_demonstrating_Indian_cuisine_%28cropped%29.jpg/500px-Floyd_Cardoz_demonstrating_Indian_cuisine_%28cropped%29.jpg",
+      "title": "Floyd Cardoz demonstrating Indian cuisine (cropped).jpg",
+      "changes": "Directory thumbnail cropped and brightened. Profile shows the Commons crop."
+    },
+    "rock-harper": {
+      "source": "https://commons.wikimedia.org/wiki/File:Rock_Harper_2023.jpg",
+      "credit": "Darise28",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rock_Harper_2023.jpg/500px-Rock_Harper_2023.jpg",
+      "title": "Rock Harper 2023.jpg",
+      "changes": "Directory thumbnail cropped toward the face under CC BY-SA 4.0. Full image on profile."
+    },
+    "christina-wilson": {
+      "source": "https://commons.wikimedia.org/wiki/File:Christina_Wilson_at_HK_Vegas_07202021_by_David_Lambert_copyright2021.jpg",
+      "credit": "David Lambert",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Christina_Wilson_at_HK_Vegas_07202021_by_David_Lambert_copyright2021.jpg/500px-Christina_Wilson_at_HK_Vegas_07202021_by_David_Lambert_copyright2021.jpg",
+      "title": "Christina Wilson at HK Vegas 07202021 by David Lambert copyright2021.jpg",
+      "changes": "Cropped on directory cards under CC BY-SA 4.0. Full image on profile."
+    },
+    "alex-stupak": {
+      "url": "https://live.staticflickr.com/3129/3222881068_9f7e8ebd35_z.jpg",
+      "source": "https://www.flickr.com/photos/27454212@N00/3222881068/",
+      "credit": "Kent Wang",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Alex Stupak",
+      "changes": "Directory thumbnail cropped and brightened under CC BY-SA 2.0. Full image on profile."
     }
   },
   "additional_portraits": {
@@ -11200,6 +11776,33 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "Kevin Gillespie, left, and Richard Blais giving a cooking demonstration in Atlanta. Shown in full.",
       "full_frame": true
+    },
+    "rick-bayless": {
+      "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_@_Google_Chicago_03.jpg",
+      "credit": "Ben Collins-Sussman",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rick_Bayless_%40_Google_Chicago_03.jpg/500px-Rick_Bayless_%40_Google_Chicago_03.jpg",
+      "title": "Rick Bayless @ Google Chicago 03.jpg",
+      "changes": "Resized for display."
+    },
+    "rock-harper": {
+      "url": "https://live.staticflickr.com/7162/6477238595_900f916ac1_z.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/6477238595/",
+      "credit": "DC Central Kitchen",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "chefrock1282011-2",
+      "changes": "Resized for display."
+    },
+    "floyd-cardoz": {
+      "url": "https://live.staticflickr.com/7296/8735339579_3fab0cce4a_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8735339579/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Floyd Cardoz",
+      "changes": "Resized for display."
     }
   },
   "photo_pages": {
@@ -11255,8 +11858,31 @@
     "ken": "https://www.starchefs.com/profiles/ken-oringer",
     "meg-bickford": "https://www.starchefs.com/on-the-ground/meg-bickford",
     "cory-bahr": "https://www.parishrestaurant.com/about",
-    "alex-stupak": "https://www.empellon.com/alex-stupak/",
-    "ryan-prewitt": "https://www.southernsmoke.org/chef/ryan-prewitt/"
+    "ryan-prewitt": "https://www.southernsmoke.org/chef/ryan-prewitt/",
+    "douglas-keane": "https://www.cyrusrestaurant.com/meet-our-team",
+    "kyle-timpson": "https://foxwoods.com/dining/hells-kitchen",
+    "trenton-garvey": "https://cheftrenton.com/",
+    "christina-machamer": "https://www.celebratejacques.org/chef/christina-machamer/",
+    "scott-commings": "https://www.thedailybreadlv.com/about-us",
+    "kori-sutton": "https://voyagela.com/interview/conversations-kori-sutton/",
+    "ryan-osullivan": "https://www.ballymaloefestivaloffood.com/speaker/ryan-osullivan",
+    "janel-witt": "https://www.houstonchefchallenge.com/chef/janel-witt/",
+    "ellie-parker": "https://www.ctinsider.com/entertainment/article/ellie-parker-hells-kitchen-winner-foxwoods-21337594.php",
+    "paul-niedermann": "https://www.wflx.com/2026/02/13/hells-kitchen-winner-brings-award-winning-cuisine-palm-beach-shores/?outputType=amp",
+    "michelle-tribble": "https://entertainmentnow.com/food-tv/michelle-tribble-hells-kitchen-journey-season-25-premiere-date/",
+    "ariel-malone": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
+    "heather-west": "https://www.dexerto.com/reality-tv/heather-west-won-hells-kitchen-season-2-where-is-she-now-2363748/",
+    "dave-levey": "https://www.dexerto.com/reality-tv/dave-levey-won-hells-kitchen-season-6-where-is-he-now-2367347/",
+    "holli-ugalde": "https://miami.eater.com/2011/5/26/6678575/hells-kitchen-champ-on-ramsay-ft-lauderdale-reality-food-tv",
+    "michael-wray": "https://www.dexerto.com/reality-tv/michael-wray-won-hells-kitchen-season-1-where-is-he-now-2363310/",
+    "danny-veltri": "https://www.dexerto.com/reality-tv/danny-veltri-won-hells-kitchen-season-5-where-is-he-now-2367343/",
+    "kimberly-ann-ryan": "https://vegas.eater.com/2017/2/3/14494884/hells-kitchen-winner-yardbird",
+    "darnell": "https://www.wave3.com/story/34733524/superchefs-owner-returns-to-food-network-competition-show/",
+    "nona-johnson": "https://diggwinnett.com/small-business-spotlight-the-local-peach/",
+    "la-tasha-mccutchen": "https://www.wmbfnews.com/story/27714506/lake-city-woman-wins-season-13-of-hells-kitchen/",
+    "meghan-gill": "https://www.mashed.com/592319/hells-kitchen-winner-meghan-gill-tells-all-about-the-show-exclusive-interview/",
+    "ariel-fox": "https://www.mashed.com/889705/hells-kitchen-winner-ariel-fox-talks-judging-competitions-her-new-book-and-more-exclusive-interview/",
+    "alex-belew": "https://www.mashed.com/1195516/whats-next-for-alex-belew-after-conquering-hells-kitchen-exclusive-interview/"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -11538,6 +12164,14 @@
     "Mashantucket, CT": [
       899.04,
       190.79
+    ],
+    "Palm Beach Shores, FL": [
+      822.12,
+      549.47
+    ],
+    "Jensen Beach, FL": [
+      816.23,
+      539.79
     ]
   },
   "news": [
