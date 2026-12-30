@@ -527,6 +527,144 @@ nav .eyebrow{margin-left:auto}
  .bar{grid-template-columns:repeat(6,minmax(0,1fr))}
 }
 
+/* City illustrations use the same palette on the directory and the city page. */
+#guideLinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+.on-map #guideLinks,.on-guide .hero{display:none}
+#guideLinks a,.guide-banner{
+  display:flex;justify-content:space-between;align-items:center;overflow:hidden;
+  background:linear-gradient(107deg,#e2ebdb,#c6d9cd);color:#203c31;border-radius:15px
+}
+#guideLinks a[href="#guide/new-orleans"],#guideHub[data-city-guide="new-orleans"] .guide-banner{
+  background:linear-gradient(110deg,#f5e8d1,#ecd1b5)
+}
+#guideLinks a{padding:0 10px 0 24px;font:clamp(22px,2.2vw,32px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
+#guideLinks b{font:20px system-ui}
+#guideLinks small,.guide-kicker,.guide-date small{
+  display:block;text-transform:uppercase;font:750 10px/1.4 system-ui;letter-spacing:2px;margin-bottom:5px
+}
+#guideLinks small,.guide-kicker{color:#5e5132}
+.skyline{display:block;width:47%;flex:none}
+#guideLinks .skyline{max-height:106px;margin:6px 0}
+.on-guide header{padding-bottom:14px}
+.on-guide header nav{border:none;padding-bottom:0}
+#guideHub{color:var(--green);padding-top:10px}
+.guide-top,.guide-tools,#guideTabs,.guide-calendar,.guide-actions,.guide-filters,#guideShare{
+  display:flex;align-items:center;gap:10px
+}
+.guide-top,.guide-tools{justify-content:space-between}
+.guide-top a,#guideTabs a,.guide-calendar a,#guideHub button:not(.trip-add){
+  display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:14px;font-weight:650
+}
+.guide-top a:hover,.guide-calendar a:hover,.guide-chefs a:hover{text-decoration:underline}
+.guide-banner{padding:14px 3% 14px 4%;gap:16px}
+.guide-banner h1{font:normal clamp(48px,6vw,78px)/1.05 Georgia,serif;margin:6px 0 10px}
+.guide-banner p{font-size:16px;line-height:1.5;max-width:48ch}
+.guide-banner .skyline{max-height:226px}
+.guide-tools{border-bottom:1px solid #d6d4c8;margin:14px 0}
+#guideTabs{gap:clamp(14px,3vw,38px)}
+#guideTabs a{gap:7px;padding:10px 0 13px;font-size:16px;border-bottom:3px solid transparent;color:#60675d}
+#guideTabs a[aria-current],#guideTabs a:hover{color:var(--green);border-color:var(--green)}
+#guideTabs span:not(:empty){font:650 12px system-ui;padding:3px 7px;border-radius:20px;background:#e3e6d9}
+#guideHub button:not(.trip-add){background:none;color:#375942;border:0;padding:0 5px;cursor:pointer}
+#shareGuide,#guideReset{text-decoration:underline!important;text-underline-offset:3px}
+#guideShare{flex-wrap:wrap;margin-bottom:14px;font-size:13px}
+#guideShare input{min-width:180px;flex:1}
+#guideHub select{font-size:14px;min-width:0;min-height:44px;width:100%}
+.guide-filters select{max-width:226px}
+#guideCount:not(:empty),.guide-caption{font-size:13px;color:#626954;margin:10px 0 16px}
+.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.guide-table,.guide-event{
+  background:#fffdf9;border:1px solid var(--line);padding:20px;border-radius:13px;
+  box-shadow:0 4px 12px #293c2b04;min-width:0;overflow-wrap:anywhere
+}
+.guide-table{display:grid;gap:12px;align-content:start}
+.guide-grid .guide-table{grid-template-rows:subgrid;grid-row:span 4}
+.guide-table h2,.guide-event h2{font:normal 26px/1.15 Georgia,serif;letter-spacing:-.4px}
+.guide-chefs,.guide-address,.guide-table p,.guide-event p{font-size:14px;margin:0;color:#50594e}
+.guide-chefs{margin:5px 0;color:#355b42;font-weight:600}
+.guide-chefs a,.guide-address a{text-underline-offset:3px}
+.guide-honors{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.guide-address{font-size:13px;padding-top:10px;border-top:1px solid var(--line)}
+.guide-address div{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:3px}
+.guide-address a,.guide-caption a,.guide-table p a{color:#385d46;font-size:13px}
+#guideHub :is(.trip-add,.reserve-link){min-height:40px;padding-inline:16px}
+.guide-map{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:16px;align-items:start}
+.guide-map iframe{display:block;border:none;border-radius:12px;background:#d8e1d3;width:100%;height:clamp(330px,48vh,520px);margin-top:10px}
+.guide-map .guide-table{gap:20px}
+.guide-calendar{justify-content:flex-end;margin-top:-10px}
+.guide-event{display:grid;grid-template-columns:145px 1fr auto;gap:18px;margin:0 0 12px}
+.guide-event p{margin:6px 0}
+.guide-date{font-weight:700;color:#855335}
+.guide-date small{margin-top:5px;letter-spacing:1px}
+.guide-actions{flex-wrap:wrap;justify-content:flex-end}
+.guide-actions .source{font-size:14px}
+@media(max-width:1000px){
+ .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .guide-event{grid-template-columns:120px 1fr}
+ .guide-actions{grid-column:2;justify-content:start}
+ #guideLinks a{padding-left:16px}
+}
+@media(max-width:760px){
+ #guideLinks{gap:7px;margin:10px 0 14px}
+ #guideLinks a{font-size:clamp(17px,4.7vw,22px);padding:9px 0 9px 10px;position:relative}
+ #guideLinks .skyline{width:35%;margin:0}
+ #guideLinks small{font-size:9px;letter-spacing:1.4px;margin-bottom:2px}
+ #guideLinks b{font-size:15px}
+ .guide-top a,#guideHub button:not(.trip-add){font-size:13px}
+ .guide-banner{padding:18px 20px 12px;display:block;position:relative}
+ .guide-banner h1{font-size:clamp(35px,8vw,46px);margin:4px 0 8px}
+ .guide-banner p{font-size:14px;max-width:54%}
+ .guide-banner .skyline{position:absolute;right:-3%;bottom:10%;width:49%}
+ .guide-tools{gap:8px;margin:7px 0 12px}
+ #guideTabs{gap:15px}
+ #guideTabs a{font-size:14px;gap:4px;padding:8px 0}
+ .guide-filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}
+ #guideHub select{font-size:16px;padding-inline:7px;max-width:none}
+ #guideReset{justify-content:center}
+ #guideCount:not(:empty){font-size:12px;margin:8px 0 12px}
+ .guide-table,.guide-event{padding:16px}
+ .guide-table h2,.guide-event h2{font-size:24px}
+ #guideHub :is(.trip-add,.reserve-link),.guide-address a,.guide-actions a{display:inline-flex;align-items:center;min-height:44px}
+ .guide-address div{margin:0}
+ .guide-map{display:block}
+ .guide-map iframe{height:clamp(210px,32vh,330px)}
+ .guide-calendar{margin:0}
+ .guide-event{display:block}
+ .guide-date,.guide-date small{display:inline-block;margin:0 8px 7px 0}
+ .guide-date small{margin-left:10px}
+}
+@media(max-width:640px){
+ .guide-grid{grid-template-columns:minmax(0,1fr)}
+ .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
+ #guideLinks .skyline{display:none}
+ #guideLinks a{padding:9px 7px 10px 11px}
+}
+@media(max-width:480px){
+ .guide-banner{padding:16px 15px 12px}
+ .guide-banner p{max-width:100%;font-size:13px}
+ .guide-banner .skyline{position:static;width:74%;max-height:85px;margin:4px auto -6px}
+ #guideTabs{gap:12px}
+ #guideTabs a{font-size:13px}
+ #guideHub #shareGuide{font-size:12px;padding:0}
+ #guideTabs span:not(:empty){padding:2px 5px;font-size:11px}
+}
+@media(max-width:380px){
+ .guide-filters{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+ #guideTabs span{display:none}
+ #guideTabs{gap:10px}
+ #guideLinks b{font-size:12px}
+}
+@media(max-width:760px) and (max-height:730px){
+ body header{padding-block:5px 9px}
+ .hero{padding-top:5px;gap:3px}
+ .hero h1{font-size:30px}
+ #directory .switch{padding-block:5px}
+ .news-row{padding-block:3px 6px;gap:2px}
+ #guideLinks{margin-block:6px 9px}
+ #guideLinks a{padding-block:6px}
+}
+
 .dining-actions{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;flex-basis:100%}
 .reserve-link{display:inline-flex;align-items:center;justify-content:center;min-height:35px;padding:6px 13px;border-radius:22px;background:var(--green);color:#fffdf8;font-size:13px;font-weight:600;text-decoration:none}
 .reserve-link:hover{background:#385d46}
@@ -541,14 +679,16 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.18</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.19</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
 <div class="schedule-bar"><a href="#events" class="event-open">
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18m-14 5h3m3 0h3"/></svg>Events calendar →</a>
-<details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></div></section><section class="discover"><a href="#map" class="open-map">
+<details id="schedule"><summary>Upcoming events &amp; pop-ups</summary><ul id="appearances" class="appearances"></ul></details></div></section>
+<section id="guideLinks" aria-label="City guides"></section>
+<section class="discover"><a href="#map" class="open-map">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg>Explore map</a><h2>Find your next table</h2><p>Explore destinations with source-listed chef affiliations.</p><div class="destinations" id="destinations" aria-label="Popular destinations"></div></section><div class="bar"><div class="search"><input id="q" type="search" placeholder="Search chefs, restaurants, places…" aria-label="Search directory"></div><button type="button" id="mapFilters" aria-expanded="false" aria-controls="state city showFilter booking cuisine price experience sort status">Filters</button><select id="showFilter" aria-label="Show or chef category"></select>
 <select id="state" aria-label="Filter by state"><option value="">All states</option></select><select id="city" aria-label="Filter by city"><option value="">All cities</option></select><select id="booking" aria-label="Reservation links"><option value="">All booking options</option><option value="any">With booking links</option></select><select id="cuisine" aria-label="Filter by cuisine"><option value="">All cuisines</option></select>
 <select id="price" aria-label="Filter by estimated price" aria-describedby="priceGuide"><option value="">All prices</option></select>
@@ -686,6 +826,7 @@ THIS SOFTWARE.
     </section>
   </div>
 </main>
+<main id="guideHub" hidden aria-label="City guide"></main>
 <main id="tripsHub" hidden aria-label="My Trips"></main>
 <dialog id="tripDialog" aria-labelledby="tripPrompt"></dialog>
 <div id="tripNotice" role="status"></div>
@@ -1855,12 +1996,20 @@ THIS SOFTWARE.
       "id": "adam-greenberg",
       "name": "Adam Greenberg",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Chopped Grand Champion"
       ],
       "distinction": "Chopped competition veteran",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Chopped Grand Champion",
+          "season": 5,
+          "source": "https://www.foodnetwork.com/shows/chopped/photos/chopped-champions-season-5-tournament-rounds-in-review"
+        }
+      ],
       "instagram": "chefadamgreenberg"
     },
     {
@@ -1903,12 +2052,20 @@ THIS SOFTWARE.
       "id": "timothy",
       "name": "Timothy Hollingsworth",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "The Final Table winner"
       ],
       "distinction": "Competition chef and restaurateur",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "The Final Table winner",
+          "season": 1,
+          "source": "https://www.pbs.org/food/chefs/timothy-hollingsworth"
+        }
+      ],
       "instagram": "cheftimhollingsworth"
     },
     {
@@ -1927,12 +2084,20 @@ THIS SOFTWARE.
       "id": "madison",
       "name": "Madison Cowan",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Chopped Grand Champion"
       ],
       "distinction": "Food Network competitor",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-30",
       "note": "Cowan’s work includes private dining and consulting. No public dining room has been confirmed.",
       "featured": false,
+      "results": [
+        {
+          "tag": "Chopped Grand Champion",
+          "season": 2,
+          "source": "https://www.eater.com/2010/9/29/6717227/madison-cowan-wins-chopped-champions"
+        }
+      ],
       "instagram": "madisoncowaninnit"
     },
     {
@@ -3850,6 +4015,11 @@ THIS SOFTWARE.
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Start with oysters dressed in beef tallow, green chili oil and lemon. Split the fried chicken with carne seca gravy.",
+        "source": "https://www.junbykin.com/menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5771,6 +5941,11 @@ THIS SOFTWARE.
           "Brunch",
           "Live fire"
         ]
+      },
+      "guide_note": {
+        "note": "Make Sunday brunch your Montrose stop for a buffet of regional Mexican dishes and live music.",
+        "source": "https://www.hugosrestaurant.net/menus/sunday-brunch-buffet",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5806,6 +5981,11 @@ THIS SOFTWARE.
         "experiences": [
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Look for Gulf oysters roasted over wood with chipotle butter at this coastal Mexican kitchen.",
+        "source": "https://www.caracol.net/about",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5841,6 +6021,11 @@ THIS SOFTWARE.
           "Brunch",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Compare Oaxacan moles side by side on the tasting menu in downtown Houston.",
+        "source": "https://www.xochihouston.com/menus/mole-tasting-menu/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5875,6 +6060,11 @@ THIS SOFTWARE.
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Check the latest menu for Justin Yu’s tomato toast. The menu changes with the season.",
+        "source": "https://trexhouston.com/wp-content/uploads/2026/10/TRex-Food-Menu-10.5.26.pdf",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5913,6 +6103,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Try Aaron Bludorn’s take on the Gulf Coast through French cooking techniques in Montrose.",
+        "source": "https://www.bludornrestaurant.com/team",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5948,6 +6143,11 @@ THIS SOFTWARE.
           "Casual dining",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Head to Rice Village for Aaron Bludorn’s seafood cooking inspired by the Texas Gulf Coast.",
+        "source": "https://www.navybluerestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5985,6 +6185,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Leave room for Christine Ha’s Rubbish Apple Pie à la Mode after a round of Vietnamese plates.",
+        "source": "https://www.theblindgoat.com/menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6028,6 +6233,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Set aside an evening for E.J. Lagasse’s seasonal tasting menu built around Louisiana ingredients.",
+        "source": "https://emerilsrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6067,6 +6277,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Nina Compton pairs curried goat with sweet potato gnocchi in a signature dish that draws on her Caribbean roots.",
+        "source": "https://comperelapin.com/about.html",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6102,6 +6317,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Share the Meatery Board for a sampling of house-made fresh and cured meats with condiments.",
+        "source": "https://toupsmeatery.com/menu/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6137,6 +6357,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look for Louisiana pork and seafood cooked with traditional Cajun techniques.",
+        "source": "https://cochonrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6172,6 +6397,11 @@ THIS SOFTWARE.
         "experiences": [
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Try the house-made spaghetti with guanciale and a fried poached egg.",
+        "source": "https://herbsaint.com/lunch-and-dinner/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6208,6 +6438,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Plan a jazz brunch in the Garden District for live music alongside a Creole meal.",
+        "source": "https://www.commanderspalace.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6294,6 +6529,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Choose the Memorial location for a neighborhood tavern with Texas influences and a spot at the counter.",
+        "source": "https://www.barbludorn.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6366,6 +6606,11 @@ THIS SOFTWARE.
         "experiences": [
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "For a steak dinner at the Fairmont, check the New Orleans menu for filet mignon.",
+        "source": "https://www.delmonicosteakhouseneworleans.com/menus/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6402,6 +6647,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Start the day with chicory coffee at the Fairmont’s more casual stop on Common Street.",
+        "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining.html",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7985,6 +8235,11 @@ THIS SOFTWARE.
           "Casual dining",
           "Live fire"
         ]
+      },
+      "guide_note": {
+        "note": "Ask what whole fish is on the wood grill and order one for the table.",
+        "source": "https://www.pecherestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     }
   ],
@@ -11723,7 +11978,7 @@ THIS SOFTWARE.
     }
   ]
 }</script><script>
-const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef runner-up','Top Chef alum','24 in 24 winner','24 in 24 runner-up','TOC champion','TOC alum','TOC qualifier','TOC judge','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t.endsWith('winner')?t+'s':t.endsWith('runner-up')?t.replace('runner-up','runners-up'):t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
+const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef runner-up','Top Chef alum','24 in 24 winner','24 in 24 runner-up','TOC champion','TOC alum','TOC qualifier','TOC judge','The Final Table winner','Chopped Grand Champion','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Chopped Grand Champion'?'Chopped Grand Champions':t.endsWith('winner')?t+'s':t.endsWith('runner-up')?t.replace('runner-up','runners-up'):t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
 const awards = row => (row.awards || []).map(a =>
   `<a class="award" href="${esc(a.source)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span>${esc(a.award)} · ${a.year} ↗</a>`).join('');
 const awardText = row => (row.awards || []).map(a => a.award+' '+a.year).join(' ');
@@ -11774,7 +12029,7 @@ function chips(c, profile=false) {
   const results = c.results || [];
   const tags = c.tags.filter(t => t!=='Top Chef alum' || !results.some(r=>r.tag.startsWith('Top Chef ')));
   return tags.map(t=>{
-    const tone = t.endsWith('runner-up') ? 'runner' : /champion|winner/.test(t) ? 'champ' : '';
+    const tone = t.endsWith('runner-up') ? 'runner' : /champion|winner/i.test(t) ? 'champ' : '';
     const rows = results.filter(r=>r.tag===t);
     if (!profile || !rows.length) return `<span class="chip ${tone}">${esc(t)}</span>`;
     return rows.map(r=>`<a class="chip ${tone}" href="${esc(r.source)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t)}, season ${r.season}, view source">${esc(t)}<span class="season">S${r.season} ↗</span></a>`).join('');
@@ -11846,13 +12101,12 @@ const dining = (() => {
       (!experience || row.experiences.includes(experience));
   }
 
-  function info(venue,full=false) {
+  function info(venue,full=false,selected=$('experience').value) {
     const row=venue.dining;
     if (!row) return '';
     const price=row.price
       ? `<span class="price-tier" aria-label="${tiers[row.price]} estimate">${row.price}</span>`
       : 'Price unlisted';
-    const selected = $('experience').value;
     const experiences = full ? row.experiences :
       [row.experiences.includes(selected) ? selected : row.experiences[0]];
     const tags = [...row.cuisines,...experiences].map(esc).join(' · ');
@@ -12417,8 +12671,8 @@ const eventCalendar = (() => {
       const origin=location.hash || '#';
       previous=null;
       $('eventBack').href=origin;
-      $('eventBack').textContent=origin==='#trips'?'← Back to My Trips':origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
-    } else if(e.target.closest('#directory a[href^="#chef/"]')) previous=null;
+      $('eventBack').textContent=origin.startsWith('#guide/')?'← Back to city guide':origin==='#trips'?'← Back to My Trips':origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
+    } else if(e.target.closest('#directory a[href^="#chef/"],#guideHub a[href^="#chef/"]')) previous=null;
   },true);
   function restore(){
     if(previous?.url===location.hash){
@@ -12528,7 +12782,8 @@ function profileUpdates(id) {
     if(document.hidden) return;
     if(liveEvents().length !== eventCount) {
       fill();
-      if(trips.isOpen()) trips.route();
+      if(!$('guideHub').hidden) guides.refreshEvents();
+      else if(trips.isOpen()) trips.route();
       else if(eventCalendar.isOpen()) eventCalendar.refresh();
       else if(view==='chefs') render();
       if(!$('profile').hidden) showProfile();
@@ -12569,12 +12824,7 @@ const restaurantMap = (() => {
     }
   }
 
-  function showPin(venue) {
-    if (pinned === venue) return true;
-    const place = places.find(p => p.entries.some(e => e.venue === venue));
-    if (!place) return false;
-    select([place], false);
-    pinned = venue;
+  function streetView(venue) {
     const point = venue.location;
     const {latitude:lat, longitude:lon} = point;
     const dy = point.precision === 'venue' ? .0018 : .003;
@@ -12584,11 +12834,21 @@ const restaurantMap = (() => {
       layer: 'mapnik', marker: [lat,lon].join(',')
     });
     const url = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=18/${lat}/${lon}`;
+    return {url,accuracy:precision[point.precision],frame:`<iframe title="${esc('Street map for '+venue.name)}" src="https://www.openstreetmap.org/export/embed.html?${esc(params)}"></iframe>`};
+  }
+
+  function showPin(venue) {
+    if (pinned === venue) return true;
+    const place = places.find(p => p.entries.some(e => e.venue === venue));
+    if (!place) return false;
+    select([place], false);
+    pinned = venue;
+    const {frame,url,accuracy} = streetView(venue);
     street.innerHTML = `<div class="street-head">
       <a href="#map" class="place-back">← US map</a>
-      <h3>${esc(venue.name)}</h3><p>${esc(point.address)}</p>
-      <div class="pin-meta"><strong>${precision[point.precision]}</strong> ${mapLink(venue)} ${link(url,'Open map')}</div>
-      </div><iframe title="${esc('Street map for '+venue.name)}" src="https://www.openstreetmap.org/export/embed.html?${esc(params)}"></iframe>`;
+      <h3>${esc(venue.name)}</h3><p>${esc(venue.location.address)}</p>
+      <div class="pin-meta"><strong>${accuracy}</strong> ${mapLink(venue)} ${link(url,'Open map')}</div>
+      </div>${frame}`;
     street.hidden = false;
     viewport.inert = true;
     const current = [...panel.querySelectorAll('.pin-link')].find(a => a.hash === location.hash);
@@ -12749,7 +13009,7 @@ const restaurantMap = (() => {
     select([], false);
     zoom(0);
   }
-  return {update, showPin, closePin, route: () => pinned ? '#map/'+pinned.id : '#map'};
+  return {update, showPin, closePin, streetView, route: () => pinned ? '#map/'+pinned.id : '#map'};
 })();
 
 // Reuse the directory's filter state and controls across breakpoints.
@@ -12848,6 +13108,211 @@ const mobileDirectory = (() => {
       $('q').scrollIntoView({block:'start'});
   }
   return {sync,expand,revealSearch};
+})();
+
+// City pages use the same branch, event and trip IDs as the directory.
+const guides = (() => {
+  const hub = $('guideHub');
+  const cities = new Map([
+    ['houston',{city:'Houston',state:'TX',first:['jun','hugos','blind-goat'],
+      intro:'Share a few plates at Jūn, plan a Sunday brunch in Montrose or try Gulf seafood in Rice Village.'}],
+    ['new-orleans',{city:'New Orleans',state:'LA',first:['peche','compere-lapin','emerils'],
+      intro:'Gather around a wood-grilled fish, try a Caribbean favorite or settle in for a Louisiana tasting menu.'}]
+  ]);
+  const base = slug => '#guide/'+slug;
+  const people = new Map();
+  for (const row of d.affiliations) {
+    if (row.status!=='listed') continue;
+    if (!people.has(row.venue_id)) people.set(row.venue_id,[]);
+    people.get(row.venue_id).push(chefs.get(row.chef_id));
+  }
+  for (const guide of cities.values()) {
+    guide.label=cityLabel(guide);
+    const rank=v=>guide.first.includes(v.id)?guide.first.indexOf(v.id):Infinity;
+    guide.tables=d.venues.filter(v=>people.has(v.id) && cityLabel(v)===guide.label)
+      .sort((a,b)=>rank(a)-rank(b) || a.name.localeCompare(b.name));
+  }
+
+  // Original skyline silhouettes for the two launch cities.
+  function skyline(slug) {
+    const houston=slug==='houston';
+    const towers = houston ? `
+      <path d="M22 147v-22h22V94h22v35h13V66h34v72h13V48l31-12v91h16V74l19-23 18 23v44h12V26h12v-9h22v110h10V75l21-26 22 26v63h13V94h25v19h10V85h29v50h12v-27h22v39Z"/>
+      <path fill="#e4b675" d="M86 74h3v47h-3zm8 0h3v47h-3zm8 0h3v47h-3zm33-18h3v54h-3zm9-3h3v57h-3zm87-18h3v76h-3zm8 0h3v76h-3zm8 0h3v76h-3zm27 46h27v3h-27zm0 10h27v3h-27zm0 10h27v3h-27z" opacity=".6"/>
+      <path fill="#203a31" d="M5 151v-11h51v-18h39v15h23v-26h47v16h26v-18h30v28h43v-19h23v13h57v-10h39v20h40v10Z"/>
+      <path fill="none" stroke="#c0c9a9" stroke-width="3" d="M8 146h412M69 146q58-65 116 0m2 0q58-65 116 0"/>` : `
+      <path d="M0 142v-25h35V96h34v36h22V90h22v32h39l13-15h146l20 18h27V97h20v29h42v20Z"/>
+      <path fill="#203a31" d="M107 145v-34l20-15h48V82l4-9 9-37 9 37 4 9v12l23-24V52l6-9 7-37 7 37 6 9v18l23 24V82l4-9 9-37 9 37 4 9v14h34l21 15v34Z"/>
+      <g fill="#f2d5a3"><path d="M181 84h14v52h-14zm98 0h14v52h-14zm-76 18 34-24 34 24v34h-68zm25-46h18v14h-18z"/>
+      <circle cx="237" cy="62" r="5" fill="#294336"/>
+      <path fill="#203a31" d="M211 137v-19a6 6 0 0 1 12 0v19zm19 0v-21a7 7 0 0 1 14 0v21zm21 0v-19a6 6 0 0 1 12 0v19zm-66-42h6v10h-6zm98 0h6v10h-6z"/>
+      <path d="M123 114h44v3h-44zm0 11h44v3h-44zm185-11h32v3h-32zm0 11h32v3h-32z"/></g>
+      <path fill="#203a31" d="M0 152v-13h420v13Z"/>
+      <path stroke="#243c31" stroke-width="4" d="M84 146q-10-23-5-54m270 53q10-25 5-54"/>
+      <path fill="#243c31" d="M78 94q-24-22-35 6 17-8 32-4-24 0-21 23 10-17 25-21 12 0 21 20 2-20-14-25 15-4 21 2-6-21-26-5 0-13-18-18zM355 94q-22-20-33 5 13-9 29-2-16 2-22 20 12-13 25-16 17 0 23 17-1-18-17-22 16-7 28 2-8-21-30-9l11-16q-15 2-14 21Z"/>`;
+    return `<svg aria-hidden="true" class="skyline" viewBox="0 0 420 180" fill="#486456">
+      <circle cx="${houston?320:146}" cy="83" r="57" fill="#dda45f"/>
+      <path stroke="#fff8dd" fill="none" stroke-width="2.2" d="M42 61h86m184 9h92M20 75h54M280 83h66"/>
+      <path fill="none" stroke="#506557" stroke-width="2" d="M75 32q8-2 12 6 5-8 13-6m8-10q6-2 10 4 3-6 10-4"/>
+      ${towers}
+      <path stroke="#7c9782" stroke-width="3" d="M24 158h244m17 0h108M80 166h80m22 0h145m-190 8h65"/>
+    </svg>`;
+  }
+  $('guideLinks').innerHTML=[...cities].map(([id,g])=>`<a href="${base(id)}">
+    <span><small>City guide</small>${g.city} <b>→</b></span>${skyline(id)}</a>`).join('');
+
+  const fields = ['cuisine','price','experience'];
+  const fieldLabels = ['All cuisines','All prices','All experiences'];
+  const tags = (v,key) => key==='price' ? [v.dining?.price || 'unlisted'] : v.dining?.[key+'s'] || [];
+  const choices = (g,key) => [...new Set(g.tables.flatMap(v=>tags(v,key)))].sort();
+  let slug, city, tab, filters, pin, previous;
+  const matches = () => city.tables.filter(v=>fields.every(k=>!filters[k] || tags(v,k).includes(filters[k])));
+  const events = () => liveEvents().filter(e=>e.destination===city.label);
+  function href(section,venue) {
+    const query=new URLSearchParams();
+    if (section!=='restaurants') query.set('view',section);
+    if (section==='map' && venue) query.set('pin',venue);
+    for(const k of fields) if(filters[k]) query.set(k,filters[k]);
+    return base(slug)+(query.size?'?'+query:'');
+  }
+  function controls() {
+    const menus=fields.map((key,i)=>`<select id="guide-${key}" data-filter="${key}" aria-label="Filter guide by ${key}">
+      <option value="">${fieldLabels[i]}</option>${choices(city,key).map(val=>
+        `<option value="${esc(val)}" ${filters[key]===val?'selected':''}>${esc(val==='unlisted'?'Price unlisted':val)}</option>`).join('')}</select>`).join('');
+    return `<div class="guide-filters">${menus}<button id="guideReset">Reset</button></div>`;
+  }
+
+  function tableCard(v, onMap=false) {
+    const note=v.guide_note;
+    const chefsHere=people.get(v.id);
+    const names=chefsHere.map(c=>`<a href="#chef/${esc(c.id)}">${esc(c.name)}</a>`).join(' &amp; ');
+    // A shared award may be listed on both chefs. Credit its recipients once.
+    const honors=new Map();
+    for(const c of chefsHere) for(const a of c.awards||[]){
+      const key=[a.year,a.award,a.source].join('|');
+      if(!honors.has(key)) honors.set(key,{a,names:[]});
+      honors.get(key).names.push(c.name);
+    }
+    const badges=awards(v)+[...honors.values()].map(({a,names})=>
+      awards({awards:[{...a,award:names.length===chefsHere.length?a.award:names.join(' & ')+' · '+a.award}]})).join('');
+    return `<article class="guide-table" data-table="${esc(v.id)}">
+      <div><h2>${esc(v.name)}</h2><div class="guide-chefs">${names}</div>${dining.info(v,false,filters.experience)}
+        ${badges?`<div class="guide-honors">${badges}</div>`:''}</div>
+      <p>${note?esc(note.note)+' '+link(note.source,'Source'):''}</p>
+      <div class="guide-address">${esc(v.location.address)}
+        <div>${onMap?'':`<a href="${esc(href('map',v.id))}">Show on map</a>`} ${mapLink(v)} · ${link(v.source,'Website')}</div></div>
+      ${diningActions(v)}
+    </article>`;
+  }
+  function mapHTML(rows) {
+    const v=rows.find(r=>r.id===pin)||rows[0];
+    const {frame,url,accuracy}=restaurantMap.streetView(v);
+    return `<div class="guide-map">
+      <div><select aria-label="Show restaurant on map" id="guidePin">${rows.map((r,i)=>
+        `<option value="${esc(r.id)}" ${r===v?'selected':''}>${i+1} · ${esc(r.name)}</option>`).join('')}</select>
+        ${frame}<div class="guide-caption">${accuracy} · ${link(url,'Open map')}</div></div>
+      ${tableCard(v,true)}</div>`;
+  }
+  function schedule(list) {
+    const cards=list.map(e=>`<article class="guide-event">
+      <div class="guide-date">${e.date?dateLabel(e.date):'Flexible dates'}<small>${esc(e.kind)}</small></div>
+      <div><h2>${esc(e.title)}</h2><p>${esc(e.location)}</p>
+        <div class="guide-chefs">${e.chef_ids.map(id=>`<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`).join(' · ')}</div></div>
+      <div class="guide-actions">${link(e.source,e.date?'Event details':'Check dates')}${trips.event(e)}</div>
+    </article>`).join('');
+    return `<div class="guide-calendar"><a href="#events?place=${encodeURIComponent(city.label)}">Open city calendar →</a></div>
+      ${cards||'<p>No upcoming appearances listed yet.</p>'}`;
+  }
+  function draw() {
+    const list=events(), rows=matches();
+    const tabs=[['restaurants','Restaurants',rows.length],['map','Map',''],['events','Events',list.length]];
+    $('guideTabs').innerHTML=tabs.map(([id,name,n])=>
+      `<a href="${esc(href(id,pin))}" ${tab===id?'aria-current="page"':''}>${name} <span>${n}</span></a>`).join('');
+    $('guideFilters').hidden=tab==='events';
+    $('guideResults').innerHTML=tab==='events'?schedule(list):
+      !rows.length?'<p class="guide-empty">No restaurants match. Try another filter or reset your choices.</p>':
+      tab==='map'?mapHTML(rows):`<div class="guide-grid">${rows.map(v=>tableCard(v)).join('')}</div>`;
+    $('guideCount').textContent=tab==='events'?'':rows.length+' of '+city.tables.length+' restaurants · Prices are estimates. Menus can change.';
+    $('guideShare').hidden=true;
+    $('shareGuide').setAttribute('aria-expanded','false');
+  }
+
+  function route() {
+    const [path,search]=location.hash.split('?');
+    slug=path.startsWith('#guide/')?path.slice(7):'';
+    city=cities.get(slug);
+    hub.dataset.cityGuide=city?slug:'';
+    hub.hidden=!city;
+    document.body.classList.toggle('on-guide',!!city);
+    hub.replaceChildren();
+    if(!city) return false;
+    // Directory filters stay untouched while a visitor explores a city.
+    $('directory').hidden=$('profile').hidden=$('eventsHub').hidden=true;
+    document.body.classList.remove('on-profile','on-events','on-map');
+    const query=new URLSearchParams(search);
+    tab=['map','events'].includes(query.get('view'))?query.get('view'):'restaurants';
+    filters={};
+    for(const k of fields) if(choices(city,k).includes(query.get(k))) filters[k]=query.get(k);
+    pin=matches().find(v=>v.id===query.get('pin'))?.id;
+    document.title=city.city+' dining guide — Chef Hub';
+    hub.innerHTML=`<div class="guide-top"><a href="#">← Directory</a>
+      ${[...cities].filter(([id])=>id!==slug).map(([id,g])=>`<a href="${base(id)}">${g.city} →</a>`).join('')}</div>
+      <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
+      <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug)}</div>
+      <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
+        <button id="shareGuide" aria-expanded="false" aria-controls="guideShare">Share guide ↗</button></div>
+      <div id="guideShare" hidden></div><div id="guideFilters">${controls()}</div>
+      <p id="guideCount" role="status"></p><div id="guideResults"></div>`;
+    draw();
+    return true;
+  }
+  function update() {
+    history.replaceState(null,'',href(tab,pin));
+    draw();
+  }
+  hub.onchange=e=>{
+    const el=e.target;
+    if(el.id==='guidePin') pin=el.value;
+    else if(el.dataset.filter) {filters[el.dataset.filter]=el.value;pin=null}
+    else return;
+    update();
+    if(el.id==='guidePin') $('guidePin').focus({preventScroll:true});
+  };
+  hub.onclick=async e=>{
+    const chef=e.target.closest('a[href^="#chef/"]');
+    if(chef) previous={hash:chef.hash,origin:location.hash,y:scrollY,
+      index:[...hub.querySelectorAll('.guide-chefs a')].indexOf(chef)};
+    if(e.target.id==='guideReset') {
+      hub.querySelectorAll('select[data-filter]').forEach(s=>s.selectedIndex=0);
+      filters={};pin=null;update();
+    }
+    if(e.target.id==='shareGuide') {
+      const area=$('guideShare');
+      area.hidden=!area.hidden;
+      e.target.setAttribute('aria-expanded',String(!area.hidden));
+      if(area.hidden) return;
+      const local=location.protocol==='file:';
+      const url=(local?'':location.origin+location.pathname)+href(tab,pin);
+      area.innerHTML=local?'Preview only. Shareable web links will be available on the published site.':
+        `<input readonly aria-label="Guide link" value="${esc(url)}"><span role="status">Copy this link to share your view.</span>`;
+      if(!local){
+        area.querySelector('input').select();
+        try {await navigator.clipboard.writeText(url);area.querySelector('span').textContent='Guide link copied.'}
+        catch {} // The selected field also works when clipboard permission is unavailable.
+      }
+    }
+  };
+  document.addEventListener('click',e=>{
+    if(e.target.closest('a[href^="#chef/"]') && !hub.contains(e.target)) previous=null;
+  },true);
+  function restore() {
+    if(previous?.origin===location.hash){
+      hub.querySelectorAll('.guide-chefs a')[previous.index]?.focus({preventScroll:true});
+      window.scrollTo(0,previous.y);
+    }else window.scrollTo(0,0);
+    previous=null;
+  }
+  return {route,restore,returnRoute:id=>previous?.hash==='#chef/'+id?previous.origin:null,refreshEvents:draw};
 })();
 
 function render(){
@@ -12980,7 +13445,8 @@ $('profile').addEventListener('click', e => {
 });
 function showProfile(){
  if (preview.open) preview.close();
- if (trips.route()) return;
+ const tripOpen=trips.route();
+ if (guides.route() || tripOpen) return;
  const calendar = eventCalendar.isOpen();
  $('eventsHub').hidden=!calendar;
  document.body.classList.toggle('on-events',calendar);
@@ -13014,7 +13480,11 @@ function showProfile(){
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
  const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+(status==='listed'?dining.info(v,true):'')+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+diningActions(v,true):'')+'</div>'+(status==='listed' && v.reservation?'<p class="booking-review">Reservation link reviewed '+esc(v.reservation.reviewed_on)+'</p>':'')+'</article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
  $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+profileUpdates(id)+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
- if(eventCalendar.returnRoute(id)){
+ if(guides.returnRoute(id)){
+  const back=$('profile').querySelector('.profile-back');
+  back.href=guides.returnRoute(id);
+  back.textContent='← Back to city guide';
+ }else if(eventCalendar.returnRoute(id)){
   const back=$('profile').querySelector('.profile-back');
   back.href=eventCalendar.returnRoute(id);
   back.textContent='← Back to events';
@@ -13049,6 +13519,7 @@ $('directory').addEventListener('click',e=>{
 });
 window.addEventListener('hashchange',()=>{
  showProfile();
+ if(!$('guideHub').hidden){guides.restore();return}
  if(trips.isOpen()){window.scrollTo(0,0);return}
  if(eventCalendar.isOpen()){
   eventCalendar.restore();

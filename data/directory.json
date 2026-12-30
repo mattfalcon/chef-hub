@@ -1164,12 +1164,20 @@
       "id": "adam-greenberg",
       "name": "Adam Greenberg",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Chopped Grand Champion"
       ],
       "distinction": "Chopped competition veteran",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Chopped Grand Champion",
+          "season": 5,
+          "source": "https://www.foodnetwork.com/shows/chopped/photos/chopped-champions-season-5-tournament-rounds-in-review"
+        }
+      ],
       "instagram": "chefadamgreenberg"
     },
     {
@@ -1212,12 +1220,20 @@
       "id": "timothy",
       "name": "Timothy Hollingsworth",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "The Final Table winner"
       ],
       "distinction": "Competition chef and restaurateur",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "The Final Table winner",
+          "season": 1,
+          "source": "https://www.pbs.org/food/chefs/timothy-hollingsworth"
+        }
+      ],
       "instagram": "cheftimhollingsworth"
     },
     {
@@ -1236,12 +1252,20 @@
       "id": "madison",
       "name": "Madison Cowan",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Chopped Grand Champion"
       ],
       "distinction": "Food Network competitor",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-30",
       "note": "Cowan’s work includes private dining and consulting. No public dining room has been confirmed.",
       "featured": false,
+      "results": [
+        {
+          "tag": "Chopped Grand Champion",
+          "season": 2,
+          "source": "https://www.eater.com/2010/9/29/6717227/madison-cowan-wins-chopped-champions"
+        }
+      ],
       "instagram": "madisoncowaninnit"
     },
     {
@@ -3159,6 +3183,11 @@
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Start with oysters dressed in beef tallow, green chili oil and lemon. Split the fried chicken with carne seca gravy.",
+        "source": "https://www.junbykin.com/menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5080,6 +5109,11 @@
           "Brunch",
           "Live fire"
         ]
+      },
+      "guide_note": {
+        "note": "Make Sunday brunch your Montrose stop for a buffet of regional Mexican dishes and live music.",
+        "source": "https://www.hugosrestaurant.net/menus/sunday-brunch-buffet",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5115,6 +5149,11 @@
         "experiences": [
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Look for Gulf oysters roasted over wood with chipotle butter at this coastal Mexican kitchen.",
+        "source": "https://www.caracol.net/about",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5150,6 +5189,11 @@
           "Brunch",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Compare Oaxacan moles side by side on the tasting menu in downtown Houston.",
+        "source": "https://www.xochihouston.com/menus/mole-tasting-menu/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5184,6 +5228,11 @@
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Check the latest menu for Justin Yu’s tomato toast. The menu changes with the season.",
+        "source": "https://trexhouston.com/wp-content/uploads/2026/10/TRex-Food-Menu-10.5.26.pdf",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5222,6 +5271,11 @@
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Try Aaron Bludorn’s take on the Gulf Coast through French cooking techniques in Montrose.",
+        "source": "https://www.bludornrestaurant.com/team",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5257,6 +5311,11 @@
           "Casual dining",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Head to Rice Village for Aaron Bludorn’s seafood cooking inspired by the Texas Gulf Coast.",
+        "source": "https://www.navybluerestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5294,6 +5353,11 @@
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Leave room for Christine Ha’s Rubbish Apple Pie à la Mode after a round of Vietnamese plates.",
+        "source": "https://www.theblindgoat.com/menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5337,6 +5401,11 @@
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Set aside an evening for E.J. Lagasse’s seasonal tasting menu built around Louisiana ingredients.",
+        "source": "https://emerilsrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5376,6 +5445,11 @@
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Nina Compton pairs curried goat with sweet potato gnocchi in a signature dish that draws on her Caribbean roots.",
+        "source": "https://comperelapin.com/about.html",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5411,6 +5485,11 @@
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Share the Meatery Board for a sampling of house-made fresh and cured meats with condiments.",
+        "source": "https://toupsmeatery.com/menu/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5446,6 +5525,11 @@
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look for Louisiana pork and seafood cooked with traditional Cajun techniques.",
+        "source": "https://cochonrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5481,6 +5565,11 @@
         "experiences": [
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Try the house-made spaghetti with guanciale and a fried poached egg.",
+        "source": "https://herbsaint.com/lunch-and-dinner/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5517,6 +5606,11 @@
           "Fine dining",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Plan a jazz brunch in the Garden District for live music alongside a Creole meal.",
+        "source": "https://www.commanderspalace.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5603,6 +5697,11 @@
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Choose the Memorial location for a neighborhood tavern with Texas influences and a spot at the counter.",
+        "source": "https://www.barbludorn.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5675,6 +5774,11 @@
         "experiences": [
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "For a steak dinner at the Fairmont, check the New Orleans menu for filet mignon.",
+        "source": "https://www.delmonicosteakhouseneworleans.com/menus/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5711,6 +5815,11 @@
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Start the day with chicory coffee at the Fairmont’s more casual stop on Common Street.",
+        "source": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining.html",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7294,6 +7403,11 @@
           "Casual dining",
           "Live fire"
         ]
+      },
+      "guide_note": {
+        "note": "Ask what whole fish is on the wood grill and order one for the table.",
+        "source": "https://www.pecherestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     }
   ],

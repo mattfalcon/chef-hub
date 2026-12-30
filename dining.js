@@ -30,13 +30,12 @@ const dining = (() => {
       (!experience || row.experiences.includes(experience));
   }
 
-  function info(venue,full=false) {
+  function info(venue,full=false,selected=$('experience').value) {
     const row=venue.dining;
     if (!row) return '';
     const price=row.price
       ? `<span class="price-tier" aria-label="${tiers[row.price]} estimate">${row.price}</span>`
       : 'Price unlisted';
-    const selected = $('experience').value;
     const experiences = full ? row.experiences :
       [row.experiences.includes(selected) ? selected : row.experiences[0]];
     const tags = [...row.cuisines,...experiences].map(esc).join(' · ');

@@ -1,0 +1,137 @@
+/* City illustrations use the same palette on the directory and the city page. */
+#guideLinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+.on-map #guideLinks,.on-guide .hero{display:none}
+#guideLinks a,.guide-banner{
+  display:flex;justify-content:space-between;align-items:center;overflow:hidden;
+  background:linear-gradient(107deg,#e2ebdb,#c6d9cd);color:#203c31;border-radius:15px
+}
+#guideLinks a[href="#guide/new-orleans"],#guideHub[data-city-guide="new-orleans"] .guide-banner{
+  background:linear-gradient(110deg,#f5e8d1,#ecd1b5)
+}
+#guideLinks a{padding:0 10px 0 24px;font:clamp(22px,2.2vw,32px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
+#guideLinks b{font:20px system-ui}
+#guideLinks small,.guide-kicker,.guide-date small{
+  display:block;text-transform:uppercase;font:750 10px/1.4 system-ui;letter-spacing:2px;margin-bottom:5px
+}
+#guideLinks small,.guide-kicker{color:#5e5132}
+.skyline{display:block;width:47%;flex:none}
+#guideLinks .skyline{max-height:106px;margin:6px 0}
+.on-guide header{padding-bottom:14px}
+.on-guide header nav{border:none;padding-bottom:0}
+#guideHub{color:var(--green);padding-top:10px}
+.guide-top,.guide-tools,#guideTabs,.guide-calendar,.guide-actions,.guide-filters,#guideShare{
+  display:flex;align-items:center;gap:10px
+}
+.guide-top,.guide-tools{justify-content:space-between}
+.guide-top a,#guideTabs a,.guide-calendar a,#guideHub button:not(.trip-add){
+  display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:14px;font-weight:650
+}
+.guide-top a:hover,.guide-calendar a:hover,.guide-chefs a:hover{text-decoration:underline}
+.guide-banner{padding:14px 3% 14px 4%;gap:16px}
+.guide-banner h1{font:normal clamp(48px,6vw,78px)/1.05 Georgia,serif;margin:6px 0 10px}
+.guide-banner p{font-size:16px;line-height:1.5;max-width:48ch}
+.guide-banner .skyline{max-height:226px}
+.guide-tools{border-bottom:1px solid #d6d4c8;margin:14px 0}
+#guideTabs{gap:clamp(14px,3vw,38px)}
+#guideTabs a{gap:7px;padding:10px 0 13px;font-size:16px;border-bottom:3px solid transparent;color:#60675d}
+#guideTabs a[aria-current],#guideTabs a:hover{color:var(--green);border-color:var(--green)}
+#guideTabs span:not(:empty){font:650 12px system-ui;padding:3px 7px;border-radius:20px;background:#e3e6d9}
+#guideHub button:not(.trip-add){background:none;color:#375942;border:0;padding:0 5px;cursor:pointer}
+#shareGuide,#guideReset{text-decoration:underline!important;text-underline-offset:3px}
+#guideShare{flex-wrap:wrap;margin-bottom:14px;font-size:13px}
+#guideShare input{min-width:180px;flex:1}
+#guideHub select{font-size:14px;min-width:0;min-height:44px;width:100%}
+.guide-filters select{max-width:226px}
+#guideCount:not(:empty),.guide-caption{font-size:13px;color:#626954;margin:10px 0 16px}
+.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.guide-table,.guide-event{
+  background:#fffdf9;border:1px solid var(--line);padding:20px;border-radius:13px;
+  box-shadow:0 4px 12px #293c2b04;min-width:0;overflow-wrap:anywhere
+}
+.guide-table{display:grid;gap:12px;align-content:start}
+.guide-grid .guide-table{grid-template-rows:subgrid;grid-row:span 4}
+.guide-table h2,.guide-event h2{font:normal 26px/1.15 Georgia,serif;letter-spacing:-.4px}
+.guide-chefs,.guide-address,.guide-table p,.guide-event p{font-size:14px;margin:0;color:#50594e}
+.guide-chefs{margin:5px 0;color:#355b42;font-weight:600}
+.guide-chefs a,.guide-address a{text-underline-offset:3px}
+.guide-honors{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.guide-address{font-size:13px;padding-top:10px;border-top:1px solid var(--line)}
+.guide-address div{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:3px}
+.guide-address a,.guide-caption a,.guide-table p a{color:#385d46;font-size:13px}
+#guideHub :is(.trip-add,.reserve-link){min-height:40px;padding-inline:16px}
+.guide-map{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:16px;align-items:start}
+.guide-map iframe{display:block;border:none;border-radius:12px;background:#d8e1d3;width:100%;height:clamp(330px,48vh,520px);margin-top:10px}
+.guide-map .guide-table{gap:20px}
+.guide-calendar{justify-content:flex-end;margin-top:-10px}
+.guide-event{display:grid;grid-template-columns:145px 1fr auto;gap:18px;margin:0 0 12px}
+.guide-event p{margin:6px 0}
+.guide-date{font-weight:700;color:#855335}
+.guide-date small{margin-top:5px;letter-spacing:1px}
+.guide-actions{flex-wrap:wrap;justify-content:flex-end}
+.guide-actions .source{font-size:14px}
+@media(max-width:1000px){
+ .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .guide-event{grid-template-columns:120px 1fr}
+ .guide-actions{grid-column:2;justify-content:start}
+ #guideLinks a{padding-left:16px}
+}
+@media(max-width:760px){
+ #guideLinks{gap:7px;margin:10px 0 14px}
+ #guideLinks a{font-size:clamp(17px,4.7vw,22px);padding:9px 0 9px 10px;position:relative}
+ #guideLinks .skyline{width:35%;margin:0}
+ #guideLinks small{font-size:9px;letter-spacing:1.4px;margin-bottom:2px}
+ #guideLinks b{font-size:15px}
+ .guide-top a,#guideHub button:not(.trip-add){font-size:13px}
+ .guide-banner{padding:18px 20px 12px;display:block;position:relative}
+ .guide-banner h1{font-size:clamp(35px,8vw,46px);margin:4px 0 8px}
+ .guide-banner p{font-size:14px;max-width:54%}
+ .guide-banner .skyline{position:absolute;right:-3%;bottom:10%;width:49%}
+ .guide-tools{gap:8px;margin:7px 0 12px}
+ #guideTabs{gap:15px}
+ #guideTabs a{font-size:14px;gap:4px;padding:8px 0}
+ .guide-filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}
+ #guideHub select{font-size:16px;padding-inline:7px;max-width:none}
+ #guideReset{justify-content:center}
+ #guideCount:not(:empty){font-size:12px;margin:8px 0 12px}
+ .guide-table,.guide-event{padding:16px}
+ .guide-table h2,.guide-event h2{font-size:24px}
+ #guideHub :is(.trip-add,.reserve-link),.guide-address a,.guide-actions a{display:inline-flex;align-items:center;min-height:44px}
+ .guide-address div{margin:0}
+ .guide-map{display:block}
+ .guide-map iframe{height:clamp(210px,32vh,330px)}
+ .guide-calendar{margin:0}
+ .guide-event{display:block}
+ .guide-date,.guide-date small{display:inline-block;margin:0 8px 7px 0}
+ .guide-date small{margin-left:10px}
+}
+@media(max-width:640px){
+ .guide-grid{grid-template-columns:minmax(0,1fr)}
+ .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
+ #guideLinks .skyline{display:none}
+ #guideLinks a{padding:9px 7px 10px 11px}
+}
+@media(max-width:480px){
+ .guide-banner{padding:16px 15px 12px}
+ .guide-banner p{max-width:100%;font-size:13px}
+ .guide-banner .skyline{position:static;width:74%;max-height:85px;margin:4px auto -6px}
+ #guideTabs{gap:12px}
+ #guideTabs a{font-size:13px}
+ #guideHub #shareGuide{font-size:12px;padding:0}
+ #guideTabs span:not(:empty){padding:2px 5px;font-size:11px}
+}
+@media(max-width:380px){
+ .guide-filters{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+ #guideTabs span{display:none}
+ #guideTabs{gap:10px}
+ #guideLinks b{font-size:12px}
+}
+@media(max-width:760px) and (max-height:730px){
+ body header{padding-block:5px 9px}
+ .hero{padding-top:5px;gap:3px}
+ .hero h1{font-size:30px}
+ #directory .switch{padding-block:5px}
+ .news-row{padding-block:3px 6px;gap:2px}
+ #guideLinks{margin-block:6px 9px}
+ #guideLinks a{padding-block:6px}
+}

@@ -28,12 +28,7 @@ const restaurantMap = (() => {
     }
   }
 
-  function showPin(venue) {
-    if (pinned === venue) return true;
-    const place = places.find(p => p.entries.some(e => e.venue === venue));
-    if (!place) return false;
-    select([place], false);
-    pinned = venue;
+  function streetView(venue) {
     const point = venue.location;
     const {latitude:lat, longitude:lon} = point;
     const dy = point.precision === 'venue' ? .0018 : .003;
@@ -43,11 +38,21 @@ const restaurantMap = (() => {
       layer: 'mapnik', marker: [lat,lon].join(',')
     });
     const url = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=18/${lat}/${lon}`;
+    return {url,accuracy:precision[point.precision],frame:`<iframe title="${esc('Street map for '+venue.name)}" src="https://www.openstreetmap.org/export/embed.html?${esc(params)}"></iframe>`};
+  }
+
+  function showPin(venue) {
+    if (pinned === venue) return true;
+    const place = places.find(p => p.entries.some(e => e.venue === venue));
+    if (!place) return false;
+    select([place], false);
+    pinned = venue;
+    const {frame,url,accuracy} = streetView(venue);
     street.innerHTML = `<div class="street-head">
       <a href="#map" class="place-back">← US map</a>
-      <h3>${esc(venue.name)}</h3><p>${esc(point.address)}</p>
-      <div class="pin-meta"><strong>${precision[point.precision]}</strong> ${mapLink(venue)} ${link(url,'Open map')}</div>
-      </div><iframe title="${esc('Street map for '+venue.name)}" src="https://www.openstreetmap.org/export/embed.html?${esc(params)}"></iframe>`;
+      <h3>${esc(venue.name)}</h3><p>${esc(venue.location.address)}</p>
+      <div class="pin-meta"><strong>${accuracy}</strong> ${mapLink(venue)} ${link(url,'Open map')}</div>
+      </div>${frame}`;
     street.hidden = false;
     viewport.inert = true;
     const current = [...panel.querySelectorAll('.pin-link')].find(a => a.hash === location.hash);
@@ -208,5 +213,5 @@ const restaurantMap = (() => {
     select([], false);
     zoom(0);
   }
-  return {update, showPin, closePin, route: () => pinned ? '#map/'+pinned.id : '#map'};
+  return {update, showPin, closePin, streetView, route: () => pinned ? '#map/'+pinned.id : '#map'};
 })();

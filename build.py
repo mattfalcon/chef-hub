@@ -131,7 +131,10 @@ def attach_profiles(chefs, results, social, as_of):
     winners = set()
     for row in results:
         chef, show, season, result = (row[k] for k in ("chef_id", "show", "season", "result"))
-        require(chef in people and show in ("Top Chef", "24 in 24"), "Unknown chef or show")
+        require(chef in people and show in ("Top Chef", "24 in 24", "The Final Table", "Chopped Champions"),
+                "Unknown chef or show")
+        if show in ("The Final Table", "Chopped Champions"):
+            require(result == "winner", "Only championship wins are tracked for " + show)
         require(re.fullmatch(r"[1-9][0-9]*", season) and result in ("winner", "runner-up"),
                 "Invalid competition result")
         key = chef, show, season
@@ -141,7 +144,7 @@ def attach_profiles(chefs, results, social, as_of):
             require((show, season) not in winners, "Multiple winners in one season")
             winners.add((show, season))
         person = people[chef]
-        tag = show + " " + result
+        tag = "Chopped Grand Champion" if show == "Chopped Champions" else show + " " + result
         if tag not in person["tags"]:
             person["tags"].append(tag)
         person.setdefault("results", []).append(dict(tag=tag, season=int(season), source=row["source"]))
@@ -259,6 +262,21 @@ def attach_dining(venues, affiliations, rows, as_of):
         by_id[key]["dining"] = details
 
 
+def attach_guide_notes(venues, affiliations, rows, as_of):
+    by_id = {v["id"]: v for v in venues}
+    listed = {a["venue_id"] for a in affiliations if a["status"] == "listed"}
+    unique(rows, "venue_id")
+    for row in rows:
+        key = row["venue_id"]
+        require(key in listed and key in by_id, "Guide note needs a listed venue: " + key)
+        require(row["note"].strip() and date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
+                "Missing guide note or future review: " + key)
+        url = urlparse(row["source"])
+        require(url.scheme == "https" and url.hostname and url.netloc == url.hostname
+                and not re.search(r"[\s\\]", row["source"]), "Invalid guide source: " + key)
+        by_id[key]["guide_note"] = {k: row[k] for k in ("note", "source", "reviewed_on")}
+
+
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
     for c in chefs:
@@ -306,13 +324,14 @@ def main():
     attach_locations(venues, affiliations, points, meta["as_of"])
     attach_reservations(venues, affiliations, read("reservations"), meta["as_of"])
     attach_dining(venues, affiliations, read("dining"), meta["as_of"])
+    attach_guide_notes(venues, affiliations, read("guide_notes"), meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
              portraits=portraits, additional_portraits=additional, photo_pages=pages,
              destinations=points, news=news, events=events)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css",
-                 "trips.js", "trips.css", "dining.js", "dining.css"):
+                 "trips.js", "trips.css", "dining.js", "dining.css", "guides.js", "guides.css"):
         marker = f"__{name}__"
         require(template.count(marker) == 1, f"Expected one {marker}")
         template = template.replace(marker, (ROOT / name).read_text(encoding="utf-8"))

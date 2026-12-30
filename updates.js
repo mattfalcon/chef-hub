@@ -96,7 +96,8 @@ function profileUpdates(id) {
     if(document.hidden) return;
     if(liveEvents().length !== eventCount) {
       fill();
-      if(trips.isOpen()) trips.route();
+      if(!$('guideHub').hidden) guides.refreshEvents();
+      else if(trips.isOpen()) trips.route();
       else if(eventCalendar.isOpen()) eventCalendar.refresh();
       else if(view==='chefs') render();
       if(!$('profile').hidden) showProfile();
