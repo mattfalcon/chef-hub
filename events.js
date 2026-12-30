@@ -198,8 +198,8 @@ const eventCalendar = (() => {
       const origin=location.hash || '#';
       previous=null;
       $('eventBack').href=origin;
-      $('eventBack').textContent=origin==='#trips'?'← Back to My Trips':origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
-    } else if(e.target.closest('#directory a[href^="#chef/"]')) previous=null;
+      $('eventBack').textContent=origin.startsWith('#guide/')?'← Back to city guide':origin==='#trips'?'← Back to My Trips':origin.startsWith('#chef/')?'← Back to profile':origin.startsWith('#map')?'← Back to the map':'← Back to the directory';
+    } else if(e.target.closest('#directory a[href^="#chef/"],#guideHub a[href^="#chef/"]')) previous=null;
   },true);
   function restore(){
     if(previous?.url===location.hash){

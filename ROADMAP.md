@@ -1,4 +1,4 @@
-# Chef Hub priorities after v0.17
+# Chef Hub priorities after v0.18
 
 ## 1. Events and appearances · v0.14 released
 
@@ -27,10 +27,16 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Next, check phone-only and walk-in policies for the remaining venues and confirm reopening dates for temporary closures. Keep temporary dining events in the calendar.
 - During the monthly review, open any flagged booking pages, check the branch address and update the evidence and date. Remove old links when a venue changes providers.
 
-## 5. Dining filters · v0.18 preview
+## 5. Dining filters · v0.18 released
 
 - [Cuisine and dining experience tags](research/2026-12-30-v018.md) cover all 141 listed locations. Price estimates cover 138. Revisit the remaining three when branch menus are available.
 - Check seasonal patio service, brunch schedules and changes to set menus during review. The monthly report flags dining details at 90 days.
+
+## 6. Destination guides · v0.19 preview
+
+- [Houston and New Orleans](research/2026-12-30-v019.md) have nine listed branches each. Recheck guide notes when menus change. Keep events tied to their host city, including when the guest chef travels from another city.
+- Consider New York and Chicago for the next guides. A citywide map with multiple pins could help diners compare distances.
+- Prioritize verified championship results. Consider Hell’s Kitchen, Top Chef Masters and Next Level Chef. Keep single-episode Chopped wins out of the championship filters.
 
 ## Editorial and maintenance checklist
 

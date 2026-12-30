@@ -10,6 +10,105 @@ const listed = data.affiliations.filter(row => row.status === 'listed');
 const distinct = rows => new Set(rows.map(row => row.venue_id)).size;
 const locationOf = venue => venue.city + ', ' + venue.state;
 
+async function checkGuides(page) {
+  const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  page.setDefaultTimeout(5000);
+  await page.clock.setFixedTime(new Date('2026-12-30T12:00:00Z'));
+  await page.route('https://**/*',route=>{
+    const target=new URL(route.request().url());
+    if(target.hostname==='www.openstreetmap.org') return route.fulfill({body:'Map'});
+    return target.origin===new URL(url).origin?route.continue():route.abort();
+  });
+  await page.goto(url);
+  const layout=async width=>{
+    await page.setViewportSize({width,height:810});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Guide overflow at '+width);
+  };
+  const tables=()=>page.locator('#guideResults [data-table]').evaluateAll(nodes=>nodes.map(n=>n.dataset.table).sort());
+  const choose=async (view)=>page.locator('#guideTabs a').filter({hasText:view}).click();
+  for(const [slug,place] of [['houston','Houston, TX'],['new-orleans','New Orleans, LA']]){
+    await page.click('#guideLinks a[href="#guide/'+slug+'"]');
+    await page.waitForSelector('#guideHub:not([hidden])');
+    const venues=data.venues.filter(v=>locationOf(v)===place && listed.some(a=>a.venue_id===v.id));
+    assert.deepEqual(await tables(),venues.map(v=>v.id).sort());
+    assert.equal(await page.locator('#guideHub .reserve-link').count(),venues.filter(v=>v.reservation).length);
+    for(const v of venues){
+      const card=page.locator('[data-table="'+v.id+'"]');
+      assert.equal(await card.locator('p .source').getAttribute('href'),v.guide_note.source);
+      assert.equal(await card.locator('.trip-add').getAttribute('data-trip-add'),'v-'+v.id);
+      const chefs=listed.filter(a=>a.venue_id===v.id).map(a=>'#chef/'+a.chef_id);
+      assert.deepEqual(await card.locator('.guide-chefs a').evaluateAll(nodes=>nodes.map(a=>a.hash)),chefs);
+    }
+    for(const width of [1280,800,641,480,375,320]) await layout(width);
+    await choose('Events');
+    await page.waitForSelector('.guide-event');
+    const local=data.events.filter(e=>e.destination===place && (!e.date || e.date>='2026-12-30'));
+    assert.deepEqual(await page.locator('.guide-event .trip-add').evaluateAll(nodes=>nodes.map(b=>b.dataset.tripAdd)),
+      local.map(e=>'e-'+e.id));
+    await layout(320);
+    await page.click('.guide-calendar a');
+    await page.waitForSelector('#eventsHub:not([hidden])');
+    assert.equal(await page.inputValue('#eventPlace'),place);
+    await page.click('#eventBack');
+    await page.waitForSelector('.guide-event');
+    await page.click('.guide-top a:first-child');
+    await page.waitForSelector('#directory:not([hidden])');
+  }
+  await page.fill('#q','Tiffany');
+  await page.click('#guideLinks a:first-child');
+  await page.selectOption('#guide-cuisine','Mexican');
+  await page.selectOption('#guide-experience','Brunch');
+  assert.deepEqual(await tables(),['caracol','hugos','xochi']);
+  await page.selectOption('#guide-price','$$$$');
+  assert.equal(await page.locator('.guide-empty').count(),1);
+  await page.click('#guideReset');
+  await page.selectOption('#guide-experience','Brunch');
+  await page.click('[data-table="xochi"] a[href*="view=map"]');
+  await page.waitForSelector('#guidePin');
+  assert.equal(await page.inputValue('#guidePin'),'xochi');
+  await page.selectOption('#guidePin','caracol');
+  const link=page.url();
+  const frame=new URL(await page.getAttribute('#guideHub iframe','src'));
+  const point=data.venues.find(v=>v.id==='caracol').location;
+  assert.equal(frame.searchParams.get('marker'),point.latitude+','+point.longitude);
+  await page.click('#shareGuide');
+  if(url.startsWith('file:')) assert.ok(!(await page.innerText('#guideShare')).includes('file:'));
+  else assert.equal(await page.inputValue('#guideShare input'),link);
+  await page.click('.guide-chefs a');
+  await page.waitForSelector('#profile:not([hidden])');
+  await page.click('.profile-back');
+  await page.waitForSelector('#guidePin');
+  assert.equal(page.url(),link);
+  await layout(320);
+  await page.click('#guideHub .trip-add');
+  await page.fill('#tripName','Houston trip');
+  await page.click('#tripDialog [type=submit]');
+  await choose('Events');
+  await page.click('.guide-event [data-trip-add="e-buboy"]');
+  await page.click('#tripDialog [type=submit]');
+  await page.click('.trip-nav');
+  await page.waitForSelector('#tripsHub .trip-stop');
+  assert.equal(await page.locator('.trip-stop').count(),2);
+  await page.click('#tripsHub .profile-back');
+  await page.waitForSelector('.guide-event');
+  await page.click('.guide-top a:first-child');
+  assert.equal(await page.inputValue('#q'),'Tiffany');
+  await page.goto(link);
+  await page.reload();
+  await page.waitForSelector('#guidePin');
+  assert.deepEqual(await tables(),['caracol']);
+  await page.clock.setFixedTime(new Date('2027-01-22T12:00:00Z'));
+  await choose('Events');
+  await page.waitForSelector('.guide-event');
+  assert.equal(await page.locator('.guide-event [data-trip-add="e-hugos-ny27"]').count(),0);
+  assert.equal(await page.locator('.guide-event [data-trip-add="e-buboy"]').count(),1);
+  await page.goto(url+'#guide/unknown');
+  await page.waitForSelector('#directory:not([hidden])');
+  assert.deepEqual(errors,[]);
+  console.log('Houston and New Orleans guide links, filters, maps, profiles, calendar, trips and event expiry passed.');
+}
+
 async function checkDining(page) {
   await page.route('https://**/*',route=>
     new URL(route.request().url()).origin===new URL(url).origin?route.continue():route.abort());
@@ -426,7 +525,7 @@ async function check(page) {
   await page.click('#clear');
   console.log('Directory, totals, venue grouping, status filters and responsive widths passed.');
 
-  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'America’s Culinary Cup', 'Iron Chef', 'Top Chef winner', 'Top Chef runner-up', '24 in 24 winner', '24 in 24 runner-up', 'Top Chef alum', 'Culinary icon']) {
+  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'America’s Culinary Cup', 'Iron Chef', 'Top Chef winner', 'Top Chef runner-up', '24 in 24 winner', '24 in 24 runner-up', 'The Final Table winner', 'Chopped Grand Champion', 'Top Chef alum', 'Culinary icon']) {
     await page.click('[data-cat="' + tag + '"]');
     const expected = data.chefs.filter(c => c.tags.includes(tag) ||
       (tag === 'TOC alum' && c.tags.includes('TOC champion')) ||
@@ -691,6 +790,7 @@ async function check(page) {
 (async () => {
   const browser = await chromium.launch();
   try {
+    await checkGuides(await browser.newPage());
     await checkEvents(await browser.newPage());
     await checkMobile(await browser.newPage());
     await checkDining(await browser.newPage());

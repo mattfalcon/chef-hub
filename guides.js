@@ -1,0 +1,204 @@
+// City pages use the same branch, event and trip IDs as the directory.
+const guides = (() => {
+  const hub = $('guideHub');
+  const cities = new Map([
+    ['houston',{city:'Houston',state:'TX',first:['jun','hugos','blind-goat'],
+      intro:'Share a few plates at Jūn, plan a Sunday brunch in Montrose or try Gulf seafood in Rice Village.'}],
+    ['new-orleans',{city:'New Orleans',state:'LA',first:['peche','compere-lapin','emerils'],
+      intro:'Gather around a wood-grilled fish, try a Caribbean favorite or settle in for a Louisiana tasting menu.'}]
+  ]);
+  const base = slug => '#guide/'+slug;
+  const people = new Map();
+  for (const row of d.affiliations) {
+    if (row.status!=='listed') continue;
+    if (!people.has(row.venue_id)) people.set(row.venue_id,[]);
+    people.get(row.venue_id).push(chefs.get(row.chef_id));
+  }
+  for (const guide of cities.values()) {
+    guide.label=cityLabel(guide);
+    const rank=v=>guide.first.includes(v.id)?guide.first.indexOf(v.id):Infinity;
+    guide.tables=d.venues.filter(v=>people.has(v.id) && cityLabel(v)===guide.label)
+      .sort((a,b)=>rank(a)-rank(b) || a.name.localeCompare(b.name));
+  }
+
+  // Original skyline silhouettes for the two launch cities.
+  function skyline(slug) {
+    const houston=slug==='houston';
+    const towers = houston ? `
+      <path d="M22 147v-22h22V94h22v35h13V66h34v72h13V48l31-12v91h16V74l19-23 18 23v44h12V26h12v-9h22v110h10V75l21-26 22 26v63h13V94h25v19h10V85h29v50h12v-27h22v39Z"/>
+      <path fill="#e4b675" d="M86 74h3v47h-3zm8 0h3v47h-3zm8 0h3v47h-3zm33-18h3v54h-3zm9-3h3v57h-3zm87-18h3v76h-3zm8 0h3v76h-3zm8 0h3v76h-3zm27 46h27v3h-27zm0 10h27v3h-27zm0 10h27v3h-27z" opacity=".6"/>
+      <path fill="#203a31" d="M5 151v-11h51v-18h39v15h23v-26h47v16h26v-18h30v28h43v-19h23v13h57v-10h39v20h40v10Z"/>
+      <path fill="none" stroke="#c0c9a9" stroke-width="3" d="M8 146h412M69 146q58-65 116 0m2 0q58-65 116 0"/>` : `
+      <path d="M0 142v-25h35V96h34v36h22V90h22v32h39l13-15h146l20 18h27V97h20v29h42v20Z"/>
+      <path fill="#203a31" d="M107 145v-34l20-15h48V82l4-9 9-37 9 37 4 9v12l23-24V52l6-9 7-37 7 37 6 9v18l23 24V82l4-9 9-37 9 37 4 9v14h34l21 15v34Z"/>
+      <g fill="#f2d5a3"><path d="M181 84h14v52h-14zm98 0h14v52h-14zm-76 18 34-24 34 24v34h-68zm25-46h18v14h-18z"/>
+      <circle cx="237" cy="62" r="5" fill="#294336"/>
+      <path fill="#203a31" d="M211 137v-19a6 6 0 0 1 12 0v19zm19 0v-21a7 7 0 0 1 14 0v21zm21 0v-19a6 6 0 0 1 12 0v19zm-66-42h6v10h-6zm98 0h6v10h-6z"/>
+      <path d="M123 114h44v3h-44zm0 11h44v3h-44zm185-11h32v3h-32zm0 11h32v3h-32z"/></g>
+      <path fill="#203a31" d="M0 152v-13h420v13Z"/>
+      <path stroke="#243c31" stroke-width="4" d="M84 146q-10-23-5-54m270 53q10-25 5-54"/>
+      <path fill="#243c31" d="M78 94q-24-22-35 6 17-8 32-4-24 0-21 23 10-17 25-21 12 0 21 20 2-20-14-25 15-4 21 2-6-21-26-5 0-13-18-18zM355 94q-22-20-33 5 13-9 29-2-16 2-22 20 12-13 25-16 17 0 23 17-1-18-17-22 16-7 28 2-8-21-30-9l11-16q-15 2-14 21Z"/>`;
+    return `<svg aria-hidden="true" class="skyline" viewBox="0 0 420 180" fill="#486456">
+      <circle cx="${houston?320:146}" cy="83" r="57" fill="#dda45f"/>
+      <path stroke="#fff8dd" fill="none" stroke-width="2.2" d="M42 61h86m184 9h92M20 75h54M280 83h66"/>
+      <path fill="none" stroke="#506557" stroke-width="2" d="M75 32q8-2 12 6 5-8 13-6m8-10q6-2 10 4 3-6 10-4"/>
+      ${towers}
+      <path stroke="#7c9782" stroke-width="3" d="M24 158h244m17 0h108M80 166h80m22 0h145m-190 8h65"/>
+    </svg>`;
+  }
+  $('guideLinks').innerHTML=[...cities].map(([id,g])=>`<a href="${base(id)}">
+    <span><small>City guide</small>${g.city} <b>→</b></span>${skyline(id)}</a>`).join('');
+
+  const fields = ['cuisine','price','experience'];
+  const fieldLabels = ['All cuisines','All prices','All experiences'];
+  const tags = (v,key) => key==='price' ? [v.dining?.price || 'unlisted'] : v.dining?.[key+'s'] || [];
+  const choices = (g,key) => [...new Set(g.tables.flatMap(v=>tags(v,key)))].sort();
+  let slug, city, tab, filters, pin, previous;
+  const matches = () => city.tables.filter(v=>fields.every(k=>!filters[k] || tags(v,k).includes(filters[k])));
+  const events = () => liveEvents().filter(e=>e.destination===city.label);
+  function href(section,venue) {
+    const query=new URLSearchParams();
+    if (section!=='restaurants') query.set('view',section);
+    if (section==='map' && venue) query.set('pin',venue);
+    for(const k of fields) if(filters[k]) query.set(k,filters[k]);
+    return base(slug)+(query.size?'?'+query:'');
+  }
+  function controls() {
+    const menus=fields.map((key,i)=>`<select id="guide-${key}" data-filter="${key}" aria-label="Filter guide by ${key}">
+      <option value="">${fieldLabels[i]}</option>${choices(city,key).map(val=>
+        `<option value="${esc(val)}" ${filters[key]===val?'selected':''}>${esc(val==='unlisted'?'Price unlisted':val)}</option>`).join('')}</select>`).join('');
+    return `<div class="guide-filters">${menus}<button id="guideReset">Reset</button></div>`;
+  }
+
+  function tableCard(v, onMap=false) {
+    const note=v.guide_note;
+    const chefsHere=people.get(v.id);
+    const names=chefsHere.map(c=>`<a href="#chef/${esc(c.id)}">${esc(c.name)}</a>`).join(' &amp; ');
+    // A shared award may be listed on both chefs. Credit its recipients once.
+    const honors=new Map();
+    for(const c of chefsHere) for(const a of c.awards||[]){
+      const key=[a.year,a.award,a.source].join('|');
+      if(!honors.has(key)) honors.set(key,{a,names:[]});
+      honors.get(key).names.push(c.name);
+    }
+    const badges=awards(v)+[...honors.values()].map(({a,names})=>
+      awards({awards:[{...a,award:names.length===chefsHere.length?a.award:names.join(' & ')+' · '+a.award}]})).join('');
+    return `<article class="guide-table" data-table="${esc(v.id)}">
+      <div><h2>${esc(v.name)}</h2><div class="guide-chefs">${names}</div>${dining.info(v,false,filters.experience)}
+        ${badges?`<div class="guide-honors">${badges}</div>`:''}</div>
+      <p>${note?esc(note.note)+' '+link(note.source,'Source'):''}</p>
+      <div class="guide-address">${esc(v.location.address)}
+        <div>${onMap?'':`<a href="${esc(href('map',v.id))}">Show on map</a>`} ${mapLink(v)} · ${link(v.source,'Website')}</div></div>
+      ${diningActions(v)}
+    </article>`;
+  }
+  function mapHTML(rows) {
+    const v=rows.find(r=>r.id===pin)||rows[0];
+    const {frame,url,accuracy}=restaurantMap.streetView(v);
+    return `<div class="guide-map">
+      <div><select aria-label="Show restaurant on map" id="guidePin">${rows.map((r,i)=>
+        `<option value="${esc(r.id)}" ${r===v?'selected':''}>${i+1} · ${esc(r.name)}</option>`).join('')}</select>
+        ${frame}<div class="guide-caption">${accuracy} · ${link(url,'Open map')}</div></div>
+      ${tableCard(v,true)}</div>`;
+  }
+  function schedule(list) {
+    const cards=list.map(e=>`<article class="guide-event">
+      <div class="guide-date">${e.date?dateLabel(e.date):'Flexible dates'}<small>${esc(e.kind)}</small></div>
+      <div><h2>${esc(e.title)}</h2><p>${esc(e.location)}</p>
+        <div class="guide-chefs">${e.chef_ids.map(id=>`<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`).join(' · ')}</div></div>
+      <div class="guide-actions">${link(e.source,e.date?'Event details':'Check dates')}${trips.event(e)}</div>
+    </article>`).join('');
+    return `<div class="guide-calendar"><a href="#events?place=${encodeURIComponent(city.label)}">Open city calendar →</a></div>
+      ${cards||'<p>No upcoming appearances listed yet.</p>'}`;
+  }
+  function draw() {
+    const list=events(), rows=matches();
+    const tabs=[['restaurants','Restaurants',rows.length],['map','Map',''],['events','Events',list.length]];
+    $('guideTabs').innerHTML=tabs.map(([id,name,n])=>
+      `<a href="${esc(href(id,pin))}" ${tab===id?'aria-current="page"':''}>${name} <span>${n}</span></a>`).join('');
+    $('guideFilters').hidden=tab==='events';
+    $('guideResults').innerHTML=tab==='events'?schedule(list):
+      !rows.length?'<p class="guide-empty">No restaurants match. Try another filter or reset your choices.</p>':
+      tab==='map'?mapHTML(rows):`<div class="guide-grid">${rows.map(v=>tableCard(v)).join('')}</div>`;
+    $('guideCount').textContent=tab==='events'?'':rows.length+' of '+city.tables.length+' restaurants · Prices are estimates. Menus can change.';
+    $('guideShare').hidden=true;
+    $('shareGuide').setAttribute('aria-expanded','false');
+  }
+
+  function route() {
+    const [path,search]=location.hash.split('?');
+    slug=path.startsWith('#guide/')?path.slice(7):'';
+    city=cities.get(slug);
+    hub.dataset.cityGuide=city?slug:'';
+    hub.hidden=!city;
+    document.body.classList.toggle('on-guide',!!city);
+    hub.replaceChildren();
+    if(!city) return false;
+    // Directory filters stay untouched while a visitor explores a city.
+    $('directory').hidden=$('profile').hidden=$('eventsHub').hidden=true;
+    document.body.classList.remove('on-profile','on-events','on-map');
+    const query=new URLSearchParams(search);
+    tab=['map','events'].includes(query.get('view'))?query.get('view'):'restaurants';
+    filters={};
+    for(const k of fields) if(choices(city,k).includes(query.get(k))) filters[k]=query.get(k);
+    pin=matches().find(v=>v.id===query.get('pin'))?.id;
+    document.title=city.city+' dining guide — Chef Hub';
+    hub.innerHTML=`<div class="guide-top"><a href="#">← Directory</a>
+      ${[...cities].filter(([id])=>id!==slug).map(([id,g])=>`<a href="${base(id)}">${g.city} →</a>`).join('')}</div>
+      <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
+      <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug)}</div>
+      <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
+        <button id="shareGuide" aria-expanded="false" aria-controls="guideShare">Share guide ↗</button></div>
+      <div id="guideShare" hidden></div><div id="guideFilters">${controls()}</div>
+      <p id="guideCount" role="status"></p><div id="guideResults"></div>`;
+    draw();
+    return true;
+  }
+  function update() {
+    history.replaceState(null,'',href(tab,pin));
+    draw();
+  }
+  hub.onchange=e=>{
+    const el=e.target;
+    if(el.id==='guidePin') pin=el.value;
+    else if(el.dataset.filter) {filters[el.dataset.filter]=el.value;pin=null}
+    else return;
+    update();
+    if(el.id==='guidePin') $('guidePin').focus({preventScroll:true});
+  };
+  hub.onclick=async e=>{
+    const chef=e.target.closest('a[href^="#chef/"]');
+    if(chef) previous={hash:chef.hash,origin:location.hash,y:scrollY,
+      index:[...hub.querySelectorAll('.guide-chefs a')].indexOf(chef)};
+    if(e.target.id==='guideReset') {
+      hub.querySelectorAll('select[data-filter]').forEach(s=>s.selectedIndex=0);
+      filters={};pin=null;update();
+    }
+    if(e.target.id==='shareGuide') {
+      const area=$('guideShare');
+      area.hidden=!area.hidden;
+      e.target.setAttribute('aria-expanded',String(!area.hidden));
+      if(area.hidden) return;
+      const local=location.protocol==='file:';
+      const url=(local?'':location.origin+location.pathname)+href(tab,pin);
+      area.innerHTML=local?'Preview only. Shareable web links will be available on the published site.':
+        `<input readonly aria-label="Guide link" value="${esc(url)}"><span role="status">Copy this link to share your view.</span>`;
+      if(!local){
+        area.querySelector('input').select();
+        try {await navigator.clipboard.writeText(url);area.querySelector('span').textContent='Guide link copied.'}
+        catch {} // The selected field also works when clipboard permission is unavailable.
+      }
+    }
+  };
+  document.addEventListener('click',e=>{
+    if(e.target.closest('a[href^="#chef/"]') && !hub.contains(e.target)) previous=null;
+  },true);
+  function restore() {
+    if(previous?.origin===location.hash){
+      hub.querySelectorAll('.guide-chefs a')[previous.index]?.focus({preventScroll:true});
+      window.scrollTo(0,previous.y);
+    }else window.scrollTo(0,0);
+    previous=null;
+  }
+  return {route,restore,returnRoute:id=>previous?.hash==='#chef/'+id?previous.origin:null,refreshEvents:draw};
+})();

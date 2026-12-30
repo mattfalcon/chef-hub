@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.18 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.19 (development).
 
 ## Run locally
 
@@ -190,10 +190,18 @@ Choose **With booking links** or a specific provider in the reservation filter. 
 - The builder rejects duplicate branch links, unlisted venues, future review dates, mismatched provider hosts and unsupported URL formats. Add new formats to the checks only after confirming the provider and branch.
 - The monthly research job flags pages to review. It never places a reservation. [Review notes and coverage](research/2026-12-30-v017.md) include the locations needing follow-up.
 
-## v0.18 development · Dining filters
+## v0.18 · Dining filters
 
 Choose a cuisine, price range and dining experience in Chefs, Venues or Map. Open **Filters** first on a phone. Try **Houston, TX**, **Mexican** and **Brunch** together, then switch to the map. Add **Seafood** in place of **Mexican** to narrow the results to Caracol.
 
 All active filters must match one location. Chef profiles show the complete set of tags, sources and review dates. My Trips keeps each stop’s dining details even when the directory filters change.
 
 Maintain [data/dining.csv](data/dining.csv) by venue ID. Separate cuisines and experiences with a vertical bar and put the primary tag first. Use one to four dollar signs or leave the price empty. A separate price source is optional when the dining source supports the estimate. See the [review notes](research/2026-12-30-v018.md) for price bands, evidence and follow-up.
+
+## v0.19 development · Houston and New Orleans guides
+
+Open a city guide from the directory or use `#guide/houston` or `#guide/new-orleans`. Filter the local restaurants, pick a restaurant on the Map tab or check Events for appearances and flexible dates. Use **Share guide** on an HTTP preview to copy the current view. File previews keep the local path private.
+
+The guide takes listed branches, chef relationships, awards and appearances from the directory. Edit [guide notes](data/guide_notes.csv) to update dish suggestions and their sources. A new branch in a covered city appears automatically, even before a note is written. City introductions and the order of the first three restaurants are in [guides.js](guides.js).
+
+[Review notes](research/2026-12-30-v019.md) cover the new tournament stamps, pricing and map limitations, and guide maintenance.
