@@ -498,6 +498,26 @@
       "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
       "changes": "Aaron May. Shown in full, unmodified.",
       "title": "Chef Aaron May likes his Vitamin T"
+    },
+    "viet": {
+      "url": "https://live.staticflickr.com/7355/9285268828_cc19f83008_z.jpg",
+      "source": "https://www.flickr.com/photos/27119975@N00/9285268828/",
+      "credit": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Group photo of Viet Pham and fellow Food Network Star chefs at the Veggie U dinner. Shown in full.",
+      "title": "NFNS chefs at Veggie U DInner",
+      "full_frame": true
+    },
+    "hugo-ortega": {
+      "url": "https://live.staticflickr.com/7377/10466320035_aa0e91bfa1.jpg",
+      "source": "https://www.flickr.com/photos/9032130@N03/10466320035/",
+      "credit": "ultrakickgirl",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Group photo at Hugo’s with Hugo Ortega and Diana Kennedy. Shown in full.",
+      "title": "At Hugo's with Hugo Ortega and Diana Kennedy.",
+      "full_frame": true
     }
   }
 }

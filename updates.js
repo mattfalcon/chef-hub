@@ -21,12 +21,13 @@ function appearances(events, profile=false) {
     const people = e.chef_ids.map(id => `<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`);
     return `<li><b>${dateLabel(e.date)}</b><div><strong>${esc(e.title)}</strong>
       <div>${esc(e.location)}</div>${profile?'':`<small>${people.join(' · ')}</small>`}</div>
-      ${link(e.source,e.date.length === 10?'Details & tickets':'Check dates')}</li>`;
+      ${link(e.source,e.date.length === 10?'Event details':'Check dates')}</li>`;
   }).join('');
 }
 // With no listed kitchen, point diners to an organizer instead of inventing a map location.
-function cardEvent(id, events) {
-  const matches = events.filter(event => event.chef_ids.includes(id));
+function cardEvent(id, events, query) {
+  const matches = events.filter(event => event.chef_ids.includes(id) &&
+    (!query || searchKey(event.title+' '+event.location).includes(query)));
   // Surface ongoing local pop-ups ahead of one-off trips.
   const event = matches.find(e => !e.date) || matches[0];
   if (!event) return '';

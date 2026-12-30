@@ -9,7 +9,7 @@ date,chef_ids,title,location,source,timezone
 2027-01-28,danny,Only Goods preview dinner with Danny Garcia,"Meatpacking Collective, New York, NY · 7 pm ET",https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck,America/New_York
 2027-02-26,rocco,Dinner with Rocco DiSpirito and Nicolas Caicedo,"Fisher Island, FL · 7 pm ET",https://sobewff.org/events/fisherisland/,America/New_York
 ,tristen,Buboy pop-ups with Tristen Epps,"Houston, TX · Location varies by seating",https://www.opentable.com/r/buboy-houston,America/Chicago
-,nini,Đặc Biệt Cooking Studio dinners with Nini Nguyen,"New Orleans, LA · Limited seatings by reservation",https://chefnininguyen.substack.com/p/carrot-cake,America/Chicago
+,nini,Đặc Biệt Supper Club with Nini Nguyen,"New Orleans, LA · Members only · New memberships paused",https://chefnininguyen.com/dacbietsupperclub,America/Chicago
 2027-02,mei,Mei Lin’s mapo Wagyu special at Chain’s mall pop-up,"Topanga Social, Westfield Topanga, Canoga Park, CA",https://eatatchain.com/pages/chain-at-the-mall,America/Los_Angeles
 2027-02-28,geoffrey,Fashion show and brunch with Geoffrey and Margaret Zakarian,"Bal Harbour Shops, Bal Harbour, FL · 11 am ET",https://sobewff.org/events/fashion/,America/New_York
 2027-03-04,aaron-bludorn|jonathan|mei|nancy|nini,"Ojai Food + Wine opening reception with Mei Lin, Nini Nguyen and more","Ojai Valley Inn, Ojai, CA · 7 pm PT",https://www.ojaifoodandwine.com/thursday,America/Los_Angeles
@@ -24,3 +24,4 @@ date,chef_ids,title,location,source,timezone
 2027-01-22,shota|jet|kevin-lee|dale,"Asian Market with Shota Nakajima, Jet Tila, Kevin Lee and Dale Talde","Mohegan Sun · Earth Ballroom, Uncasville, CT · 6–9 pm ET · 21+",https://mohegansun.com/events-and-promotions/schedule-of-events/swff-suntory-presents-asian-market-0122.html,America/New_York
 2027-01-23,maneet|jet|scott|rocco|antonia|marc|amanda,"Celebrity Chef Dine Around with Maneet Chauhan, Scott Conant and more","Mohegan Sun · Uncas Ballroom, Uncasville, CT · 8–10:30 pm ET · 21+",https://mohegansun.com/events-and-promotions/schedule-of-events/swff-celebrity-chef-dine-around-0123.html,America/New_York
 2027-10-10,elizabeth,Elizabeth Falkner’s culinary cycling tour begins in Piedmont,"Piedmont, Italy · October 10–16",https://www.tourissimo.travel/chef-tours/piedmont,Europe/Rome
+2027-09-10,marcel,Malibu Food & Wine opens with Marcel Vigneron as culinary director,"Malibu, CA · September 10–12 · Save the date · Individual appearances to be announced",https://www.malibufoodandwine.com/founders,America/Los_Angeles

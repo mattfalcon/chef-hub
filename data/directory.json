@@ -571,7 +571,7 @@
       ],
       "distinction": "Chef and cookbook author",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Nguyen hosts limited seatings at her private cooking studio in New Orleans. Check her announcements for dates.",
+      "note": "Nguyen hosts the Đặc Biệt Supper Club at a private New Orleans studio. Members can request reservations. Check the club page for membership updates.",
       "featured": false
     },
     {
@@ -3963,6 +3963,76 @@
       "city": "New York",
       "state": "NY",
       "source": "https://www.onlygoods.nyc/about"
+    },
+    {
+      "id": "campton-place",
+      "name": "Campton Place",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.sftravel.com/article/top-female-chefs-san-francisco-bay-area"
+    },
+    {
+      "id": "luce-sf",
+      "name": "Luce",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.sftravel.com/article/top-female-chefs-san-francisco-bay-area"
+    },
+    {
+      "id": "ritz-dining-sf",
+      "name": "The Dining Room at The Ritz-Carlton",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.sftravel.com/article/top-female-chefs-san-francisco-bay-area"
+    },
+    {
+      "id": "cotogna",
+      "name": "Cotogna",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.bravotv.com/people/joe-sasto"
+    },
+    {
+      "id": "quince",
+      "name": "Quince",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.ucdavis.edu/news/coffee-house-veteran-goes-top-chef-title"
+    },
+    {
+      "id": "lazy-bear",
+      "name": "Lazy Bear",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.bravotv.com/people/joe-sasto"
+    },
+    {
+      "id": "orson-sf",
+      "name": "Orson",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://sfbaytimes.com/a-tasty-time-among-the-redwoods-with-rock-star-chef-filmmaker-elizabeth-falkner/"
+    },
+    {
+      "id": "slide-nyc",
+      "name": "Slide",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://ny.eater.com/2014/3/7/6274667/baconery-parco-spur-tree-slide-and-more-shutter"
+    },
+    {
+      "id": "town-nyc",
+      "name": "Town at the Chambers Hotel",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://geoffreyzakarian.com/restaurants"
+    },
+    {
+      "id": "country-nyc",
+      "name": "Country at the Carlton Hotel",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://geoffreyzakarian.com/restaurants"
     }
   ],
   "affiliations": [
@@ -5785,6 +5855,106 @@
       "note": "Garcia cooked here before returning to New York.",
       "event_date": "",
       "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "melissa",
+      "venue_id": "campton-place",
+      "role": "Kitchen team",
+      "source": "https://www.bravotv.com/people/melissa-king",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "melissa",
+      "venue_id": "luce-sf",
+      "role": "Kitchen team",
+      "source": "https://www.bravotv.com/people/melissa-king",
+      "status": "former",
+      "note": "King worked under Dominique Crenn.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "melissa",
+      "venue_id": "ritz-dining-sf",
+      "role": "Kitchen team",
+      "source": "https://www.bravotv.com/people/melissa-king",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "joe-sasto",
+      "venue_id": "cotogna",
+      "role": "Kitchen team",
+      "source": "https://www.ucdavis.edu/news/coffee-house-veteran-goes-top-chef-title",
+      "status": "former",
+      "note": "Sasto worked here before moving to Quince.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "joe-sasto",
+      "venue_id": "quince",
+      "role": "Handmade pasta program",
+      "source": "https://events.nokidhungry.org/chefs/joe-sastor/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "joe-sasto",
+      "venue_id": "lazy-bear",
+      "role": "Executive sous chef",
+      "source": "https://www.ucdavis.edu/news/coffee-house-veteran-goes-top-chef-title",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "elizabeth",
+      "venue_id": "orson-sf",
+      "role": "Executive chef / owner",
+      "source": "https://www.penguinrandomhouse.com/authors/105043/elizabeth-falkner/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "madison",
+      "venue_id": "slide-nyc",
+      "role": "Executive chef",
+      "source": "https://www.dnainfo.com/new-york/20130305/greenwich-village/new-village-restaurant-slide-offers-inventive-take-on-mini-burgers/",
+      "status": "former",
+      "note": "The Bleecker Street restaurant closed in 2014.",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "geoffrey",
+      "venue_id": "town-nyc",
+      "role": "Chef / owner",
+      "source": "https://geoffreyzakarian.com/about",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "chef_id": "geoffrey",
+      "venue_id": "country-nyc",
+      "role": "Chef / owner",
+      "source": "https://geoffreyzakarian.com/about",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-29"
     }
   ],
   "portraits": {
@@ -6285,6 +6455,26 @@
       "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
       "changes": "Aaron May. Shown in full, unmodified.",
       "title": "Chef Aaron May likes his Vitamin T"
+    },
+    "viet": {
+      "url": "https://live.staticflickr.com/7355/9285268828_cc19f83008_z.jpg",
+      "source": "https://www.flickr.com/photos/27119975@N00/9285268828/",
+      "credit": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Group photo of Viet Pham and fellow Food Network Star chefs at the Veggie U dinner. Shown in full.",
+      "title": "NFNS chefs at Veggie U DInner",
+      "full_frame": true
+    },
+    "hugo-ortega": {
+      "url": "https://live.staticflickr.com/7377/10466320035_aa0e91bfa1.jpg",
+      "source": "https://www.flickr.com/photos/9032130@N03/10466320035/",
+      "credit": "ultrakickgirl",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Group photo at Hugo’s with Hugo Ortega and Diana Kennedy. Shown in full.",
+      "title": "At Hugo's with Hugo Ortega and Diana Kennedy.",
+      "full_frame": true
     }
   },
   "destinations": {
@@ -6881,6 +7071,16 @@
       "timezone": "America/New_York"
     },
     {
+      "date": "2027-09-10",
+      "chef_ids": [
+        "marcel"
+      ],
+      "title": "Malibu Food & Wine opens with Marcel Vigneron as culinary director",
+      "location": "Malibu, CA · September 10–12 · Save the date · Individual appearances to be announced",
+      "source": "https://www.malibufoodandwine.com/founders",
+      "timezone": "America/Los_Angeles"
+    },
+    {
       "date": "2027-09-21",
       "chef_ids": [
         "shota",
@@ -6933,9 +7133,9 @@
       "chef_ids": [
         "nini"
       ],
-      "title": "Đặc Biệt Cooking Studio dinners with Nini Nguyen",
-      "location": "New Orleans, LA · Limited seatings by reservation",
-      "source": "https://chefnininguyen.substack.com/p/carrot-cake",
+      "title": "Đặc Biệt Supper Club with Nini Nguyen",
+      "location": "New Orleans, LA · Members only · New memberships paused",
+      "source": "https://chefnininguyen.com/dacbietsupperclub",
       "timezone": "America/Chicago"
     }
   ]
