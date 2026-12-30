@@ -12,7 +12,7 @@ arlo,American,Polished casual|Happy hour|Chef’s table,$$$,https://www.opentabl
 atelier-crenn,French,Fine dining|Tasting menu,$$$$,https://www.opentable.com/r/atelier-crenn,,2026-12-30
 balaboosta,Middle Eastern,Casual dining|Cocktails,$$,https://resy.com/cities/new-york-ny/venues/balaboosta,,2026-12-30
 barbuto,Italian,Casual dining|Outdoor dining|Chef’s table,$$,https://resy.com/cities/new-york-ny/venues/barbuto,,2026-12-30
-barbuto-brooklyn,Italian|Californian,Casual dining,$$,https://www.opentable.com/r/barbuto-brooklyn,,2026-12-30
+barbuto-brooklyn,Italian|Californian,Casual dining|Brunch,$$,https://www.opentable.com/r/barbuto-brooklyn,,2026-12-30
 black,American,Polished casual,$$$,https://www.opentable.com/r/black-market-liquor-and-bar-studio-city,,2026-12-30
 blackbelly,American,Polished casual|Outdoor dining|Happy hour|Counter seating,$$$,https://www.opentable.com/r/blackbelly-market,,2026-12-30
 blind-goat,Vietnamese,Casual dining|Outdoor dining|Happy hour|Counter seating,$$$,https://www.opentable.com/r/the-blind-goat-spring-branch-houston,,2026-12-30
@@ -104,7 +104,7 @@ parish,American|Southern,Live fire,$$,https://resy.com/cities/monroe-la/venues/p
 pavillon,French|Seafood,Fine dining,$$$$,https://resy.com/cities/new-york-ny/venues/le-pavillon,,2026-12-30
 peche,Seafood,Casual dining|Live fire,$$,https://resy.com/cities/new-orleans-la/venues/peche,,2026-12-30
 perse,French|American,Fine dining|Tasting menu,$$$$,https://thomaskeller.com/new-york-new-york/per-se/map-directions/,https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/per-se,2026-12-30
-pig-khao,Thai|Filipino|Asian,Casual dining|Brunch|Happy hour,$$,https://www.opentable.com/r/pig-and-khao-uws-new-york,,2026-12-30
+pig-khao,Thai|Filipino|Asian,Casual dining|Brunch|Happy hour|Counter seating,$$,https://www.opentable.com/r/pig-and-khao-uws-new-york,,2026-12-30
 playa,American,Brunch|Outdoor dining,$$,https://resy.com/cities/los-angeles-ca/venues/playa-provisions,,2026-12-30
 pomelo,Asian,Cocktails,,https://www.pomelofl.com/,,2026-12-30
 press,American|Californian,Polished casual|Tasting menu|Outdoor dining,$$$$,https://www.opentable.com/restaurant/profile/4374,,2026-12-30
@@ -140,3 +140,13 @@ warfield,American,Polished casual|Brewpub|Outdoor dining|Happy hour|Chef’s tab
 woodlands,American|French,Casual dining|Outdoor dining|Happy hour,$$$$,https://www.opentable.com/r/bar-bludorn-woodlands-the-woodlands,,2026-12-30
 wye,American|Steakhouse,Polished casual|Brunch|Happy hour,$$$,https://www.opentable.com/r/wye-oak-tavern-frederick,,2026-12-30
 xochi,Mexican,Brunch|Tasting menu,$$$,https://www.xochihouston.com/,https://www.xochihouston.com/menus/dinner,2026-12-30
+frontera,Mexican,Casual dining|Brunch,$$$,https://www.fronteragrill.com/,https://www.opentable.com/r/frontera-grill,2026-12-30
+topolobampo,Mexican,Fine dining|Tasting menu,$$$$,https://topolochicago.com/,https://www.opentable.com/restaurant/profile/3253,2026-12-30
+xoco,Mexican,Café|Brunch|Counter service,$$,https://xocochicago.com/info/,https://www.opentable.com/r/xoco-chicago,2026-12-30
+cyrus,Californian|American,Fine dining|Tasting menu,$$$$,https://www.cyrusrestaurant.com/visit,https://guide.michelin.com/us/en/california/geyserville/restaurant/cyrus,2026-12-30
+queen,Southern|Fried chicken,Counter service,$$,https://www.queenmotherskitchen.com/,https://toast.app/r/qmknationallanding/order,2026-12-30
+peach,American|Southern,Breakfast|Counter service,$,https://thelocalpeach.com/,https://thelocalpeach.com/collections/hot-breakfast,2026-12-30
+bread,American,Café|Breakfast,$$,https://www.thedailybreadlv.com/,https://menutoeat.com/the-daily-bread-lv/,2026-12-30
+blue,American,Casual dining|Brunch,$$,https://www.blueduckstl.com/story,https://www.blueduckstl.com/dinner-menu,2026-12-30
+chinwag,American,Casual dining|Live fire,$$$,https://www.chinwagsocial.com/,https://onlyinmurfreesboro.com/news/chinwag-opening-murfreesboro-2026/,2026-12-30
+hk-foxwoods,Steakhouse|American,Polished casual,$$$,https://foxwoods.com/dining/hells-kitchen,,2026-12-30

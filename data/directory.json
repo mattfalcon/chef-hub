@@ -947,12 +947,20 @@
       "id": "chris-cosentino",
       "name": "Chris Cosentino",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Top Chef Masters winner"
       ],
       "distinction": "Chef and competition veteran",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 4,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chefs-named-james-beard-semifinalists"
+        }
+      ],
       "instagram": "chefchriscosentino"
     },
     {
@@ -1553,12 +1561,20 @@
       "name": "Marcus Samuelsson",
       "tags": [
         "TOC judge",
-        "Culinary icon"
+        "Culinary icon",
+        "Top Chef Masters winner"
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 2,
+          "source": "https://www.prnewswire.com/news-releases/unicef-ambassador-marcus-samuelsson-wins-season-two-of-bravos-top-chef-masters-96060804.html"
+        }
+      ],
       "instagram": "marcuscooks"
     },
     {
@@ -1951,6 +1967,507 @@
           "source": "https://archive.jamesbeard.org/blog/winner-recap-7"
         }
       ]
+    },
+    {
+      "id": "michael-wray",
+      "name": "Michael Wray",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S1 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Cooking instruction and knife making are among Wray’s projects. No current public dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 1,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "heather-west",
+      "name": "Heather West",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S2 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "No current restaurant confirmed in this review.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 2,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "rock-harper",
+      "name": "Rock Harper",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S3 winner",
+      "source": "https://www.queenmotherskitchen.com/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 3,
+          "source": "https://www.queenmotherskitchen.com/"
+        }
+      ]
+    },
+    {
+      "id": "christina-machamer",
+      "name": "Christina Machamer",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S4 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Private dining and wine country events. Check with the host for public dates.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 4,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "danny-veltri",
+      "name": "Danny Veltri",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S5 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "A previous restaurant role has not been confirmed as current.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 5,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "dave-levey",
+      "name": "Dave Levey",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S6 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Previously cooked at Araxi in Whistler. No current public restaurant confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 6,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "holli-ugalde",
+      "name": "Holli Ugalde",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S7 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "No current restaurant confirmed in this review.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 7,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "nona-johnson",
+      "name": "Nona Johnson",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S8 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 8,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "paul-niedermann",
+      "name": "Paul Niedermann",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S9 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Past coverage of Salt7 does not establish a current role.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 9,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "christina-wilson",
+      "name": "Christina Wilson",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S10 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Previously led kitchens for Gordon Ramsay. No current branch confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 10,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "janel-witt",
+      "name": "Ja’Nel Witt",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S11 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Witt has worked in restaurant consulting. No current dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 11,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "scott-commings",
+      "name": "Scott Commings",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S12 winner",
+      "source": "https://www.thedailybreadlv.com/about-us",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 12,
+          "source": "https://www.thedailybreadlv.com/about-us"
+        }
+      ]
+    },
+    {
+      "id": "la-tasha-mccutchen",
+      "name": "La Tasha McCutchen",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S13 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Private catering. No public dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 13,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "meghan-gill",
+      "name": "Meghan Gill",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S14 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Known for private golf club dining. No public restaurant confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 14,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "ariel-malone",
+      "name": "Ariel Malone",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S15 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "No current public dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 15,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "kimberly-ann-ryan",
+      "name": "Kimberly-Ann Ryan",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S16 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "No current restaurant confirmed in this review.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 16,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "michelle-tribble",
+      "name": "Michelle Tribble",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S17 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Her Las Vegas head chef role ended in 2020.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 17,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "ariel-fox",
+      "name": "Ariel Contreras-Fox",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S18 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "A corporate culinary role does not establish a current kitchen at a specific location.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 18,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "kori-sutton",
+      "name": "Kori Sutton",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S19 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "The Lake Tahoe role was announced after her win. Her current affiliation needs confirmation.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 19,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "trenton-garvey",
+      "name": "Trenton Garvey",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S20 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 20,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "alex-belew",
+      "name": "Alex Belew",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S21 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 21,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "ryan-osullivan",
+      "name": "Ryan O’Sullivan",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S22 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Private club work and guest appearances. No permanent public dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 22,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "kyle-timpson",
+      "name": "Kyle Timpson",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S23 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 23,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "ellie-parker",
+      "name": "Ellie Parker",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S24 winner",
+      "source": "https://neon.reviewjournal.com/?p=3328338",
+      "note": "Foxwoods was the prize location. A current assignment there has not been independently confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 24,
+          "source": "https://neon.reviewjournal.com/?p=3328338"
+        }
+      ]
+    },
+    {
+      "id": "rick-bayless",
+      "name": "Rick Bayless",
+      "tags": [
+        "Top Chef Masters winner"
+      ],
+      "distinction": "Top Chef Masters S1 winner",
+      "source": "https://www.bravotv.com/top-chef-masters/season-1/blogs/rick-bayless-top-chef-master",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 1,
+          "source": "https://www.bravotv.com/top-chef-masters/season-1/blogs/rick-bayless-top-chef-master"
+        }
+      ],
+      "awards": [
+        {
+          "year": 1995,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/chef/rick-bayless"
+        }
+      ]
+    },
+    {
+      "id": "floyd-cardoz",
+      "name": "Floyd Cardoz",
+      "tags": [
+        "Top Chef Masters winner"
+      ],
+      "distinction": "Top Chef Masters S3 winner",
+      "source": "https://www.bravotv.com/the-daily-dish/top-chef-masters-winner-floyd-cardoz-dies-coronavirus",
+      "note": "In memoriam · 1960–2020. Cardoz’s New York restaurant work is listed for historical context.",
+      "featured": false,
+      "memorial": true,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 3,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-masters-winner-floyd-cardoz-dies-coronavirus"
+        }
+      ]
+    },
+    {
+      "id": "douglas-keane",
+      "name": "Douglas Keane",
+      "tags": [
+        "Top Chef Masters winner"
+      ],
+      "distinction": "Top Chef Masters S5 winner",
+      "source": "https://www.sfgate.com/insidescoop/article/douglas-keane-gives-bay-area-another-top-chef-4844945.php",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 5,
+          "source": "https://www.sfgate.com/insidescoop/article/douglas-keane-gives-bay-area-another-top-chef-4844945.php"
+        }
+      ],
+      "awards": [
+        {
+          "year": 2009,
+          "award": "James Beard · Best Chef, Pacific",
+          "source": "https://www.jamesbeard.org/sites/default/files/pressreleases/2009_JBF_Award_Winners.pdf#page=8"
+        }
+      ]
     }
   ],
   "venues": [
@@ -2297,6 +2814,11 @@
           "Small plates",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Share a few small plates at Stephanie Izard’s original West Loop restaurant on Randolph Street.",
+        "source": "https://www.girlandthegoat.com/chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2372,6 +2894,11 @@
           "Breakfast",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Bring the family for breakfast at Stephanie Izard’s Southport Avenue diner.",
+        "source": "https://www.littlegoatchicago.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2409,6 +2936,11 @@
           "Brunch",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look for hand-pulled noodles and mapo tofu on the menu at this West Loop spot.",
+        "source": "https://www.duckduckgoatchicago.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2446,6 +2978,11 @@
           "Outdoor dining",
           "Happy hour"
         ]
+      },
+      "guide_note": {
+        "note": "Head to the rooftop for Peruvian flavors and a drink with a view.",
+        "source": "https://www.cabrachicago.com/about",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2703,6 +3240,11 @@
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Walk-ins are welcome at Gordon Ramsay’s Chicago burger counter. Seating depends on availability.",
+        "source": "https://www.gordonramsayrestaurants.com/en/us/gordon-ramsay-burger/locations/chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2824,6 +3366,11 @@
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Compare Thomas Keller’s two nine-course menus, including one devoted to vegetables.",
+        "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2866,6 +3413,11 @@
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Compare the three dining experiences before booking Grant Achatz’s tasting menu in Lincoln Park.",
+        "source": "https://www.alinearestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2908,6 +3460,11 @@
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Make an occasion of Daniel Boulud’s formal French cooking on the Upper East Side.",
+        "source": "https://www.danielnyc.com/about",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2950,6 +3507,11 @@
         "experiences": [
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look to the seafood and vegetable dishes at Daniel Boulud’s Midtown dining room.",
+        "source": "https://www.lepavillonnyc.com/about",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -2985,6 +3547,11 @@
         "experiences": [
           "Live fire"
         ]
+      },
+      "guide_note": {
+        "note": "Choose a cut from the steak menu or start at the raw bar before a wood-fired main.",
+        "source": "https://www.latetedorbydaniel.com/our-menu/lunch",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3027,6 +3594,11 @@
           "Tasting menu",
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look for caviar woven into Buddha Lo’s tasting menu, including unexpected pairings like egg and guanciale.",
+        "source": "https://husony.com/tasting-menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3549,6 +4121,11 @@
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Start with crudo and split a house-made pasta at Joe Flamm’s Italian and Croatian kitchen.",
+        "source": "https://www.rosemarychicago.com/faq/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3930,6 +4507,11 @@
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Check what Alex Guarnaschelli is cooking with seasonal produce from the greenmarket.",
+        "source": "https://www.butterrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3969,6 +4551,11 @@
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Stop for a hearth-fired lunch at the base of Willis Tower in the Loop.",
+        "source": "https://www.kindlingchicago.com/menu/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4176,6 +4763,11 @@
           "Casual dining",
           "Cocktails"
         ]
+      },
+      "guide_note": {
+        "note": "Look for eggplant shakshuka with feta and sourdough on Einat Admony’s brunch menu.",
+        "source": "https://www.balaboostanyc.com/menus?menu=copy-of-dinner-menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4275,8 +4867,14 @@
         "experiences": [
           "Casual dining",
           "Brunch",
-          "Happy hour"
+          "Happy hour",
+          "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Ask about the chef’s counter at the Upper West Side location on Amsterdam Avenue.",
+        "source": "https://www.pigandkhao.com/uws",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4417,6 +5015,11 @@
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Try Marc Forgione’s chili lobster in Tribeca.",
+        "source": "https://www.marcforgione.com/menus/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4670,6 +5273,11 @@
           "Outdoor dining",
           "Happy hour"
         ]
+      },
+      "guide_note": {
+        "note": "Check the Sunday gospel brunch schedule before planning a visit to Marcus Samuelsson’s Harlem restaurant.",
+        "source": "https://www.redroosterharlem.com/rooster-sundays",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4713,6 +5321,11 @@
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Follow Eric Ripert’s seafood menu from nearly raw preparations to fish served warm.",
+        "source": "https://www.le-bernardin.com/menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4826,6 +5439,11 @@
           "Outdoor dining",
           "Chef’s table"
         ]
+      },
+      "guide_note": {
+        "note": "Choose the West Village dining room for Jonathan Waxman’s relaxed Italian cooking on Horatio Street.",
+        "source": "https://www.barbutonyc.com/westvillage-about/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4859,8 +5477,14 @@
           "Californian"
         ],
         "experiences": [
-          "Casual dining"
+          "Casual dining",
+          "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Stop at the Furman Street location for weekend brunch near Brooklyn Bridge Park.",
+        "source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5045,6 +5669,11 @@
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Start with the appetizer cart and order the Ukrainian garlic bread for the table.",
+        "source": "https://www.anelyarestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5074,6 +5703,11 @@
           "Small plates",
           "Cocktails"
         ]
+      },
+      "guide_note": {
+        "note": "Plan a night of Korean small plates, cocktails and vinyl at Beverly Kim’s listening bar.",
+        "source": "https://www.parachute-hifi.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6043,6 +6677,11 @@
         "experiences": [
           "Pop-up"
         ]
+      },
+      "guide_note": {
+        "note": "Check the next run of Marc Murphy’s monthly pop-up before planning a dinner in Tribeca.",
+        "source": "https://chefmarcmurphy.com/marc-179",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6174,6 +6813,11 @@
           "Outdoor dining",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Look out over Millennium Park and Lake Michigan from the rooftop over brunch.",
+        "source": "https://cindysrooftop.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6242,6 +6886,11 @@
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Try the rigatoni alla vodka from the selection of pasta made fresh daily.",
+        "source": "https://www.sienatavern.com/menus/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6277,6 +6926,11 @@
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Add an order of steamed buns to your noodles at the East Village location.",
+        "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village/menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6607,6 +7261,11 @@
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Check the seasonal specials for Rocco DiSpirito’s take on Italian home cooking.",
+        "source": "https://www.barroccony.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7268,6 +7927,11 @@
           "Casual dining",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Consider Michael Mina’s New York steakhouse for a special dinner in Midtown.",
+        "source": "https://www.bourbonsteak.com/location/new-york/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7368,6 +8032,11 @@
         "experiences": [
           "Cocktails"
         ]
+      },
+      "guide_note": {
+        "note": "Visit the Midtown flagship for Alex Stupak’s seasonal New York cooking with Mexican influences.",
+        "source": "https://www.empellon.com/restaurants/empellon/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7409,6 +8078,365 @@
         "source": "https://www.pecherestaurant.com/",
         "reviewed_on": "2026-12-30"
       }
+    },
+    {
+      "id": "frontera",
+      "name": "Frontera Grill",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.fronteragrill.com/",
+      "location": {
+        "address": "445 N Clark St, Chicago, IL 60654",
+        "source": "https://www.fronteragrill.com/",
+        "latitude": 41.890484,
+        "longitude": -87.631019,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/frontera-grill",
+        "source": "https://www.fronteragrill.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.fronteragrill.com/",
+        "price_source": "https://www.opentable.com/r/frontera-grill",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Start with a taste of the regional Mexican cooking that Rick and Deann Bayless brought to Clark Street in 1987.",
+        "source": "https://www.opentable.com/r/frontera-grill",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "topolobampo",
+      "name": "Topolobampo",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://topolochicago.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "445 N Clark St, Chicago, IL 60654",
+        "source": "https://topolochicago.com/",
+        "latitude": 41.890484,
+        "longitude": -87.631019,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/3253",
+        "source": "https://topolochicago.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://topolochicago.com/",
+        "price_source": "https://www.opentable.com/restaurant/profile/3253",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose the tasting menu for a longer evening exploring Mexican cooking next door to Frontera Grill.",
+        "source": "https://www.opentable.com/restaurant/profile/3253",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "xoco",
+      "name": "Xoco",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://xocochicago.com/info/",
+      "location": {
+        "address": "449 N Clark St, Chicago, IL 60654",
+        "source": "https://xocochicago.com/info/",
+        "latitude": 41.890505,
+        "longitude": -87.631019,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://xocochicago.com/info/",
+        "price_source": "https://www.opentable.com/r/xoco-chicago",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Café",
+          "Brunch",
+          "Counter service"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop in for Mexican street food or make a Saturday brunch stop on Clark Street.",
+        "source": "https://xocochicago.com/info/",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "cyrus",
+      "name": "Cyrus",
+      "city": "Geyserville",
+      "state": "CA",
+      "source": "https://www.cyrusrestaurant.com/visit",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "275 Highway 128, Geyserville, CA 95441",
+        "source": "https://www.cyrusrestaurant.com/visit",
+        "latitude": 38.706662,
+        "longitude": -122.900592,
+        "precision": "venue",
+        "pin_source": "https://www.cyrusrestaurant.com/visit",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/cyrus",
+        "source": "https://www.cyrusrestaurant.com/visit",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.cyrusrestaurant.com/visit",
+        "price_source": "https://guide.michelin.com/us/en/california/geyserville/restaurant/cyrus",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Californian",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      }
+    },
+    {
+      "id": "queen",
+      "name": "Queen Mother’s Kitchen",
+      "city": "Arlington",
+      "state": "VA",
+      "source": "https://www.queenmotherskitchen.com/",
+      "location": {
+        "address": "1711 Crystal Dr, Arlington, VA 22202",
+        "source": "https://www.queenmotherskitchen.com/",
+        "latitude": 38.858458,
+        "longitude": -77.048965,
+        "precision": "property",
+        "pin_source": "https://www.queenmotherskitchen.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.queenmotherskitchen.com/",
+        "price_source": "https://toast.app/r/qmknationallanding/order",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Southern",
+          "Fried chicken"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
+      }
+    },
+    {
+      "id": "peach",
+      "name": "The Local Peach",
+      "city": "Norcross",
+      "state": "GA",
+      "source": "https://thelocalpeach.com/",
+      "location": {
+        "address": "125 Lawrenceville St NW, Suite 400, Norcross, GA 30071",
+        "source": "https://thelocalpeach.com/",
+        "latitude": 33.943086,
+        "longitude": -84.2105,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://thelocalpeach.com/",
+        "price_source": "https://thelocalpeach.com/collections/hot-breakfast",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Southern"
+        ],
+        "experiences": [
+          "Breakfast",
+          "Counter service"
+        ]
+      }
+    },
+    {
+      "id": "bread",
+      "name": "The Daily Bread",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.thedailybreadlv.com/",
+      "location": {
+        "address": "2620 Regatta Dr, Suite 113, Las Vegas, NV 89128",
+        "source": "https://www.thedailybreadlv.com/",
+        "latitude": 36.206621,
+        "longitude": -115.268563,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.thedailybreadlv.com/",
+        "price_source": "https://menutoeat.com/the-daily-bread-lv/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Café",
+          "Breakfast"
+        ]
+      }
+    },
+    {
+      "id": "blue",
+      "name": "The Blue Duck",
+      "city": "Maplewood",
+      "state": "MO",
+      "source": "https://www.blueduckstl.com/story",
+      "location": {
+        "address": "2661 Sutton Blvd, Maplewood, MO 63143",
+        "source": "https://www.blueduckstl.com/story",
+        "latitude": 38.61349,
+        "longitude": -90.319895,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.blueduckstl.com/story",
+        "price_source": "https://www.blueduckstl.com/dinner-menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
+      }
+    },
+    {
+      "id": "chinwag",
+      "name": "Chinwag",
+      "city": "Murfreesboro",
+      "state": "TN",
+      "source": "https://www.chinwagsocial.com/",
+      "location": {
+        "address": "1440 Medical Center Pkwy, Suite 1C, Murfreesboro, TN 37129",
+        "source": "https://www.chinwagsocial.com/",
+        "latitude": 35.85848,
+        "longitude": -86.416305,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "Toast",
+        "url": "https://toast.app/r/chinwag-1440-medical-center-pkwy-ste-1c",
+        "source": "https://www.chinwagsocial.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.chinwagsocial.com/",
+        "price_source": "https://onlyinmurfreesboro.com/news/chinwag-opening-murfreesboro-2026/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Live fire"
+        ]
+      }
+    },
+    {
+      "id": "hk-foxwoods",
+      "name": "Hell’s Kitchen at Foxwoods",
+      "city": "Mashantucket",
+      "state": "CT",
+      "source": "https://foxwoods.com/dining/hells-kitchen",
+      "location": {
+        "address": "350 Trolley Line Blvd, Mashantucket, CT 06338",
+        "source": "https://foxwoods.com/dining/hells-kitchen",
+        "latitude": 41.47371,
+        "longitude": -71.96131,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/N4846646023",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/gordonramsayhellskitchenfoxwoods",
+        "source": "https://foxwoods.com/dining/hells-kitchen",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://foxwoods.com/dining/hells-kitchen",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      }
+    },
+    {
+      "id": "tabla",
+      "name": "Tabla",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://ny.eater.com/2020/3/25/21193746/floyd-cardoz-chef-dies-covid-19"
     }
   ],
   "affiliations": [
@@ -9471,6 +10499,126 @@
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "rick-bayless",
+      "venue_id": "frontera",
+      "role": "Chef / owner",
+      "source": "https://www.rickbayless.com/contact-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "rick-bayless",
+      "venue_id": "topolobampo",
+      "role": "Chef / owner",
+      "source": "https://www.rickbayless.com/contact-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "rick-bayless",
+      "venue_id": "xoco",
+      "role": "Co-founder",
+      "source": "https://xocochicago.com/info/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "douglas-keane",
+      "venue_id": "cyrus",
+      "role": "Chef / co-owner",
+      "source": "https://guide.michelin.com/us/en/california/geyserville/restaurant/cyrus",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "rock-harper",
+      "venue_id": "queen",
+      "role": "Chef / founder",
+      "source": "https://www.queenmotherskitchen.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "nona-johnson",
+      "venue_id": "peach",
+      "role": "Co-owner",
+      "source": "https://www.weddingwire.com/biz/sizzling-peach-norcross/0eb294e726706395.html",
+      "status": "listed",
+      "note": "Market with prepared food and sandwiches.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "scott-commings",
+      "venue_id": "bread",
+      "role": "Chef",
+      "source": "https://www.thedailybreadlv.com/about-us",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "trenton-garvey",
+      "venue_id": "blue",
+      "role": "Executive chef",
+      "source": "https://www.blueduckstl.com/story",
+      "status": "listed",
+      "note": "Walk-ins only. Check the restaurant for its waitlist.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "alex-belew",
+      "venue_id": "chinwag",
+      "role": "Chef / co-founder",
+      "source": "https://www.chinwagsocial.com/mission",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "kyle-timpson",
+      "venue_id": "hk-foxwoods",
+      "role": "Executive chef listed by Foxwoods",
+      "source": "https://foxwoods.com/dining/hells-kitchen",
+      "status": "listed",
+      "note": "Grand Pequot Tower. Confirm the kitchen team with the resort.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "gordon",
+      "venue_id": "hk-foxwoods",
+      "role": "Chef concept",
+      "source": "https://foxwoods.com/dining/hells-kitchen",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "floyd-cardoz",
+      "venue_id": "tabla",
+      "role": "Opening chef",
+      "source": "https://ny.eater.com/2020/3/25/21193746/floyd-cardoz-chef-dies-covid-19",
+      "status": "former",
+      "note": "Closed in 2010.",
+      "event_date": "2010",
+      "reviewed_on": "2026-12-30"
     }
   ],
   "portraits": {
@@ -10366,6 +11514,30 @@
     "Greenwich, CT": [
       874.33,
       207.24
+    ],
+    "Geyserville, CA": [
+      32.61,
+      238.32
+    ],
+    "Arlington, VA": [
+      826.47,
+      268.18
+    ],
+    "Norcross, GA": [
+      717.82,
+      400.43
+    ],
+    "Maplewood, MO": [
+      597.62,
+      304.07
+    ],
+    "Murfreesboro, TN": [
+      672.28,
+      361.44
+    ],
+    "Mashantucket, CT": [
+      899.04,
+      190.79
     ]
   },
   "news": [
@@ -10569,6 +11741,51 @@
       "start_time": "18:00",
       "access": "21+",
       "start_utc": "20270122T230000Z"
+    },
+    {
+      "id": "frontera-week27",
+      "date": "2027-01-22",
+      "chef_ids": [
+        "rick-bayless"
+      ],
+      "title": "Chicago Restaurant Week opens at Frontera Grill",
+      "location": "Frontera Grill, Chicago, IL · Jan 22–Feb 7 · Prix fixe lunch and dinner · Restaurant promotion, chef attendance unconfirmed",
+      "source": "https://www.choosechicago.com/listing/frontera-grill/",
+      "timezone": "America/Chicago",
+      "destination": "Chicago, IL",
+      "kind": "Restaurant Week",
+      "start_time": "",
+      "access": "Check participating services and availability."
+    },
+    {
+      "id": "goat-week27",
+      "date": "2027-01-22",
+      "chef_ids": [
+        "stephanie"
+      ],
+      "title": "Chicago Restaurant Week opens at Girl & the Goat",
+      "location": "Girl & the Goat, Chicago, IL · Jan 22–Feb 7 · Prix fixe menus · Restaurant promotion, chef attendance unconfirmed",
+      "source": "https://www.choosechicago.com/listing/girl-the-goat/",
+      "timezone": "America/Chicago",
+      "destination": "Chicago, IL",
+      "kind": "Restaurant Week",
+      "start_time": "",
+      "access": "Check participating services and availability."
+    },
+    {
+      "id": "siena-week27",
+      "date": "2027-01-22",
+      "chef_ids": [
+        "fabio"
+      ],
+      "title": "Chicago Restaurant Week opens at Siena Tavern",
+      "location": "Siena Tavern, Chicago, IL · Jan 22–Feb 7 · Prix fixe dinner · Restaurant promotion, chef attendance unconfirmed",
+      "source": "https://www.choosechicago.com/listing/siena-tavern/",
+      "timezone": "America/Chicago",
+      "destination": "Chicago, IL",
+      "kind": "Restaurant Week",
+      "start_time": "",
+      "access": "Check participating services and availability."
     },
     {
       "id": "mohegan-dine27",

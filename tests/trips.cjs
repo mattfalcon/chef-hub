@@ -103,7 +103,9 @@ async function run(browser){
   await p.waitForSelector('#street iframe');
   assert.equal(await p.innerText('.street-head h3'),'Pêche Seafood Grill');
   await p.click('#fullMap');
-  assert.match(await p.innerText('#count'),/^141 listed venues/);
+  const {affiliations}=JSON.parse(await p.textContent('#data'));
+  const total=new Set(affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;
+  assert.match(await p.innerText('#count'),new RegExp('^'+total+' listed venues'));
   await p.click('.trip-nav');
   await p.click('#renameTrip');
   await p.fill('#tripName','Bayou');

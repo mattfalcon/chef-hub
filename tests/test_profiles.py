@@ -41,6 +41,31 @@ class ProfileTests(unittest.TestCase):
             self.assertEqual(results[season, "winner"], winner)
             self.assertEqual(results[season, "runner-up"], second)
 
+    def test_champion_seasons(self):
+        for show, seasons in [("Hell’s Kitchen", 24), ("Top Chef Masters", 5)]:
+            results = [r for r in read("results") if r["show"] == show]
+            self.assertTrue(all(r["result"] == "winner" and r["source"] for r in results))
+            winners = {int(r["season"]): r["chef_id"] for r in results}
+            self.assertTrue(set(range(1, seasons + 1)) <= winners.keys())
+            if show == "Top Chef Masters":
+                self.assertEqual([winners[n] for n in range(1, 6)],
+                                 ["rick-bayless", "marcus", "floyd-cardoz", "chris-cosentino", "douglas-keane"])
+            else:
+                self.assertEqual(winners[24], "ellie-parker")
+            with self.subTest(show=show), self.assertRaises(ValueError):
+                self.attach([dict(self.result, show=show, result="runner-up")])
+
+    def test_memorial_history_is_not_a_dining_suggestion(self):
+        from datetime import date
+        from research import Review
+
+        review = Review(date(2026, 12, 30))
+        review.prepare()
+        self.assertFalse(any(kind == "Find venue" and name == "Floyd Cardoz"
+                             for kind, name, url in review.tasks))
+        self.assertEqual([a["status"] for a in read("affiliations") if a["chef_id"] == "floyd-cardoz"],
+                         ["former"])
+
     def test_instagram_profiles(self):
         self.attach(social=[self.account])
         self.assertEqual(self.chef["instagram"], "test_chef.2")

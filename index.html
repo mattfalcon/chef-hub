@@ -11,6 +11,7 @@ body.on-profile .hero{display:none}
 #cards .card:not(.chef-card),.chef-card .identity{container-type:inline-size}
 .cardtop>div:nth-child(2){min-width:min-content}
 .cardtop h3,.profile-name{overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
+.cardtop h3 span,.profile-name span{white-space:nowrap}
 .cardtop .save{flex:none;width:30px;height:36px;padding:0}
 .monogram{position:relative;overflow:hidden;text-decoration:none}
 .monogram[data-portrait="philip-tessier"] img{object-position:center top}
@@ -537,7 +538,13 @@ nav .eyebrow{margin-left:auto}
 #guideLinks a[href="#guide/new-orleans"],#guideHub[data-city-guide="new-orleans"] .guide-banner{
   background:linear-gradient(110deg,#f5e8d1,#ecd1b5)
 }
-#guideLinks a{padding:0 10px 0 24px;font:clamp(22px,2.2vw,32px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a[href="#guide/chicago"],#guideHub[data-city-guide="chicago"] .guide-banner{
+  background:linear-gradient(110deg,#deebef,#bcd8e3)
+}
+#guideLinks a[href="#guide/new-york"],#guideHub[data-city-guide="new-york"] .guide-banner{
+  background:linear-gradient(110deg,#f2e4df,#e1cbd2)
+}
+#guideLinks a{padding:0 10px 0 16px;font:clamp(20px,1.65vw,26px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
 #guideLinks small,.guide-kicker,.guide-date small{
@@ -553,6 +560,7 @@ nav .eyebrow{margin-left:auto}
   display:flex;align-items:center;gap:10px
 }
 .guide-top,.guide-tools{justify-content:space-between}
+.guide-top{margin-bottom:10px}
 .guide-top a,#guideTabs a,.guide-calendar a,#guideHub button:not(.trip-add){
   display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:14px;font-weight:650
 }
@@ -571,6 +579,7 @@ nav .eyebrow{margin-left:auto}
 #guideShare{flex-wrap:wrap;margin-bottom:14px;font-size:13px}
 #guideShare input{min-width:180px;flex:1}
 #guideHub select{font-size:14px;min-width:0;min-height:44px;width:100%}
+#guideHub #guideCity{width:auto;max-width:55%}
 .guide-filters select{max-width:226px}
 #guideCount:not(:empty),.guide-caption{font-size:13px;color:#626954;margin:10px 0 16px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -599,6 +608,12 @@ nav .eyebrow{margin-left:auto}
 .guide-date small{margin-top:5px;letter-spacing:1px}
 .guide-actions{flex-wrap:wrap;justify-content:flex-end}
 .guide-actions .source{font-size:14px}
+@media(min-width:1001px){
+ #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+ #guideLinks a{min-height:80px}
+ #guideLinks .skyline{width:42%}
+ #guideLinks b{display:none}
+}
 @media(max-width:1000px){
  .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .guide-event{grid-template-columns:120px 1fr}
@@ -638,7 +653,8 @@ nav .eyebrow{margin-left:auto}
  .guide-grid{grid-template-columns:minmax(0,1fr)}
  .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
  #guideLinks .skyline{display:none}
- #guideLinks a{padding:9px 7px 10px 11px}
+ #guideLinks a{padding:6px 7px 6px 11px;min-height:44px}
+ #guideLinks small{display:none}
 }
 @media(max-width:480px){
  .guide-banner{padding:16px 15px 12px}
@@ -679,7 +695,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.19</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.20</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -1779,12 +1795,20 @@ THIS SOFTWARE.
       "id": "chris-cosentino",
       "name": "Chris Cosentino",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Top Chef Masters winner"
       ],
       "distinction": "Chef and competition veteran",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/all-the-details-on-tournament-of-champions-season-six",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 4,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chefs-named-james-beard-semifinalists"
+        }
+      ],
       "instagram": "chefchriscosentino"
     },
     {
@@ -2385,12 +2409,20 @@ THIS SOFTWARE.
       "name": "Marcus Samuelsson",
       "tags": [
         "TOC judge",
-        "Culinary icon"
+        "Culinary icon",
+        "Top Chef Masters winner"
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 2,
+          "source": "https://www.prnewswire.com/news-releases/unicef-ambassador-marcus-samuelsson-wins-season-two-of-bravos-top-chef-masters-96060804.html"
+        }
+      ],
       "instagram": "marcuscooks"
     },
     {
@@ -2783,6 +2815,507 @@ THIS SOFTWARE.
           "source": "https://archive.jamesbeard.org/blog/winner-recap-7"
         }
       ]
+    },
+    {
+      "id": "michael-wray",
+      "name": "Michael Wray",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S1 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Cooking instruction and knife making are among Wray’s projects. No current public dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 1,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "heather-west",
+      "name": "Heather West",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S2 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "No current restaurant confirmed in this review.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 2,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "rock-harper",
+      "name": "Rock Harper",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S3 winner",
+      "source": "https://www.queenmotherskitchen.com/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 3,
+          "source": "https://www.queenmotherskitchen.com/"
+        }
+      ]
+    },
+    {
+      "id": "christina-machamer",
+      "name": "Christina Machamer",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S4 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Private dining and wine country events. Check with the host for public dates.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 4,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "danny-veltri",
+      "name": "Danny Veltri",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S5 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "A previous restaurant role has not been confirmed as current.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 5,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "dave-levey",
+      "name": "Dave Levey",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S6 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Previously cooked at Araxi in Whistler. No current public restaurant confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 6,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "holli-ugalde",
+      "name": "Holli Ugalde",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S7 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "No current restaurant confirmed in this review.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 7,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "nona-johnson",
+      "name": "Nona Johnson",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S8 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 8,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "paul-niedermann",
+      "name": "Paul Niedermann",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S9 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Past coverage of Salt7 does not establish a current role.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 9,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "christina-wilson",
+      "name": "Christina Wilson",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S10 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Previously led kitchens for Gordon Ramsay. No current branch confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 10,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "janel-witt",
+      "name": "Ja’Nel Witt",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S11 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Witt has worked in restaurant consulting. No current dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 11,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "scott-commings",
+      "name": "Scott Commings",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S12 winner",
+      "source": "https://www.thedailybreadlv.com/about-us",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 12,
+          "source": "https://www.thedailybreadlv.com/about-us"
+        }
+      ]
+    },
+    {
+      "id": "la-tasha-mccutchen",
+      "name": "La Tasha McCutchen",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S13 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Private catering. No public dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 13,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "meghan-gill",
+      "name": "Meghan Gill",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S14 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Known for private golf club dining. No public restaurant confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 14,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "ariel-malone",
+      "name": "Ariel Malone",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S15 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "No current public dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 15,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "kimberly-ann-ryan",
+      "name": "Kimberly-Ann Ryan",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S16 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "No current restaurant confirmed in this review.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 16,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "michelle-tribble",
+      "name": "Michelle Tribble",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S17 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Her Las Vegas head chef role ended in 2020.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 17,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "ariel-fox",
+      "name": "Ariel Contreras-Fox",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S18 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "A corporate culinary role does not establish a current kitchen at a specific location.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 18,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "kori-sutton",
+      "name": "Kori Sutton",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S19 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "The Lake Tahoe role was announced after her win. Her current affiliation needs confirmation.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 19,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "trenton-garvey",
+      "name": "Trenton Garvey",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S20 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 20,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "alex-belew",
+      "name": "Alex Belew",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S21 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 21,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "ryan-osullivan",
+      "name": "Ryan O’Sullivan",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S22 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "Private club work and guest appearances. No permanent public dining room confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 22,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "kyle-timpson",
+      "name": "Kyle Timpson",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S23 winner",
+      "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 23,
+          "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/"
+        }
+      ]
+    },
+    {
+      "id": "ellie-parker",
+      "name": "Ellie Parker",
+      "tags": [
+        "Hell’s Kitchen winner"
+      ],
+      "distinction": "Hell’s Kitchen S24 winner",
+      "source": "https://neon.reviewjournal.com/?p=3328338",
+      "note": "Foxwoods was the prize location. A current assignment there has not been independently confirmed.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Hell’s Kitchen winner",
+          "season": 24,
+          "source": "https://neon.reviewjournal.com/?p=3328338"
+        }
+      ]
+    },
+    {
+      "id": "rick-bayless",
+      "name": "Rick Bayless",
+      "tags": [
+        "Top Chef Masters winner"
+      ],
+      "distinction": "Top Chef Masters S1 winner",
+      "source": "https://www.bravotv.com/top-chef-masters/season-1/blogs/rick-bayless-top-chef-master",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 1,
+          "source": "https://www.bravotv.com/top-chef-masters/season-1/blogs/rick-bayless-top-chef-master"
+        }
+      ],
+      "awards": [
+        {
+          "year": 1995,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/chef/rick-bayless"
+        }
+      ]
+    },
+    {
+      "id": "floyd-cardoz",
+      "name": "Floyd Cardoz",
+      "tags": [
+        "Top Chef Masters winner"
+      ],
+      "distinction": "Top Chef Masters S3 winner",
+      "source": "https://www.bravotv.com/the-daily-dish/top-chef-masters-winner-floyd-cardoz-dies-coronavirus",
+      "note": "In memoriam · 1960–2020. Cardoz’s New York restaurant work is listed for historical context.",
+      "featured": false,
+      "memorial": true,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 3,
+          "source": "https://www.bravotv.com/the-daily-dish/top-chef-masters-winner-floyd-cardoz-dies-coronavirus"
+        }
+      ]
+    },
+    {
+      "id": "douglas-keane",
+      "name": "Douglas Keane",
+      "tags": [
+        "Top Chef Masters winner"
+      ],
+      "distinction": "Top Chef Masters S5 winner",
+      "source": "https://www.sfgate.com/insidescoop/article/douglas-keane-gives-bay-area-another-top-chef-4844945.php",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "Top Chef Masters winner",
+          "season": 5,
+          "source": "https://www.sfgate.com/insidescoop/article/douglas-keane-gives-bay-area-another-top-chef-4844945.php"
+        }
+      ],
+      "awards": [
+        {
+          "year": 2009,
+          "award": "James Beard · Best Chef, Pacific",
+          "source": "https://www.jamesbeard.org/sites/default/files/pressreleases/2009_JBF_Award_Winners.pdf#page=8"
+        }
+      ]
     }
   ],
   "venues": [
@@ -3129,6 +3662,11 @@ THIS SOFTWARE.
           "Small plates",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Share a few small plates at Stephanie Izard’s original West Loop restaurant on Randolph Street.",
+        "source": "https://www.girlandthegoat.com/chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3204,6 +3742,11 @@ THIS SOFTWARE.
           "Breakfast",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Bring the family for breakfast at Stephanie Izard’s Southport Avenue diner.",
+        "source": "https://www.littlegoatchicago.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3241,6 +3784,11 @@ THIS SOFTWARE.
           "Brunch",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look for hand-pulled noodles and mapo tofu on the menu at this West Loop spot.",
+        "source": "https://www.duckduckgoatchicago.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3278,6 +3826,11 @@ THIS SOFTWARE.
           "Outdoor dining",
           "Happy hour"
         ]
+      },
+      "guide_note": {
+        "note": "Head to the rooftop for Peruvian flavors and a drink with a view.",
+        "source": "https://www.cabrachicago.com/about",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3535,6 +4088,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Walk-ins are welcome at Gordon Ramsay’s Chicago burger counter. Seating depends on availability.",
+        "source": "https://www.gordonramsayrestaurants.com/en/us/gordon-ramsay-burger/locations/chicago",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3656,6 +4214,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Compare Thomas Keller’s two nine-course menus, including one devoted to vegetables.",
+        "source": "https://thomaskeller.com/new-york-new-york/per-se/restaurant/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3698,6 +4261,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Compare the three dining experiences before booking Grant Achatz’s tasting menu in Lincoln Park.",
+        "source": "https://www.alinearestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3740,6 +4308,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Make an occasion of Daniel Boulud’s formal French cooking on the Upper East Side.",
+        "source": "https://www.danielnyc.com/about",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3782,6 +4355,11 @@ THIS SOFTWARE.
         "experiences": [
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look to the seafood and vegetable dishes at Daniel Boulud’s Midtown dining room.",
+        "source": "https://www.lepavillonnyc.com/about",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3817,6 +4395,11 @@ THIS SOFTWARE.
         "experiences": [
           "Live fire"
         ]
+      },
+      "guide_note": {
+        "note": "Choose a cut from the steak menu or start at the raw bar before a wood-fired main.",
+        "source": "https://www.latetedorbydaniel.com/our-menu/lunch",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -3859,6 +4442,11 @@ THIS SOFTWARE.
           "Tasting menu",
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look for caviar woven into Buddha Lo’s tasting menu, including unexpected pairings like egg and guanciale.",
+        "source": "https://husony.com/tasting-menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4381,6 +4969,11 @@ THIS SOFTWARE.
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Start with crudo and split a house-made pasta at Joe Flamm’s Italian and Croatian kitchen.",
+        "source": "https://www.rosemarychicago.com/faq/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4762,6 +5355,11 @@ THIS SOFTWARE.
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Check what Alex Guarnaschelli is cooking with seasonal produce from the greenmarket.",
+        "source": "https://www.butterrestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -4801,6 +5399,11 @@ THIS SOFTWARE.
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Stop for a hearth-fired lunch at the base of Willis Tower in the Loop.",
+        "source": "https://www.kindlingchicago.com/menu/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5008,6 +5611,11 @@ THIS SOFTWARE.
           "Casual dining",
           "Cocktails"
         ]
+      },
+      "guide_note": {
+        "note": "Look for eggplant shakshuka with feta and sourdough on Einat Admony’s brunch menu.",
+        "source": "https://www.balaboostanyc.com/menus?menu=copy-of-dinner-menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5107,8 +5715,14 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining",
           "Brunch",
-          "Happy hour"
+          "Happy hour",
+          "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Ask about the chef’s counter at the Upper West Side location on Amsterdam Avenue.",
+        "source": "https://www.pigandkhao.com/uws",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5249,6 +5863,11 @@ THIS SOFTWARE.
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Try Marc Forgione’s chili lobster in Tribeca.",
+        "source": "https://www.marcforgione.com/menus/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5502,6 +6121,11 @@ THIS SOFTWARE.
           "Outdoor dining",
           "Happy hour"
         ]
+      },
+      "guide_note": {
+        "note": "Check the Sunday gospel brunch schedule before planning a visit to Marcus Samuelsson’s Harlem restaurant.",
+        "source": "https://www.redroosterharlem.com/rooster-sundays",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5545,6 +6169,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Follow Eric Ripert’s seafood menu from nearly raw preparations to fish served warm.",
+        "source": "https://www.le-bernardin.com/menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5658,6 +6287,11 @@ THIS SOFTWARE.
           "Outdoor dining",
           "Chef’s table"
         ]
+      },
+      "guide_note": {
+        "note": "Choose the West Village dining room for Jonathan Waxman’s relaxed Italian cooking on Horatio Street.",
+        "source": "https://www.barbutonyc.com/westvillage-about/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5691,8 +6325,14 @@ THIS SOFTWARE.
           "Californian"
         ],
         "experiences": [
-          "Casual dining"
+          "Casual dining",
+          "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Stop at the Furman Street location for weekend brunch near Brooklyn Bridge Park.",
+        "source": "https://www.barbutonyc.com/location/barbuto-brooklyn/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5877,6 +6517,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Start with the appetizer cart and order the Ukrainian garlic bread for the table.",
+        "source": "https://www.anelyarestaurant.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -5906,6 +6551,11 @@ THIS SOFTWARE.
           "Small plates",
           "Cocktails"
         ]
+      },
+      "guide_note": {
+        "note": "Plan a night of Korean small plates, cocktails and vinyl at Beverly Kim’s listening bar.",
+        "source": "https://www.parachute-hifi.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -6875,6 +7525,11 @@ THIS SOFTWARE.
         "experiences": [
           "Pop-up"
         ]
+      },
+      "guide_note": {
+        "note": "Check the next run of Marc Murphy’s monthly pop-up before planning a dinner in Tribeca.",
+        "source": "https://chefmarcmurphy.com/marc-179",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7006,6 +7661,11 @@ THIS SOFTWARE.
           "Outdoor dining",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Look out over Millennium Park and Lake Michigan from the rooftop over brunch.",
+        "source": "https://cindysrooftop.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7074,6 +7734,11 @@ THIS SOFTWARE.
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Try the rigatoni alla vodka from the selection of pasta made fresh daily.",
+        "source": "https://www.sienatavern.com/menus/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7109,6 +7774,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Add an order of steamed buns to your noodles at the East Village location.",
+        "source": "https://www.momofuku.com/restaurants/noodle-bar-east-village/menu",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -7439,6 +8109,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Check the seasonal specials for Rocco DiSpirito’s take on Italian home cooking.",
+        "source": "https://www.barroccony.com/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -8100,6 +8775,11 @@ THIS SOFTWARE.
           "Casual dining",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Consider Michael Mina’s New York steakhouse for a special dinner in Midtown.",
+        "source": "https://www.bourbonsteak.com/location/new-york/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -8200,6 +8880,11 @@ THIS SOFTWARE.
         "experiences": [
           "Cocktails"
         ]
+      },
+      "guide_note": {
+        "note": "Visit the Midtown flagship for Alex Stupak’s seasonal New York cooking with Mexican influences.",
+        "source": "https://www.empellon.com/restaurants/empellon/",
+        "reviewed_on": "2026-12-30"
       }
     },
     {
@@ -8241,6 +8926,365 @@ THIS SOFTWARE.
         "source": "https://www.pecherestaurant.com/",
         "reviewed_on": "2026-12-30"
       }
+    },
+    {
+      "id": "frontera",
+      "name": "Frontera Grill",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://www.fronteragrill.com/",
+      "location": {
+        "address": "445 N Clark St, Chicago, IL 60654",
+        "source": "https://www.fronteragrill.com/",
+        "latitude": 41.890484,
+        "longitude": -87.631019,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/frontera-grill",
+        "source": "https://www.fronteragrill.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.fronteragrill.com/",
+        "price_source": "https://www.opentable.com/r/frontera-grill",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Start with a taste of the regional Mexican cooking that Rick and Deann Bayless brought to Clark Street in 1987.",
+        "source": "https://www.opentable.com/r/frontera-grill",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "topolobampo",
+      "name": "Topolobampo",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://topolochicago.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "445 N Clark St, Chicago, IL 60654",
+        "source": "https://topolochicago.com/",
+        "latitude": 41.890484,
+        "longitude": -87.631019,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/3253",
+        "source": "https://topolochicago.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://topolochicago.com/",
+        "price_source": "https://www.opentable.com/restaurant/profile/3253",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose the tasting menu for a longer evening exploring Mexican cooking next door to Frontera Grill.",
+        "source": "https://www.opentable.com/restaurant/profile/3253",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "xoco",
+      "name": "Xoco",
+      "city": "Chicago",
+      "state": "IL",
+      "source": "https://xocochicago.com/info/",
+      "location": {
+        "address": "449 N Clark St, Chicago, IL 60654",
+        "source": "https://xocochicago.com/info/",
+        "latitude": 41.890505,
+        "longitude": -87.631019,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://xocochicago.com/info/",
+        "price_source": "https://www.opentable.com/r/xoco-chicago",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Café",
+          "Brunch",
+          "Counter service"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop in for Mexican street food or make a Saturday brunch stop on Clark Street.",
+        "source": "https://xocochicago.com/info/",
+        "reviewed_on": "2026-12-30"
+      }
+    },
+    {
+      "id": "cyrus",
+      "name": "Cyrus",
+      "city": "Geyserville",
+      "state": "CA",
+      "source": "https://www.cyrusrestaurant.com/visit",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "275 Highway 128, Geyserville, CA 95441",
+        "source": "https://www.cyrusrestaurant.com/visit",
+        "latitude": 38.706662,
+        "longitude": -122.900592,
+        "precision": "venue",
+        "pin_source": "https://www.cyrusrestaurant.com/visit",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/cyrus",
+        "source": "https://www.cyrusrestaurant.com/visit",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.cyrusrestaurant.com/visit",
+        "price_source": "https://guide.michelin.com/us/en/california/geyserville/restaurant/cyrus",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Californian",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      }
+    },
+    {
+      "id": "queen",
+      "name": "Queen Mother’s Kitchen",
+      "city": "Arlington",
+      "state": "VA",
+      "source": "https://www.queenmotherskitchen.com/",
+      "location": {
+        "address": "1711 Crystal Dr, Arlington, VA 22202",
+        "source": "https://www.queenmotherskitchen.com/",
+        "latitude": 38.858458,
+        "longitude": -77.048965,
+        "precision": "property",
+        "pin_source": "https://www.queenmotherskitchen.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.queenmotherskitchen.com/",
+        "price_source": "https://toast.app/r/qmknationallanding/order",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Southern",
+          "Fried chicken"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
+      }
+    },
+    {
+      "id": "peach",
+      "name": "The Local Peach",
+      "city": "Norcross",
+      "state": "GA",
+      "source": "https://thelocalpeach.com/",
+      "location": {
+        "address": "125 Lawrenceville St NW, Suite 400, Norcross, GA 30071",
+        "source": "https://thelocalpeach.com/",
+        "latitude": 33.943086,
+        "longitude": -84.2105,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://thelocalpeach.com/",
+        "price_source": "https://thelocalpeach.com/collections/hot-breakfast",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American",
+          "Southern"
+        ],
+        "experiences": [
+          "Breakfast",
+          "Counter service"
+        ]
+      }
+    },
+    {
+      "id": "bread",
+      "name": "The Daily Bread",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.thedailybreadlv.com/",
+      "location": {
+        "address": "2620 Regatta Dr, Suite 113, Las Vegas, NV 89128",
+        "source": "https://www.thedailybreadlv.com/",
+        "latitude": 36.206621,
+        "longitude": -115.268563,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.thedailybreadlv.com/",
+        "price_source": "https://menutoeat.com/the-daily-bread-lv/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Café",
+          "Breakfast"
+        ]
+      }
+    },
+    {
+      "id": "blue",
+      "name": "The Blue Duck",
+      "city": "Maplewood",
+      "state": "MO",
+      "source": "https://www.blueduckstl.com/story",
+      "location": {
+        "address": "2661 Sutton Blvd, Maplewood, MO 63143",
+        "source": "https://www.blueduckstl.com/story",
+        "latitude": 38.61349,
+        "longitude": -90.319895,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.blueduckstl.com/story",
+        "price_source": "https://www.blueduckstl.com/dinner-menu",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
+      }
+    },
+    {
+      "id": "chinwag",
+      "name": "Chinwag",
+      "city": "Murfreesboro",
+      "state": "TN",
+      "source": "https://www.chinwagsocial.com/",
+      "location": {
+        "address": "1440 Medical Center Pkwy, Suite 1C, Murfreesboro, TN 37129",
+        "source": "https://www.chinwagsocial.com/",
+        "latitude": 35.85848,
+        "longitude": -86.416305,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "Toast",
+        "url": "https://toast.app/r/chinwag-1440-medical-center-pkwy-ste-1c",
+        "source": "https://www.chinwagsocial.com/",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.chinwagsocial.com/",
+        "price_source": "https://onlyinmurfreesboro.com/news/chinwag-opening-murfreesboro-2026/",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Live fire"
+        ]
+      }
+    },
+    {
+      "id": "hk-foxwoods",
+      "name": "Hell’s Kitchen at Foxwoods",
+      "city": "Mashantucket",
+      "state": "CT",
+      "source": "https://foxwoods.com/dining/hells-kitchen",
+      "location": {
+        "address": "350 Trolley Line Blvd, Mashantucket, CT 06338",
+        "source": "https://foxwoods.com/dining/hells-kitchen",
+        "latitude": 41.47371,
+        "longitude": -71.96131,
+        "precision": "property",
+        "pin_source": "https://mapcarta.com/N4846646023",
+        "reviewed_on": "2026-12-30"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/gordonramsayhellskitchenfoxwoods",
+        "source": "https://foxwoods.com/dining/hells-kitchen",
+        "reviewed_on": "2026-12-30"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://foxwoods.com/dining/hells-kitchen",
+        "price_source": "",
+        "reviewed_on": "2026-12-30",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      }
+    },
+    {
+      "id": "tabla",
+      "name": "Tabla",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://ny.eater.com/2020/3/25/21193746/floyd-cardoz-chef-dies-covid-19"
     }
   ],
   "affiliations": [
@@ -10303,6 +11347,126 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "rick-bayless",
+      "venue_id": "frontera",
+      "role": "Chef / owner",
+      "source": "https://www.rickbayless.com/contact-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "rick-bayless",
+      "venue_id": "topolobampo",
+      "role": "Chef / owner",
+      "source": "https://www.rickbayless.com/contact-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "rick-bayless",
+      "venue_id": "xoco",
+      "role": "Co-founder",
+      "source": "https://xocochicago.com/info/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "douglas-keane",
+      "venue_id": "cyrus",
+      "role": "Chef / co-owner",
+      "source": "https://guide.michelin.com/us/en/california/geyserville/restaurant/cyrus",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "rock-harper",
+      "venue_id": "queen",
+      "role": "Chef / founder",
+      "source": "https://www.queenmotherskitchen.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "nona-johnson",
+      "venue_id": "peach",
+      "role": "Co-owner",
+      "source": "https://www.weddingwire.com/biz/sizzling-peach-norcross/0eb294e726706395.html",
+      "status": "listed",
+      "note": "Market with prepared food and sandwiches.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "scott-commings",
+      "venue_id": "bread",
+      "role": "Chef",
+      "source": "https://www.thedailybreadlv.com/about-us",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "trenton-garvey",
+      "venue_id": "blue",
+      "role": "Executive chef",
+      "source": "https://www.blueduckstl.com/story",
+      "status": "listed",
+      "note": "Walk-ins only. Check the restaurant for its waitlist.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "alex-belew",
+      "venue_id": "chinwag",
+      "role": "Chef / co-founder",
+      "source": "https://www.chinwagsocial.com/mission",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "kyle-timpson",
+      "venue_id": "hk-foxwoods",
+      "role": "Executive chef listed by Foxwoods",
+      "source": "https://foxwoods.com/dining/hells-kitchen",
+      "status": "listed",
+      "note": "Grand Pequot Tower. Confirm the kitchen team with the resort.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "gordon",
+      "venue_id": "hk-foxwoods",
+      "role": "Chef concept",
+      "source": "https://foxwoods.com/dining/hells-kitchen",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "floyd-cardoz",
+      "venue_id": "tabla",
+      "role": "Opening chef",
+      "source": "https://ny.eater.com/2020/3/25/21193746/floyd-cardoz-chef-dies-covid-19",
+      "status": "former",
+      "note": "Closed in 2010.",
+      "event_date": "2010",
+      "reviewed_on": "2026-12-30"
     }
   ],
   "portraits": {
@@ -11198,6 +12362,30 @@ THIS SOFTWARE.
     "Greenwich, CT": [
       874.33,
       207.24
+    ],
+    "Geyserville, CA": [
+      32.61,
+      238.32
+    ],
+    "Arlington, VA": [
+      826.47,
+      268.18
+    ],
+    "Norcross, GA": [
+      717.82,
+      400.43
+    ],
+    "Maplewood, MO": [
+      597.62,
+      304.07
+    ],
+    "Murfreesboro, TN": [
+      672.28,
+      361.44
+    ],
+    "Mashantucket, CT": [
+      899.04,
+      190.79
     ]
   },
   "news": [
@@ -11401,6 +12589,51 @@ THIS SOFTWARE.
       "start_time": "18:00",
       "access": "21+",
       "start_utc": "20270122T230000Z"
+    },
+    {
+      "id": "frontera-week27",
+      "date": "2027-01-22",
+      "chef_ids": [
+        "rick-bayless"
+      ],
+      "title": "Chicago Restaurant Week opens at Frontera Grill",
+      "location": "Frontera Grill, Chicago, IL · Jan 22–Feb 7 · Prix fixe lunch and dinner · Restaurant promotion, chef attendance unconfirmed",
+      "source": "https://www.choosechicago.com/listing/frontera-grill/",
+      "timezone": "America/Chicago",
+      "destination": "Chicago, IL",
+      "kind": "Restaurant Week",
+      "start_time": "",
+      "access": "Check participating services and availability."
+    },
+    {
+      "id": "goat-week27",
+      "date": "2027-01-22",
+      "chef_ids": [
+        "stephanie"
+      ],
+      "title": "Chicago Restaurant Week opens at Girl & the Goat",
+      "location": "Girl & the Goat, Chicago, IL · Jan 22–Feb 7 · Prix fixe menus · Restaurant promotion, chef attendance unconfirmed",
+      "source": "https://www.choosechicago.com/listing/girl-the-goat/",
+      "timezone": "America/Chicago",
+      "destination": "Chicago, IL",
+      "kind": "Restaurant Week",
+      "start_time": "",
+      "access": "Check participating services and availability."
+    },
+    {
+      "id": "siena-week27",
+      "date": "2027-01-22",
+      "chef_ids": [
+        "fabio"
+      ],
+      "title": "Chicago Restaurant Week opens at Siena Tavern",
+      "location": "Siena Tavern, Chicago, IL · Jan 22–Feb 7 · Prix fixe dinner · Restaurant promotion, chef attendance unconfirmed",
+      "source": "https://www.choosechicago.com/listing/siena-tavern/",
+      "timezone": "America/Chicago",
+      "destination": "Chicago, IL",
+      "kind": "Restaurant Week",
+      "start_time": "",
+      "access": "Check participating services and availability."
     },
     {
       "id": "mohegan-dine27",
@@ -11978,7 +13211,7 @@ THIS SOFTWARE.
     }
   ]
 }</script><script>
-const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef runner-up','Top Chef alum','24 in 24 winner','24 in 24 runner-up','TOC champion','TOC alum','TOC qualifier','TOC judge','The Final Table winner','Chopped Grand Champion','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>t.startsWith('Top Chef')):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Chopped Grand Champion'?'Chopped Grand Champions':t.endsWith('winner')?t+'s':t.endsWith('runner-up')?t.replace('runner-up','runners-up'):t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
+const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef runner-up','Top Chef alum','Top Chef Masters winner','Hell’s Kitchen winner','24 in 24 winner','24 in 24 runner-up','TOC champion','TOC alum','TOC qualifier','TOC judge','The Final Table winner','Chopped Grand Champion','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>['Top Chef alum','Top Chef winner','Top Chef runner-up'].includes(t)):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Chopped Grand Champion'?'Chopped Grand Champions':t.endsWith('winner')?t+'s':t.endsWith('runner-up')?t.replace('runner-up','runners-up'):t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
 const awards = row => (row.awards || []).map(a =>
   `<a class="award" href="${esc(a.source)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span>${esc(a.award)} · ${a.year} ↗</a>`).join('');
 const awardText = row => (row.awards || []).map(a => a.award+' '+a.year).join(' ');
@@ -12025,9 +13258,10 @@ $('cards').addEventListener('error', e => {
   placeholder.textContent = avatar.textContent;
   avatar.replaceWith(placeholder);
 },true);
+const displayName = name => name.split(' ').map(word=>'<span>'+esc(word)+'</span>').join(' ');
 function chips(c, profile=false) {
   const results = c.results || [];
-  const tags = c.tags.filter(t => t!=='Top Chef alum' || !results.some(r=>r.tag.startsWith('Top Chef ')));
+  const tags = c.tags.filter(t => t!=='Top Chef alum' || !results.some(r=>['Top Chef winner','Top Chef runner-up'].includes(r.tag)));
   return tags.map(t=>{
     const tone = t.endsWith('runner-up') ? 'runner' : /champion|winner/i.test(t) ? 'champ' : '';
     const rows = results.filter(r=>r.tag===t);
@@ -12048,7 +13282,7 @@ function profileActions(c) {
 const stateNames = {AL:'Alabama',AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',NC:'North Carolina',NJ:'New Jersey',NV:'Nevada',NY:'New York',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',SC:'South Carolina',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',WA:'Washington',WI:'Wisconsin'};
 const chefAliases={'lee-anne':'Le Anne Wong','philip-tessier':'Phillip Tessler Philip Tessler Phillip Tessier', 'matt-peters':'Mathew Peters','chris-morgan':'Christopher Morgan'};
 const cupCast = 'https://www.thewrap.com/creative-content/tv-shows/americas-culinary-cup-cast-chefs-cbs/';
-const searchKey=value=>value.replace(/runners?[ -]?up/gi,"runner-up").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d').replaceAll('’',"'").toLowerCase();
+const searchKey=value=>value.replace(/hell['’]?s kitchen/gi,'hells kitchen').replace(/runners?[ -]?up/gi,"runner-up").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[Đđ]/g,'d').replaceAll('’',"'").toLowerCase();
 const pinLink=v=>v.location ? `<a class="pin-link" href="#map/${esc(v.id)}">Show pin</a>` : '';
 const mapRoute=()=>location.hash==='#map'||location.hash.startsWith('#map/');
 function reserveLink(v, detailed=false) {
@@ -13028,7 +14262,9 @@ const mobileDirectory = (() => {
       show.add(new Option('All shows & categories',tag));
       continue;
     }
-    const name = tag.startsWith('Top Chef') ? 'Top Chef' :
+    const name = tag.startsWith('Top Chef Masters') ? 'Top Chef Masters' :
+      tag.startsWith('Hell’s Kitchen') ? 'Hell’s Kitchen' :
+      tag.startsWith('Top Chef') ? 'Top Chef' :
       tag.startsWith('TOC') ? 'Tournament of Champions' :
       tag.startsWith('24 in 24') ? '24 in 24' : 'Other categories';
     if (!groups.has(name)) {
@@ -13117,7 +14353,11 @@ const guides = (() => {
     ['houston',{city:'Houston',state:'TX',first:['jun','hugos','blind-goat'],
       intro:'Share a few plates at Jūn, plan a Sunday brunch in Montrose or try Gulf seafood in Rice Village.'}],
     ['new-orleans',{city:'New Orleans',state:'LA',first:['peche','compere-lapin','emerils'],
-      intro:'Gather around a wood-grilled fish, try a Caribbean favorite or settle in for a Louisiana tasting menu.'}]
+      intro:'Gather around a wood-grilled fish, try a Caribbean favorite or settle in for a Louisiana tasting menu.'}],
+    ['chicago',{city:'Chicago',state:'IL',first:['frontera','goat','alinea'],
+      intro:'Try regional Mexican cooking on Clark Street, share plates in the West Loop or settle in for a tasting menu in Lincoln Park.'}],
+    ['new-york',{city:'New York',state:'NY',also:['Brooklyn, NY'],first:['red-rooster','le-bernardin','huso'],
+      intro:'Plan a gospel brunch in Harlem, try seafood in Midtown or head across the river for Italian cooking near Brooklyn Bridge Park.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -13128,19 +14368,35 @@ const guides = (() => {
   }
   for (const guide of cities.values()) {
     guide.label=cityLabel(guide);
+    guide.places=new Set([guide.label,...(guide.also||[])]);
     const rank=v=>guide.first.includes(v.id)?guide.first.indexOf(v.id):Infinity;
-    guide.tables=d.venues.filter(v=>people.has(v.id) && cityLabel(v)===guide.label)
+    guide.tables=d.venues.filter(v=>people.has(v.id) && guide.places.has(cityLabel(v)))
       .sort((a,b)=>rank(a)-rank(b) || a.name.localeCompare(b.name));
   }
 
-  // Original skyline silhouettes for the two launch cities.
+  // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug) {
-    const houston=slug==='houston';
-    const towers = houston ? `
+    const towers = {
+      chicago: `
+      <path d="M9 150v-32h28V79h23v49h16V89h38v34h28V64h25v51h13V78h18v18h32V56h22v68h15V82h24v17h23V74h21v52h15V89h28v32h31v29Z"/>
+      <path fill="#203a31" d="M99 144V80h11V48h13V28h26v38h13v36h9v42zm183 0 12-97h23l12 97zM0 151v-15h41v-18h45v14h107v-15h49v18h20v-17h24v17h65v-18h34v17h35v17Z"/>
+      <path stroke="#203a31" stroke-width="3" d="M126 30V4m20 26V7m151 43V23m17 27V23"/>
+      <path fill="none" stroke="#e4b675" stroke-width="2" d="M116 55v65m14-84v84m10-84v84m12-48v48m144-65 20 21h-22l24 23h-27l29 26m-5-70-20 21m22 0-25 23m28 0-30 26"/>
+      <path stroke="#334d42" stroke-width="18" d="M204 137V84m24 53V84"/>
+      <path stroke="#d9d1ac" stroke-width="2" stroke-dasharray="20 4" d="M194 89h44m-44 6h44m-44 6h44m-44 6h44m-44 6h44m-44 6h44m-44 6h44"/>
+      <path fill="#fff3d6" d="M47 141h27v-38zm31 0h16l-16-30zM43 144h54l-7 8H50z"/>`,
+      'new-york': `
+      <path d="M0 151v-35h29V83h14v19h28V63h23v64h23V92h25V72h17v38h14V83q0-17 12-22v-8l4-17 4 17v8q12 5 12 22v35h13V93h26v58Z"/>
+      <path fill="#203a31" d="M0 151v-21h62v-19h28V77h9V47h7V34h6V22h4V5h3v17h4v12h6v13h7v30h9v56h17v-15h37v15h31v18Z"/>
+      <path stroke="#e4b675" stroke-width="3" fill="none" d="M107 54v59m10-70v70m10-59v59m51-33 11-10 11 10m-22 9 11-10 11 10m-22 9 11-10 11 10"/>
+      <path fill="none" stroke="#203a31" stroke-width="3" d="M190 126Q246 115 261 71q61 108 122 0 16 40 37 46m-230 12h230m-151-46v46m12-28v28m12-17v17m14-10v10m15-6v6m15-10v10m14-17v17m12-28v28m12-46v46"/>
+      <path fill="#203a31" fill-rule="evenodd" d="M245 151V80h4V68h24v12h4v71zm7-26h7V92l-3-7-4 7zm11 0h7V92l-4-7-3 7zm104 26V80h4V68h24v12h4v71zm7-26h7V92l-3-7-4 7zm11 0h7V92l-4-7-3 7z"/>`,
+      houston: `
       <path d="M22 147v-22h22V94h22v35h13V66h34v72h13V48l31-12v91h16V74l19-23 18 23v44h12V26h12v-9h22v110h10V75l21-26 22 26v63h13V94h25v19h10V85h29v50h12v-27h22v39Z"/>
       <path fill="#e4b675" d="M86 74h3v47h-3zm8 0h3v47h-3zm8 0h3v47h-3zm33-18h3v54h-3zm9-3h3v57h-3zm87-18h3v76h-3zm8 0h3v76h-3zm8 0h3v76h-3zm27 46h27v3h-27zm0 10h27v3h-27zm0 10h27v3h-27z" opacity=".6"/>
       <path fill="#203a31" d="M5 151v-11h51v-18h39v15h23v-26h47v16h26v-18h30v28h43v-19h23v13h57v-10h39v20h40v10Z"/>
-      <path fill="none" stroke="#c0c9a9" stroke-width="3" d="M8 146h412M69 146q58-65 116 0m2 0q58-65 116 0"/>` : `
+      <path fill="none" stroke="#c0c9a9" stroke-width="3" d="M8 146h412M69 146q58-65 116 0m2 0q58-65 116 0"/>`,
+      'new-orleans': `
       <path d="M0 142v-25h35V96h34v36h22V90h22v32h39l13-15h146l20 18h27V97h20v29h42v20Z"/>
       <path fill="#203a31" d="M107 145v-34l20-15h48V82l4-9 9-37 9 37 4 9v12l23-24V52l6-9 7-37 7 37 6 9v18l23 24V82l4-9 9-37 9 37 4 9v14h34l21 15v34Z"/>
       <g fill="#f2d5a3"><path d="M181 84h14v52h-14zm98 0h14v52h-14zm-76 18 34-24 34 24v34h-68zm25-46h18v14h-18z"/>
@@ -13149,12 +14405,13 @@ const guides = (() => {
       <path d="M123 114h44v3h-44zm0 11h44v3h-44zm185-11h32v3h-32zm0 11h32v3h-32z"/></g>
       <path fill="#203a31" d="M0 152v-13h420v13Z"/>
       <path stroke="#243c31" stroke-width="4" d="M84 146q-10-23-5-54m270 53q10-25 5-54"/>
-      <path fill="#243c31" d="M78 94q-24-22-35 6 17-8 32-4-24 0-21 23 10-17 25-21 12 0 21 20 2-20-14-25 15-4 21 2-6-21-26-5 0-13-18-18zM355 94q-22-20-33 5 13-9 29-2-16 2-22 20 12-13 25-16 17 0 23 17-1-18-17-22 16-7 28 2-8-21-30-9l11-16q-15 2-14 21Z"/>`;
+      <path fill="#243c31" d="M78 94q-24-22-35 6 17-8 32-4-24 0-21 23 10-17 25-21 12 0 21 20 2-20-14-25 15-4 21 2-6-21-26-5 0-13-18-18zM355 94q-22-20-33 5 13-9 29-2-16 2-22 20 12-13 25-16 17 0 23 17-1-18-17-22 16-7 28 2-8-21-30-9l11-16q-15 2-14 21Z"/>`
+    };
     return `<svg aria-hidden="true" class="skyline" viewBox="0 0 420 180" fill="#486456">
-      <circle cx="${houston?320:146}" cy="83" r="57" fill="#dda45f"/>
+      <circle cx="${slug==='new-orleans'?146:320}" cy="83" r="57" fill="#dda45f"/>
       <path stroke="#fff8dd" fill="none" stroke-width="2.2" d="M42 61h86m184 9h92M20 75h54M280 83h66"/>
-      <path fill="none" stroke="#506557" stroke-width="2" d="M75 32q8-2 12 6 5-8 13-6m8-10q6-2 10 4 3-6 10-4"/>
-      ${towers}
+      <path fill="none" stroke="#506557" stroke-width="2" d="M35 32q8-2 12 6 5-8 13-6m8-10q6-2 10 4 3-6 10-4"/>
+      ${towers[slug]}
       <path stroke="#7c9782" stroke-width="3" d="M24 158h244m17 0h108M80 166h80m22 0h145m-190 8h65"/>
     </svg>`;
   }
@@ -13167,7 +14424,7 @@ const guides = (() => {
   const choices = (g,key) => [...new Set(g.tables.flatMap(v=>tags(v,key)))].sort();
   let slug, city, tab, filters, pin, previous;
   const matches = () => city.tables.filter(v=>fields.every(k=>!filters[k] || tags(v,k).includes(filters[k])));
-  const events = () => liveEvents().filter(e=>e.destination===city.label);
+  const events = () => liveEvents().filter(e=>city.places.has(e.destination));
   function href(section,venue) {
     const query=new URLSearchParams();
     if (section!=='restaurants') query.set('view',section);
@@ -13256,7 +14513,8 @@ const guides = (() => {
     pin=matches().find(v=>v.id===query.get('pin'))?.id;
     document.title=city.city+' dining guide — Chef Hub';
     hub.innerHTML=`<div class="guide-top"><a href="#">← Directory</a>
-      ${[...cities].filter(([id])=>id!==slug).map(([id,g])=>`<a href="${base(id)}">${g.city} →</a>`).join('')}</div>
+      <select id="guideCity" aria-label="Choose city guide">${[...cities].map(([id,g])=>
+        `<option value="${id}"${id===slug?' selected':''}>${g.city}</option>`).join('')}</select></div>
       <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
       <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug)}</div>
       <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
@@ -13272,6 +14530,7 @@ const guides = (() => {
   }
   hub.onchange=e=>{
     const el=e.target;
+    if(el.id==='guideCity') {location.hash=base(el.value);return}
     if(el.id==='guidePin') pin=el.value;
     else if(el.dataset.filter) {filters[el.dataset.filter]=el.value;pin=null}
     else return;
@@ -13381,7 +14640,7 @@ if(view==='chefs'){
     return `<article class="card chef-card">
       <div class="identity"><div class="cardtop">
         ${avatar(c)}
-        <div><h3><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></h3>
+        <div><h3><a class="profile-link" href="#chef/${esc(c.id)}">${displayName(c.name)}</a></h3>
           <div class="sub">${esc(c.distinction)}</div></div>
         <button class="save" data-save="${esc(c.id)}" aria-label="${saved.has(c.id)?'Remove':'Save'} ${esc(c.name)}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'♥':'♡'}</button>
       </div></div>
@@ -13478,8 +14737,8 @@ function showProfile(){
  }
  const a=allLinks(c), p=d.portraits?.[id], initials=esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
- const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&status!=='listed')return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+(status==='listed'?dining.info(v,true):'')+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+diningActions(v,true):'')+'</div>'+(status==='listed' && v.reservation?'<p class="booking-review">Reservation link reviewed '+esc(v.reservation.reviewed_on)+'</p>':'')+'</article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
- $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+esc(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+profileUpdates(id)+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
+ const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&(c.memorial||status!=='listed'))return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+(status==='listed'?dining.info(v,true):'')+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+diningActions(v,true):'')+'</div>'+(status==='listed' && v.reservation?'<p class="booking-review">Reservation link reviewed '+esc(v.reservation.reviewed_on)+'</p>':'')+'</article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
+ $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+displayName(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+profileUpdates(id)+(c.note?'<p class="note research profile-section">'+esc(c.note)+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(guides.returnRoute(id)){
   const back=$('profile').querySelector('.profile-back');
   back.href=guides.returnRoute(id);

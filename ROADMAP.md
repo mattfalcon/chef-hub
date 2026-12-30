@@ -1,4 +1,4 @@
-# Chef Hub priorities after v0.18
+# Chef Hub priorities after v0.19
 
 ## 1. Events and appearances · v0.14 released
 
@@ -32,18 +32,22 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - [Cuisine and dining experience tags](research/2026-12-30-v018.md) cover all 141 listed locations. Price estimates cover 138. Revisit the remaining three when branch menus are available.
 - Check seasonal patio service, brunch schedules and changes to set menus during review. The monthly report flags dining details at 90 days.
 
-## 6. Destination guides · v0.19 preview
+## 6. Destination guides · v0.19 released
 
 - [Houston and New Orleans](research/2026-12-30-v019.md) have nine listed branches each. Recheck guide notes when menus change. Keep events tied to their host city, including when the guest chef travels from another city.
-- Consider New York and Chicago for the next guides. A citywide map with multiple pins could help diners compare distances.
-- Prioritize verified championship results. Consider Hell’s Kitchen, Top Chef Masters and Next Level Chef. Keep single-episode Chopped wins out of the championship filters.
+- A citywide map with multiple pins could help diners compare distances. Preserve separate restaurant listings at shared addresses.
+
+## 7. Champions and new guides · v0.20 preview
+
+- [Chicago and New York](research/2026-12-30-v020.md) add 33 restaurant tips. Recheck Chicago Restaurant Week menus and availability before the opening date. Consider supporting multi-day promotions in trip date searches.
+- Track the next U.S. Hell’s Kitchen finale and keep Top Chef Masters separate from Top Chef. Recheck kitchen assignments directly with the restaurant before mapping a prize job. Consider Next Level Chef in a future update.
 
 ## Editorial and maintenance checklist
 
 | Cadence | Existing behavior | Recommended follow-up |
 |---|---|---|
 | Weekly | The site hides expired dated events. | Recheck the next 30 days against organizers, including cancellations and sold-out dinners. Verify pop-up leads from social posts before listing them. |
-| First of each month | [GitHub Actions](.github/workflows/research.yml) is configured for 11:17 UTC. It builds, tests and produces a review report retained for 40 days. | Confirm the run succeeded. Review urgent flags first, then changed addresses, new openings and the 16 chefs without a current venue. Record the source and review date for every confirmed change. |
+| First of each month | [GitHub Actions](.github/workflows/research.yml) is configured for 11:17 UTC. It builds, tests and produces a review report retained for 40 days. | Confirm the run succeeded. Review urgent flags first, then changed addresses, new openings and the Find venue queue. Record the source and review date for every confirmed change. |
 | Monthly | The builder checks handle format and photo licenses. The browser suite checks generated links. | Check live account identities and external photo pages. Sample Instagram previews, replace stale handles, repair dead sources and prioritize licensed portraits for chefs with initials. |
 | Every 90 days | The review queue flags aging address and affiliation checks. | Confirm the exact branch, chef role, service status and map pin. Archive old affiliations and keep a source for each decision. |
 | After each finale or award announcement | Season results and awards are maintained in CSV files. | Verify winners and shared runners-up. Keep James Beard awards with their recipients and Michelin stars with the specific venue and year. |

@@ -5,7 +5,11 @@ const guides = (() => {
     ['houston',{city:'Houston',state:'TX',first:['jun','hugos','blind-goat'],
       intro:'Share a few plates at Jūn, plan a Sunday brunch in Montrose or try Gulf seafood in Rice Village.'}],
     ['new-orleans',{city:'New Orleans',state:'LA',first:['peche','compere-lapin','emerils'],
-      intro:'Gather around a wood-grilled fish, try a Caribbean favorite or settle in for a Louisiana tasting menu.'}]
+      intro:'Gather around a wood-grilled fish, try a Caribbean favorite or settle in for a Louisiana tasting menu.'}],
+    ['chicago',{city:'Chicago',state:'IL',first:['frontera','goat','alinea'],
+      intro:'Try regional Mexican cooking on Clark Street, share plates in the West Loop or settle in for a tasting menu in Lincoln Park.'}],
+    ['new-york',{city:'New York',state:'NY',also:['Brooklyn, NY'],first:['red-rooster','le-bernardin','huso'],
+      intro:'Plan a gospel brunch in Harlem, try seafood in Midtown or head across the river for Italian cooking near Brooklyn Bridge Park.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -16,19 +20,35 @@ const guides = (() => {
   }
   for (const guide of cities.values()) {
     guide.label=cityLabel(guide);
+    guide.places=new Set([guide.label,...(guide.also||[])]);
     const rank=v=>guide.first.includes(v.id)?guide.first.indexOf(v.id):Infinity;
-    guide.tables=d.venues.filter(v=>people.has(v.id) && cityLabel(v)===guide.label)
+    guide.tables=d.venues.filter(v=>people.has(v.id) && guide.places.has(cityLabel(v)))
       .sort((a,b)=>rank(a)-rank(b) || a.name.localeCompare(b.name));
   }
 
-  // Original skyline silhouettes for the two launch cities.
+  // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug) {
-    const houston=slug==='houston';
-    const towers = houston ? `
+    const towers = {
+      chicago: `
+      <path d="M9 150v-32h28V79h23v49h16V89h38v34h28V64h25v51h13V78h18v18h32V56h22v68h15V82h24v17h23V74h21v52h15V89h28v32h31v29Z"/>
+      <path fill="#203a31" d="M99 144V80h11V48h13V28h26v38h13v36h9v42zm183 0 12-97h23l12 97zM0 151v-15h41v-18h45v14h107v-15h49v18h20v-17h24v17h65v-18h34v17h35v17Z"/>
+      <path stroke="#203a31" stroke-width="3" d="M126 30V4m20 26V7m151 43V23m17 27V23"/>
+      <path fill="none" stroke="#e4b675" stroke-width="2" d="M116 55v65m14-84v84m10-84v84m12-48v48m144-65 20 21h-22l24 23h-27l29 26m-5-70-20 21m22 0-25 23m28 0-30 26"/>
+      <path stroke="#334d42" stroke-width="18" d="M204 137V84m24 53V84"/>
+      <path stroke="#d9d1ac" stroke-width="2" stroke-dasharray="20 4" d="M194 89h44m-44 6h44m-44 6h44m-44 6h44m-44 6h44m-44 6h44m-44 6h44"/>
+      <path fill="#fff3d6" d="M47 141h27v-38zm31 0h16l-16-30zM43 144h54l-7 8H50z"/>`,
+      'new-york': `
+      <path d="M0 151v-35h29V83h14v19h28V63h23v64h23V92h25V72h17v38h14V83q0-17 12-22v-8l4-17 4 17v8q12 5 12 22v35h13V93h26v58Z"/>
+      <path fill="#203a31" d="M0 151v-21h62v-19h28V77h9V47h7V34h6V22h4V5h3v17h4v12h6v13h7v30h9v56h17v-15h37v15h31v18Z"/>
+      <path stroke="#e4b675" stroke-width="3" fill="none" d="M107 54v59m10-70v70m10-59v59m51-33 11-10 11 10m-22 9 11-10 11 10m-22 9 11-10 11 10"/>
+      <path fill="none" stroke="#203a31" stroke-width="3" d="M190 126Q246 115 261 71q61 108 122 0 16 40 37 46m-230 12h230m-151-46v46m12-28v28m12-17v17m14-10v10m15-6v6m15-10v10m14-17v17m12-28v28m12-46v46"/>
+      <path fill="#203a31" fill-rule="evenodd" d="M245 151V80h4V68h24v12h4v71zm7-26h7V92l-3-7-4 7zm11 0h7V92l-4-7-3 7zm104 26V80h4V68h24v12h4v71zm7-26h7V92l-3-7-4 7zm11 0h7V92l-4-7-3 7z"/>`,
+      houston: `
       <path d="M22 147v-22h22V94h22v35h13V66h34v72h13V48l31-12v91h16V74l19-23 18 23v44h12V26h12v-9h22v110h10V75l21-26 22 26v63h13V94h25v19h10V85h29v50h12v-27h22v39Z"/>
       <path fill="#e4b675" d="M86 74h3v47h-3zm8 0h3v47h-3zm8 0h3v47h-3zm33-18h3v54h-3zm9-3h3v57h-3zm87-18h3v76h-3zm8 0h3v76h-3zm8 0h3v76h-3zm27 46h27v3h-27zm0 10h27v3h-27zm0 10h27v3h-27z" opacity=".6"/>
       <path fill="#203a31" d="M5 151v-11h51v-18h39v15h23v-26h47v16h26v-18h30v28h43v-19h23v13h57v-10h39v20h40v10Z"/>
-      <path fill="none" stroke="#c0c9a9" stroke-width="3" d="M8 146h412M69 146q58-65 116 0m2 0q58-65 116 0"/>` : `
+      <path fill="none" stroke="#c0c9a9" stroke-width="3" d="M8 146h412M69 146q58-65 116 0m2 0q58-65 116 0"/>`,
+      'new-orleans': `
       <path d="M0 142v-25h35V96h34v36h22V90h22v32h39l13-15h146l20 18h27V97h20v29h42v20Z"/>
       <path fill="#203a31" d="M107 145v-34l20-15h48V82l4-9 9-37 9 37 4 9v12l23-24V52l6-9 7-37 7 37 6 9v18l23 24V82l4-9 9-37 9 37 4 9v14h34l21 15v34Z"/>
       <g fill="#f2d5a3"><path d="M181 84h14v52h-14zm98 0h14v52h-14zm-76 18 34-24 34 24v34h-68zm25-46h18v14h-18z"/>
@@ -37,12 +57,13 @@ const guides = (() => {
       <path d="M123 114h44v3h-44zm0 11h44v3h-44zm185-11h32v3h-32zm0 11h32v3h-32z"/></g>
       <path fill="#203a31" d="M0 152v-13h420v13Z"/>
       <path stroke="#243c31" stroke-width="4" d="M84 146q-10-23-5-54m270 53q10-25 5-54"/>
-      <path fill="#243c31" d="M78 94q-24-22-35 6 17-8 32-4-24 0-21 23 10-17 25-21 12 0 21 20 2-20-14-25 15-4 21 2-6-21-26-5 0-13-18-18zM355 94q-22-20-33 5 13-9 29-2-16 2-22 20 12-13 25-16 17 0 23 17-1-18-17-22 16-7 28 2-8-21-30-9l11-16q-15 2-14 21Z"/>`;
+      <path fill="#243c31" d="M78 94q-24-22-35 6 17-8 32-4-24 0-21 23 10-17 25-21 12 0 21 20 2-20-14-25 15-4 21 2-6-21-26-5 0-13-18-18zM355 94q-22-20-33 5 13-9 29-2-16 2-22 20 12-13 25-16 17 0 23 17-1-18-17-22 16-7 28 2-8-21-30-9l11-16q-15 2-14 21Z"/>`
+    };
     return `<svg aria-hidden="true" class="skyline" viewBox="0 0 420 180" fill="#486456">
-      <circle cx="${houston?320:146}" cy="83" r="57" fill="#dda45f"/>
+      <circle cx="${slug==='new-orleans'?146:320}" cy="83" r="57" fill="#dda45f"/>
       <path stroke="#fff8dd" fill="none" stroke-width="2.2" d="M42 61h86m184 9h92M20 75h54M280 83h66"/>
-      <path fill="none" stroke="#506557" stroke-width="2" d="M75 32q8-2 12 6 5-8 13-6m8-10q6-2 10 4 3-6 10-4"/>
-      ${towers}
+      <path fill="none" stroke="#506557" stroke-width="2" d="M35 32q8-2 12 6 5-8 13-6m8-10q6-2 10 4 3-6 10-4"/>
+      ${towers[slug]}
       <path stroke="#7c9782" stroke-width="3" d="M24 158h244m17 0h108M80 166h80m22 0h145m-190 8h65"/>
     </svg>`;
   }
@@ -55,7 +76,7 @@ const guides = (() => {
   const choices = (g,key) => [...new Set(g.tables.flatMap(v=>tags(v,key)))].sort();
   let slug, city, tab, filters, pin, previous;
   const matches = () => city.tables.filter(v=>fields.every(k=>!filters[k] || tags(v,k).includes(filters[k])));
-  const events = () => liveEvents().filter(e=>e.destination===city.label);
+  const events = () => liveEvents().filter(e=>city.places.has(e.destination));
   function href(section,venue) {
     const query=new URLSearchParams();
     if (section!=='restaurants') query.set('view',section);
@@ -144,7 +165,8 @@ const guides = (() => {
     pin=matches().find(v=>v.id===query.get('pin'))?.id;
     document.title=city.city+' dining guide — Chef Hub';
     hub.innerHTML=`<div class="guide-top"><a href="#">← Directory</a>
-      ${[...cities].filter(([id])=>id!==slug).map(([id,g])=>`<a href="${base(id)}">${g.city} →</a>`).join('')}</div>
+      <select id="guideCity" aria-label="Choose city guide">${[...cities].map(([id,g])=>
+        `<option value="${id}"${id===slug?' selected':''}>${g.city}</option>`).join('')}</select></div>
       <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
       <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug)}</div>
       <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
@@ -160,6 +182,7 @@ const guides = (() => {
   }
   hub.onchange=e=>{
     const el=e.target;
+    if(el.id==='guideCity') {location.hash=base(el.value);return}
     if(el.id==='guidePin') pin=el.value;
     else if(el.dataset.filter) {filters[el.dataset.filter]=el.value;pin=null}
     else return;
