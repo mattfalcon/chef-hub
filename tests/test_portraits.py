@@ -1,6 +1,6 @@
 import unittest
 
-from build import validate_portrait_license
+from build import validate_additional_portraits, validate_portrait_license
 
 
 class PortraitLicenseTests(unittest.TestCase):
@@ -14,6 +14,17 @@ class PortraitLicenseTests(unittest.TestCase):
     def test_commercial_licenses(self):
         self.check_photo("CC BY-SA 2.0", "by-sa/2.0/")
         self.check_photo("CC BY-ND 2.0", "by-nd/2.0")
+
+    def test_alternate_photo_requires_a_different_original(self):
+        first = dict(url="https://img.example/330.jpg", source="https://example.org/photo")
+        second = dict(url="https://img.example/500.jpg", source="https://example.org/other")
+        validate_additional_portraits({"a": first}, {"a": second})
+        for field in ("url", "source"):
+            duplicate = {**second, field: first[field]}
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "Duplicate profile photo"):
+                validate_additional_portraits({"a": first}, {"a": duplicate})
+        with self.assertRaisesRegex(ValueError, "needs a primary"):
+            validate_additional_portraits({}, {"a": second})
 
     def test_reject_noncommercial_unknown_and_mismatched(self):
         for label, path in [
