@@ -58,6 +58,10 @@ body:has(.post-preview[open]){overflow:hidden}
 .additional .chef-event{border-top:1px dotted var(--line);padding-top:9px;margin-top:6px}
 .monogram[data-portrait="paul"] img{object-position:left center;transform:scale(4.65);transform-origin:39% 36%;filter:brightness(1.45)}
 .monogram[data-portrait="david-viana"] img{object-position:right center;transform:scale(2.05);transform-origin:45% 3%}
+.monogram[data-portrait="brian-malarkey"] img{object-position:center top;transform:scale(2.4);transform-origin:37% 15%}
+.monogram[data-portrait="cory-bahr"] img{object-position:center top;transform:scale(2.35);transform-origin:62% 44%}
+.dining-action{display:flex;align-items:center;min-height:44px;font-weight:700}
+.dining-action .source{padding-block:12px}
 .monogram[data-portrait="tiffany-derry"] img{object-position:left center;transform:scale(1.85);transform-origin:44% 39%}
 .monogram[data-portrait="amanda"] img{object-position:right center;transform:scale(1.7);transform-origin:33% 14%}
 .monogram[data-portrait="marc"] img{object-position:left center;transform:scale(1.7);transform-origin:20% 4%}
@@ -698,7 +702,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.21</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.22</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -1564,7 +1568,9 @@ THIS SOFTWARE.
       "instagram": "chef.dannygarcia",
       "review": {
         "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "action": "Get Only Goods updates",
+        "action_url": "https://www.onlygoods.nyc/"
       }
     },
     {
@@ -1698,7 +1704,9 @@ THIS SOFTWARE.
       "instagram": "marcelvigneron",
       "review": {
         "source": "https://www.malibufoodandwine.com/founders",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "action": "Ask about catering",
+        "action_url": "https://www.marcelvigneron.com/events"
       }
     },
     {
@@ -1731,12 +1739,14 @@ THIS SOFTWARE.
       ],
       "distinction": "Chef and cookbook author",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/chefs-competing-in-tournament-of-champions-vii",
-      "note": "Nguyen hosts the Đặc Biệt Supper Club at a private New Orleans studio. Members can request reservations. Check the club page for membership updates.",
+      "note": "Nguyen hosts Đặc Biệt Supper Club in a private New Orleans studio. Only members can request seats. New memberships were closed at review.",
       "featured": false,
       "instagram": "chefnininguyen",
       "review": {
         "source": "https://chefnininguyen.com/dacbietsupperclub",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "action": "Check supper club membership",
+        "action_url": "https://chefnininguyen.com/dacbietsupperclub"
       }
     },
     {
@@ -1748,12 +1758,14 @@ THIS SOFTWARE.
       ],
       "distinction": "Television competition veteran",
       "source": "https://www.joesasto.com/about",
-      "note": "Sasto takes inquiries for private dinners. Check the events calendar for public tastings.",
+      "note": "Sasto offers private dinners and pasta classes. Check the calendar for public tastings.",
       "featured": false,
       "instagram": "chef.joe.sasto",
       "review": {
         "source": "https://www.joesasto.com/privateevents",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "action": "Request a private dinner or pasta class",
+        "action_url": "https://www.joesasto.com/privateevents"
       }
     },
     {
@@ -2953,7 +2965,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S4 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Machamer has hosted wine dinners in Napa Valley. Check winery calendars for individual dates.",
+      "note": "Machamer hosts seasonal dinners through Clandestine Table in Napa Valley. Ask about dates and locations before making plans.",
       "featured": false,
       "results": [
         {
@@ -2963,8 +2975,10 @@ THIS SOFTWARE.
         }
       ],
       "review": {
-        "source": "https://www.napavalley.com/event/winemaker-dinner-at-beringer-vineyards/",
-        "reviewed_on": "2026-12-30"
+        "source": "https://clandestinetable.com/chef",
+        "reviewed_on": "2026-12-30",
+        "action": "Ask about Napa dinners",
+        "action_url": "https://clandestinetable.com/contact"
       }
     },
     {
@@ -9669,6 +9683,111 @@ THIS SOFTWARE.
       "city": "Las Vegas",
       "state": "NV",
       "source": "https://podcasts.apple.com/us/podcast/main-st-provisions-new-chef/id1573608650?i=1000765336915"
+    },
+    {
+      "id": "london-weho",
+      "name": "Gordon Ramsay at The London West Hollywood",
+      "city": "West Hollywood",
+      "state": "CA",
+      "source": "https://clandestinetable.com/chef"
+    },
+    {
+      "id": "bouchon-bh",
+      "name": "Bouchon Beverly Hills",
+      "city": "Beverly Hills",
+      "state": "CA",
+      "source": "https://clandestinetable.com/chef"
+    },
+    {
+      "id": "b-cellars-calistoga",
+      "name": "B Cellars",
+      "city": "Calistoga",
+      "state": "CA",
+      "source": "https://clandestinetable.com/chef"
+    },
+    {
+      "id": "adour-ny",
+      "name": "Adour",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://njwinefoodfest.com/chefs/mathew-peters/"
+    },
+    {
+      "id": "ritz-dining-naples",
+      "name": "The Dining Room at The Ritz-Carlton",
+      "city": "Naples",
+      "state": "FL",
+      "source": "https://njwinefoodfest.com/chefs/mathew-peters/"
+    },
+    {
+      "id": "cooks-captains",
+      "name": "Cooks & Captains",
+      "city": "Brooklyn",
+      "state": "NY",
+      "source": "https://www.eppsandflows.com/"
+    },
+    {
+      "id": "ocean-social",
+      "name": "Ocean Social by Tristen Epps",
+      "city": "Miami Beach",
+      "state": "FL",
+      "source": "https://www.eppsandflows.com/"
+    },
+    {
+      "id": "nightshade",
+      "name": "Nightshade",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://www.meihlin.com/about"
+    },
+    {
+      "id": "spago-lv",
+      "name": "Spago",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.meihlin.com/about"
+    },
+    {
+      "id": "ink-la",
+      "name": "ink.",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://www.meihlin.com/about"
+    },
+    {
+      "id": "volt-md",
+      "name": "VOLT",
+      "city": "Frederick",
+      "state": "MD",
+      "source": "https://www.meihlin.com/about"
+    },
+    {
+      "id": "sonoma-houston",
+      "name": "Sonoma Restaurant & Wine Bar",
+      "city": "Houston",
+      "state": "TX",
+      "source": "https://stylemagazine.com/news/2022/mar/21/celebrity-chef-janel-witt-shares-talents-black-che/"
+    },
+    {
+      "id": "layla-sonoma",
+      "name": "Layla",
+      "city": "Sonoma",
+      "state": "CA",
+      "source": "https://geoffreyzakarian.com/restaurants"
+    },
+    {
+      "id": "porch-sonoma",
+      "name": "The Porch",
+      "city": "Sonoma",
+      "state": "CA",
+      "source": "https://geoffreyzakarian.com/restaurants"
+    },
+    {
+      "id": "bar-macarthur",
+      "name": "The Bar at MacArthur Place",
+      "city": "Sonoma",
+      "state": "CA",
+      "source": "https://geoffreyzakarian.com/restaurants"
     }
   ],
   "affiliations": [
@@ -12001,6 +12120,166 @@ THIS SOFTWARE.
       "note": "Caesars Palace.",
       "event_date": "",
       "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "christina-machamer",
+      "venue_id": "london-weho",
+      "role": "Kitchen team",
+      "source": "https://clandestinetable.com/chef",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "christina-machamer",
+      "venue_id": "bouchon-bh",
+      "role": "Opening team",
+      "source": "https://clandestinetable.com/chef",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "christina-machamer",
+      "venue_id": "b-cellars-calistoga",
+      "role": "Chef",
+      "source": "https://clandestinetable.com/chef",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "matt-peters",
+      "venue_id": "adour-ny",
+      "role": "Kitchen team",
+      "source": "https://njwinefoodfest.com/chefs/mathew-peters/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "matt-peters",
+      "venue_id": "ritz-dining-naples",
+      "role": "Kitchen team",
+      "source": "https://njwinefoodfest.com/chefs/mathew-peters/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "tristen",
+      "venue_id": "red-rooster",
+      "role": "Kitchen team",
+      "source": "https://www.eppsandflows.com/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "tristen",
+      "venue_id": "cooks-captains",
+      "role": "Executive chef",
+      "source": "https://www.eppsandflows.com/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "tristen",
+      "venue_id": "ocean-social",
+      "role": "Culinary lead at Eden Roc",
+      "source": "https://www.eppsandflows.com/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "mei",
+      "venue_id": "nightshade",
+      "role": "Opening chef",
+      "source": "https://www.meihlin.com/about",
+      "status": "former",
+      "note": "Lin opened the restaurant in the Arts District in 2019. It has since closed.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "mei",
+      "venue_id": "spago-lv",
+      "role": "Kitchen team",
+      "source": "https://www.meihlin.com/about",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "mei",
+      "venue_id": "ink-la",
+      "role": "Opening team and sous chef",
+      "source": "https://www.meihlin.com/about",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "mei",
+      "venue_id": "volt-md",
+      "role": "Sous chef",
+      "source": "https://www.meihlin.com/about",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "janel-witt",
+      "venue_id": "sonoma-houston",
+      "role": "Executive chef",
+      "source": "https://stylemagazine.com/news/2022/mar/21/celebrity-chef-janel-witt-shares-talents-black-che/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "geoffrey",
+      "venue_id": "layla-sonoma",
+      "role": "Opening concept consultant",
+      "source": "https://geoffreyzakarian.com/restaurants",
+      "status": "former",
+      "note": "Zakarian Hospitality advised on the concept at MacArthur Place. The hotel manages service.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "geoffrey",
+      "venue_id": "porch-sonoma",
+      "role": "Opening concept consultant",
+      "source": "https://geoffreyzakarian.com/restaurants",
+      "status": "former",
+      "note": "Zakarian Hospitality advised on the concept at MacArthur Place. The hotel manages service.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "geoffrey",
+      "venue_id": "bar-macarthur",
+      "role": "Opening concept consultant",
+      "source": "https://geoffreyzakarian.com/restaurants",
+      "status": "former",
+      "note": "Zakarian Hospitality advised on the concept at MacArthur Place. The hotel manages service.",
+      "event_date": "",
+      "reviewed_on": "2026-12-30"
     }
   ],
   "portraits": {
@@ -12585,6 +12864,26 @@ THIS SOFTWARE.
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "title": "Alex Stupak",
       "changes": "Directory thumbnail cropped and brightened under CC BY-SA 2.0. Full image on profile."
+    },
+    "brian-malarkey": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/USMC-110114-M-0807P-087.jpg/500px-USMC-110114-M-0807P-087.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:USMC-110114-M-0807P-087.jpg",
+      "title": "USMC-110114-M-0807P-087.jpg",
+      "credit": "Cpl. Steven H. Posy, U.S. Marine Corps",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Brian Malarkey at a Miramar cooking demonstration in 2011. Cropped on cards. Full photograph on profile.",
+      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+    },
+    "cory-bahr": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/USMC-120420-M-QX735-183.jpg/500px-USMC-120420-M-QX735-183.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:USMC-120420-M-QX735-183.jpg",
+      "title": "USMC-120420-M-QX735-183.jpg",
+      "credit": "Lance Cpl. Marcin Platek, U.S. Marine Corps",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Cory Bahr at the 2012 Louisiana Seafood Cook-Off. Cropped on cards. Full photograph on profile.",
+      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
     }
   },
   "additional_portraits": {
@@ -12654,6 +12953,71 @@ THIS SOFTWARE.
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "title": "Chef Floyd Cardoz",
       "changes": "Resized for display."
+    },
+    "brian-malarkey": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/USMC-110114-M-0807P-033.jpg/500px-USMC-110114-M-0807P-033.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:USMC-110114-M-0807P-033.jpg",
+      "title": "USMC-110114-M-0807P-033.jpg",
+      "credit": "Cpl. Steven H. Posy, U.S. Marine Corps",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Malarkey explains his technique to the audience at Miramar. Full image resized for display.",
+      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+    },
+    "kristen": {
+      "url": "https://live.staticflickr.com/65535/52310028416_ec8ed99760_z.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/52310028416/",
+      "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Capital Food Fight 2022",
+      "changes": "Kristen Kish on the right with Maneet Chauhan. Full image resized for display."
+    },
+    "maneet": {
+      "url": "https://live.staticflickr.com/65535/52310027301_34f0372d2b_z.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/52310027301/",
+      "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Capital Food Fight 2022",
+      "changes": "Maneet Chauhan during a Capital Food Fight interview. Full image resized for display."
+    },
+    "stephanie": {
+      "url": "https://live.staticflickr.com/1688/24371427399_9f45f0b7b2_z.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/24371427399/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Stephanie Izard",
+      "changes": "Stephanie Izard at a Duck Duck Goat preview dinner. Full image resized for display."
+    },
+    "carla": {
+      "url": "https://live.staticflickr.com/4141/4889126074_c389c1dcf5_z.jpg",
+      "source": "https://www.flickr.com/photos/52613848@N05/4889126074/",
+      "credit": "ImaginePhotographyDC",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "title": "_KEA7963",
+      "changes": "Carla Hall. Full image resized for display.",
+      "full_frame": true
+    },
+    "fabio": {
+      "url": "https://live.staticflickr.com/2615/3760314530_5464c2222d_z.jpg",
+      "source": "https://www.flickr.com/photos/87965047@N00/3760314530/",
+      "credit": "Derek Wolfgram",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "P7260028",
+      "changes": "Fabio Viviani with the microphone alongside Jamie Lauren. Full image resized for display."
+    },
+    "richard": {
+      "url": "https://live.staticflickr.com/2216/2493362189_80d0274b16_z.jpg",
+      "source": "https://www.flickr.com/photos/33001084@N00/2493362189/",
+      "credit": "savoryexposure",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "in the kitchen w/ Blais",
+      "changes": "Richard Blais on the right. Full image resized for display."
     }
   },
   "photo_pages": {
@@ -12667,7 +13031,6 @@ THIS SOFTWARE.
     "gregory": "https://www.bravotv.com/people/gregory-gourdet",
     "chris-morgan": "https://tasteofnova.com/talent/chris-morgan/",
     "isaac-toups": "https://www.bravotv.com/people/isaac-toups",
-    "brian-malarkey": "https://www.bravotv.com/people/brian-malarkey",
     "casey": "https://www.bravotv.com/people/casey-thompson",
     "dan-jacobs": "https://www.bravotv.com/people/dan-jacobs",
     "henry-lu": "https://www.bravotv.com/people/henry-lu",
@@ -12708,7 +13071,6 @@ THIS SOFTWARE.
     "hung": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hung%20Huynh%20in%20his%20Top%20Chef%20Season",
     "ken": "https://www.starchefs.com/profiles/ken-oringer",
     "meg-bickford": "https://www.starchefs.com/on-the-ground/meg-bickford",
-    "cory-bahr": "https://www.parishrestaurant.com/about",
     "ryan-prewitt": "https://www.southernsmoke.org/chef/ryan-prewitt/",
     "douglas-keane": "https://www.cyrusrestaurant.com/meet-our-team",
     "kyle-timpson": "https://foxwoods.com/dining/hells-kitchen",
@@ -13218,13 +13580,13 @@ THIS SOFTWARE.
         "dale"
       ],
       "title": "Asian Market with Shota Nakajima, Jet Tila, Kevin Lee and Dale Talde",
-      "location": "Mohegan Sun · Earth Ballroom, Uncasville, CT · 6–9 pm ET · 21+",
+      "location": "Mohegan Sun · Earth Ballroom, Uncasville, CT · 6–9 pm ET · 21+ · Sold out at review (Dec 30, 2026)",
       "source": "https://mohegansun.com/events-and-promotions/schedule-of-events/swff-suntory-presents-asian-market-0122.html",
       "timezone": "America/New_York",
       "destination": "Uncasville, CT",
       "kind": "Festival",
       "start_time": "18:00",
-      "access": "21+",
+      "access": "21+ · Sold out at review (Dec 30, 2026)",
       "start_utc": "20270122T230000Z"
     },
     {
@@ -13285,13 +13647,13 @@ THIS SOFTWARE.
         "amanda"
       ],
       "title": "Celebrity Chef Dine Around with Maneet Chauhan, Scott Conant and more",
-      "location": "Mohegan Sun · Uncas Ballroom, Uncasville, CT · 8–10:30 pm ET · 21+",
+      "location": "Mohegan Sun · Uncas Ballroom, Uncasville, CT · 8–10:30 pm ET · 21+ · The separate 7 pm cocktail hour sold out at review (Dec 30, 2026)",
       "source": "https://mohegansun.com/events-and-promotions/schedule-of-events/swff-celebrity-chef-dine-around-0123.html",
       "timezone": "America/New_York",
       "destination": "Uncasville, CT",
       "kind": "Tasting",
       "start_time": "20:00",
-      "access": "21+",
+      "access": "21+ · The separate 7 pm cocktail hour sold out at review (Dec 30, 2026)",
       "start_utc": "20270124T010000Z"
     },
     {
@@ -13524,6 +13886,44 @@ THIS SOFTWARE.
       "start_utc": "20270227T000000Z"
     },
     {
+      "id": "miami-toc27",
+      "date": "2027-02-26",
+      "chef_ids": [
+        "mei",
+        "casey",
+        "maneet",
+        "tiffani",
+        "antonia",
+        "stephanie",
+        "sara",
+        "dale",
+        "tobias",
+        "kevin-lee",
+        "brian-malarkey",
+        "viet",
+        "marcel",
+        "shirley",
+        "nini",
+        "joe-sasto",
+        "lee-anne",
+        "jonathon",
+        "ilan",
+        "einat",
+        "crista",
+        "adam-sobel",
+        "aaron-may"
+      ],
+      "title": "Tournament of Champions LIVE with Guy Fieri",
+      "location": "American Airlines North Venue, Miami Beach, FL · Beach entrance at 17th Street · 7:30–10:30 pm ET · 21+",
+      "source": "https://sobewff.org/events/toc/",
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Festival",
+      "start_time": "19:30",
+      "access": "21+ · Ticket required · General admission starts at 7:30 pm",
+      "start_utc": "20270227T003000Z"
+    },
+    {
       "id": "miami-network27",
       "date": "2027-02-27",
       "chef_ids": [
@@ -13731,6 +14131,44 @@ THIS SOFTWARE.
       "start_utc": "20270403T180000Z"
     },
     {
+      "id": "chef-gala27",
+      "date": "2027-04-05",
+      "chef_ids": [
+        "adam-sobel",
+        "morimoto",
+        "aaron-bludorn",
+        "maneet",
+        "tiffani",
+        "forgione",
+        "jose",
+        "douglas-keane"
+      ],
+      "title": "Autism Speaks Celebrity Chef Gala",
+      "location": "Cipriani Wall Street, New York, NY · 6 pm ET · Reception and four-course tableside dinner",
+      "source": "https://join.autismspeaks.org/event/2027-celebrity-chef-gala/e801240",
+      "timezone": "America/New_York",
+      "destination": "New York, NY",
+      "kind": "Fundraiser",
+      "start_time": "18:00",
+      "access": "Tickets or sponsorship required · Chefs vary by table",
+      "start_utc": "20270405T220000Z"
+    },
+    {
+      "id": "emilia27",
+      "date": "2027-04-11",
+      "chef_ids": [
+        "nicholas"
+      ],
+      "title": "Nicholas Elmi’s Emilia-Romagna culinary tour begins",
+      "location": "Emilia-Romagna, Italy · April 11–17 · Fully booked at review (Dec 30, 2026)",
+      "source": "https://laviagaia.com/2027-trips/",
+      "timezone": "Europe/Rome",
+      "destination": "Emilia-Romagna, Italy",
+      "kind": "Tour",
+      "start_time": "",
+      "access": "Fully booked at review (Dec 30, 2026)"
+    },
+    {
       "id": "waves-turks27",
       "date": "2027-04-20",
       "chef_ids": [
@@ -13747,6 +14185,21 @@ THIS SOFTWARE.
       "kind": "Cruise",
       "start_time": "",
       "access": ""
+    },
+    {
+      "id": "puglia27",
+      "date": "2027-05-16",
+      "chef_ids": [
+        "joe-sasto"
+      ],
+      "title": "Bountiful Puglia culinary tour with Joe Sasto begins",
+      "location": "Puglia, Italy · May 16–23 · Fully booked at review (Dec 30, 2026)",
+      "source": "https://laviagaia.com/2027-trips/",
+      "timezone": "Europe/Rome",
+      "destination": "Puglia, Italy",
+      "kind": "Tour",
+      "start_time": "",
+      "access": "Fully booked at review (Dec 30, 2026)"
     },
     {
       "id": "malibu27",
@@ -14422,7 +14875,7 @@ const eventCalendar = (() => {
     const participants = e.chef_ids.map(id=>`<a href="#chef/${esc(id)}">${saved.has(id)?'♥ ':''}${esc(chefs.get(id).name)}</a>`);
     const tags = e.access.split(' · ').filter(Boolean);
     const clean = text => text.split(' · ').filter(part=>!tags.includes(part)).join(' · ');
-    const details = /sold|waitlist/i.test(e.access) ? 'Organizer details' : date ? 'Event details' : 'Check dates';
+    const details = /sold|waitlist|fully booked/i.test(e.access) ? 'Organizer details' : date ? 'Event details' : 'Check dates';
     return `<article class="event-entry">
       ${stamp}
       <div><div class="event-kind">${esc(e.kind)}</div>
@@ -15374,7 +15827,13 @@ function showProfile(){
  }
  const a=allLinks(c), p=d.portraits?.[id], initials=esc(c.name.split(' ').map(n=>n[0]).slice(0,2).join(''));
  const groups=[['listed','Source-listed restaurants'],['planned','Announced concepts'],['review','Affiliations needing review'],['former','Former affiliations']];
- const review=c.review?`<br><span class="meta dining-review">${link(c.review.source,'Source')} · Reviewed ${esc(c.review.reviewed_on)}</span>`:'';
+ let review='';
+ if(c.review){
+   const {source,reviewed_on,action,action_url}=c.review;
+   const evidence=source===action_url?'':link(source,'Source')+' · ';
+   const follow=action_url?`<span class="dining-action">${link(action_url,action)}</span>`:'<br>';
+   review=`${follow}<span class="meta dining-review">${evidence}Reviewed ${esc(reviewed_on)}</span>`;
+ }
  const sections=groups.map(([status,title])=>{const rows=a.filter(x=>x.status===status);if(!rows.length&&(c.memorial||c.review||status!=='listed'))return '';return '<section class="profile-section"><h2>'+title+'</h2>'+(rows.length?rows.map(x=>{const v=venues.get(x.venue_id);return '<article class="card"><h3>'+esc(v.name)+'</h3>'+awards(v)+(status==='listed'?dining.info(v,true):'')+'<div class="meta">'+esc(status==='listed' && v.location ? v.location.address : cityLabel(v))+' · '+esc(x.role)+'</div><div class="status '+esc(status)+'">'+esc(statusLabel[status])+'</div>'+(x.event_date?'<div class="meta">Event: '+esc(x.event_date)+'</div>':'')+(x.reviewed_on?'<div class="meta">Reviewed '+esc(x.reviewed_on)+'</div>':'')+(x.note?'<p class="note">'+esc(x.note)+'</p>':'')+'<div class="cardfooter">'+link(x.source,'Affiliation source')+' '+link(v.source,'Venue source')+(status==='listed'?' '+pinLink(v)+' '+mapLink(v)+' '+diningActions(v,true):'')+'</div>'+(status==='listed' && v.reservation?'<p class="booking-review">Reservation link reviewed '+esc(v.reservation.reviewed_on)+'</p>':'')+'</article>'}).join(''):'<p class="note">No source-listed venue recorded yet. This does not mean the chef has no restaurants.</p>')+'</section>'}).join('');
  $('profile').innerHTML='<div class="profile-shell"><a class="profile-back" href="#">← Back to the directory</a><div class="profile-hero">'+portrait(c,p,initials)+'<div><div class="profile-eyebrow">Chef profile</div><h1 class="profile-name">'+displayName(c.name)+'</h1><p class="profile-sub">'+esc(c.distinction)+'</p><div class="chips">'+chips(c,true)+'</div><div class="profile-stats"><div><strong>'+a.filter(x=>x.status==='listed').length+'</strong><small>Listed venues</small></div><div><strong>'+a.filter(x=>x.status==='former').length+'</strong><small>Former affiliations</small></div></div>'+profileActions(c)+(d.photo_pages[id]===c.source?'':link(c.source,'Chef or competition source'))+(c.tags.includes('America’s Culinary Cup')?(d.photo_pages[id]===c.source?'':' · ')+link(cupCast,'Culinary Cup cast'):'')+'</div></div>'+profileUpdates(id)+(c.note?'<p class="note research profile-section">'+esc(c.note)+review+'</p>':'')+sections+'<p class="profile-footnote">Public professional affiliations, not a live location or guarantee of personal presence. Confirm operating details with the restaurant before visiting.</p></div>';
  if(guides.returnRoute(id)){

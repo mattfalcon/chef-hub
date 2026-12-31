@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.21 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.22 (development).
 
 ## Run locally
 
@@ -214,10 +214,18 @@ Choose **Hell’s Kitchen winner** or **Top Chef Masters winner**. Each profile 
 
 [Review notes](research/2026-12-30-v020.md) explain competition coverage, restaurant sourcing and Chicago Restaurant Week.
 
-## v0.21 development · Chef research and portraits
+## v0.21 · Chef research and portraits
 
 Search for [Paul Niedermann](index.html#chef/paul-niedermann) to compare two Florida restaurants or [Ariel Fox](index.html#chef/ariel-fox) for three branches serving her menu. A menu development credit describes the food a guest can order. Check with the restaurant before planning a visit around a chef’s presence.
 
 Maintain the dining note in [chefs.csv](data/chefs.csv) and its evidence and review date in [chef_reviews.csv](data/chef_reviews.csv). The profile displays the source beside the note. The monthly Find venue list includes that context for follow-up. Keep upcoming projects, alumni roles and guest dinners separate from current affiliations.
 
 See [the research log](research/2026-12-30-v021.md) for the source decisions and new portrait credits.
+
+## v0.22 development · Dining inquiries, appearances and portraits
+
+Visit [Christina Machamer](index.html#chef/christina-machamer) to ask about a Napa dinner or [Nini Nguyen](index.html#chef/nini) to check supper club membership. Inquiry links leave the site. Hosts confirm availability and access.
+
+In [chef_reviews.csv](data/chef_reviews.csv), fill in both `action` and `action_url` for a direct link to a chef or host. Leave both empty when only the evidence is available. If the link also supplies the evidence, the profile shows it once alongside the review date. The monthly check includes these links and keeps chefs without public venues on the research list.
+
+See the [v0.22 review](research/2026-12-30-v022.md) for appearances, past affiliations and image licenses.

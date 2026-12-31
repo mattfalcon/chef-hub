@@ -102,6 +102,8 @@ class ResearchTests(unittest.TestCase):
         self.assertNotIn("Ariel Contreras-Fox", queue)
         self.assertIn("Central Hotel", queue["Geoffrey Zakarian"]["detail"])
         self.assertIn("tampamagazines.com", queue["Geoffrey Zakarian"]["source"])
+        self.assertIn("Christina Machamer", queue)
+        self.assertIn("Christina Machamer", self.review.sources["https://clandestinetable.com/contact"])
 
     def test_roundup_does_not_transfer_unrelated_closure_or_ownership(self):
         url = "https://nola.eater.com/maps/restaurant-roundup"

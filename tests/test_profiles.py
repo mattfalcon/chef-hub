@@ -79,6 +79,17 @@ class ProfileTests(unittest.TestCase):
         attach_chef_reviews([chef], [row], "2026-12-30")
         self.assertEqual(chef["review"]["source"], row["source"])
 
+    def test_dining_actions_require_a_label_and_secure_url(self):
+        chef = dict(id="a", note="Private dinners.")
+        row = dict(chef_id="a", source="https://example.com/", reviewed_on="2026-12-30",
+                   action="Ask about dinners", action_url="https://example.com/contact")
+        for change in [dict(action=" "), dict(action_url=""), dict(action_url="javascript:void(0)"),
+                       dict(action_url="https://chef@example.com/")]:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                attach_chef_reviews([chef], [dict(row, **change)], "2026-12-30")
+        attach_chef_reviews([chef], [row], "2026-12-30")
+        self.assertEqual(chef["review"]["action_url"], row["action_url"])
+
     def test_instagram_profiles(self):
         self.attach(social=[self.account])
         self.assertEqual(self.chef["instagram"], "test_chef.2")

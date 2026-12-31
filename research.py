@@ -231,6 +231,8 @@ class Review:
             review = reviews.get(chef["id"])
             if review:
                 self.sources[review["source"]].add(chef["name"])
+                if review.get("action_url"):
+                    self.sources[review["action_url"]].add(chef["name"])
             if chef["id"] not in listed and chef["id"] not in memorials:
                 detail = (f'Reviewed {review["reviewed_on"]} · {chef["note"]}' if review
                           else "No source-listed venue.")
