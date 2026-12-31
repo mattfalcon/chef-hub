@@ -91,11 +91,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Recheck Heather West’s role with Barrel House and confirm that the SpotOn booking page still points to Mount Juliet.
 - Seek first portraits for the 73 profiles with initials. Check rights with the original photographer when a public photo lacks a commercial reuse license.
 
-## 17. Restaurant hiatus · v0.30 preview
+## 17. Restaurant hiatus · v0.30
 
 - Follow the [eight pending chefs](research/2026-12-31-v030.md), especially Willowbrook Mill’s next dinner series and the OKANAFest 2027 lineup.
 - Keep Cara Stadler on the monthly watch list for a return to service. Check individual appearances separately.
 - Prioritize first portraits for the 73 chefs with initials. Record the photographer, source and commercial reuse terms for each.
+
+## 18. Chef histories and profile photos · v0.31 preview
+
+- Review the [eight open profiles](research/2026-12-31-v031.md) when fresh evidence appears. Check the Foxwoods press room for Ellie Parker, Traverse City news for Kim Ryan and the OKANAFest lineup for Christina Wilson.
+- Verify Danny Veltri’s role directly from a current branch source if the Salt Life site remains unavailable to the automated check.
+- Seek first portraits for the 73 profiles with initials. Retain the publisher link for Ellie Parker until a photo with commercial reuse rights is available.
 
 ## Editorial and maintenance checklist
 

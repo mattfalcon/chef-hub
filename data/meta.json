@@ -627,16 +627,27 @@
     }
   },
   "additional_portraits": {
-    "marcel": {
-      "url": "https://live.staticflickr.com/7004/6843316465_b32fd9d14c_z.jpg",
-      "source": "https://www.flickr.com/photos/54036389@N04/6843316465/",
-      "title": "DSC_0225",
-      "credit": "Tara Griffith / TEDxSantaMonica",
-      "license": "CC BY-ND 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
-      "changes": "Marcel Vigneron speaking at TEDxSantaMonica. Shown in full.",
-      "full_frame": true
-    },
+    "marcel": [
+      {
+        "url": "https://live.staticflickr.com/7004/6843316465_b32fd9d14c_z.jpg",
+        "source": "https://www.flickr.com/photos/54036389@N04/6843316465/",
+        "title": "DSC_0225",
+        "credit": "Tara Griffith / TEDxSantaMonica",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "changes": "Marcel Vigneron speaking at TEDxSantaMonica. Shown in full.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/7171/6843316373_f373e665de_z.jpg",
+        "source": "https://www.flickr.com/photos/54036389@N04/6843316373/",
+        "credit": "Tara Griffith / TEDxSantaMonica",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "DSC_0231",
+        "changes": "Marcel Vigneron speaking to the audience at William Turner Gallery during TEDxSantaMonica. Full image resized for display."
+      }
+    ],
     "geoffrey": [
       {
         "url": "https://live.staticflickr.com/8114/8701573081_12ce244437_z.jpg",
@@ -729,15 +740,26 @@
         "changes": "Rock Harper speaking at a lectern. Full image resized for display."
       }
     ],
-    "floyd-cardoz": {
-      "url": "https://live.staticflickr.com/7296/8735339579_3fab0cce4a_z.jpg",
-      "source": "https://www.flickr.com/photos/38102750@N06/8735339579/",
-      "credit": "Breville USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chef Floyd Cardoz",
-      "changes": "Resized for display."
-    },
+    "floyd-cardoz": [
+      {
+        "url": "https://live.staticflickr.com/7296/8735339579_3fab0cce4a_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8735339579/",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Floyd Cardoz",
+        "changes": "Resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Floyd_Cardoz_at_Asian_Art_Museum.jpg/500px-Floyd_Cardoz_at_Asian_Art_Museum.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Floyd_Cardoz_at_Asian_Art_Museum.jpg",
+        "credit": "Gary Stevens",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Floyd Cardoz at Asian Art Museum.jpg",
+        "changes": "Floyd Cardoz with visitors at the Asian Art Museum during a demonstration of Indian cooking. Resized for display."
+      }
+    ],
     "brian-malarkey": [
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/USMC-110114-M-0807P-033.jpg/500px-USMC-110114-M-0807P-033.jpg",
@@ -992,15 +1014,26 @@
       "title": "Street Eats, September 4",
       "changes": "Jet Tila, second from left, on a panel about Los Angeles food culture. Full image resized for display."
     },
-    "marcus": {
-      "url": "https://live.staticflickr.com/4130/4949228462_cc805666b1_z.jpg",
-      "source": "https://www.flickr.com/photos/43321797@N06/4949228462/",
-      "credit": "Sodexo USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chefs Move to Schools",
-      "changes": "Marcus Samuelsson on the right with Jackie Craig. Full image resized for display."
-    },
+    "marcus": [
+      {
+        "url": "https://live.staticflickr.com/4130/4949228462_cc805666b1_z.jpg",
+        "source": "https://www.flickr.com/photos/43321797@N06/4949228462/",
+        "credit": "Sodexo USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chefs Move to Schools",
+        "changes": "Marcus Samuelsson on the right with Jackie Craig. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/7213/7061749813_a302795231_z.jpg",
+        "source": "https://www.flickr.com/photos/41284017@N08/7061749813/",
+        "credit": "Bob Nichols / U.S. Department of Agriculture",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "20120409-OSEC-RBN-4328",
+        "changes": "Marcus Samuelsson, center, cooking with Al Roker and Michelle Obama at the 2012 White House Easter Egg Roll. Full image resized for display."
+      }
+    ],
     "dominique": [
       {
         "url": "https://live.staticflickr.com/2893/10397617783_e10067d0b1_z.jpg",
@@ -1089,6 +1122,15 @@
         "license": "CC BY-SA 2.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
         "changes": "Bobby Flay at right during a waterfront cook-off. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Secretary_Kerry_Poses_for_a_Photo_With_Celebrity_Chef_Bobby_Flay_%2829237504634%29_%28cropped%29.jpg/500px-Secretary_Kerry_Poses_for_a_Photo_With_Celebrity_Chef_Bobby_Flay_%2829237504634%29_%28cropped%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Poses_for_a_Photo_With_Celebrity_Chef_Bobby_Flay_(29237504634)_(cropped).jpg",
+        "credit": "U.S. Department of State",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "Secretary Kerry Poses for a Photo With Celebrity Chef Bobby Flay (29237504634) (cropped).jpg",
+        "changes": "Bobby Flay at the 2016 Transatlantic Dinner in New York. Wikimedia Commons crop. Resized for display."
       }
     ],
     "nancy": [
@@ -1109,6 +1151,15 @@
         "license": "CC0",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "changes": "Nancy Silverton at work at Shepherd in Wellington, New Zealand, in 2019. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Nancy_Silverton_presenting_at_Shepherd%2C_Wellington.jpg/500px-Nancy_Silverton_presenting_at_Shepherd%2C_Wellington.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_presenting_at_Shepherd,_Wellington.jpg",
+        "credit": "Siobhan Leachman",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "title": "Nancy Silverton presenting at Shepherd, Wellington.jpg",
+        "changes": "Nancy Silverton presenting at Shepherd for Wellington On a Plate in 2019. Resized for display."
       }
     ],
     "susan": [
@@ -1159,6 +1210,16 @@
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "changes": "Emeril Lagasse with Staff Sgt. Kevin Casciano at McGuire Air Force Base. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Emeril_Lagasse_2003_Thanksgiving.jpeg/500px-Emeril_Lagasse_2003_Thanksgiving.jpeg",
+        "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_2003_Thanksgiving.jpeg",
+        "credit": "Kenn Mann, U.S. Air Force",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "Emeril Lagasse 2003 Thanksgiving.jpeg",
+        "changes": "Emeril Lagasse taping his 2003 Thanksgiving show at McGuire Air Force Base. Resized for display.",
         "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
       }
     ],
@@ -1396,6 +1457,15 @@
       "changes": "David Viana briefing his team at F.E. Warren Air Force Base in 2019. Full image resized for display.",
       "title": "Top Chefs discovered at DFAC",
       "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+    },
+    "donald-link": {
+      "url": "https://live.staticflickr.com/5486/10731932855_e067b52551_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/10731932855/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Mind of a Chef Season 2 with Sean Brock - Episode 4",
+      "changes": "Donald Link at work in the kitchen for The Mind of a Chef. Full image resized for display."
     }
   },
   "photo_pages": {
@@ -1456,7 +1526,7 @@
     "kori-sutton": "https://voyagela.com/interview/conversations-kori-sutton/",
     "ryan-osullivan": "https://www.ballymaloefestivaloffood.com/speaker/ryan-osullivan",
     "janel-witt": "https://www.houstonchefchallenge.com/chef/janel-witt/",
-    "ellie-parker": "https://www.ctinsider.com/entertainment/article/ellie-parker-hells-kitchen-winner-foxwoods-21337594.php",
+    "ellie-parker": "https://santamonicaseafood.com/chef-ellie-parker",
     "paul-niedermann": "https://www.wflx.com/2026/02/13/hells-kitchen-winner-brings-award-winning-cuisine-palm-beach-shores/?outputType=amp",
     "michelle-tribble": "https://twu.edu/hispanic-heritage-month/featured-stories/michelle-tribble-bas-16culinary-artist--student/",
     "ariel-malone": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
