@@ -21,6 +21,15 @@ class ReservationTests(TestCase):
         self.assertEqual(self.venues[0]["reservation"]["url"], self.booking["url"])
         self.assertNotIn("reservation", self.venues[1])
 
+    def test_spoton_uses_only_the_branch_booking_page(self):
+        url = "https://reserve.spoton.com/restaurant/76075"
+        self.attach(dict(provider="SpotOn", url=url))
+        self.assertEqual(self.venues[0]["reservation"]["url"], url)
+        for invalid in (url + "/checkout", url + "?source=pop_up", url.replace("76075", "search"),
+                        url.replace("reserve.", "www."), url.replace("restaurant/", "")):
+            with self.subTest(url=invalid), self.assertRaises(ValueError):
+                self.attach(dict(provider="SpotOn", url=invalid))
+
     def test_invalid_and_personalized_urls(self):
         for row in [dict(venue_id="missing"), dict(provider="Resy"), dict(source="http://example.org/"),
                     dict(reviewed_on="2027-01-01"), dict(url="https://www.opentable.com/"),

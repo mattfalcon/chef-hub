@@ -225,6 +225,7 @@ RESERVATION_HOSTS = {
     "Toast": ("toast.app", r"/r/[a-z0-9-]+"),
     "CAKE": ("book.w8li.st", r"/reservations/[a-z0-9-]+"),
     "Wisely": ("reservations.getwisely.com", r"/[a-z0-9-]+"),
+    "SpotOn": ("reserve.spoton.com", r"/restaurant/[0-9]+"),
 }
 
 

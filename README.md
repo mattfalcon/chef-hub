@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.28 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.29 (development).
 
 ## Run locally
 
@@ -269,8 +269,14 @@ Search [the calendar](index.html#events?q=Mathew%20Peters) for Matt Peters or Ma
 
 Use the previous and next buttons on [Gordon Ramsay’s profile](index.html#chef/gordon) to cycle through three photographs and their credits. In [meta.json](data/meta.json), `additional_portraits` accepts one photo object or an ordered list per chef. The builder checks each photo’s attribution and commercial reuse license, rejects repeated image or source URLs within a gallery and writes the extra photos as lists in `directory.json`.
 
-## v0.28 development · Event inquiries and photo galleries
+## v0.28 · Event inquiries and photo galleries
 
 Under **Events only**, chefs with a direct inquiry link now show it on their directory card as well as their profile. On [Darnell Ferguson’s profile](index.html#chef/darnell), follow **Event inquiries at SuperChef** and choose **Book SuperChef** to ask about an appearance. A request does not secure tickets or reserve a table.
 
 The [research notes](research/2026-12-31-v028.md) cover all 11 follow-ups, including the 10 still pending, three former affiliations, two more pages for monthly checks and seven new photographs. Fourteen chefs now have three-photo galleries.
+
+## v0.29 development · Mount Juliet and SpotOn
+
+[Heather West](index.html#chef/heather-west) leads the kitchen at [Barrel House Restaurant & Bar](index.html#map/barrel-house-mj) in Mount Juliet, Tennessee. Search for the restaurant or choose **SpotOn** in the booking filter. **Reserve** opens the restaurant’s own booking provider. Saving it to My Trips keeps the booking link handy.
+
+For SpotOn, follow the restaurant’s official booking link and check the branch name and street address. Save the stable `https://reserve.spoton.com/restaurant/<numeric ID>` URL without a date, party size or tracking codes. See the [research decisions and photo credits](research/2026-12-31-v029.md) for the ten follow-ups and eight additional gallery images.

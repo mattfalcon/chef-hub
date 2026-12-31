@@ -79,11 +79,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Prioritize first photos for the 73 chefs with initials and a solo portrait for Hung Huynh. Confirm commercial reuse rights and retain the credit and license for every image.
 - Support multi-day date filters and expiry so appearances remain discoverable through the last day of a festival or competition.
 
-## 15. Event inquiries and photo galleries · v0.28 preview
+## 15. Event inquiries and photo galleries · v0.28
 
 - Revisit the [10 pending chefs](research/2026-12-31-v028.md). Watch for a confirmed OKANAFest 2027 lineup and updates from Embark Smoked Meats.
 - Look for a public date and host for Darnell Ferguson’s next pop-up. Verify the inquiry form in a browser because the site renders it with JavaScript.
 - Prioritize commercially reusable first portraits for the 73 chefs with initials. For chef-supplied images, retain written permission from the rights holder and the required credit before publication.
+
+## 16. Mount Juliet and SpotOn · v0.29 preview
+
+- Follow up on the [nine pending chefs](research/2026-12-31-v029.md). Review new mentions from Brezza, Texas Woman’s University and Seaweed Week against dated event pages before publishing.
+- Recheck Heather West’s role with Barrel House and confirm that the SpotOn booking page still points to Mount Juliet.
+- Seek first portraits for the 73 profiles with initials. Check rights with the original photographer when a public photo lacks a commercial reuse license.
 
 ## Editorial and maintenance checklist
 
