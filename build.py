@@ -287,6 +287,14 @@ def attach_guide_notes(venues, affiliations, rows, as_of):
         by_id[key]["guide_note"] = {k: row[k] for k in ("note", "source", "reviewed_on")}
 
 
+DINING_GROUPS = {
+    "private": dict(label="Private dining", description="Private chefs, catering and member dining. Check the profile for access rules or an inquiry form."),
+    "upcoming": dict(label="Upcoming restaurants", description="A permanent restaurant has been announced. Confirm the opening date before visiting."),
+    "events": dict(label="Events only", description="Our listings cover guest dinners, pop-ups and appearances. Check the calendar for current dates."),
+    "unresolved": dict(label="Research pending", description="We’re still checking where you can dine. Past jobs and prize offers may be out of date."),
+}
+
+
 def attach_chef_reviews(chefs, reviews, as_of):
     """Connect the dining note to its evidence separately from competition credits."""
     people = {c["id"]: c for c in chefs}
@@ -304,8 +312,23 @@ def attach_chef_reviews(chefs, reviews, as_of):
         require(date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
                 "Future dining note review")
         chef["review"] = {k: row[k] for k in ("source", "reviewed_on")}
+        if row.get("dining_group"):
+            chef["review"]["dining_group"] = row["dining_group"]
         if action:
             chef["review"].update(action=action, action_url=action_url)
+
+
+def validate_dining_groups(chefs, affiliations):
+    listed = {r["chef_id"] for r in affiliations if r["status"] == "listed"}
+    planned = {r["chef_id"] for r in affiliations if r["status"] == "planned"}
+    for chef in chefs:
+        key = chef["id"]
+        group = chef.get("review", {}).get("dining_group")
+        if key in listed or chef.get("memorial"):
+            require(not group, "Unexpected dining group: " + key)
+        else:
+            require(group in DINING_GROUPS, "Missing or invalid dining group: " + key)
+            require((group == "upcoming") == (key in planned), "Check planned restaurant: " + key)
 
 
 def main():
@@ -333,6 +356,7 @@ def main():
     results, social = read("results"), read("instagram")
     attach_profiles(chefs, results, social, meta["as_of"])
     attach_chef_reviews(chefs, read("chef_reviews"), meta["as_of"])
+    validate_dining_groups(chefs, affiliations)
     require(all(c["tags"] for c in chefs), "Each chef needs a category or competition result")
     attach_awards(chefs, venues, awards, meta["as_of"])
     news = updates("news", ci, meta["as_of"])
@@ -363,7 +387,7 @@ def main():
     attach_guide_notes(venues, affiliations, read("guide_notes"), meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
              portraits=portraits, additional_portraits=additional, photo_pages=pages,
-             destinations=points, news=news, events=events)
+             destinations=points, news=news, events=events, dining_groups=DINING_GROUPS)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css",

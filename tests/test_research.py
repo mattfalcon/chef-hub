@@ -4,7 +4,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from research import Review, FEEDS, crawl_host, public_only
+from research import Review, DINING_TASKS, FEEDS, crawl_host, public_only
+from build import DINING_GROUPS, read
 
 
 class ResearchTests(unittest.TestCase):
@@ -97,12 +98,21 @@ class ResearchTests(unittest.TestCase):
     def test_follow_up_keeps_source_and_context(self):
         self.review = Review(date(2026, 12, 30))
         self.review.prepare()
-        queue = {row["subject"]: row for row in self.review.tasks.values() if row["kind"] == "Find venue"}
+        self.assertEqual(DINING_TASKS.keys(), DINING_GROUPS.keys())
+        kinds = {kind for kind, _ in DINING_TASKS.values()}
+        tasks = [r for r in self.review.tasks.values() if r["kind"] in kinds]
+        queue = {r["subject"]: r for r in tasks}
+        self.assertEqual(len(tasks), len(queue))
+        expected = {self.review.chefs[r["chef_id"]]["name"]: DINING_TASKS[r["dining_group"]][0]
+                    for r in read("chef_reviews") if r["dining_group"]}
+        self.assertEqual({name: item["kind"] for name, item in queue.items()}, expected)
         self.assertNotIn("Paul Niedermann", queue)
         self.assertNotIn("Ariel Contreras-Fox", queue)
         self.assertIn("Central Hotel", queue["Geoffrey Zakarian"]["detail"])
         self.assertIn("tampamagazines.com", queue["Geoffrey Zakarian"]["source"])
-        self.assertIn("Christina Machamer", queue)
+        self.assertEqual(queue["Christina Machamer"]["kind"], "Check private dining")
+        self.assertEqual(queue["Tristen Epps"]["kind"], "Check opening")
+        self.assertEqual(queue["Mei Lin"]["kind"], "Check appearances")
         self.assertIn("Christina Machamer", self.review.sources["https://clandestinetable.com/contact"])
 
     def test_roundup_does_not_transfer_unrelated_closure_or_ownership(self):

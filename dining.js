@@ -15,7 +15,7 @@ const dining = (() => {
   if (details.some(row=>!row.price)) $('price').add(new Option('Price unlisted','unknown'));
   for (const id of fields) {
     $(id).onchange=()=>{
-      if ($(id).value && ['former','review'].includes($('status').value)) $('status').value='all';
+      if ($(id).value) useListedStatus();
       render();
     };
   }

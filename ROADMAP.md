@@ -51,9 +51,14 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - [The v0.22 review](research/2026-12-30-v022.md) added private event inquiries and membership information.
 - Check membership at Đặc Biệt and the next Clandestine Table dates. Revisit festival lineups, ticket restrictions and tour availability before each event.
 
-## 10. Profiles and event inquiries · v0.23 preview
+## 10. Profiles and event inquiries · v0.23
 
-- [The latest review](research/2026-12-30-v023.md) leaves 32 chefs without a confirmed public dining location. Watch for opening dates for Rosso, Buboy, Only Goods and the Central Hotel restaurant. Recheck Foxwoods’ kitchen team and the Florida locations of Salt Life Food Shack.
+- [The v0.23 review](research/2026-12-30-v023.md) added inquiries for Epps, Nakajima and Sobel.
+
+## 11. Dining categories · v0.24 preview
+
+- [The latest review](research/2026-12-31-v024.md) separates 32 profiles into private dining, upcoming restaurants, events and unresolved research. Check for regular service at Buboy, Rosso and the Central Hotel. Watch for a permanent location for Only Goods.
+- Recheck Foxwoods’ kitchen team and the Florida locations of Salt Life Food Shack. Revisit member clubs and event contacts before promoting any kitchen to a public listing.
 - Prioritize the 74 chefs still represented by initials when looking for commercially reusable portraits. Revisit incomplete Wikimedia searches and check publisher credits and licenses.
 
 ## Editorial and maintenance checklist
@@ -61,7 +66,7 @@ The Events view includes a calendar, trip date filters, destination groups, even
 | Cadence | Existing behavior | Recommended follow-up |
 |---|---|---|
 | Weekly | The site hides expired dated events. | Recheck the next 30 days against organizers, including cancellations and sold-out dinners. Verify pop-up leads from social posts before listing them. |
-| First of each month | [GitHub Actions](.github/workflows/research.yml) is configured for 11:17 UTC. It builds, tests and produces a review report retained for 40 days. | Confirm the run succeeded. Review urgent flags first, then changed addresses, new openings and the Find venue queue. Record the source and review date for every confirmed change. |
+| First of each month | [GitHub Actions](.github/workflows/research.yml) is configured for 11:17 UTC. It builds, tests and produces a review report retained for 40 days. | Confirm the run succeeded. Review urgent flags, changed addresses, openings, private dining, appearances and unresolved venues. Record the source and review date for every confirmed change. |
 | Monthly | The builder checks handle format and photo licenses. The browser suite checks generated links. | Check live account identities and external photo pages. Sample Instagram previews, replace stale handles, repair dead sources and prioritize licensed portraits for chefs with initials. |
 | Every 90 days | The review queue flags aging address and affiliation checks. | Confirm the exact branch, chef role, service status and map pin. Archive old affiliations and keep a source for each decision. |
 | After each finale or award announcement | Season results and awards are maintained in CSV files. | Verify winners and shared runners-up. Keep James Beard awards with their recipients and Michelin stars with the specific venue and year. |

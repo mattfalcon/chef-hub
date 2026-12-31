@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.23 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.24 (development).
 
 ## Run locally
 
@@ -230,8 +230,23 @@ In [chef_reviews.csv](data/chef_reviews.csv), fill in both `action` and `action_
 
 See the [v0.22 review](research/2026-12-30-v022.md) for appearances, past affiliations and image licenses.
 
-## v0.23 development · Profiles and event inquiries
+## v0.23 · Profiles and event inquiries
 
 [Tristen Epps](index.html#chef/tristen), [Shota Nakajima](index.html#chef/shota) and [Adam Sobel](index.html#chef/adam-sobel) have direct links for event inquiries. Check with the chef before planning a visit. See [Christina Machamer](index.html#chef/christina-machamer) for her new portrait or [Nini Nguyen](index.html#chef/nini) for both profile photos.
 
 The builder checks that the second photo on a profile has a distinct image URL and original source. Review the [photo credits and research notes](research/2026-12-30-v023.md) before updating a source.
+
+## v0.24 development · Chefs without a listed restaurant
+
+In **Chefs**, tap an underlined dining badge or choose **No listed restaurant** from **All statuses**. On a phone, open **Filters** first to see the status menu. Choose a group to narrow results. Group totals cover the directory, while the chef count reflects the other filters too.
+
+Maintain `dining_group` in [chef_reviews.csv](data/chef_reviews.csv). Give each chef without a public restaurant one primary group. Leave this field blank for memorial profiles and anyone with a listed restaurant. Keep the dated evidence and any inquiry link even if the group changes. The builder checks coverage and matches upcoming restaurants to planned affiliations.
+
+| CSV value | Directory filter | Monthly follow-up |
+| --- | --- | --- |
+| `private` | Private dining | Check inquiries, catering and membership rules |
+| `upcoming` | Upcoming restaurants | Check dates, address and public service |
+| `events` | Events only | Check appearances and update the calendar |
+| `unresolved` | Research pending | Find a current restaurant or dining option |
+
+The groups describe the evidence in Chef Hub. They do not guarantee availability. See the [review decisions and photo credits](research/2026-12-31-v024.md).
