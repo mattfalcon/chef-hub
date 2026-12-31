@@ -694,16 +694,28 @@
       "title": "Chef Floyd Cardoz",
       "changes": "Resized for display."
     },
-    "brian-malarkey": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/USMC-110114-M-0807P-033.jpg/500px-USMC-110114-M-0807P-033.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:USMC-110114-M-0807P-033.jpg",
-      "title": "USMC-110114-M-0807P-033.jpg",
-      "credit": "Cpl. Steven H. Posy, U.S. Marine Corps",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "changes": "Malarkey explains his technique to the audience at Miramar. Full image resized for display.",
-      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
-    },
+    "brian-malarkey": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/USMC-110114-M-0807P-033.jpg/500px-USMC-110114-M-0807P-033.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:USMC-110114-M-0807P-033.jpg",
+        "title": "USMC-110114-M-0807P-033.jpg",
+        "credit": "Cpl. Steven H. Posy, U.S. Marine Corps",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "changes": "Malarkey explains his technique to the audience at Miramar. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/USMC-110114-M-0807P-032.jpg/500px-USMC-110114-M-0807P-032.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:USMC-110114-M-0807P-032.jpg",
+        "credit": "Cpl. Steven H. Posy, U.S. Marine Corps",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "USMC-110114-M-0807P-032.jpg",
+        "changes": "Brian Malarkey receives a plaque at Marine Corps Air Station Miramar. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      }
+    ],
     "kristen": {
       "url": "https://live.staticflickr.com/65535/52310028416_ec8ed99760_z.jpg",
       "source": "https://www.flickr.com/photos/9470628@N07/52310028416/",
@@ -731,16 +743,27 @@
       "title": "Stephanie Izard",
       "changes": "Stephanie Izard at a Duck Duck Goat preview dinner. Full image resized for display."
     },
-    "carla": {
-      "url": "https://live.staticflickr.com/4141/4889126074_c389c1dcf5_z.jpg",
-      "source": "https://www.flickr.com/photos/52613848@N05/4889126074/",
-      "credit": "ImaginePhotographyDC",
-      "license": "CC BY-ND 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
-      "title": "_KEA7963",
-      "changes": "Carla Hall. Full image resized for display.",
-      "full_frame": true
-    },
+    "carla": [
+      {
+        "url": "https://live.staticflickr.com/4141/4889126074_c389c1dcf5_z.jpg",
+        "source": "https://www.flickr.com/photos/52613848@N05/4889126074/",
+        "credit": "ImaginePhotographyDC",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "_KEA7963",
+        "changes": "Carla Hall. Full image resized for display.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/4139/4888531857_933e1ca7a7_z.jpg",
+        "source": "https://www.flickr.com/photos/52613848@N05/4888531857/",
+        "credit": "ImaginePhotographyDC",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "_KEA8034",
+        "changes": "Carla Hall with author and photographer Kea Taylor. Full image resized for display."
+      }
+    ],
     "fabio": {
       "url": "https://live.staticflickr.com/2615/3760314530_5464c2222d_z.jpg",
       "source": "https://www.flickr.com/photos/87965047@N00/3760314530/",
@@ -1047,42 +1070,86 @@
       "title": "Breville's Adele Schober with Chef Michael Voltaggio",
       "changes": "Michael Voltaggio on the right with Adele Schober. Full image resized for display."
     },
-    "bryan": {
-      "url": "https://live.staticflickr.com/7062/6964636321_9816980bf0_z.jpg",
-      "source": "https://www.flickr.com/photos/59832207@N04/6964636321/",
-      "credit": "DrivingtheNortheast",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Bloggers with BVoltaggio",
-      "changes": "Bryan Voltaggio in the center with food bloggers at Lunchbox. Full image resized for display."
-    },
-    "thomas": {
-      "url": "https://live.staticflickr.com/2713/4202807846_f23d05cba4_z.jpg",
-      "source": "https://www.flickr.com/photos/58819758@N00/4202807846/",
-      "credit": "Arnold Gatilao",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chef Keller bids us Farewell",
-      "changes": "Thomas Keller in the kitchen. Full image resized for display."
-    },
-    "michael-mina": {
-      "url": "https://live.staticflickr.com/6151/6147267324_81f50cb02a_z.jpg",
-      "source": "https://www.flickr.com/photos/51005181@N05/6147267324/",
-      "credit": "Drew Altizer / Financial Times",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "John Ridding, Financial Times, The Honorable Willie L. Brown, Jr.,  Jim Clerkin, Moët Hennessy USA, and Chef Michael Mina",
-      "changes": "Michael Mina at far right with guests. Full image resized for display."
-    },
-    "chris-cosentino": {
-      "url": "https://live.staticflickr.com/3482/3820858190_6a9f2d542b_z.jpg",
-      "source": "https://www.flickr.com/photos/41120469@N04/3820858190/",
-      "credit": "SF Chefs",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chris Cosentino and Jamie Lauren",
-      "changes": "Chris Cosentino on the left, cooking with Jamie Lauren. Full image resized for display."
-    },
+    "bryan": [
+      {
+        "url": "https://live.staticflickr.com/7062/6964636321_9816980bf0_z.jpg",
+        "source": "https://www.flickr.com/photos/59832207@N04/6964636321/",
+        "credit": "DrivingtheNortheast",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Bloggers with BVoltaggio",
+        "changes": "Bryan Voltaggio in the center with food bloggers at Lunchbox. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/6043/6306565788_c41bf573d3_z.jpg",
+        "source": "https://www.flickr.com/photos/59832207@N04/6306565788/",
+        "credit": "DrivingtheNortheast",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "WAPA's Alvin Jones interviews chef Bryan Voltaggio.",
+        "changes": "Bryan Voltaggio during an interview with Alvin Jones. Full image resized for display."
+      }
+    ],
+    "thomas": [
+      {
+        "url": "https://live.staticflickr.com/2713/4202807846_f23d05cba4_z.jpg",
+        "source": "https://www.flickr.com/photos/58819758@N00/4202807846/",
+        "credit": "Arnold Gatilao",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Keller bids us Farewell",
+        "changes": "Thomas Keller in the kitchen. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/2562/4161617685_8c8c10b235_z.jpg",
+        "source": "https://www.flickr.com/photos/58819758@N00/4161617685/",
+        "credit": "Arnold Gatilao",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chefs Cruz and Keller",
+        "changes": "Thomas Keller with Dave Cruz and guests at an Ad Hoc at Home book signing. Full image resized for display."
+      }
+    ],
+    "michael-mina": [
+      {
+        "url": "https://live.staticflickr.com/6151/6147267324_81f50cb02a_z.jpg",
+        "source": "https://www.flickr.com/photos/51005181@N05/6147267324/",
+        "credit": "Drew Altizer / Financial Times",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "John Ridding, Financial Times, The Honorable Willie L. Brown, Jr.,  Jim Clerkin, Moët Hennessy USA, and Chef Michael Mina",
+        "changes": "Michael Mina at far right with guests. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/6064/6147267272_1164728bf7_z.jpg",
+        "source": "https://www.flickr.com/photos/51005181@N05/6147267272/",
+        "credit": "Drew Altizer / Financial Times",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "John Ridding, Financial Times, Chef Michael Mina and Jim Clerkin, Moët Hennessy USA",
+        "changes": "Michael Mina with John Ridding and Jim Clerkin. Full image resized for display."
+      }
+    ],
+    "chris-cosentino": [
+      {
+        "url": "https://live.staticflickr.com/3482/3820858190_6a9f2d542b_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820858190/",
+        "credit": "SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chris Cosentino and Jamie Lauren",
+        "changes": "Chris Cosentino on the left, cooking with Jamie Lauren. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/2511/3820792952_a7dc4952ed_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820792952/",
+        "credit": "SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "As Seen on Tv--Cosentino, Chiarello and Lauren",
+        "changes": "Chris Cosentino, Michael Chiarello and Jamie Lauren at SF Chefs. Full image resized for display."
+      }
+    ],
     "scott": {
       "url": "https://live.staticflickr.com/4107/5030039739_60bc9e7e2d_z.jpg",
       "source": "https://www.flickr.com/photos/49869980@N07/5030039739/",
@@ -1092,15 +1159,26 @@
       "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
       "changes": "Scott Conant on the left with Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
     },
-    "symon": {
-      "url": "https://live.staticflickr.com/2834/9482019533_3e86873d3a_z.jpg",
-      "source": "https://www.flickr.com/photos/27119975@N00/9482019533/",
-      "credit": "Edsel Little",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Autism Speaks Chef Gala 2013",
-      "changes": "Michael Symon at right at the 2013 Autism Speaks Chef Gala. Full image resized for display."
-    },
+    "symon": [
+      {
+        "url": "https://live.staticflickr.com/2834/9482019533_3e86873d3a_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/9482019533/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Autism Speaks Chef Gala 2013",
+        "changes": "Michael Symon at right at the 2013 Autism Speaks Chef Gala. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/First_Lady_Michelle_Obama_tapes_a_segment_of_The_Chew_in_New_York.jpg/500px-First_Lady_Michelle_Obama_tapes_a_segment_of_The_Chew_in_New_York.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:First_Lady_Michelle_Obama_tapes_a_segment_of_The_Chew_in_New_York.jpg",
+        "credit": "Chuck Kennedy, The White House",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "First Lady Michelle Obama tapes a segment of The Chew in New York.jpg",
+        "changes": "Michael Symon at left during a 2014 taping of The Chew in New York. Full image resized for display."
+      }
+    ],
     "edward": {
       "url": "https://live.staticflickr.com/573/21660521331_157f60423d_z.jpg",
       "source": "https://www.flickr.com/photos/27119975@N00/21660521331/",
@@ -1224,7 +1302,7 @@
     "michael-wray": "https://www.dexerto.com/reality-tv/michael-wray-won-hells-kitchen-season-1-where-is-he-now-2363310/",
     "danny-veltri": "https://www.dexerto.com/reality-tv/danny-veltri-won-hells-kitchen-season-5-where-is-he-now-2367343/",
     "kimberly-ann-ryan": "https://vegas.eater.com/2017/2/3/14494884/hells-kitchen-winner-yardbird",
-    "darnell": "https://www.wave3.com/story/34733524/superchefs-owner-returns-to-food-network-competition-show/",
+    "darnell": "https://iamthesuperchef.com/",
     "nona-johnson": "https://diggwinnett.com/small-business-spotlight-the-local-peach/",
     "la-tasha-mccutchen": "https://www.wmbfnews.com/story/27714506/lake-city-woman-wins-season-13-of-hells-kitchen/",
     "meghan-gill": "https://www.mashed.com/592319/hells-kitchen-winner-meghan-gill-tells-all-about-the-show-exclusive-interview/",

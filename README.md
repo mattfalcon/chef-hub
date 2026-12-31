@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.27 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.28 (development).
 
 ## Run locally
 
@@ -263,8 +263,14 @@ The six city guides have 71 sourced dining tips. Monthly checks now visit the so
 
 For a pending chef, add the chef ID and a public HTTPS operator page to [chef_watch.csv](data/chef_watch.csv). Include an alternate full name only when the chef uses one. The monthly report flags a matching name for manual review. Confirm the role and service dates before updating the directory. Monitoring stops when the chef leaves `unresolved`. The watch list stays out of the published directory data.
 
-## v0.27 development · Lyon and profile galleries
+## v0.27 · Lyon and profile galleries
 
 Search [the calendar](index.html#events?q=Mathew%20Peters) for Matt Peters or Mathew Peters to find the 2027 Bocuse d’Or final. The competition runs January 24–25 in Lyon. The calendar lists its start date. [Cara Stadler](index.html#chef/cara-stadler) has five more former affiliations. See the [12 research decisions and eight photo credits](research/2026-12-31-v027.md).
 
 Use the previous and next buttons on [Gordon Ramsay’s profile](index.html#chef/gordon) to cycle through three photographs and their credits. In [meta.json](data/meta.json), `additional_portraits` accepts one photo object or an ordered list per chef. The builder checks each photo’s attribution and commercial reuse license, rejects repeated image or source URLs within a gallery and writes the extra photos as lists in `directory.json`.
+
+## v0.28 development · Event inquiries and photo galleries
+
+Under **Events only**, chefs with a direct inquiry link now show it on their directory card as well as their profile. On [Darnell Ferguson’s profile](index.html#chef/darnell), follow **Event inquiries at SuperChef** and choose **Book SuperChef** to ask about an appearance. A request does not secure tickets or reserve a table.
+
+The [research notes](research/2026-12-31-v028.md) cover all 11 follow-ups, including the 10 still pending, three former affiliations, two more pages for monthly checks and seven new photographs. Fourteen chefs now have three-photo galleries.

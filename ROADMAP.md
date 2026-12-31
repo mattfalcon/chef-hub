@@ -73,11 +73,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Review **Check chef mention** items in the monthly report. Confirm dates directly with the host before listing a guest appearance.
 - Seek first portraits for 74 chefs with initials. Keep the original credits, license links and any required notices.
 
-## 14. Lyon and photo galleries · v0.27 preview
+## 14. Lyon and photo galleries · v0.27
 
 - Follow up on the [11 pending chefs](research/2026-12-31-v027.md). Recheck Matt Peters’s coaching schedule after January 25 and watch for an opening announcement for his restaurant.
 - Prioritize first photos for the 73 chefs with initials and a solo portrait for Hung Huynh. Confirm commercial reuse rights and retain the credit and license for every image.
 - Support multi-day date filters and expiry so appearances remain discoverable through the last day of a festival or competition.
+
+## 15. Event inquiries and photo galleries · v0.28 preview
+
+- Revisit the [10 pending chefs](research/2026-12-31-v028.md). Watch for a confirmed OKANAFest 2027 lineup and updates from Embark Smoked Meats.
+- Look for a public date and host for Darnell Ferguson’s next pop-up. Verify the inquiry form in a browser because the site renders it with JavaScript.
+- Prioritize commercially reusable first portraits for the 73 chefs with initials. For chef-supplied images, retain written permission from the rights holder and the required credit before publication.
 
 ## Editorial and maintenance checklist
 

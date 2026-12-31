@@ -1316,13 +1316,15 @@
       ],
       "distinction": "Food Network competitor",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
-      "note": "Ferguson sold the Superhero Chefs brand in 2023. Check the host for any guest appearances.",
+      "note": "Ferguson hosts pop-ups and live appearances. Choose “Book SuperChef” on his site to ask about an event. Check with the host for public dates.",
       "featured": false,
       "instagram": "superchef_23",
       "review": {
-        "source": "https://communitiesu.org/blog/2024/12/04/road-to-super-brand/",
+        "source": "https://iamthesuperchef.com/",
         "reviewed_on": "2026-12-31",
-        "dining_group": "unresolved"
+        "dining_group": "events",
+        "action": "Event inquiries at SuperChef",
+        "action_url": "https://iamthesuperchef.com/"
       }
     },
     {
@@ -9245,6 +9247,27 @@
       "city": "Philadelphia",
       "state": "PA",
       "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml"
+    },
+    {
+      "id": "borgata-ac",
+      "name": "Borgata Hotel Casino & Spa",
+      "city": "Atlantic City",
+      "state": "NJ",
+      "source": "https://www.observerlocalnews.com/news/2010/nov/04/there-and-back-again/"
+    },
+    {
+      "id": "gnarly-surf",
+      "name": "Gnarly Surf Bar & Grill",
+      "city": "New Smyrna Beach",
+      "state": "FL",
+      "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564"
+    },
+    {
+      "id": "gypsy-saloon",
+      "name": "Gypsy Saloon",
+      "city": "Conshohocken",
+      "state": "PA",
+      "source": "https://www.phillymag.com/2012/05/15/two-local-chefs-to-compete-on-gordon-ramsays-hells-kitchen/"
     }
   ],
   "affiliations": [
@@ -11772,11 +11795,11 @@
       "chef_id": "ellie-parker",
       "venue_id": "one-steak-vegas",
       "role": "Line cook",
-      "source": "https://lasvegasweekly.com/dining/2026/feb/03/ellie-parker-hells-kitchen-interview-main-st-prov/",
+      "source": "https://lasvegassun.com/news/2026/jan/23/las-vegas-chef-ellie-parker-wins-hells-kitchen/",
       "status": "former",
-      "note": "",
+      "note": "Parker also worked here when the restaurant was called MB Steak.",
       "event_date": "",
-      "reviewed_on": "2026-12-30"
+      "reviewed_on": "2026-12-31"
     },
     {
       "chef_id": "ellie-parker",
@@ -11911,8 +11934,8 @@
     {
       "chef_id": "christina-wilson",
       "venue_id": "lolita-philly",
-      "role": "Kitchen team",
-      "source": "https://www.inquirer.com/philly/blogs/phillygossip/South-Philly-chef-on-Hells-Kitchen.html",
+      "role": "Sous chef",
+      "source": "https://www.inquirer.com/philly/hp/talk/20120517_Former_Philly_anchor_Tamsen_Fadal_and_matchmaker_husband_split.html",
       "status": "former",
       "note": "",
       "event_date": "",
@@ -11921,8 +11944,8 @@
     {
       "chef_id": "christina-wilson",
       "venue_id": "mercato-philly",
-      "role": "Kitchen team",
-      "source": "https://www.inquirer.com/philly/blogs/phillygossip/South-Philly-chef-on-Hells-Kitchen.html",
+      "role": "Chef de cuisine",
+      "source": "https://www.phillymag.com/2012/05/15/two-local-chefs-to-compete-on-gordon-ramsays-hells-kitchen/",
       "status": "former",
       "note": "",
       "event_date": "",
@@ -11993,6 +12016,36 @@
       "venue_id": "striped-bass-philly",
       "role": "Kitchen team",
       "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "danny-veltri",
+      "venue_id": "borgata-ac",
+      "role": "Chef · nine-month placement",
+      "source": "https://www.observerlocalnews.com/news/2010/nov/04/there-and-back-again/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "danny-veltri",
+      "venue_id": "gnarly-surf",
+      "role": "Opening team",
+      "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "christina-wilson",
+      "venue_id": "gypsy-saloon",
+      "role": "Restaurant team",
+      "source": "https://www.phillymag.com/2012/05/15/two-local-chefs-to-compete-on-gordon-ramsays-hells-kitchen/",
       "status": "former",
       "note": "",
       "event_date": "",
@@ -12714,6 +12767,16 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "changes": "Malarkey explains his technique to the audience at Miramar. Full image resized for display.",
         "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/USMC-110114-M-0807P-032.jpg/500px-USMC-110114-M-0807P-032.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:USMC-110114-M-0807P-032.jpg",
+        "credit": "Cpl. Steven H. Posy, U.S. Marine Corps",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "USMC-110114-M-0807P-032.jpg",
+        "changes": "Brian Malarkey receives a plaque at Marine Corps Air Station Miramar. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
       }
     ],
     "kristen": [
@@ -12759,6 +12822,15 @@
         "title": "_KEA7963",
         "changes": "Carla Hall. Full image resized for display.",
         "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/4139/4888531857_933e1ca7a7_z.jpg",
+        "source": "https://www.flickr.com/photos/52613848@N05/4888531857/",
+        "credit": "ImaginePhotographyDC",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "_KEA8034",
+        "changes": "Carla Hall with author and photographer Kea Taylor. Full image resized for display."
       }
     ],
     "fabio": [
@@ -13112,6 +13184,15 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Bloggers with BVoltaggio",
         "changes": "Bryan Voltaggio in the center with food bloggers at Lunchbox. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/6043/6306565788_c41bf573d3_z.jpg",
+        "source": "https://www.flickr.com/photos/59832207@N04/6306565788/",
+        "credit": "DrivingtheNortheast",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "WAPA's Alvin Jones interviews chef Bryan Voltaggio.",
+        "changes": "Bryan Voltaggio during an interview with Alvin Jones. Full image resized for display."
       }
     ],
     "thomas": [
@@ -13123,6 +13204,15 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Chef Keller bids us Farewell",
         "changes": "Thomas Keller in the kitchen. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/2562/4161617685_8c8c10b235_z.jpg",
+        "source": "https://www.flickr.com/photos/58819758@N00/4161617685/",
+        "credit": "Arnold Gatilao",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chefs Cruz and Keller",
+        "changes": "Thomas Keller with Dave Cruz and guests at an Ad Hoc at Home book signing. Full image resized for display."
       }
     ],
     "michael-mina": [
@@ -13134,6 +13224,15 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "John Ridding, Financial Times, The Honorable Willie L. Brown, Jr.,  Jim Clerkin, Moët Hennessy USA, and Chef Michael Mina",
         "changes": "Michael Mina at far right with guests. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/6064/6147267272_1164728bf7_z.jpg",
+        "source": "https://www.flickr.com/photos/51005181@N05/6147267272/",
+        "credit": "Drew Altizer / Financial Times",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "John Ridding, Financial Times, Chef Michael Mina and Jim Clerkin, Moët Hennessy USA",
+        "changes": "Michael Mina with John Ridding and Jim Clerkin. Full image resized for display."
       }
     ],
     "chris-cosentino": [
@@ -13145,6 +13244,15 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Chris Cosentino and Jamie Lauren",
         "changes": "Chris Cosentino on the left, cooking with Jamie Lauren. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/2511/3820792952_a7dc4952ed_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820792952/",
+        "credit": "SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "As Seen on Tv--Cosentino, Chiarello and Lauren",
+        "changes": "Chris Cosentino, Michael Chiarello and Jamie Lauren at SF Chefs. Full image resized for display."
       }
     ],
     "scott": [
@@ -13167,6 +13275,15 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
         "title": "Autism Speaks Chef Gala 2013",
         "changes": "Michael Symon at right at the 2013 Autism Speaks Chef Gala. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/First_Lady_Michelle_Obama_tapes_a_segment_of_The_Chew_in_New_York.jpg/500px-First_Lady_Michelle_Obama_tapes_a_segment_of_The_Chew_in_New_York.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:First_Lady_Michelle_Obama_tapes_a_segment_of_The_Chew_in_New_York.jpg",
+        "credit": "Chuck Kennedy, The White House",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "First Lady Michelle Obama tapes a segment of The Chew in New York.jpg",
+        "changes": "Michael Symon at left during a 2014 taping of The Chew in New York. Full image resized for display."
       }
     ],
     "edward": [
@@ -13304,7 +13421,7 @@
     "michael-wray": "https://www.dexerto.com/reality-tv/michael-wray-won-hells-kitchen-season-1-where-is-he-now-2363310/",
     "danny-veltri": "https://www.dexerto.com/reality-tv/danny-veltri-won-hells-kitchen-season-5-where-is-he-now-2367343/",
     "kimberly-ann-ryan": "https://vegas.eater.com/2017/2/3/14494884/hells-kitchen-winner-yardbird",
-    "darnell": "https://www.wave3.com/story/34733524/superchefs-owner-returns-to-food-network-competition-show/",
+    "darnell": "https://iamthesuperchef.com/",
     "nona-johnson": "https://diggwinnett.com/small-business-spotlight-the-local-peach/",
     "la-tasha-mccutchen": "https://www.wmbfnews.com/story/27714506/lake-city-woman-wins-season-13-of-hells-kitchen/",
     "meghan-gill": "https://www.mashed.com/592319/hells-kitchen-winner-meghan-gill-tells-all-about-the-show-exclusive-interview/",
