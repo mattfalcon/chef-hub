@@ -67,11 +67,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Follow up on 13 unresolved chefs and check for a direct private dining inquiry page for Ja’Nel Witt.
 - Check menu changes and redirects in the monthly report. Confirm any change in service with the restaurant before editing a guide.
 
-## 13. Chef follow-up · v0.26 preview
+## 13. Chef follow-up · v0.26
 
 - Use the [latest review](research/2026-12-31-v026.md) to follow up on the 12 pending chefs. Look for a current booking channel for Three Little Birds Kitchen and the name of Matt Peters’s new project.
 - Review **Check chef mention** items in the monthly report. Confirm dates directly with the host before listing a guest appearance.
 - Seek first portraits for 74 chefs with initials. Keep the original credits, license links and any required notices.
+
+## 14. Lyon and photo galleries · v0.27 preview
+
+- Follow up on the [11 pending chefs](research/2026-12-31-v027.md). Recheck Matt Peters’s coaching schedule after January 25 and watch for an opening announcement for his restaurant.
+- Prioritize first photos for the 73 chefs with initials and a solo portrait for Hung Huynh. Confirm commercial reuse rights and retain the credit and license for every image.
+- Support multi-day date filters and expiry so appearances remain discoverable through the last day of a festival or competition.
 
 ## Editorial and maintenance checklist
 

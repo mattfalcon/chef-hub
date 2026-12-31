@@ -67,11 +67,14 @@ async function check(page) {
     }
     assert.deepEqual(await figure.locator('figcaption a').evaluateAll(nodes => nodes.map(a => a.getAttribute('href'))),
       [photo.source, photo.license_url], chef.name);
-    const extra = data.additional_portraits[id];
-    const toggle = figure.locator('[data-switch-photo]');
-    assert.equal(await toggle.count(), extra ? 1 : 0);
-    if (extra) {
+    const extras = data.additional_portraits[id] || [];
+    const toggle = figure.getByRole('button',{name:'Next photo'});
+    const back = figure.getByRole('button',{name:'Previous photo'});
+    assert.equal(await toggle.count(), extras.length ? 1 : 0);
+    assert.equal(await back.count(), extras.length ? 1 : 0);
+    for (const [index,extra] of extras.entries()) {
       await toggle.click();
+      assert.equal(await figure.locator('.photo-nav span').innerText(), 'Photo '+(index+2)+' of '+(extras.length+1));
       await img.evaluate(n => n.decode());
       assert.equal(await img.getAttribute('src'), extra.url);
       const imageLink = figure.locator('a:has(img)');
@@ -87,13 +90,21 @@ async function check(page) {
       assert.deepEqual(await figure.locator('figcaption a').evaluateAll(nodes => nodes.map(a => a.getAttribute('href'))),
         [extra.source, extra.license_url]);
       assert.ok(await toggle.evaluate(b => b === document.activeElement));
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    }
+    if (extras.length) {
       await toggle.press('Enter');
       await img.evaluate(n => n.decode());
+      assert.equal(await img.getAttribute('src'), photo.url);
+      await back.press('Enter');
+      assert.equal(await img.getAttribute('src'), extras.at(-1).url);
+      assert.ok(await back.evaluate(b => b === document.activeElement));
+      await toggle.press('Enter');
       assert.equal(await img.getAttribute('src'), photo.url);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     }
   }
-  console.log(portraits.length, 'primary and', Object.keys(data.additional_portraits).length,
+  console.log(portraits.length, 'primary and', Object.values(data.additional_portraits).flat().length,
     'additional portraits loaded with matching credits and license links.');
 }
 
