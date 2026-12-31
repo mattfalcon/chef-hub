@@ -647,16 +647,27 @@
       "changes": "Geoffrey Zakarian, center, with Margaret Zakarian and Michael Schlow. Shown in full.",
       "full_frame": true
     },
-    "beverly-kim": {
-      "url": "https://live.staticflickr.com/7715/17511710893_a22323f520.jpg",
-      "source": "https://www.flickr.com/photos/62558987@N07/17511710893/",
-      "title": "Beverly Kim and husband-partner Jon Clark",
-      "credit": "Kurman Communications LLC",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Beverly Kim, left, with Johnny Clark. Shown in full.",
-      "full_frame": true
-    },
+    "beverly-kim": [
+      {
+        "url": "https://live.staticflickr.com/7715/17511710893_a22323f520.jpg",
+        "source": "https://www.flickr.com/photos/62558987@N07/17511710893/",
+        "title": "Beverly Kim and husband-partner Jon Clark",
+        "credit": "Kurman Communications LLC",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "Beverly Kim, left, with Johnny Clark. Shown in full.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/1469/24912063266_1c6de3e4db_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/24912063266/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Beverly Kim and Johnny Clark of Parachute. Boudin Noir, Seedy Salad, Radish Sprouts, and Rhubarb",
+        "changes": "Beverly Kim and Johnny Clark at the 2015 StarChefs Rising Stars gala. Full image resized for display."
+      }
+    ],
     "kevin": {
       "url": "https://live.staticflickr.com/4050/4538936884_9a7a71c5f6_z.jpg",
       "source": "https://www.flickr.com/photos/75921150@N00/4538936884/",
@@ -676,15 +687,26 @@
       "title": "Rick Bayless @ Google Chicago 03.jpg",
       "changes": "Resized for display."
     },
-    "rock-harper": {
-      "url": "https://live.staticflickr.com/7162/6477238595_900f916ac1_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/6477238595/",
-      "credit": "DC Central Kitchen",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "chefrock1282011-2",
-      "changes": "Resized for display."
-    },
+    "rock-harper": [
+      {
+        "url": "https://live.staticflickr.com/7162/6477238595_900f916ac1_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/6477238595/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "chefrock1282011-2",
+        "changes": "Resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/1258/897732576_2d676cb19a_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/897732576/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Chef Rock",
+        "changes": "Rock Harper speaking at a lectern. Full image resized for display."
+      }
+    ],
     "floyd-cardoz": {
       "url": "https://live.staticflickr.com/7296/8735339579_3fab0cce4a_z.jpg",
       "source": "https://www.flickr.com/photos/38102750@N06/8735339579/",
@@ -734,15 +756,26 @@
       "title": "Capital Food Fight 2022",
       "changes": "Maneet Chauhan during a Capital Food Fight interview. Full image resized for display."
     },
-    "stephanie": {
-      "url": "https://live.staticflickr.com/1688/24371427399_9f45f0b7b2_z.jpg",
-      "source": "https://www.flickr.com/photos/63311602@N08/24371427399/",
-      "credit": "Lou Stejskal",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Stephanie Izard",
-      "changes": "Stephanie Izard at a Duck Duck Goat preview dinner. Full image resized for display."
-    },
+    "stephanie": [
+      {
+        "url": "https://live.staticflickr.com/1688/24371427399_9f45f0b7b2_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/24371427399/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Stephanie Izard",
+        "changes": "Stephanie Izard at a Duck Duck Goat preview dinner. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/1647/24443739020_f6d72f0538_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/24443739020/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Stephanie Izard",
+        "changes": "Stephanie Izard addresses guests at a Duck Duck Goat preview dinner in Chicago. Full image resized for display."
+      }
+    ],
     "carla": [
       {
         "url": "https://live.staticflickr.com/4141/4889126074_c389c1dcf5_z.jpg",
@@ -764,33 +797,66 @@
         "changes": "Carla Hall with author and photographer Kea Taylor. Full image resized for display."
       }
     ],
-    "fabio": {
-      "url": "https://live.staticflickr.com/2615/3760314530_5464c2222d_z.jpg",
-      "source": "https://www.flickr.com/photos/87965047@N00/3760314530/",
-      "credit": "Derek Wolfgram",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "P7260028",
-      "changes": "Fabio Viviani with the microphone alongside Jamie Lauren. Full image resized for display."
-    },
-    "richard": {
-      "url": "https://live.staticflickr.com/2216/2493362189_80d0274b16_z.jpg",
-      "source": "https://www.flickr.com/photos/33001084@N00/2493362189/",
-      "credit": "savoryexposure",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "in the kitchen w/ Blais",
-      "changes": "Richard Blais on the right. Full image resized for display."
-    },
-    "eric-ripert": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/ValentiRippert.jpg/500px-ValentiRippert.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:ValentiRippert.jpg",
-      "credit": "PVSBond",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "title": "ValentiRippert.jpg",
-      "changes": "Eric Ripert with Tom Valenti in New York in 2015. Full image resized for display."
-    },
+    "fabio": [
+      {
+        "url": "https://live.staticflickr.com/2615/3760314530_5464c2222d_z.jpg",
+        "source": "https://www.flickr.com/photos/87965047@N00/3760314530/",
+        "credit": "Derek Wolfgram",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "P7260028",
+        "changes": "Fabio Viviani with the microphone alongside Jamie Lauren. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/1513/26675173495_590c6131df_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/26675173495/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Fabio Viviani",
+        "changes": "Fabio Viviani at Bar Siena in Chicago. Full image resized for display."
+      }
+    ],
+    "richard": [
+      {
+        "url": "https://live.staticflickr.com/2216/2493362189_80d0274b16_z.jpg",
+        "source": "https://www.flickr.com/photos/33001084@N00/2493362189/",
+        "credit": "savoryexposure",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "in the kitchen w/ Blais",
+        "changes": "Richard Blais on the right. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/8360/28624570035_554d8a916f_z.jpg",
+        "source": "https://www.flickr.com/photos/38535927@N06/28624570035/",
+        "credit": "U.S. Embassy Bangkok, Thailand",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Richard Blais at Baagadin",
+        "changes": "Richard Blais at Baagadin in Bangkok in 2016. Full image resized for display."
+      }
+    ],
+    "eric-ripert": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/ValentiRippert.jpg/500px-ValentiRippert.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:ValentiRippert.jpg",
+        "credit": "PVSBond",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "ValentiRippert.jpg",
+        "changes": "Eric Ripert with Tom Valenti in New York in 2015. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/6012/5952495626_a3de0fb170_z.jpg",
+        "source": "https://www.flickr.com/photos/71401718@N00/5952495626/",
+        "credit": "Wonderlane",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Very happy people, including French chef Eric Ripert, preparing to make offerings for His Holiness the Great 14th Dalai Lama's mandala, Kalachakra Initiation, Washington D.C., USA",
+        "changes": "Eric Ripert with a group in Washington, D.C. Full image resized for display."
+      }
+    ],
     "nini": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22%2C_Union_Square_Greenmarket%2C_2024-09-07%2C_Manhattan%2C_New_York.jpg/500px-American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22%2C_Union_Square_Greenmarket%2C_2024-09-07%2C_Manhattan%2C_New_York.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22,_Union_Square_Greenmarket,_2024-09-07,_Manhattan,_New_York.jpg",
@@ -891,15 +957,26 @@
       "title": "Chefs Move to Schools",
       "changes": "Marcus Samuelsson on the right with Jackie Craig. Full image resized for display."
     },
-    "dominique": {
-      "url": "https://live.staticflickr.com/2893/10397617783_e10067d0b1_z.jpg",
-      "source": "https://www.flickr.com/photos/89060048@N03/10397617783/",
-      "credit": "City Foodsters",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chef Dominique Crenn inside the kitchen",
-      "changes": "Dominique Crenn on the left in the kitchen at Atelier Crenn in 2013. Full image resized for display."
-    },
+    "dominique": [
+      {
+        "url": "https://live.staticflickr.com/2893/10397617783_e10067d0b1_z.jpg",
+        "source": "https://www.flickr.com/photos/89060048@N03/10397617783/",
+        "credit": "City Foodsters",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Dominique Crenn inside the kitchen",
+        "changes": "Dominique Crenn on the left in the kitchen at Atelier Crenn in 2013. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/7306/10397474706_b2c6683631_z.jpg",
+        "source": "https://www.flickr.com/photos/89060048@N03/10397474706/",
+        "credit": "City Foodsters",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Photo with Chef Dominique Crenn",
+        "changes": "Dominique Crenn with guests at Atelier Crenn in San Francisco. Full image resized for display."
+      }
+    ],
     "morimoto": {
       "url": "https://live.staticflickr.com/21/35908787_e146fba692_z.jpg",
       "source": "https://www.flickr.com/photos/87605170@N00/35908787/",
@@ -1179,15 +1256,26 @@
         "changes": "Michael Symon at left during a 2014 taping of The Chew in New York. Full image resized for display."
       }
     ],
-    "edward": {
-      "url": "https://live.staticflickr.com/573/21660521331_157f60423d_z.jpg",
-      "source": "https://www.flickr.com/photos/27119975@N00/21660521331/",
-      "credit": "Edsel Little",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Roots Action 2015 Day 1",
-      "changes": "Edward Lee at left on a panel with Chandra Ram and Seamus Mullen. Full image resized for display."
-    },
+    "edward": [
+      {
+        "url": "https://live.staticflickr.com/573/21660521331_157f60423d_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/21660521331/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Roots Action 2015 Day 1",
+        "changes": "Edward Lee at left on a panel with Chandra Ram and Seamus Mullen. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/5792/21624847556_863fd52d2d_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/21624847556/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Roots Action 2015 Day 1",
+        "changes": "Edward Lee at right with Lisa Abraham and Kevin Farley at Roots Action in 2015. Full image resized for display."
+      }
+    ],
     "viet": {
       "url": "https://live.staticflickr.com/5345/9285041468_ae5b5bc762_z.jpg",
       "source": "https://www.flickr.com/photos/27119975@N00/9285041468/",
@@ -1294,7 +1382,7 @@
     "janel-witt": "https://www.houstonchefchallenge.com/chef/janel-witt/",
     "ellie-parker": "https://www.ctinsider.com/entertainment/article/ellie-parker-hells-kitchen-winner-foxwoods-21337594.php",
     "paul-niedermann": "https://www.wflx.com/2026/02/13/hells-kitchen-winner-brings-award-winning-cuisine-palm-beach-shores/?outputType=amp",
-    "michelle-tribble": "https://entertainmentnow.com/food-tv/michelle-tribble-hells-kitchen-journey-season-25-premiere-date/",
+    "michelle-tribble": "https://twu.edu/hispanic-heritage-month/featured-stories/michelle-tribble-bas-16culinary-artist--student/",
     "ariel-malone": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
     "heather-west": "https://www.dexerto.com/reality-tv/heather-west-won-hells-kitchen-season-2-where-is-she-now-2363748/",
     "dave-levey": "https://www.dexerto.com/reality-tv/dave-levey-won-hells-kitchen-season-6-where-is-he-now-2367347/",
