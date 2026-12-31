@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.29 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.30 (development).
 
 ## Run locally
 
@@ -247,6 +247,7 @@ Maintain `dining_group` in [chef_reviews.csv](data/chef_reviews.csv). Give each 
 | `private` | Private dining | Check inquiries, catering and membership rules |
 | `upcoming` | Upcoming restaurants | Check dates, address and public service |
 | `events` | Events only | Check appearances and update the calendar |
+| `hiatus` | Restaurant hiatus | Check for a return to service or a guest appearance |
 | `unresolved` | Research pending | Find a current restaurant or dining option |
 
 The groups describe the evidence in Chef Hub. They do not guarantee availability. See the [review decisions and photo credits](research/2026-12-31-v024.md).
@@ -261,7 +262,7 @@ The six city guides have 71 sourced dining tips. Monthly checks now visit the so
 
 [Ariel Malone](index.html#chef/ariel-malone) has a documented private dining business. Availability is unconfirmed. [Matt Peters](index.html#chef/matt-peters) has a general inquiry link. See [the 13 research decisions and five additional photo credits](research/2026-12-31-v026.md).
 
-For a pending chef, add the chef ID and a public HTTPS operator page to [chef_watch.csv](data/chef_watch.csv). Include an alternate full name only when the chef uses one. The monthly report flags a matching name for manual review. Confirm the role and service dates before updating the directory. Monitoring stops when the chef leaves `unresolved`. The watch list stays out of the published directory data.
+For a chef under review or on a reported break, add the chef ID and a public HTTPS operator page to [chef_watch.csv](data/chef_watch.csv). Include an alternate full name only when the chef uses one. The monthly report flags a matching name for manual review. Confirm the role and service dates before updating the directory. Monitoring stays active while the chef is in `unresolved` or `hiatus`. The watch list stays out of the published directory data.
 
 ## v0.27 · Lyon and profile galleries
 
@@ -275,8 +276,14 @@ Under **Events only**, chefs with a direct inquiry link now show it on their dir
 
 The [research notes](research/2026-12-31-v028.md) cover all 11 follow-ups, including the 10 still pending, three former affiliations, two more pages for monthly checks and seven new photographs. Fourteen chefs now have three-photo galleries.
 
-## v0.29 development · Mount Juliet and SpotOn
+## v0.29 · Mount Juliet and SpotOn
 
 [Heather West](index.html#chef/heather-west) leads the kitchen at [Barrel House Restaurant & Bar](index.html#map/barrel-house-mj) in Mount Juliet, Tennessee. Search for the restaurant or choose **SpotOn** in the booking filter. **Reserve** opens the restaurant’s own booking provider. Saving it to My Trips keeps the booking link handy.
 
 For SpotOn, follow the restaurant’s official booking link and check the branch name and street address. Save the stable `https://reserve.spoton.com/restaurant/<numeric ID>` URL without a date, party size or tracking codes. See the [research decisions and photo credits](research/2026-12-31-v029.md) for the ten follow-ups and eight additional gallery images.
+
+## v0.30 development · Restaurant hiatus
+
+Use **Restaurant hiatus** for a dated public statement that a chef is taking a break from restaurants. Keep the chef under **Research pending** if the only evidence is a closure or an old biography. The monthly report checks for a return and flags appearances for manual review.
+
+See [Cara Stadler’s profile](index.html#chef/cara-stadler) and [the nine research decisions and seven additional photo credits](research/2026-12-31-v030.md). Eight chefs remain under Research pending.

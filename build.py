@@ -303,6 +303,7 @@ DINING_GROUPS = {
     "private": dict(label="Private dining", description="Private chefs, catering and member dining. Check the profile for access rules or an inquiry form."),
     "upcoming": dict(label="Upcoming restaurants", description="A permanent restaurant has been announced. Confirm the opening date before visiting."),
     "events": dict(label="Events only", description="Our listings cover guest dinners, pop-ups and appearances. Check the calendar for current dates."),
+    "hiatus": dict(label="Restaurant hiatus", description="These chefs have said they’re taking a break from restaurant work. See each profile for the source and review date."),
     "unresolved": dict(label="Research pending", description="We’re still checking where you can dine. Past jobs and prize offers may be out of date."),
 }
 

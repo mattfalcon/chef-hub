@@ -28,6 +28,7 @@ body.on-profile .hero{display:none}
 button.dining-group{font-family:inherit;cursor:pointer;border:0;text-decoration:underline;text-underline-offset:2px}
 button.dining-group:hover{box-shadow:0 0 0 1px currentColor}
 #diningGroups{scroll-margin-top:70px}
+.chip.dining-group[data-group="hiatus"]{background:#eee7f4;color:#54416f}
 .chip.dining-group[data-group="unresolved"]{background:#eeeae4;color:#5d574c}
 .chip.dining-group[data-group="events"]{background:#e4ebf3;color:#284766}
 .chip.dining-group[data-group="upcoming"]{background:#f6e7d5;color:#7c4818}
@@ -41,7 +42,6 @@ button.dining-group:hover{box-shadow:0 0 0 1px currentColor}
  #diningGroups{padding:10px}
  #diningGroups div{display:grid;grid-template-columns:1fr 1fr}
  #diningGroups button{min-height:44px;padding:5px}
- #diningGroups button:first-child{grid-column:1/-1}
 }
 .profile-hero a.chip{display:inline-flex;gap:5px;align-items:center;text-decoration:none;font-size:12px}
 .profile-hero a.chip:hover{text-decoration:underline}
@@ -731,7 +731,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.29</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.30</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -2727,13 +2727,13 @@ THIS SOFTWARE.
       ],
       "distinction": "America’s Culinary Cup season 1 winner",
       "source": "https://www.pressherald.com/2026/05/14/maine-chef-wins-1m-grand-prize-on-cooking-competition-show-2/",
-      "note": "Her former Maine restaurants are closed. A new public dining location has yet to be confirmed.",
+      "note": "In May 2026, Stadler said she was taking a break from restaurant work to spend time with her family. Her Maine restaurants have closed. No return date is confirmed.",
       "featured": false,
       "instagram": "carastadler",
       "review": {
         "source": "https://spectrumlocalnews.com/me/maine/human-interest/2026/05/19/maine-celebrity-chef-cara-stadler-looks-to-the-future",
         "reviewed_on": "2026-12-31",
-        "dining_group": "unresolved"
+        "dining_group": "hiatus"
       }
     },
     {
@@ -2973,7 +2973,7 @@ THIS SOFTWARE.
       ],
       "review": {
         "source": "https://tucson.com/news/state-and-regional/eat-with-winning-tv-chef/article_ff6b7284-f157-56bb-8277-89c91864a4f8.html",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -3050,7 +3050,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S5 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Veltri previously led kitchens at Salt Life Food Shack in Florida. Confirm his role with the specific location before planning a visit.",
+      "note": "Veltri previously led the kitchen team for Salt Life Food Shack in Florida. His current involvement is unconfirmed. Contact the branch before planning a visit.",
       "featured": false,
       "results": [
         {
@@ -3107,7 +3107,7 @@ THIS SOFTWARE.
       ],
       "review": {
         "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -10200,6 +10200,20 @@ THIS SOFTWARE.
       "city": "Long Beach",
       "state": "NY",
       "source": "https://merleswhirls.blogspot.com/2010/02/heather-west-out-of-hell.html"
+    },
+    {
+      "id": "black-star-farms",
+      "name": "Black Star Farms",
+      "city": "Suttons Bay",
+      "state": "MI",
+      "source": "https://blackstarfarms.com/dining/"
+    },
+    {
+      "id": "alliance-tc",
+      "name": "Alliance",
+      "city": "Traverse City",
+      "state": "MI",
+      "source": "https://www.traverseticker.com/news/alliance-closing-modes-reopening-more-restaurant-retail-news/"
     }
   ],
   "affiliations": [
@@ -13002,6 +13016,26 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "kimberly-ann-ryan",
+      "venue_id": "black-star-farms",
+      "role": "Kitchen team",
+      "source": "https://www.traverseticker.com/news/traverse-city-s-kim-ryan-wins-hell-s-kitchen/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "kimberly-ann-ryan",
+      "venue_id": "alliance-tc",
+      "role": "Kitchen team",
+      "source": "https://www.traverseticker.com/news/traverse-city-s-kim-ryan-wins-hell-s-kitchen/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
     }
   ],
   "portraits": {
@@ -13650,6 +13684,15 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "changes": "Geoffrey Zakarian, center, with Margaret Zakarian and Michael Schlow. Shown in full.",
         "full_frame": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/10.12.12GeoffreyZakarianByLuigiNovi2.jpg/330px-10.12.12GeoffreyZakarianByLuigiNovi2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10.12.12GeoffreyZakarianByLuigiNovi2.jpg",
+        "credit": "© Luigi Novi / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "title": "10.12.12GeoffreyZakarianByLuigiNovi2.jpg",
+        "changes": "Full image resized for display."
       }
     ],
     "beverly-kim": [
@@ -13694,6 +13737,15 @@ THIS SOFTWARE.
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rick_Bayless_%40_Google_Chicago_03.jpg/500px-Rick_Bayless_%40_Google_Chicago_03.jpg",
         "title": "Rick Bayless @ Google Chicago 03.jpg",
         "changes": "Resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Rick_Bayless_%40_Google_Chicago_02.jpg/500px-Rick_Bayless_%40_Google_Chicago_02.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_@_Google_Chicago_02.jpg",
+        "credit": "Ben Collins-Sussman",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Rick Bayless @ Google Chicago 02.jpg",
+        "changes": "Full image resized for display."
       }
     ],
     "rock-harper": [
@@ -13959,6 +14011,15 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "title": "2245414093",
         "changes": "Eric Adjepong on the left at Capital Food Fight 2025. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/50511804137_88c0027309_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/50511804137/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Eric Adjepong",
+        "changes": "Eric Adjepong at DC Central Kitchen’s virtual Capital Food Fight in 2020. Full image resized for display."
       }
     ],
     "elizabeth": [
@@ -13970,6 +14031,15 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Out in Fog Hosts",
         "changes": "Elizabeth Falkner on the far left at an SF Chefs event. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/3519/3964120058_d349502332_z.jpg",
+        "source": "https://www.flickr.com/photos/32389961@N06/3964120058/",
+        "credit": "lorilu67",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "BlogHerFood09",
+        "changes": "Elizabeth Falkner at BlogHer Food in 2009. Full image resized for display."
       }
     ],
     "jet": [
@@ -14279,6 +14349,15 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
         "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
         "changes": "Scott Conant on the left with Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/4152/5030657976_b43134c814_z.jpg",
+        "source": "https://www.flickr.com/photos/49869980@N07/5030657976/",
+        "credit": "The Cosmopolitan of Las Vegas",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
+        "changes": "Scott Conant and Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
       }
     ],
     "symon": [
@@ -14352,6 +14431,15 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
         "title": "Bocuse d'Or Dinner",
         "changes": "Philip Tessier plating a dish at a Team USA fundraiser at the Culinary Vegetable Institute. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/2887/13219480873_e9d9de0a42_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/13219480873/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Bocuse d'Or Dinner",
+        "changes": "Philip Tessier plating with the team at a Bocuse d’Or fundraiser at the Culinary Vegetable Institute. Full image resized for display."
       }
     ],
     "david-chang": [
@@ -14374,6 +14462,18 @@ THIS SOFTWARE.
         "license": "CC BY 3.0",
         "license_url": "https://creativecommons.org/licenses/by/3.0",
         "changes": "Brooke Williamson at left with Michael Voltaggio and Ayesha Nurdjaja in a 2026 interview. Full video frame resized for display."
+      }
+    ],
+    "david-viana": [
+      {
+        "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1910/5837403/1000w_q95.jpg",
+        "source": "https://www.dvidshub.net/image/5837403/top-chefs-discovered-dfac",
+        "credit": "Senior Airman Abbigayle Williams, U.S. Air Force",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "changes": "David Viana briefing his team at F.E. Warren Air Force Base in 2019. Full image resized for display.",
+        "title": "Top Chefs discovered at DFAC",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
       }
     ]
   },
@@ -14444,7 +14544,7 @@ THIS SOFTWARE.
     "holli-ugalde": "https://miami.eater.com/2011/5/26/6678575/hells-kitchen-champ-on-ramsay-ft-lauderdale-reality-food-tv",
     "michael-wray": "https://www.dexerto.com/reality-tv/michael-wray-won-hells-kitchen-season-1-where-is-he-now-2363310/",
     "danny-veltri": "https://www.dexerto.com/reality-tv/danny-veltri-won-hells-kitchen-season-5-where-is-he-now-2367343/",
-    "kimberly-ann-ryan": "https://vegas.eater.com/2017/2/3/14494884/hells-kitchen-winner-yardbird",
+    "kimberly-ann-ryan": "https://glenarborsun.com/kim-ryans-journey-to-hells-kitchen-and-back/",
     "darnell": "https://iamthesuperchef.com/",
     "nona-johnson": "https://diggwinnett.com/small-business-spotlight-the-local-peach/",
     "la-tasha-mccutchen": "https://www.wmbfnews.com/story/27714506/lake-city-woman-wins-season-13-of-hells-kitchen/",
@@ -15703,6 +15803,10 @@ THIS SOFTWARE.
       "label": "Events only",
       "description": "Our listings cover guest dinners, pop-ups and appearances. Check the calendar for current dates."
     },
+    "hiatus": {
+      "label": "Restaurant hiatus",
+      "description": "These chefs have said they’re taking a break from restaurant work. See each profile for the source and review date."
+    },
     "unresolved": {
       "label": "Research pending",
       "description": "We’re still checking where you can dine. Past jobs and prize offers may be out of date."
@@ -15804,7 +15908,7 @@ groupOptions.label = 'Chefs without a listed restaurant';
 $('status').append(groupOptions);
 const groupPanel = $('diningGroups');
 const groupInfo = {
-  unlisted: {label:'No listed restaurant',description:'Choose a group to see private dining options, announced restaurants, appearances or profiles still under review.'},
+  unlisted: {label:'No listed restaurant',description:'Explore private dining, upcoming restaurants and events, or see who’s taking a break and which profiles need more research.'},
   ...d.dining_groups
 };
 for (const [key,info] of Object.entries(groupInfo)) {

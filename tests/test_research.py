@@ -19,10 +19,11 @@ class ResearchTests(unittest.TestCase):
 
     def test_host_watch_checks_full_names_without_promoting_a_venue(self):
         self.review.prepare()
-        pending = {r["chef_id"] for r in read("chef_reviews") if r["dining_group"] == "unresolved"}
+        watched = {r["chef_id"] for r in read("chef_reviews") if r["dining_group"] in {"unresolved", "hiatus"}}
         for row in read("chef_watch"):
-            if row["chef_id"] in pending:
+            if row["chef_id"] in watched:
                 names = self.review.chef_watches[row["source"]][row["chef_id"]]
+                self.assertIn(normalize(self.review.chefs[row["chef_id"]]["name"]), names)
                 if row["alternate_name"]:
                     self.assertIn(normalize(row["alternate_name"]), names)
         for url, watches in self.review.chef_watches.items():
@@ -45,10 +46,10 @@ class ResearchTests(unittest.TestCase):
         self.review.inspect(self.url, "Performing security verification for Kim Ryan's event.")
         self.assertEqual(self.kinds(), ["Source unavailable"])
 
-    def test_host_watch_stops_when_a_chef_leaves_the_pending_group(self):
+    def test_host_watch_stops_when_a_chef_leaves_watched_groups(self):
         rows = read("chef_reviews")
         for row in rows:
-            if row["dining_group"] == "unresolved":
+            if row["dining_group"] in {"unresolved", "hiatus"}:
                 row["dining_group"] = "private"
         with patch("research.read", side_effect=lambda name: rows if name == "chef_reviews" else read(name)):
             self.review.prepare()
@@ -149,6 +150,7 @@ class ResearchTests(unittest.TestCase):
         self.assertIn("tampamagazines.com", queue["Geoffrey Zakarian"]["source"])
         self.assertEqual(queue["Christina Machamer"]["kind"], "Check private dining")
         self.assertEqual(queue["Tristen Epps"]["kind"], "Check opening")
+        self.assertEqual(queue["Cara Stadler"]["kind"], "Check for return")
         self.assertEqual(queue["Mei Lin"]["kind"], "Check appearances")
         self.assertIn("Christina Machamer", self.review.sources["https://clandestinetable.com/contact"])
 

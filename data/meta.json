@@ -637,16 +637,27 @@
       "changes": "Marcel Vigneron speaking at TEDxSantaMonica. Shown in full.",
       "full_frame": true
     },
-    "geoffrey": {
-      "url": "https://live.staticflickr.com/8114/8701573081_12ce244437_z.jpg",
-      "source": "https://www.flickr.com/photos/38102750@N06/8701573081/",
-      "title": "Margaret and Chef Geoffrey Zakarian, Chef Michael Schlow_5933264905_l",
-      "credit": "Breville USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Geoffrey Zakarian, center, with Margaret Zakarian and Michael Schlow. Shown in full.",
-      "full_frame": true
-    },
+    "geoffrey": [
+      {
+        "url": "https://live.staticflickr.com/8114/8701573081_12ce244437_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8701573081/",
+        "title": "Margaret and Chef Geoffrey Zakarian, Chef Michael Schlow_5933264905_l",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "Geoffrey Zakarian, center, with Margaret Zakarian and Michael Schlow. Shown in full.",
+        "full_frame": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/10.12.12GeoffreyZakarianByLuigiNovi2.jpg/330px-10.12.12GeoffreyZakarianByLuigiNovi2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10.12.12GeoffreyZakarianByLuigiNovi2.jpg",
+        "credit": "© Luigi Novi / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "title": "10.12.12GeoffreyZakarianByLuigiNovi2.jpg",
+        "changes": "Full image resized for display."
+      }
+    ],
     "beverly-kim": [
       {
         "url": "https://live.staticflickr.com/7715/17511710893_a22323f520.jpg",
@@ -678,15 +689,26 @@
       "changes": "Kevin Gillespie, left, and Richard Blais giving a cooking demonstration in Atlanta. Shown in full.",
       "full_frame": true
     },
-    "rick-bayless": {
-      "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_@_Google_Chicago_03.jpg",
-      "credit": "Ben Collins-Sussman",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rick_Bayless_%40_Google_Chicago_03.jpg/500px-Rick_Bayless_%40_Google_Chicago_03.jpg",
-      "title": "Rick Bayless @ Google Chicago 03.jpg",
-      "changes": "Resized for display."
-    },
+    "rick-bayless": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_@_Google_Chicago_03.jpg",
+        "credit": "Ben Collins-Sussman",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rick_Bayless_%40_Google_Chicago_03.jpg/500px-Rick_Bayless_%40_Google_Chicago_03.jpg",
+        "title": "Rick Bayless @ Google Chicago 03.jpg",
+        "changes": "Resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Rick_Bayless_%40_Google_Chicago_02.jpg/500px-Rick_Bayless_%40_Google_Chicago_02.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_@_Google_Chicago_02.jpg",
+        "credit": "Ben Collins-Sussman",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Rick Bayless @ Google Chicago 02.jpg",
+        "changes": "Full image resized for display."
+      }
+    ],
     "rock-harper": [
       {
         "url": "https://live.staticflickr.com/7162/6477238595_900f916ac1_z.jpg",
@@ -921,24 +943,46 @@
       "title": "2245413228",
       "changes": "Rocco DiSpirito on the left with Eric Adjepong at Capital Food Fight 2025. Full image resized for display."
     },
-    "eric": {
-      "url": "https://live.staticflickr.com/65535/54919501239_50e01fdef1_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/54919501239/",
-      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2245414093",
-      "changes": "Eric Adjepong on the left at Capital Food Fight 2025. Full image resized for display."
-    },
-    "elizabeth": {
-      "url": "https://live.staticflickr.com/2522/3820792720_79f74cd053_z.jpg",
-      "source": "https://www.flickr.com/photos/41120469@N04/3820792720/",
-      "credit": "Rick Camargo Photography / SF Chefs",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Out in Fog Hosts",
-      "changes": "Elizabeth Falkner on the far left at an SF Chefs event. Full image resized for display."
-    },
+    "eric": [
+      {
+        "url": "https://live.staticflickr.com/65535/54919501239_50e01fdef1_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54919501239/",
+        "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2245414093",
+        "changes": "Eric Adjepong on the left at Capital Food Fight 2025. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/50511804137_88c0027309_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/50511804137/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Eric Adjepong",
+        "changes": "Eric Adjepong at DC Central Kitchen’s virtual Capital Food Fight in 2020. Full image resized for display."
+      }
+    ],
+    "elizabeth": [
+      {
+        "url": "https://live.staticflickr.com/2522/3820792720_79f74cd053_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820792720/",
+        "credit": "Rick Camargo Photography / SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Out in Fog Hosts",
+        "changes": "Elizabeth Falkner on the far left at an SF Chefs event. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/3519/3964120058_d349502332_z.jpg",
+        "source": "https://www.flickr.com/photos/32389961@N06/3964120058/",
+        "credit": "lorilu67",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "BlogHerFood09",
+        "changes": "Elizabeth Falkner at BlogHer Food in 2009. Full image resized for display."
+      }
+    ],
     "jet": {
       "url": "https://live.staticflickr.com/6189/6118136765_a6170f9825_z.jpg",
       "source": "https://www.flickr.com/photos/42757699@N04/6118136765/",
@@ -1227,15 +1271,26 @@
         "changes": "Chris Cosentino, Michael Chiarello and Jamie Lauren at SF Chefs. Full image resized for display."
       }
     ],
-    "scott": {
-      "url": "https://live.staticflickr.com/4107/5030039739_60bc9e7e2d_z.jpg",
-      "source": "https://www.flickr.com/photos/49869980@N07/5030039739/",
-      "credit": "The Cosmopolitan of Las Vegas",
-      "license": "CC BY-ND 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
-      "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
-      "changes": "Scott Conant on the left with Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
-    },
+    "scott": [
+      {
+        "url": "https://live.staticflickr.com/4107/5030039739_60bc9e7e2d_z.jpg",
+        "source": "https://www.flickr.com/photos/49869980@N07/5030039739/",
+        "credit": "The Cosmopolitan of Las Vegas",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
+        "changes": "Scott Conant on the left with Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/4152/5030657976_b43134c814_z.jpg",
+        "source": "https://www.flickr.com/photos/49869980@N07/5030657976/",
+        "credit": "The Cosmopolitan of Las Vegas",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
+        "changes": "Scott Conant and Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
+      }
+    ],
     "symon": [
       {
         "url": "https://live.staticflickr.com/2834/9482019533_3e86873d3a_z.jpg",
@@ -1294,15 +1349,26 @@
       "title": "Fifth Quarter Dinner at Trentina",
       "changes": "Jonathon Sawyer at a Cleveland Dinner Club event at Trentina. Full image resized for display."
     },
-    "philip-tessier": {
-      "url": "https://live.staticflickr.com/7406/13219801313_502ff78ff3_z.jpg",
-      "source": "https://www.flickr.com/photos/27119975@N00/13219801313/",
-      "credit": "Edsel Little",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Bocuse d'Or Dinner",
-      "changes": "Philip Tessier plating a dish at a Team USA fundraiser at the Culinary Vegetable Institute. Full image resized for display."
-    },
+    "philip-tessier": [
+      {
+        "url": "https://live.staticflickr.com/7406/13219801313_502ff78ff3_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/13219801313/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Bocuse d'Or Dinner",
+        "changes": "Philip Tessier plating a dish at a Team USA fundraiser at the Culinary Vegetable Institute. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/2887/13219480873_e9d9de0a42_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/13219480873/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Bocuse d'Or Dinner",
+        "changes": "Philip Tessier plating with the team at a Bocuse d’Or fundraiser at the Culinary Vegetable Institute. Full image resized for display."
+      }
+    ],
     "david-chang": {
       "url": "https://live.staticflickr.com/8023/7234660610_77e6a6d224_z.jpg",
       "source": "https://www.flickr.com/photos/33498942@N04/7234660610/",
@@ -1320,6 +1386,16 @@
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "changes": "Brooke Williamson at left with Michael Voltaggio and Ayesha Nurdjaja in a 2026 interview. Full video frame resized for display."
+    },
+    "david-viana": {
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1910/5837403/1000w_q95.jpg",
+      "source": "https://www.dvidshub.net/image/5837403/top-chefs-discovered-dfac",
+      "credit": "Senior Airman Abbigayle Williams, U.S. Air Force",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "David Viana briefing his team at F.E. Warren Air Force Base in 2019. Full image resized for display.",
+      "title": "Top Chefs discovered at DFAC",
+      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
     }
   },
   "photo_pages": {
@@ -1389,7 +1465,7 @@
     "holli-ugalde": "https://miami.eater.com/2011/5/26/6678575/hells-kitchen-champ-on-ramsay-ft-lauderdale-reality-food-tv",
     "michael-wray": "https://www.dexerto.com/reality-tv/michael-wray-won-hells-kitchen-season-1-where-is-he-now-2363310/",
     "danny-veltri": "https://www.dexerto.com/reality-tv/danny-veltri-won-hells-kitchen-season-5-where-is-he-now-2367343/",
-    "kimberly-ann-ryan": "https://vegas.eater.com/2017/2/3/14494884/hells-kitchen-winner-yardbird",
+    "kimberly-ann-ryan": "https://glenarborsun.com/kim-ryans-journey-to-hells-kitchen-and-back/",
     "darnell": "https://iamthesuperchef.com/",
     "nona-johnson": "https://diggwinnett.com/small-business-spotlight-the-local-peach/",
     "la-tasha-mccutchen": "https://www.wmbfnews.com/story/27714506/lake-city-woman-wins-season-13-of-hells-kitchen/",
