@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "chefs": [
     {
       "id": "bryan",
@@ -74,7 +74,8 @@
       "instagram": "meilin21",
       "review": {
         "source": "https://la.eater.com/restaurant-openings/306158/tiger-tiger-opening-beverly-hills-88-club-flip",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "events"
       }
     },
     {
@@ -242,7 +243,8 @@
       "instagram": "chefmelissaking",
       "review": {
         "source": "https://www.chefmelissaking.com/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "events"
       },
       "awards": [
         {
@@ -411,6 +413,7 @@
       "review": {
         "source": "https://www.opentable.com/r/buboy-houston",
         "reviewed_on": "2026-12-30",
+        "dining_group": "upcoming",
         "action": "Ask about catering or a cooking demo",
         "action_url": "https://www.eppsandflows.com/contact"
       }
@@ -491,6 +494,7 @@
       "review": {
         "source": "https://seattle.eater.com/2025/3/12/24384135/seattle-chef-shota-nakajima-closes-taku-top-chef-food-network",
         "reviewed_on": "2026-12-30",
+        "dining_group": "events",
         "action": "Send an event inquiry",
         "action_url": "https://www.shotanakajima.com/contact-1"
       }
@@ -718,6 +722,7 @@
       "review": {
         "source": "https://www.meetresident.com/reservations/thursday-january-28-2027-meatpacking-collective-8fwck",
         "reviewed_on": "2026-12-30",
+        "dining_group": "events",
         "action": "Get Only Goods updates",
         "action_url": "https://www.onlygoods.nyc/"
       }
@@ -854,6 +859,7 @@
       "review": {
         "source": "https://www.malibufoodandwine.com/founders",
         "reviewed_on": "2026-12-30",
+        "dining_group": "private",
         "action": "Ask about catering",
         "action_url": "https://www.marcelvigneron.com/events"
       }
@@ -894,6 +900,7 @@
       "review": {
         "source": "https://chefnininguyen.com/dacbietsupperclub",
         "reviewed_on": "2026-12-30",
+        "dining_group": "private",
         "action": "Check supper club membership",
         "action_url": "https://chefnininguyen.com/dacbietsupperclub"
       }
@@ -913,6 +920,7 @@
       "review": {
         "source": "https://www.joesasto.com/privateevents",
         "reviewed_on": "2026-12-30",
+        "dining_group": "private",
         "action": "Request a private dinner or pasta class",
         "action_url": "https://www.joesasto.com/privateevents"
       }
@@ -1151,7 +1159,8 @@
       "instagram": "g_erales",
       "review": {
         "source": "https://www.visitsanantonio.com/media/media-kit/whats-new-in-san-antonio/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "upcoming"
       }
     },
     {
@@ -1250,6 +1259,7 @@
       "review": {
         "source": "https://aethergroup.net/meet-the-chef/",
         "reviewed_on": "2026-12-30",
+        "dining_group": "private",
         "action": "Ask about appearances or catering",
         "action_url": "https://www.chefadamsobel.com/contact"
       }
@@ -1311,7 +1321,8 @@
       "instagram": "superchef_23",
       "review": {
         "source": "https://communitiesu.org/blog/2024/12/04/road-to-super-brand/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -1335,7 +1346,8 @@
       "instagram": "madisoncowaninnit",
       "review": {
         "source": "https://www.foodnetwork.com/shows/chopped/photos/chopped-all-stars-season-4-meet-the-chefs",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "private"
       }
     },
     {
@@ -1351,7 +1363,8 @@
       "instagram": "cheffalkner",
       "review": {
         "source": "https://www.pebblebeachfoodandwine.com/chef/elizabeth-falkner/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "events"
       }
     },
     {
@@ -1544,7 +1557,8 @@
       "instagram": "geoffreyzakarian",
       "review": {
         "source": "https://tampamagazines.com/geoffrey-zakarian/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "upcoming"
       }
     },
     {
@@ -1765,7 +1779,8 @@
       "instagram": "chefmattpeters",
       "review": {
         "source": "https://austin.eater.com/venue/104834/prelude-austin",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -1825,7 +1840,8 @@
       "instagram": "carastadler",
       "review": {
         "source": "https://spectrumlocalnews.com/me/maine/human-interest/2026/05/19/maine-celebrity-chef-cara-stadler-looks-to-the-future",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2065,7 +2081,8 @@
       ],
       "review": {
         "source": "https://tucson.com/news/state-and-regional/eat-with-winning-tv-chef/article_ff6b7284-f157-56bb-8277-89c91864a4f8.html",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2087,7 +2104,8 @@
       ],
       "review": {
         "source": "https://patch.com/new-york/commack/hells-kitchen-chef-leaving-commacks-ciao-baby",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2128,6 +2146,7 @@
       "review": {
         "source": "https://clandestinetable.com/chef",
         "reviewed_on": "2026-12-30",
+        "dining_group": "private",
         "action": "Ask about Napa dinners",
         "action_url": "https://clandestinetable.com/contact"
       }
@@ -2151,7 +2170,8 @@
       ],
       "review": {
         "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2173,7 +2193,8 @@
       ],
       "review": {
         "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2195,7 +2216,8 @@
       ],
       "review": {
         "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2253,7 +2275,8 @@
       ],
       "review": {
         "source": "https://www.okanaresort.com/blog/hells-kitchen-champion-christina-wilson-to-headline-okanafest/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2275,7 +2298,8 @@
       ],
       "review": {
         "source": "https://www.houstonchefchallenge.com/chef/janel-witt/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2315,7 +2339,8 @@
       ],
       "review": {
         "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "private"
       }
     },
     {
@@ -2337,7 +2362,8 @@
       ],
       "review": {
         "source": "https://www.dormienetwork.com/news/chef-spotlight-seven-questions-with-chef-meghan-gill",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "private"
       }
     },
     {
@@ -2359,7 +2385,8 @@
       ],
       "review": {
         "source": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2381,7 +2408,8 @@
       ],
       "review": {
         "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2403,7 +2431,8 @@
       ],
       "review": {
         "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -2447,7 +2476,8 @@
       ],
       "review": {
         "source": "https://voyagela.com/interview/conversations-kori-sutton/",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "private"
       }
     },
     {
@@ -2505,7 +2535,8 @@
       ],
       "review": {
         "source": "https://www.linkedin.com/posts/ccatmirasol_mirasolpride-activity-7433263139212800000-fV-T",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "private"
       }
     },
     {
@@ -2545,7 +2576,8 @@
       ],
       "review": {
         "source": "https://foxwoods.com/dining/hells-kitchen",
-        "reviewed_on": "2026-12-30"
+        "reviewed_on": "2026-12-30",
+        "dining_group": "unresolved"
       }
     },
     {
@@ -12424,6 +12456,79 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "title": "Morimoto!",
       "changes": "Morimoto preparing dinner at the counter. Full image resized for display."
+    },
+    "gordon": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gordon_Ramsay_Allan_Warren.jpg/500px-Gordon_Ramsay_Allan_Warren.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_Allan_Warren.jpg",
+      "credit": "Allan Warren",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Gordon Ramsay Allan Warren.jpg",
+      "changes": "Gordon Ramsay in London. Full image resized for display."
+    },
+    "grant": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alinea_-_Grant_Achatz.jpg/500px-Alinea_-_Grant_Achatz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alinea_-_Grant_Achatz.jpg",
+      "credit": "star5112",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Alinea - Grant Achatz.jpg",
+      "changes": "Grant Achatz preparing dessert at Alinea. Full image resized for display."
+    },
+    "bobby": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg/500px-Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
+      "credit": "Brooksbetz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Bobby Flay and Owner Maria Kallas Broad Street Diner.jpg",
+      "changes": "Bobby Flay with Maria Kallas at Broad Street Diner. Full image resized for display."
+    },
+    "nancy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nancy_Silverton_2019.jpg/500px-Nancy_Silverton_2019.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_2019.jpg",
+      "credit": "US Embassy",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Nancy Silverton 2019.jpg",
+      "changes": "Nancy Silverton at St Mary’s College in 2019. Full image resized for display."
+    },
+    "susan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg/500px-Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
+      "credit": "Kristin Yinger / Neon Tommy",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Susan Feniger giving a cooking demo on the Cooking Stage.jpg",
+      "changes": "Susan Feniger cooking at the 2013 Los Angeles Times Festival of Books. Full image resized for display."
+    },
+    "daniel": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Daniel_Boulud-ed.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Boulud-ed.jpg",
+      "credit": "winestem",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Daniel Boulud-ed.jpg",
+      "changes": "Daniel Boulud. Full image resized for display."
+    },
+    "emeril": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Emeril_Lagasse_in_2010.jpg/500px-Emeril_Lagasse_in_2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_in_2010.jpg",
+      "credit": "Staff Sgt. Stephen J. Otero, U.S. Air Force",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Emeril Lagasse in 2010.jpg",
+      "changes": "Emeril Lagasse giving a demonstration in 2010. Full image resized for display.",
+      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+    },
+    "curtis": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CurtisStone.jpg/500px-CurtisStone.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:CurtisStone.jpg",
+      "credit": "Joseph Trotz from Atlanta, GA, United States",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "CurtisStone.jpg",
+      "changes": "Curtis Stone at the Indian Market in Santa Fe in 2007. Full image resized for display."
     }
   },
   "photo_pages": {
@@ -13720,5 +13825,23 @@
       "start_time": "",
       "access": "Members only · New memberships paused"
     }
-  ]
+  ],
+  "dining_groups": {
+    "private": {
+      "label": "Private dining",
+      "description": "Private chefs, catering and member dining. Check the profile for access rules or an inquiry form."
+    },
+    "upcoming": {
+      "label": "Upcoming restaurants",
+      "description": "A permanent restaurant has been announced. Confirm the opening date before visiting."
+    },
+    "events": {
+      "label": "Events only",
+      "description": "Our listings cover guest dinners, pop-ups and appearances. Check the calendar for current dates."
+    },
+    "unresolved": {
+      "label": "Research pending",
+      "description": "We’re still checking where you can dine. Past jobs and prize offers may be out of date."
+    }
+  }
 }

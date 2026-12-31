@@ -288,6 +288,62 @@ async function checkMobile(page) {
 }
 
 
+async function checkDiningGroups(page) {
+  page.setDefaultTimeout(5000);
+  await page.clock.setFixedTime(new Date('2026-12-31T12:00:00Z'));
+  await page.route('https://**/*', route =>
+    new URL(route.request().url()).origin===new URL(url).origin ? route.continue() : route.abort());
+  await page.goto(url);
+  const cards=page.locator('#cards .chef-card');
+  const ids=()=>cards.locator('[data-save]').evaluateAll(nodes=>nodes.map(n=>n.dataset.save).sort());
+  const panel=page.locator('#diningGroups');
+  const grouped=data.chefs.filter(c=>!c.memorial && !listed.some(row=>row.chef_id===c.id));
+  const choose=key=>panel.locator('[data-group="'+key+'"]').click();
+  await cards.locator('.dining-group[data-group="private"]').first().click();
+  assert.equal(await page.inputValue('#status'),'private');
+  assert.ok(await panel.isVisible());
+  await choose('unlisted');
+  assert.deepEqual(await ids(),grouped.map(c=>c.id).sort());
+  assert.equal(await cards.locator('.reserve-link, a[href^="#map/"]').count(),0);
+  for(const [key,info] of Object.entries(data.dining_groups)){
+    await choose(key);
+    const expected=grouped.filter(c=>c.review.dining_group===key);
+    assert.deepEqual(await ids(),expected.map(c=>c.id).sort());
+    assert.equal(await cards.locator('.dining-group').count(),expected.length);
+    assert.equal(await panel.locator('p').innerText(),info.description);
+    if(key==='private') {
+      const links=await cards.locator('.dining-action a').evaluateAll(nodes=>nodes.map(a=>a.href).sort());
+      assert.deepEqual(links,expected.map(c=>c.review.action_url).filter(Boolean).sort());
+    }
+  }
+  await choose('upcoming');
+  await page.fill('#q','Buboy');
+  assert.deepEqual(await ids(),['tristen']);
+  await cards.locator('.profile-link').click();
+  await page.waitForSelector('#profile .dining-group[data-group="upcoming"]');
+  await page.click('.profile-back');
+  assert.equal(await page.inputValue('#status'),'upcoming');
+  await page.fill('#q','');
+  await page.selectOption('#booking','any');
+  assert.equal(await page.inputValue('#status'),'all');
+  await page.selectOption('#status','events');
+  assert.equal(await page.inputValue('#booking'),'');
+  await page.click('#venueView');
+  assert.ok(await panel.isHidden());
+  assert.equal(await page.inputValue('#status'),'all');
+  await page.click('#chefView');
+  await page.setViewportSize({width:320,height:720});
+  await page.click('#mapFilters');
+  await page.selectOption('#status','unlisted');
+  await page.click('#mapFilters');
+  await choose('events');
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.click('[data-remove="status"]');
+  assert.ok(await panel.isHidden());
+  assert.equal(await cards.count(),data.chefs.length);
+  console.log(grouped.length,'chef profiles matched exactly one dining group. Filters, inquiries and mobile reset passed.');
+}
+
 async function checkEvents(page) {
   // Use a fixed date so the release fixtures keep testing event expiry and trip planning.
   await page.clock.setFixedTime(new Date('2026-12-30T12:00:00Z'));
@@ -838,6 +894,7 @@ async function check(page) {
     await checkGuides(await browser.newPage());
     await checkEvents(await browser.newPage());
     await checkMobile(await browser.newPage());
+    await checkDiningGroups(await browser.newPage());
     await checkDining(await browser.newPage());
     await checkBookings(await browser.newPage());
     await check(await browser.newPage());

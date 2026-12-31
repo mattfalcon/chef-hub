@@ -1,6 +1,6 @@
 import unittest
 
-from build import attach_chef_reviews, attach_profiles, read
+from build import attach_chef_reviews, attach_profiles, read, validate_dining_groups
 
 
 class ProfileTests(unittest.TestCase):
@@ -89,6 +89,19 @@ class ProfileTests(unittest.TestCase):
                 attach_chef_reviews([chef], [dict(row, **change)], "2026-12-30")
         attach_chef_reviews([chef], [row], "2026-12-30")
         self.assertEqual(chef["review"]["action_url"], row["action_url"])
+
+    def test_dining_groups_only_cover_chefs_without_a_listed_kitchen(self):
+        listed = [dict(chef_id="a", status="listed")]
+        planned = [dict(chef_id="a", status="planned")]
+        chef = dict(id="a", review=dict(dining_group="upcoming"))
+        validate_dining_groups([chef], planned)
+        validate_dining_groups([dict(id="a")], listed)
+        validate_dining_groups([dict(id="a", memorial=True)], [])
+        for person, rows in [(chef, listed), (chef, []), (dict(chef, memorial=True), planned),
+                             (dict(id="a"), []), (dict(id="a", review=dict(dining_group="typo")), []),
+                             (dict(id="a", review=dict(dining_group="private")), planned)]:
+            with self.subTest(person=person, rows=rows), self.assertRaises(ValueError):
+                validate_dining_groups([person], rows)
 
     def test_instagram_profiles(self):
         self.attach(social=[self.account])

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "memorials": [
     "floyd-cardoz"
   ],
@@ -875,6 +875,79 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "title": "Morimoto!",
       "changes": "Morimoto preparing dinner at the counter. Full image resized for display."
+    },
+    "gordon": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gordon_Ramsay_Allan_Warren.jpg/500px-Gordon_Ramsay_Allan_Warren.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_Allan_Warren.jpg",
+      "credit": "Allan Warren",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Gordon Ramsay Allan Warren.jpg",
+      "changes": "Gordon Ramsay in London. Full image resized for display."
+    },
+    "grant": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alinea_-_Grant_Achatz.jpg/500px-Alinea_-_Grant_Achatz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alinea_-_Grant_Achatz.jpg",
+      "credit": "star5112",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Alinea - Grant Achatz.jpg",
+      "changes": "Grant Achatz preparing dessert at Alinea. Full image resized for display."
+    },
+    "bobby": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg/500px-Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
+      "credit": "Brooksbetz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Bobby Flay and Owner Maria Kallas Broad Street Diner.jpg",
+      "changes": "Bobby Flay with Maria Kallas at Broad Street Diner. Full image resized for display."
+    },
+    "nancy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nancy_Silverton_2019.jpg/500px-Nancy_Silverton_2019.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_2019.jpg",
+      "credit": "US Embassy",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Nancy Silverton 2019.jpg",
+      "changes": "Nancy Silverton at St Mary’s College in 2019. Full image resized for display."
+    },
+    "susan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg/500px-Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
+      "credit": "Kristin Yinger / Neon Tommy",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Susan Feniger giving a cooking demo on the Cooking Stage.jpg",
+      "changes": "Susan Feniger cooking at the 2013 Los Angeles Times Festival of Books. Full image resized for display."
+    },
+    "daniel": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Daniel_Boulud-ed.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Boulud-ed.jpg",
+      "credit": "winestem",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Daniel Boulud-ed.jpg",
+      "changes": "Daniel Boulud. Full image resized for display."
+    },
+    "emeril": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Emeril_Lagasse_in_2010.jpg/500px-Emeril_Lagasse_in_2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_in_2010.jpg",
+      "credit": "Staff Sgt. Stephen J. Otero, U.S. Air Force",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Emeril Lagasse in 2010.jpg",
+      "changes": "Emeril Lagasse giving a demonstration in 2010. Full image resized for display.",
+      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+    },
+    "curtis": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CurtisStone.jpg/500px-CurtisStone.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:CurtisStone.jpg",
+      "credit": "Joseph Trotz from Atlanta, GA, United States",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "CurtisStone.jpg",
+      "changes": "Curtis Stone at the Indian Market in Santa Fe in 2007. Full image resized for display."
     }
   },
   "photo_pages": {

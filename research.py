@@ -18,7 +18,14 @@ from urllib.request import build_opener, HTTPRedirectHandler, Request
 from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree
 
-from build import ROOT, read
+from build import DINING_GROUPS, ROOT, read
+
+DINING_TASKS = {
+    "private": ("Check private dining", "Verify inquiries, membership and guest access."),
+    "upcoming": ("Check opening", "Confirm an opening date, address and public service."),
+    "events": ("Check appearances", "Confirm the next public date or a permanent kitchen."),
+    "unresolved": ("Find venue", "Look for a current restaurant or another way to dine."),
+}
 
 FEEDS = {
     "Houston": "https://houston.eater.com/rss/index.xml",
@@ -234,9 +241,12 @@ class Review:
                 if review.get("action_url"):
                     self.sources[review["action_url"]].add(chef["name"])
             if chef["id"] not in listed and chef["id"] not in memorials:
-                detail = (f'Reviewed {review["reviewed_on"]} · {chef["note"]}' if review
-                          else "No source-listed venue.")
-                self.flag(3, "Find venue", chef["name"], detail, (review or chef)["source"])
+                group = (review or {}).get("dining_group") or "unresolved"
+                kind, prompt = DINING_TASKS[group]
+                detail = f'{DINING_GROUPS[group]["label"]} · {prompt}'
+                if review:
+                    detail += f' Reviewed {review["reviewed_on"]} · {chef["note"]}'
+                self.flag(3, kind, chef["name"], detail, (review or chef)["source"])
         for url, events in self.events.items():
             self.sources[url].update(event["title"] for event in events)
         for url, area in self.feeds.items():
