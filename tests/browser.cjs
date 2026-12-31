@@ -27,11 +27,16 @@ async function checkGuides(page) {
   };
   const tables=()=>page.locator('#guideResults [data-table]').evaluateAll(nodes=>nodes.map(n=>n.dataset.table).sort());
   const choose=async (view)=>page.locator('#guideTabs a').filter({hasText:view}).click();
-  for(const [slug,place] of [['houston','Houston, TX'],['new-orleans','New Orleans, LA'],
-      ['chicago','Chicago, IL'],['new-york','New York, NY']]){
+  for(const [slug,place,...nearby] of [['houston','Houston, TX'],['new-orleans','New Orleans, LA'],
+      ['chicago','Chicago, IL'],['new-york','New York, NY','Brooklyn, NY'],
+      ['las-vegas','Las Vegas, NV','Henderson, NV'],
+      ['los-angeles','Los Angeles, CA','Venice, CA','Studio City, CA','Playa del Rey, CA',
+        'Pacific Palisades, CA','Canoga Park, CA','Malibu, CA']]){
+    const places=new Set([place,...nearby]);
     await page.click('#guideLinks a[href="#guide/'+slug+'"]');
     await page.waitForSelector('#guideHub:not([hidden])');
-    const venues=data.venues.filter(v=>(locationOf(v)===place || (slug==='new-york' && locationOf(v)==='Brooklyn, NY')) && listed.some(a=>a.venue_id===v.id));
+    const venues=data.venues.filter(v=>places.has(locationOf(v)) && listed.some(a=>a.venue_id===v.id));
+    assert.ok(venues.length>0);
     assert.deepEqual(await tables(),venues.map(v=>v.id).sort());
     assert.equal(await page.locator('#guideHub .reserve-link').count(),venues.filter(v=>v.reservation).length);
     for(const v of venues){
@@ -42,17 +47,31 @@ async function checkGuides(page) {
       assert.deepEqual(await card.locator('.guide-chefs a').evaluateAll(nodes=>nodes.map(a=>a.hash)),chefs);
     }
     for(const width of [1280,800,641,480,375,320]) await layout(width);
+    const pin=venues.at(-1).id;
+    await page.click('[data-table="'+pin+'"] a[href*="view=map"]');
+    await page.waitForSelector('#guidePin');
+    assert.equal(await page.inputValue('#guidePin'),pin);
+    await layout(320);
     await choose('Events');
-    await page.waitForSelector('.guide-event');
-    const local=data.events.filter(e=>e.destination===place && (!e.date || e.date>='2026-12-30'));
+    await page.waitForSelector('.guide-calendar');
+    const local=data.events.filter(e=>places.has(e.destination) && e.date>='2026-12-30'.slice(0,e.date.length));
     assert.deepEqual(await page.locator('.guide-event .trip-add').evaluateAll(nodes=>nodes.map(b=>b.dataset.tripAdd)),
       local.map(e=>'e-'+e.id));
     await layout(320);
     await page.click('.guide-calendar a');
     await page.waitForSelector('#eventsHub:not([hidden])');
-    assert.equal(await page.inputValue('#eventPlace'),place);
+    assert.equal(await page.inputValue('#eventPlace'),local.length?place:'');
+    if(local.length){
+      for(const [id,fixed] of [['fixedEvents',true],['flexEvents',false]]){
+        const expected=local.filter(e=>(e.date.length===10)===fixed);
+        if(!expected.length) continue;
+        await page.click('#'+id);
+        assert.deepEqual(await page.locator('#agenda .trip-add').evaluateAll(nodes=>nodes.map(n=>n.dataset.tripAdd).sort()),
+          expected.map(e=>'e-'+e.id).sort());
+      }
+    }
     await page.click('#eventBack');
-    await page.waitForSelector('.guide-event');
+    await page.waitForSelector('.guide-calendar');
     await page.click('.guide-top a:first-child');
     await page.waitForSelector('#directory:not([hidden])');
   }
@@ -116,7 +135,7 @@ async function checkGuides(page) {
   await page.goto(url+'#guide/unknown');
   await page.waitForSelector('#directory:not([hidden])');
   assert.deepEqual(errors,[]);
-  console.log('All four city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
+  console.log('All six city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
 }
 
 async function checkDining(page) {

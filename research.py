@@ -224,7 +224,10 @@ class Review:
         for dataset, kind in [("dining", "Dining details"), ("guide_notes", "Guide note")]:
             for row in read(dataset):
                 venue = self.venues[row["venue_id"]]
-                self.age(row, f'{venue["name"]} ({venue["city"]})', kind)
+                subject = f'{venue["name"]} ({venue["city"]})'
+                self.age(row, subject, kind)
+                if dataset == "guide_notes":
+                    self.sources[row["source"]].add(subject + " / Guide note")
         for booking in read("reservations"):
             venue = self.venues[booking["venue_id"]]
             subject = f'{venue["name"]} ({venue["city"]}) / {booking["provider"]}'

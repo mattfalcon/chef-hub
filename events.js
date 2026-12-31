@@ -22,9 +22,11 @@ const eventCalendar = (() => {
 
   function open() {
     const params = new URLSearchParams(location.hash.split('?')[1]);
+    const live=liveEvents();
     for (const [field,key] of [[fields.place,'destination'],[fields.type,'kind']]) {
       field.options.length = 1;
-      const options = [...new Set(liveEvents().map(e=>e[key]))].sort();
+      const cities=field===fields.place ? guides.calendarCities(live) : [];
+      const options = [...new Set([...live.map(e=>e[key]),...cities])].sort();
       for (const option of options) field.add(new Option(option,option));
     }
     for (const [key, field] of Object.entries(fields)) {
@@ -93,7 +95,7 @@ const eventCalendar = (() => {
   function refresh() {
     const q = searchKey(fields.q.value.trim());
     const matches = liveEvents().filter(e=>
-      (!fields.place.value || e.destination===fields.place.value) &&
+      (!fields.place.value || guides.covers(fields.place.value,e.destination)) &&
       (!fields.type.value || e.kind===fields.type.value) &&
       (!savedOnly() || e.chef_ids.some(id=>saved.has(id))) &&
       searchKey([e.title,e.location,e.destination,e.kind,...eventNames(e)].join(' ')).includes(q));
