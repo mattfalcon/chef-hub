@@ -46,11 +46,15 @@ The Events view includes a calendar, trip date filters, destination groups, even
 
 - [The v0.21 review](research/2026-12-30-v021.md) confirmed Paul Niedermann and Ariel Fox at five venues.
 
-## 9. Dining inquiries and appearances · v0.22 preview
+## 9. Dining inquiries and appearances · v0.22
 
-- [The latest review](research/2026-12-30-v022.md) leaves 32 chefs without a confirmed public dining location. Watch for opening dates for Rosso, Buboy, Only Goods and the Central Hotel restaurant. Recheck Foxwoods’ kitchen team and the Florida locations of Salt Life Food Shack.
+- [The v0.22 review](research/2026-12-30-v022.md) added private event inquiries and membership information.
 - Check membership at Đặc Biệt and the next Clandestine Table dates. Revisit festival lineups, ticket restrictions and tour availability before each event.
-- Look for commercial-use portraits of the chefs still represented by initials. Keep checking for takedowns and changes to publisher pages.
+
+## 10. Profiles and event inquiries · v0.23 preview
+
+- [The latest review](research/2026-12-30-v023.md) leaves 32 chefs without a confirmed public dining location. Watch for opening dates for Rosso, Buboy, Only Goods and the Central Hotel restaurant. Recheck Foxwoods’ kitchen team and the Florida locations of Salt Life Food Shack.
+- Prioritize the 74 chefs still represented by initials when looking for commercially reusable portraits. Revisit incomplete Wikimedia searches and check publisher credits and licenses.
 
 ## Editorial and maintenance checklist
 

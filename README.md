@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.22 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.23 (development).
 
 ## Run locally
 
@@ -222,10 +222,16 @@ Maintain the dining note in [chefs.csv](data/chefs.csv) and its evidence and rev
 
 See [the research log](research/2026-12-30-v021.md) for the source decisions and new portrait credits.
 
-## v0.22 development · Dining inquiries, appearances and portraits
+## v0.22 · Dining inquiries, appearances and portraits
 
 Visit [Christina Machamer](index.html#chef/christina-machamer) to ask about a Napa dinner or [Nini Nguyen](index.html#chef/nini) to check supper club membership. Inquiry links leave the site. Hosts confirm availability and access.
 
 In [chef_reviews.csv](data/chef_reviews.csv), fill in both `action` and `action_url` for a direct link to a chef or host. Leave both empty when only the evidence is available. If the link also supplies the evidence, the profile shows it once alongside the review date. The monthly check includes these links and keeps chefs without public venues on the research list.
 
 See the [v0.22 review](research/2026-12-30-v022.md) for appearances, past affiliations and image licenses.
+
+## v0.23 development · Profiles and event inquiries
+
+[Tristen Epps](index.html#chef/tristen), [Shota Nakajima](index.html#chef/shota) and [Adam Sobel](index.html#chef/adam-sobel) have direct links for event inquiries. Check with the chef before planning a visit. See [Christina Machamer](index.html#chef/christina-machamer) for her new portrait or [Nini Nguyen](index.html#chef/nini) for both profile photos.
+
+The builder checks that the second photo on a profile has a distinct image URL and original source. Review the [photo credits and research notes](research/2026-12-30-v023.md) before updating a source.

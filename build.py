@@ -37,6 +37,14 @@ def validate_portrait_license(photo):
     require(expected and expected == photo["license_url"].rstrip("/"),
             "Unapproved commercial reuse license or mismatched URL: " + photo["source"])
 
+def validate_additional_portraits(portraits, additional):
+    for chef_id, photo in additional.items():
+        primary = portraits.get(chef_id)
+        require(primary, "Extra photo needs a primary portrait: " + chef_id)
+        # Two different thumbnail sizes can point back to the same photograph.
+        require(photo["url"] != primary["url"] and photo["source"] != primary["source"],
+                "Duplicate profile photo: " + chef_id)
+
 def unique(rows, key):
     values = [r[key] for r in rows]
     require(all(values) and len(values) == len(set(values)), "Missing or duplicate " + key)
@@ -336,7 +344,6 @@ def main():
     portraits = meta.get("portraits", {})
     additional = meta.get("additional_portraits", {})
     pages = meta.get("photo_pages", {})
-    require(additional.keys() <= portraits.keys(), "Extra photo needs a primary portrait")
     for chef_id, page in pages.items():
         require(chef_id in ci and chef_id not in portraits, "Invalid external photo profile")
         url = urlparse(page)
@@ -348,8 +355,7 @@ def main():
             require(u.scheme == "https" and bool(u.netloc), "Invalid portrait URL")
         require(all(photo.get(k) for k in ("credit", "license", "changes")), "Missing portrait attribution")
         validate_portrait_license(photo)
-    for chef_id, photo in additional.items():
-        require(photo["url"] != portraits[chef_id]["url"], "Duplicate profile photo")
+    validate_additional_portraits(portraits, additional)
     points = map_points(venues, affiliations)
     attach_locations(venues, affiliations, points, meta["as_of"])
     attach_reservations(venues, affiliations, read("reservations"), meta["as_of"])
