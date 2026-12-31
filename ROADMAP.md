@@ -1,4 +1,4 @@
-# Chef Hub priorities after v0.19
+# Chef Hub priorities after v0.20
 
 ## 1. Events and appearances · v0.14 released
 
@@ -37,10 +37,15 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - [Houston and New Orleans](research/2026-12-30-v019.md) have nine listed branches each. Recheck guide notes when menus change. Keep events tied to their host city, including when the guest chef travels from another city.
 - A citywide map with multiple pins could help diners compare distances. Preserve separate restaurant listings at shared addresses.
 
-## 7. Champions and new guides · v0.20 preview
+## 7. Champions and new guides · v0.20 released
 
 - [Chicago and New York](research/2026-12-30-v020.md) add 33 restaurant tips. Recheck Chicago Restaurant Week menus and availability before the opening date. Consider supporting multi-day promotions in trip date searches.
 - Track the next U.S. Hell’s Kitchen finale and keep Top Chef Masters separate from Top Chef. Recheck kitchen assignments directly with the restaurant before mapping a prize job. Consider Next Level Chef in a future update.
+
+## 8. Chef research and portraits · v0.21 preview
+
+- [The latest review](research/2026-12-30-v021.md) leaves 32 chefs without a confirmed public dining location. Watch for opening dates for Rosso, Buboy, Only Goods and the Central Hotel restaurant. Recheck Foxwoods’ kitchen team and the Florida locations of Salt Life Food Shack.
+- Look for commercial-use portraits of the chefs still represented by initials. Keep checking for takedowns and changes to publisher pages.
 
 ## Editorial and maintenance checklist
 

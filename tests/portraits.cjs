@@ -74,7 +74,12 @@ async function check(page) {
       await toggle.click();
       await img.evaluate(n => n.decode());
       assert.equal(await img.getAttribute('src'), extra.url);
-      assert.equal(await figure.locator('a:has(img)').getAttribute('href'), extra.source);
+      const imageLink = figure.locator('a:has(img)');
+      if (extra.source.startsWith('https://www.flickr.com/')) {
+        assert.equal(await imageLink.getAttribute('href'), extra.source);
+      } else {
+        assert.equal(await imageLink.count(), 0);
+      }
       assert.equal(await img.evaluate(n => getComputedStyle(n).objectFit), 'contain');
       const second = await figure.locator('figcaption').textContent();
       for (const value of [extra.credit, extra.title, extra.license, extra.changes]) assert.ok(second.includes(value), id);

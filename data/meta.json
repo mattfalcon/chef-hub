@@ -1,6 +1,8 @@
 {
   "as_of": "2026-12-30",
-  "memorials": ["floyd-cardoz"],
+  "memorials": [
+    "floyd-cardoz"
+  ],
   "portraits": {
     "gordon": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Chef_Gordon_Ramsay.jpg",
@@ -538,6 +540,51 @@
       "changes": "David Viana demonstrating plating during the USO Celebrity Chef Tour in 2019. Cropped on directory cards.",
       "title": "Top Chefs discovered at DFAC",
       "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+    },
+    "rick-bayless": {
+      "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_in_2010.jpg",
+      "credit": "Ben Collins-Sussman",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Rick_Bayless_in_2010.jpg/500px-Rick_Bayless_in_2010.jpg",
+      "title": "Rick Bayless in 2010.jpg",
+      "changes": "Cropped to fit on directory cards. Full image on profile."
+    },
+    "floyd-cardoz": {
+      "source": "https://commons.wikimedia.org/wiki/File:Floyd_Cardoz_demonstrating_Indian_cuisine_(cropped).jpg",
+      "credit": "Gary Stevens",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Floyd_Cardoz_demonstrating_Indian_cuisine_%28cropped%29.jpg/500px-Floyd_Cardoz_demonstrating_Indian_cuisine_%28cropped%29.jpg",
+      "title": "Floyd Cardoz demonstrating Indian cuisine (cropped).jpg",
+      "changes": "Directory thumbnail cropped and brightened. Profile shows the Commons crop."
+    },
+    "rock-harper": {
+      "source": "https://commons.wikimedia.org/wiki/File:Rock_Harper_2023.jpg",
+      "credit": "Darise28",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rock_Harper_2023.jpg/500px-Rock_Harper_2023.jpg",
+      "title": "Rock Harper 2023.jpg",
+      "changes": "Directory thumbnail cropped toward the face under CC BY-SA 4.0. Full image on profile."
+    },
+    "christina-wilson": {
+      "source": "https://commons.wikimedia.org/wiki/File:Christina_Wilson_at_HK_Vegas_07202021_by_David_Lambert_copyright2021.jpg",
+      "credit": "David Lambert",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Christina_Wilson_at_HK_Vegas_07202021_by_David_Lambert_copyright2021.jpg/500px-Christina_Wilson_at_HK_Vegas_07202021_by_David_Lambert_copyright2021.jpg",
+      "title": "Christina Wilson at HK Vegas 07202021 by David Lambert copyright2021.jpg",
+      "changes": "Cropped on directory cards under CC BY-SA 4.0. Full image on profile."
+    },
+    "alex-stupak": {
+      "url": "https://live.staticflickr.com/3129/3222881068_9f7e8ebd35_z.jpg",
+      "source": "https://www.flickr.com/photos/27454212@N00/3222881068/",
+      "credit": "Kent Wang",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Alex Stupak",
+      "changes": "Directory thumbnail cropped and brightened under CC BY-SA 2.0. Full image on profile."
     }
   },
   "additional_portraits": {
@@ -580,6 +627,33 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "changes": "Kevin Gillespie, left, and Richard Blais giving a cooking demonstration in Atlanta. Shown in full.",
       "full_frame": true
+    },
+    "rick-bayless": {
+      "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_@_Google_Chicago_03.jpg",
+      "credit": "Ben Collins-Sussman",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rick_Bayless_%40_Google_Chicago_03.jpg/500px-Rick_Bayless_%40_Google_Chicago_03.jpg",
+      "title": "Rick Bayless @ Google Chicago 03.jpg",
+      "changes": "Resized for display."
+    },
+    "rock-harper": {
+      "url": "https://live.staticflickr.com/7162/6477238595_900f916ac1_z.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/6477238595/",
+      "credit": "DC Central Kitchen",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "chefrock1282011-2",
+      "changes": "Resized for display."
+    },
+    "floyd-cardoz": {
+      "url": "https://live.staticflickr.com/7296/8735339579_3fab0cce4a_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8735339579/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Floyd Cardoz",
+      "changes": "Resized for display."
     }
   },
   "photo_pages": {
@@ -635,7 +709,30 @@
     "ken": "https://www.starchefs.com/profiles/ken-oringer",
     "meg-bickford": "https://www.starchefs.com/on-the-ground/meg-bickford",
     "cory-bahr": "https://www.parishrestaurant.com/about",
-    "alex-stupak": "https://www.empellon.com/alex-stupak/",
-    "ryan-prewitt": "https://www.southernsmoke.org/chef/ryan-prewitt/"
+    "ryan-prewitt": "https://www.southernsmoke.org/chef/ryan-prewitt/",
+    "douglas-keane": "https://www.cyrusrestaurant.com/meet-our-team",
+    "kyle-timpson": "https://foxwoods.com/dining/hells-kitchen",
+    "trenton-garvey": "https://cheftrenton.com/",
+    "christina-machamer": "https://www.celebratejacques.org/chef/christina-machamer/",
+    "scott-commings": "https://www.thedailybreadlv.com/about-us",
+    "kori-sutton": "https://voyagela.com/interview/conversations-kori-sutton/",
+    "ryan-osullivan": "https://www.ballymaloefestivaloffood.com/speaker/ryan-osullivan",
+    "janel-witt": "https://www.houstonchefchallenge.com/chef/janel-witt/",
+    "ellie-parker": "https://www.ctinsider.com/entertainment/article/ellie-parker-hells-kitchen-winner-foxwoods-21337594.php",
+    "paul-niedermann": "https://www.wflx.com/2026/02/13/hells-kitchen-winner-brings-award-winning-cuisine-palm-beach-shores/?outputType=amp",
+    "michelle-tribble": "https://entertainmentnow.com/food-tv/michelle-tribble-hells-kitchen-journey-season-25-premiere-date/",
+    "ariel-malone": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
+    "heather-west": "https://www.dexerto.com/reality-tv/heather-west-won-hells-kitchen-season-2-where-is-she-now-2363748/",
+    "dave-levey": "https://www.dexerto.com/reality-tv/dave-levey-won-hells-kitchen-season-6-where-is-he-now-2367347/",
+    "holli-ugalde": "https://miami.eater.com/2011/5/26/6678575/hells-kitchen-champ-on-ramsay-ft-lauderdale-reality-food-tv",
+    "michael-wray": "https://www.dexerto.com/reality-tv/michael-wray-won-hells-kitchen-season-1-where-is-he-now-2363310/",
+    "danny-veltri": "https://www.dexerto.com/reality-tv/danny-veltri-won-hells-kitchen-season-5-where-is-he-now-2367343/",
+    "kimberly-ann-ryan": "https://vegas.eater.com/2017/2/3/14494884/hells-kitchen-winner-yardbird",
+    "darnell": "https://www.wave3.com/story/34733524/superchefs-owner-returns-to-food-network-competition-show/",
+    "nona-johnson": "https://diggwinnett.com/small-business-spotlight-the-local-peach/",
+    "la-tasha-mccutchen": "https://www.wmbfnews.com/story/27714506/lake-city-woman-wins-season-13-of-hells-kitchen/",
+    "meghan-gill": "https://www.mashed.com/592319/hells-kitchen-winner-meghan-gill-tells-all-about-the-show-exclusive-interview/",
+    "ariel-fox": "https://www.mashed.com/889705/hells-kitchen-winner-ariel-fox-talks-judging-competitions-her-new-book-and-more-exclusive-interview/",
+    "alex-belew": "https://www.mashed.com/1195516/whats-next-for-alex-belew-after-conquering-hells-kitchen-exclusive-interview/"
   }
 }

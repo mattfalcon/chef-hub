@@ -279,6 +279,21 @@ def attach_guide_notes(venues, affiliations, rows, as_of):
         by_id[key]["guide_note"] = {k: row[k] for k in ("note", "source", "reviewed_on")}
 
 
+def attach_chef_reviews(chefs, reviews, as_of):
+    """Connect the dining note to its evidence separately from competition credits."""
+    people = {c["id"]: c for c in chefs}
+    unique(reviews, "chef_id")
+    for row in reviews:
+        chef = people.get(row["chef_id"])
+        require(chef and chef["note"].strip(), "Missing chef or dining note: " + row["chef_id"])
+        source = urlparse(row["source"])
+        require(source.scheme == "https" and source.hostname and source.netloc == source.hostname
+                and not re.search(r"[\s\\]", row["source"]), "Invalid dining note source")
+        require(date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
+                "Future dining note review")
+        chef["review"] = {k: row[k] for k in ("source", "reviewed_on")}
+
+
 def main():
     chefs, venues, affiliations = (read(k) for k in ("chefs", "venues", "affiliations"))
     for c in chefs:
@@ -303,6 +318,7 @@ def main():
     awards = read("awards")
     results, social = read("results"), read("instagram")
     attach_profiles(chefs, results, social, meta["as_of"])
+    attach_chef_reviews(chefs, read("chef_reviews"), meta["as_of"])
     require(all(c["tags"] for c in chefs), "Each chef needs a category or competition result")
     attach_awards(chefs, venues, awards, meta["as_of"])
     news = updates("news", ci, meta["as_of"])

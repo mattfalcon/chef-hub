@@ -1,6 +1,6 @@
 import unittest
 
-from build import attach_profiles, read
+from build import attach_chef_reviews, attach_profiles, read
 
 
 class ProfileTests(unittest.TestCase):
@@ -65,6 +65,19 @@ class ProfileTests(unittest.TestCase):
                              for kind, name, url in review.tasks))
         self.assertEqual([a["status"] for a in read("affiliations") if a["chef_id"] == "floyd-cardoz"],
                          ["former"])
+
+    def test_dining_notes_require_a_source_and_review(self):
+        row = dict(chef_id="a", source="https://example.com/menu", reviewed_on="2026-12-30")
+        chef = dict(id="a", note="Guest chef only.")
+        for change in [dict(source="http://example.com"), dict(chef_id="b"), dict(reviewed_on="2027-01-01")]:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                attach_chef_reviews([chef], [dict(row, **change)], "2026-12-30")
+        with self.assertRaises(ValueError):
+            attach_chef_reviews([dict(chef, note="")], [row], "2026-12-30")
+        with self.assertRaises(ValueError):
+            attach_chef_reviews([chef], [row, row], "2026-12-30")
+        attach_chef_reviews([chef], [row], "2026-12-30")
+        self.assertEqual(chef["review"]["source"], row["source"])
 
     def test_instagram_profiles(self):
         self.attach(social=[self.account])

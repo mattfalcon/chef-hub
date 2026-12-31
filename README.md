@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.20 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.21 (development).
 
 ## Run locally
 
@@ -206,10 +206,18 @@ The guide takes listed branches, chef relationships, awards and appearances from
 
 [Review notes](research/2026-12-30-v019.md) cover the new tournament stamps, pricing and map limitations, and guide maintenance.
 
-## v0.20 development · Chicago, New York and two new winner filters
+## v0.20 · Chicago, New York and two new winner filters
 
 Open [Chicago](index.html#guide/chicago) or [New York](index.html#guide/new-york). Switch cities with the menu above the skyline. Switching clears local selections and keeps the original directory search. The New York guide includes Manhattan and Brooklyn. The directory still lists Brooklyn separately.
 
 Choose **Hell’s Kitchen winner** or **Top Chef Masters winner**. Each profile links its season stamp to a source. The [competition results](data/results.csv) supply these categories automatically, so a chef with only a sourced win can leave the tags column blank. Keep Masters results separate from Top Chef.
 
 [Review notes](research/2026-12-30-v020.md) explain competition coverage, restaurant sourcing and Chicago Restaurant Week.
+
+## v0.21 development · Chef research and portraits
+
+Search for [Paul Niedermann](index.html#chef/paul-niedermann) to compare two Florida restaurants or [Ariel Fox](index.html#chef/ariel-fox) for three branches serving her menu. A menu development credit describes the food a guest can order. Check with the restaurant before planning a visit around a chef’s presence.
+
+Maintain the dining note in [chefs.csv](data/chefs.csv) and its evidence and review date in [chef_reviews.csv](data/chef_reviews.csv). The profile displays the source beside the note. The monthly Find venue list includes that context for follow-up. Keep upcoming projects, alumni roles and guest dinners separate from current affiliations.
+
+See [the research log](research/2026-12-30-v021.md) for the source decisions and new portrait credits.

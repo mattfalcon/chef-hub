@@ -640,6 +640,13 @@ async function check(page) {
     await page.goto(url + '#chef/' + chef.id);
     await page.waitForSelector('[data-profile-save="' + chef.id + '"]');
     assert.equal(await page.textContent('.profile-name'), chef.name);
+    const review = page.locator('#profile .dining-review');
+    assert.equal(await review.count(), chef.review ? 1 : 0);
+    if (chef.review) {
+      assert.equal(await review.locator('a').getAttribute('href'), chef.review.source);
+      assert.ok((await review.innerText()).includes(chef.review.reviewed_on));
+      assert.ok((await page.innerText('#profile .research')).includes(chef.note));
+    }
     assert.equal(await page.locator('#profile .appearances li').count(),
       upcoming.filter(e => e.chef_ids.includes(chef.id)).length);
     assert.deepEqual(await page.locator('.profile-hero .award').evaluateAll(a => a.map(n => n.href)),

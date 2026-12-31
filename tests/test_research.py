@@ -94,6 +94,15 @@ class ResearchTests(unittest.TestCase):
         self.assertTrue(any(row["subject"] == "Matt Peters" and row["kind"] == "Find venue"
                             for row in self.review.tasks.values()))
 
+    def test_follow_up_keeps_source_and_context(self):
+        self.review = Review(date(2026, 12, 30))
+        self.review.prepare()
+        queue = {row["subject"]: row for row in self.review.tasks.values() if row["kind"] == "Find venue"}
+        self.assertNotIn("Paul Niedermann", queue)
+        self.assertNotIn("Ariel Contreras-Fox", queue)
+        self.assertIn("Central Hotel", queue["Geoffrey Zakarian"]["detail"])
+        self.assertIn("tampamagazines.com", queue["Geoffrey Zakarian"]["source"])
+
     def test_roundup_does_not_transfer_unrelated_closure_or_ownership(self):
         url = "https://nola.eater.com/maps/restaurant-roundup"
         self.review.sources[url].add("Emeril Lagasse / The Café by Emeril")
