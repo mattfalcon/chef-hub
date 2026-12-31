@@ -34,3 +34,20 @@ class CalendarTests(TestCase):
                 self.build(row)
         for date in ("", "2027-01"):
             self.assertEqual(self.build(dict(date=date, start_time=""))[0]["date"], date)
+
+    def test_past_appearances_are_dated_and_sorted_newest_first(self):
+        rows = [
+            dict(title="Demo", chef_ids="chef", date="2025-02-01", end_date="", location="London"),
+            dict(title="Dinners", chef_ids="chef", date="2026-08-27", end_date="2026-08-28", location="Northport"),
+        ]
+        with patch("build.read", return_value=rows):
+            history = updates("past_events", {"chef"}, "2026-12-31")
+        self.assertEqual([e["title"] for e in history], ["Dinners", "Demo"])
+
+    def test_past_appearances_exclude_live_or_uncertain_dates(self):
+        for start, end in [("", ""), ("2026-08", ""), ("2026-12-31", ""),
+                           ("2026-12-29", "2026-12-31"), ("2026-08-01", "2026-07-30")]:
+            row = dict(title="Dinner", chef_ids="chef", date=start, end_date=end, location="London")
+            with self.subTest(start=start, end=end), patch("build.read", return_value=[row]):
+                with self.assertRaises(ValueError):
+                    updates("past_events", {"chef"}, "2026-12-31")

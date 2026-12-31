@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.31 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.32 (development).
 
 ## Run locally
 
@@ -288,8 +288,16 @@ Use **Restaurant hiatus** for a dated public statement that a chef is taking a b
 
 See [Cara Stadler’s profile](index.html#chef/cara-stadler) and [the nine research decisions and seven additional photo credits](research/2026-12-31-v030.md). Eight chefs remain under Research pending.
 
-## v0.31 development · Chef histories and profile photos
+## v0.31 · Chef histories and profile photos
 
 See **Former affiliations** on [Michael Wray’s profile](index.html#chef/michael-wray) for White Lotus and on [Kim Ryan’s profile](index.html#chef/kimberly-ann-ryan) for Yardbird in Las Vegas. The monthly watch now includes Foxwoods press releases and Traverse City news.
 
 [Bobby Flay](index.html#chef/bobby), [Emeril Lagasse](index.html#chef/emeril) and [Nancy Silverton](index.html#chef/nancy) each have four photos. See [all eight research decisions and seven photo credits](research/2026-12-31-v031.md).
+
+## v0.32 development · Past appearances
+
+Open [Kim Ryan’s profile](index.html#chef/kimberly-ann-ryan) to see the Northport dinners under **Past appearances**. Six profiles now show historical listings with dates, venues and sources. These entries stay out of the live calendar, My Trips and map.
+
+Use [past_events.csv](data/past_events.csv) for selected historical appearances only. Include an exact date, an optional end date, chef IDs separated by `|`, title, location and an HTTPS source. The full date range must precede the directory revision date. Keep existing calendar IDs stable for saved trips. Moving expired calendar rows into this file automatically could break those links.
+
+[Research notes and credits](research/2026-12-31-v032.md) cover all eight profiles, two external photo links and eight new gallery images.

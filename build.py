@@ -198,6 +198,12 @@ def updates(kind, chef_ids, as_of):
                     "Invalid news headline or date")
         else:
             require(row["title"].strip() and row["location"].strip(), "Missing event details")
+            if kind == "past_events":
+                start = date.fromisoformat(row["date"])
+                end = date.fromisoformat(row["end_date"]) if row["end_date"] else start
+                require(start.isoformat() == row["date"] and end.isoformat() == (row["end_date"] or row["date"])
+                        and start <= end < date.fromisoformat(as_of), "Invalid past appearance dates")
+                continue
             ZoneInfo(row["timezone"])
             require(row["destination"].strip() and row["kind"].strip(), "Missing event destination or type")
             if row["start_time"]:
@@ -212,7 +218,7 @@ def updates(kind, chef_ids, as_of):
                     local = datetime.fromisoformat(day + "T" + row["start_time"])
                     instant = local.replace(tzinfo=ZoneInfo(row["timezone"])).astimezone(timezone.utc)
                     row["start_utc"] = instant.strftime("%Y%m%dT%H%M%SZ")
-    if kind == "news":
+    if kind in {"news", "past_events"}:
         return sorted(rows, key=lambda r: r["date"], reverse=True)
     return sorted(rows, key=lambda r: (r["date"] or "9999-12-31", r["start_time"] or "24:00"))
 
@@ -374,7 +380,8 @@ def main():
     attach_awards(chefs, venues, awards, meta["as_of"])
     news = updates("news", ci, meta["as_of"])
     events = updates("events", ci, meta["as_of"])
-    for row in chefs + venues + affiliations + awards + news + events + results + social:
+    past = updates("past_events", ci, meta["as_of"])
+    for row in chefs + venues + affiliations + awards + news + events + past + results + social:
         url = urlparse(row["source"])
         require(url.scheme == "https" and bool(url.netloc), "Invalid source URL")
     date.fromisoformat(meta["as_of"])
@@ -400,7 +407,7 @@ def main():
     attach_guide_notes(venues, affiliations, read("guide_notes"), meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
              portraits=portraits, additional_portraits=additional, photo_pages=pages,
-             destinations=points, news=news, events=events, dining_groups=DINING_GROUPS)
+             destinations=points, news=news, events=events, past_events=past, dining_groups=DINING_GROUPS)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css",

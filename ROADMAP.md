@@ -97,17 +97,23 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Keep Cara Stadler on the monthly watch list for a return to service. Check individual appearances separately.
 - Prioritize first portraits for the 73 chefs with initials. Record the photographer, source and commercial reuse terms for each.
 
-## 18. Chef histories and profile photos · v0.31 preview
+## 18. Chef histories and profile photos · v0.31
 
 - Review the [eight open profiles](research/2026-12-31-v031.md) when fresh evidence appears. Check the Foxwoods press room for Ellie Parker, Traverse City news for Kim Ryan and the OKANAFest lineup for Christina Wilson.
 - Verify Danny Veltri’s role directly from a current branch source if the Salt Life site remains unavailable to the automated check.
 - Seek first portraits for the 73 profiles with initials. Retain the publisher link for Ellie Parker until a photo with commercial reuse rights is available.
 
+## 19. Past appearances · v0.32 preview
+
+- Follow up on the [eight open profiles](research/2026-12-31-v032.md) when the watched sources change. Verify identity before linking Michael Wray to Descanso Junction or Christina Wilson to Avenue.
+- Revisit Salt Life’s chef credits and the next OKANAFest lineup. Keep one-off dinners separate from ongoing restaurant service.
+- Seek commercial reuse permission for first portraits, starting with Holli Ugalde and Dave Levey. Keep their external links until rights are confirmed.
+
 ## Editorial and maintenance checklist
 
 | Cadence | Existing behavior | Recommended follow-up |
 |---|---|---|
-| Weekly | The site hides expired dated events. | Recheck the next 30 days against organizers, including cancellations and sold-out dinners. Verify pop-up leads from social posts before listing them. |
+| Weekly | The calendar hides expired dated events. Profiles can show selected past appearances. | Recheck the next 30 days against organizers, including cancellations and sold-out dinners. Verify pop-up leads from social posts before listing them. |
 | First of each month | [GitHub Actions](.github/workflows/research.yml) is configured for 11:17 UTC. It builds, tests and produces a review report retained for 40 days. | Confirm the run succeeded. Review urgent flags, changed addresses, openings, private dining, appearances and unresolved venues. Record the source and review date for every confirmed change. |
 | Monthly | The builder checks handle format and photo licenses. The browser suite checks generated links. | Check live account identities and external photo pages. Sample Instagram previews, replace stale handles, repair dead sources and prioritize licensed portraits for chefs with initials. |
 | Every 90 days | The review queue flags aging address and affiliation checks. | Confirm the exact branch, chef role, service status and map pin. Archive old affiliations and keep a source for each decision. |
