@@ -1774,13 +1774,15 @@
       ],
       "distinction": "Culinary Cup finalist · Bocuse d’Or gold medalist",
       "source": "https://chefmattpeters.com/",
-      "note": "His Austin lounge Prélude closed. No new permanent venue has been confirmed.",
+      "note": "Prélude in Austin closed. Peters has mentioned plans for a full-service restaurant, but a name and opening date remain unconfirmed.",
       "featured": false,
       "instagram": "chefmattpeters",
       "review": {
-        "source": "https://austin.eater.com/venue/104834/prelude-austin",
+        "source": "https://chefmattpeters.com/matts-story/",
         "reviewed_on": "2026-12-31",
-        "dining_group": "unresolved"
+        "dining_group": "unresolved",
+        "action": "Send a general inquiry",
+        "action_url": "https://chefmattpeters.com/press-inquiries/"
       }
     },
     {
@@ -2159,7 +2161,7 @@
       ],
       "distinction": "Hell’s Kitchen S5 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Veltri founded Flip Flops in New Smyrna Beach. His current role at a specific Salt Life Food Shack location remains unconfirmed.",
+      "note": "Veltri previously led kitchens at Salt Life Food Shack in Florida. Confirm his role with the specific location before planning a visit.",
       "featured": false,
       "results": [
         {
@@ -2170,7 +2172,7 @@
       ],
       "review": {
         "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -2182,7 +2184,7 @@
       ],
       "distinction": "Hell’s Kitchen S6 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Levey previously cooked at Araxi in Whistler. The New Jersey barbecue lead dates to 2024.",
+      "note": "Levey was lead baker at Mara’s in Denville. A 2024 post linked him to Embark Smoked Meats in Boonton, NJ. His current role is unconfirmed.",
       "featured": false,
       "results": [
         {
@@ -2193,7 +2195,7 @@
       ],
       "review": {
         "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -2374,7 +2376,7 @@
       ],
       "distinction": "Hell’s Kitchen S15 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Malone left BLT Steak in Las Vegas. No current public restaurant was confirmed.",
+      "note": "Malone has offered private dining through Three Little Birds Kitchen. Current availability is unconfirmed.",
       "featured": false,
       "results": [
         {
@@ -2384,9 +2386,9 @@
         }
       ],
       "review": {
-        "source": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
+        "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
         "reviewed_on": "2026-12-31",
-        "dining_group": "unresolved"
+        "dining_group": "private"
       }
     },
     {
@@ -2397,7 +2399,7 @@
       ],
       "distinction": "Hell’s Kitchen S16 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Ryan ran Lucky Cook Catering and organized guest dinners in northern Michigan in 2021. Check for a new date before planning a visit.",
+      "note": "Ryan organized guest dinners at Willowbrook Mill in Michigan. The venue has paused new bookings during an ownership change. No new dinner date is confirmed.",
       "featured": false,
       "results": [
         {
@@ -2407,7 +2409,7 @@
         }
       ],
       "review": {
-        "source": "https://glenarborsun.com/kim-ryans-journey-to-hells-kitchen-and-back/",
+        "source": "https://www.willowbrookmill.com/",
         "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
@@ -2420,7 +2422,7 @@
       ],
       "distinction": "Hell’s Kitchen S17 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Tribble cooked at Five Sixty in Dallas before leading Hell’s Kitchen in Las Vegas. Both roles have ended.",
+      "note": "Hell’s Kitchen London announced Tribble for a single guest dinner in October 2026. Her Las Vegas head chef role has ended.",
       "featured": false,
       "results": [
         {
@@ -2430,7 +2432,7 @@
         }
       ],
       "review": {
-        "source": "https://twu.edu/hispanic-heritage-month/featured-stories/michelle-tribble-bas-16culinary-artist--student/",
+        "source": "https://hal.news/news/michelle-tribble-joins-hells-kitchen-london-for-one-night/",
         "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
@@ -9173,6 +9175,41 @@
       "city": "Traverse City",
       "state": "MI",
       "source": "https://www.traverseticker.com/news/tc-chef-to-compete-on-hell-s-kitchen/"
+    },
+    {
+      "id": "carmine-creole",
+      "name": "Carmine’s Creole",
+      "city": "Havertown",
+      "state": "PA",
+      "source": "https://www.inquirer.com/philly/blogs/phillygossip/South-Philly-chef-on-Hells-Kitchen.html"
+    },
+    {
+      "id": "lolita-philly",
+      "name": "Lolita",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.inquirer.com/philly/blogs/phillygossip/South-Philly-chef-on-Hells-Kitchen.html"
+    },
+    {
+      "id": "mercato-philly",
+      "name": "Mercato",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.inquirer.com/philly/blogs/phillygossip/South-Philly-chef-on-Hells-Kitchen.html"
+    },
+    {
+      "id": "standard-la",
+      "name": "The Standard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://tucson.com/news/state-and-regional/eat-with-winning-tv-chef/article_ff6b7284-f157-56bb-8277-89c91864a4f8.html"
+    },
+    {
+      "id": "maras-denville",
+      "name": "Mara’s Café & Bakery",
+      "city": "Denville",
+      "state": "NJ",
+      "source": "https://bestofnj.com/features/food/maras-cafe-bakery-reopens-denville/"
     }
   ],
   "affiliations": [
@@ -11825,6 +11862,56 @@
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "christina-wilson",
+      "venue_id": "carmine-creole",
+      "role": "Kitchen team",
+      "source": "https://www.inquirer.com/philly/blogs/phillygossip/South-Philly-chef-on-Hells-Kitchen.html",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "christina-wilson",
+      "venue_id": "lolita-philly",
+      "role": "Kitchen team",
+      "source": "https://www.inquirer.com/philly/blogs/phillygossip/South-Philly-chef-on-Hells-Kitchen.html",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "christina-wilson",
+      "venue_id": "mercato-philly",
+      "role": "Kitchen team",
+      "source": "https://www.inquirer.com/philly/blogs/phillygossip/South-Philly-chef-on-Hells-Kitchen.html",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "michael-wray",
+      "venue_id": "standard-la",
+      "role": "Executive chef",
+      "source": "https://tucson.com/news/state-and-regional/eat-with-winning-tv-chef/article_ff6b7284-f157-56bb-8277-89c91864a4f8.html",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "dave-levey",
+      "venue_id": "maras-denville",
+      "role": "Lead baker",
+      "source": "https://bestofnj.com/features/food/maras-cafe-bakery-reopens-denville/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
     }
   ],
   "portraits": {
@@ -12844,6 +12931,51 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "title": "Roots Action 2015 Day 1",
       "changes": "Edward Lee at left on a panel with Chandra Ram and Seamus Mullen. Full image resized for display."
+    },
+    "viet": {
+      "url": "https://live.staticflickr.com/5345/9285041468_ae5b5bc762_z.jpg",
+      "source": "https://www.flickr.com/photos/27119975@N00/9285041468/",
+      "credit": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "NFNS chefs at Veggie U DInner",
+      "changes": "Viet Pham at a Veggie U dinner. Full image resized for display."
+    },
+    "jonathon": {
+      "url": "https://live.staticflickr.com/7525/27116453891_ec9fb1939c_z.jpg",
+      "source": "https://www.flickr.com/photos/27119975@N00/27116453891/",
+      "credit": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Fifth Quarter Dinner at Trentina",
+      "changes": "Jonathon Sawyer at a Cleveland Dinner Club event at Trentina. Full image resized for display."
+    },
+    "philip-tessier": {
+      "url": "https://live.staticflickr.com/7406/13219801313_502ff78ff3_z.jpg",
+      "source": "https://www.flickr.com/photos/27119975@N00/13219801313/",
+      "credit": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Bocuse d'Or Dinner",
+      "changes": "Philip Tessier plating a dish at a Team USA fundraiser at the Culinary Vegetable Institute. Full image resized for display."
+    },
+    "david-chang": {
+      "url": "https://live.staticflickr.com/8023/7234660610_77e6a6d224_z.jpg",
+      "source": "https://www.flickr.com/photos/33498942@N04/7234660610/",
+      "credit": "Timothy Krause",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "James Murphy, Aziz Ansari, and David Chang at The Great GoogaMooga Festival",
+      "changes": "David Chang at right with Aziz Ansari and James Murphy at the Great GoogaMooga Festival in Brooklyn. Full image resized for display."
+    },
+    "brooke": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Michael_Voltaggio%2C_Brooke_Williamson_and_Ayesha_Nurdjaja_%28Bobby%27s_Triple_Threat%29_0_14.png/500px-Michael_Voltaggio%2C_Brooke_Williamson_and_Ayesha_Nurdjaja_%28Bobby%27s_Triple_Threat%29_0_14.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Voltaggio,_Brooke_Williamson_and_Ayesha_Nurdjaja_(Bobby%27s_Triple_Threat)_0_14.png",
+      "title": "Michael Voltaggio, Brooke Williamson and Ayesha Nurdjaja (Bobby's Triple Threat) 0 14.png",
+      "credit": "Sidewalks Entertainment",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Brooke Williamson at left with Michael Voltaggio and Ayesha Nurdjaja in a 2026 interview. Full video frame resized for display."
     }
   },
   "photo_pages": {

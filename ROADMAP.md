@@ -61,11 +61,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Recheck Foxwoods’ kitchen team and the Florida locations of Salt Life Food Shack. Revisit member clubs and event contacts before promoting any kitchen to a public listing.
 - Prioritize the 74 chefs still represented by initials when looking for commercially reusable portraits. Revisit incomplete Wikimedia searches and check publisher credits and licenses.
 
-## 12. Las Vegas and Los Angeles · v0.25 preview
+## 12. Las Vegas and Los Angeles · v0.25
 
 - [Review the two new guides](research/2026-12-31-v025.md) and their 18 restaurant tips. Look for confirmed Las Vegas appearances and individual dates for the Malibu festival.
 - Follow up on 13 unresolved chefs and check for a direct private dining inquiry page for Ja’Nel Witt.
 - Check menu changes and redirects in the monthly report. Confirm any change in service with the restaurant before editing a guide.
+
+## 13. Chef follow-up · v0.26 preview
+
+- Use the [latest review](research/2026-12-31-v026.md) to follow up on the 12 pending chefs. Look for a current booking channel for Three Little Birds Kitchen and the name of Matt Peters’s new project.
+- Review **Check chef mention** items in the monthly report. Confirm dates directly with the host before listing a guest appearance.
+- Seek first portraits for 74 chefs with initials. Keep the original credits, license links and any required notices.
 
 ## Editorial and maintenance checklist
 

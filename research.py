@@ -41,7 +41,8 @@ CHANGE = re.compile(r"\b(open(s|ing|ed)?|debuts?|clos(es|ing|ed)|new restaurant|
                     r"depart(s|ure)|return(s|ing)|expan(ds|sion)|takes over|moves?)\b", re.I)
 APPEARANCE = re.compile(r"\b(pop[- ]?ups?|guest chef|chef takeover|collaboration dinner|"
                         r"one[- ]night[- ]only|cooking class|food (and |& )?wine festival)\b", re.I)
-CHALLENGE = re.compile(r"just a moment\.\.\.|verify (that )?you are human|access denied|checking your browser", re.I)
+CHALLENGE = re.compile(r"just a moment\.\.\.|verify (that )?you are (?:a )?human|access denied|checking your browser|"
+                       r"performing security verification", re.I)
 
 
 def normalize(value):
@@ -181,6 +182,7 @@ class Review:
         self.branches = {(normalize(v["name"]), normalize(v["city"])) for v in self.venues.values()}
         self.cities = {normalize(v["city"]) for v in self.venues.values()}
         self.source_venues = defaultdict(set)
+        self.chef_watches = defaultdict(dict)
         self.feeds = {url: city for city, url in FEEDS.items()}
         self.booking_pages = set()
         self.events = defaultdict(list)
@@ -250,6 +252,22 @@ class Review:
                 if review:
                     detail += f' Reviewed {review["reviewed_on"]} · {chef["note"]}'
                 self.flag(3, kind, chef["name"], detail, (review or chef)["source"])
+        # Host pages are research leads only. A chef mention never establishes a role.
+        for row in read("chef_watch"):
+            key, url = row["chef_id"], row["source"]
+            if key not in self.chefs or not web_url(url):
+                raise ValueError("Invalid chef watch: " + key)
+            if reviews.get(key, {}).get("dining_group") != "unresolved":
+                continue
+            name = self.chefs[key]["name"]
+            names = {normalize(name)}
+            alternate = row["alternate_name"].strip()
+            if alternate:
+                if len(normalize(alternate).split()) < 2:
+                    raise ValueError("Expected a full alternate name for " + key)
+                names.add(normalize(alternate))
+            self.chef_watches[url][key] = names
+            self.sources[url].add(name)
         for url, events in self.events.items():
             self.sources[url].update(event["title"] for event in events)
         for url, area in self.feeds.items():
@@ -339,6 +357,16 @@ class Review:
                 text = page.text
                 if CHALLENGE.search(text[:200]) or len(text) < 35:
                     raise ValueError("No readable page or access challenge")
+                if url in self.chef_watches:
+                    words = " " + normalize(text) + " "
+                    for key, names in self.chef_watches[url].items():
+                        if any(f" {name} " in words for name in names):
+                            self.flag(2, "Check chef mention", self.chefs[key]["name"],
+                                      "Verify the role, dates and dining access with the host.", url)
+                    # Keep watch-only pages out of restaurant discovery and closure checks.
+                    if url not in self.source_venues and url not in self.events and url not in self.booking_pages:
+                        self.reached += 1
+                        return
                 if url in self.booking_pages and re.search(
                         r"not available on opentable|no longer (?:takes?|accepts?|accepting) reservations|"
                         r"not currently accepting (?:online )?reservations", text, re.I):
