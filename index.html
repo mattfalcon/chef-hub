@@ -22,6 +22,7 @@ body.on-profile .hero{display:none}
 .monogram img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .monogram.full-frame,.profile-portrait.full-frame img{border-radius:0}
 .monogram.full-frame img{object-fit:contain;background:var(--paper);transform:none}
+.monogram[data-portrait="hung"] img,.profile-portrait img[alt="Hung Huynh"]{filter:brightness(1.55)}
 .chip.runner{background:#e2e8eb;color:#344b5b}
 .chip.dining-group{background:#e1ecdf;color:#254d39}
 button.dining-group{font-family:inherit;cursor:pointer;border:0;text-decoration:underline;text-underline-offset:2px}
@@ -67,7 +68,8 @@ body:has(.post-preview[open]){overflow:hidden}
 .profile-actions button:hover{box-shadow:0 0 0 1px var(--green)}
 .profile-hero>div{min-width:0}
 .photo-nav{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:8px;font-size:12px}
-.photo-nav button{font:inherit;font-weight:650;color:var(--green);padding:6px 10px;background:var(--paper);border:1px solid var(--line);border-radius:6px;cursor:pointer}
+.photo-nav button{font:20px/1 system-ui;color:var(--green);width:44px;height:44px;background:var(--paper);border:1px solid var(--line);border-radius:50%;cursor:pointer}
+.photo-nav span{font-variant-numeric:tabular-nums;text-align:center}
 .photo-nav button:hover{border-color:currentColor}
 .photo-bio{display:inline-block;margin-top:8px;font-size:13px}
 .chef-event{display:grid;gap:5px;line-height:1.4}
@@ -729,7 +731,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.26</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.27</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -2660,13 +2662,13 @@ THIS SOFTWARE.
       ],
       "distinction": "Culinary Cup finalist · Bocuse d’Or gold medalist",
       "source": "https://chefmattpeters.com/",
-      "note": "Prélude in Austin closed. Peters has mentioned plans for a full-service restaurant, but a name and opening date remain unconfirmed.",
+      "note": "Matt Peters coaches Team USA for the 2027 Bocuse d’Or final in Lyon. His Austin lounge Prélude closed. A new restaurant opening remains unconfirmed.",
       "featured": false,
       "instagram": "chefmattpeters",
       "review": {
-        "source": "https://chefmattpeters.com/matts-story/",
+        "source": "https://www.mentorbkb.org/team-usa-2027/",
         "reviewed_on": "2026-12-31",
-        "dining_group": "unresolved",
+        "dining_group": "events",
         "action": "Send a general inquiry",
         "action_url": "https://chefmattpeters.com/press-inquiries/"
       }
@@ -10096,6 +10098,41 @@ THIS SOFTWARE.
       "city": "Denville",
       "state": "NJ",
       "source": "https://bestofnj.com/features/food/maras-cafe-bakery-reopens-denville/"
+    },
+    {
+      "id": "guy-savoy-paris",
+      "name": "Restaurant Guy Savoy",
+      "city": "Paris",
+      "state": "France",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml"
+    },
+    {
+      "id": "trianon-versailles",
+      "name": "Gordon Ramsay au Trianon",
+      "city": "Versailles",
+      "state": "France",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml"
+    },
+    {
+      "id": "gourmet-beijing",
+      "name": "Gourmet Underground",
+      "city": "Beijing",
+      "state": "China",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml"
+    },
+    {
+      "id": "cafe-rouge-berkeley",
+      "name": "Café Rouge",
+      "city": "Berkeley",
+      "state": "CA",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml"
+    },
+    {
+      "id": "striped-bass-philly",
+      "name": "Striped Bass",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml"
     }
   ],
   "affiliations": [
@@ -12798,6 +12835,56 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "guy-savoy-paris",
+      "role": "Kitchen training",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "trianon-versailles",
+      "role": "Kitchen team",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "gourmet-beijing",
+      "role": "Co-founder · private dining club",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "cafe-rouge-berkeley",
+      "role": "Kitchen team",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "cara-stadler",
+      "venue_id": "striped-bass-philly",
+      "role": "Kitchen team",
+      "source": "https://ohms.mocanyc.org/viewer/render.php?cachefile=2016_037_018_1645927946.xml",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
     }
   ],
   "portraits": {
@@ -13411,458 +13498,631 @@ THIS SOFTWARE.
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "title": "CMachamer.jpg",
       "changes": "Christina Machamer in 2009. Cropped on cards. Full image on profile."
+    },
+    "hung": {
+      "url": "https://live.staticflickr.com/3268/2380934133_980747c9de_z.jpg",
+      "source": "https://www.flickr.com/photos/40689227@N00/2380934133/",
+      "credit": "Will (InfoMofo)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Top Chefs!",
+      "changes": "Hung Huynh and Marcel Vigneron with guests. Full group photo, brightened for display under CC BY-SA 2.0.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
-    "marcel": {
-      "url": "https://live.staticflickr.com/7004/6843316465_b32fd9d14c_z.jpg",
-      "source": "https://www.flickr.com/photos/54036389@N04/6843316465/",
-      "title": "DSC_0225",
-      "credit": "Tara Griffith / TEDxSantaMonica",
-      "license": "CC BY-ND 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
-      "changes": "Marcel Vigneron speaking at TEDxSantaMonica. Shown in full.",
-      "full_frame": true
-    },
-    "geoffrey": {
-      "url": "https://live.staticflickr.com/8114/8701573081_12ce244437_z.jpg",
-      "source": "https://www.flickr.com/photos/38102750@N06/8701573081/",
-      "title": "Margaret and Chef Geoffrey Zakarian, Chef Michael Schlow_5933264905_l",
-      "credit": "Breville USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Geoffrey Zakarian, center, with Margaret Zakarian and Michael Schlow. Shown in full.",
-      "full_frame": true
-    },
-    "beverly-kim": {
-      "url": "https://live.staticflickr.com/7715/17511710893_a22323f520.jpg",
-      "source": "https://www.flickr.com/photos/62558987@N07/17511710893/",
-      "title": "Beverly Kim and husband-partner Jon Clark",
-      "credit": "Kurman Communications LLC",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Beverly Kim, left, with Johnny Clark. Shown in full.",
-      "full_frame": true
-    },
-    "kevin": {
-      "url": "https://live.staticflickr.com/4050/4538936884_9a7a71c5f6_z.jpg",
-      "source": "https://www.flickr.com/photos/75921150@N00/4538936884/",
-      "title": "Top Chef Cooking Demo @ JCT",
-      "credit": "AVID Vines",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Kevin Gillespie, left, and Richard Blais giving a cooking demonstration in Atlanta. Shown in full.",
-      "full_frame": true
-    },
-    "rick-bayless": {
-      "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_@_Google_Chicago_03.jpg",
-      "credit": "Ben Collins-Sussman",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rick_Bayless_%40_Google_Chicago_03.jpg/500px-Rick_Bayless_%40_Google_Chicago_03.jpg",
-      "title": "Rick Bayless @ Google Chicago 03.jpg",
-      "changes": "Resized for display."
-    },
-    "rock-harper": {
-      "url": "https://live.staticflickr.com/7162/6477238595_900f916ac1_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/6477238595/",
-      "credit": "DC Central Kitchen",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "chefrock1282011-2",
-      "changes": "Resized for display."
-    },
-    "floyd-cardoz": {
-      "url": "https://live.staticflickr.com/7296/8735339579_3fab0cce4a_z.jpg",
-      "source": "https://www.flickr.com/photos/38102750@N06/8735339579/",
-      "credit": "Breville USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chef Floyd Cardoz",
-      "changes": "Resized for display."
-    },
-    "brian-malarkey": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/USMC-110114-M-0807P-033.jpg/500px-USMC-110114-M-0807P-033.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:USMC-110114-M-0807P-033.jpg",
-      "title": "USMC-110114-M-0807P-033.jpg",
-      "credit": "Cpl. Steven H. Posy, U.S. Marine Corps",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "changes": "Malarkey explains his technique to the audience at Miramar. Full image resized for display.",
-      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
-    },
-    "kristen": {
-      "url": "https://live.staticflickr.com/65535/52310028416_ec8ed99760_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/52310028416/",
-      "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Capital Food Fight 2022",
-      "changes": "Kristen Kish on the right with Maneet Chauhan. Full image resized for display."
-    },
-    "maneet": {
-      "url": "https://live.staticflickr.com/65535/52310027301_34f0372d2b_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/52310027301/",
-      "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Capital Food Fight 2022",
-      "changes": "Maneet Chauhan during a Capital Food Fight interview. Full image resized for display."
-    },
-    "stephanie": {
-      "url": "https://live.staticflickr.com/1688/24371427399_9f45f0b7b2_z.jpg",
-      "source": "https://www.flickr.com/photos/63311602@N08/24371427399/",
-      "credit": "Lou Stejskal",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Stephanie Izard",
-      "changes": "Stephanie Izard at a Duck Duck Goat preview dinner. Full image resized for display."
-    },
-    "carla": {
-      "url": "https://live.staticflickr.com/4141/4889126074_c389c1dcf5_z.jpg",
-      "source": "https://www.flickr.com/photos/52613848@N05/4889126074/",
-      "credit": "ImaginePhotographyDC",
-      "license": "CC BY-ND 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
-      "title": "_KEA7963",
-      "changes": "Carla Hall. Full image resized for display.",
-      "full_frame": true
-    },
-    "fabio": {
-      "url": "https://live.staticflickr.com/2615/3760314530_5464c2222d_z.jpg",
-      "source": "https://www.flickr.com/photos/87965047@N00/3760314530/",
-      "credit": "Derek Wolfgram",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "P7260028",
-      "changes": "Fabio Viviani with the microphone alongside Jamie Lauren. Full image resized for display."
-    },
-    "richard": {
-      "url": "https://live.staticflickr.com/2216/2493362189_80d0274b16_z.jpg",
-      "source": "https://www.flickr.com/photos/33001084@N00/2493362189/",
-      "credit": "savoryexposure",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "in the kitchen w/ Blais",
-      "changes": "Richard Blais on the right. Full image resized for display."
-    },
-    "eric-ripert": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/ValentiRippert.jpg/500px-ValentiRippert.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:ValentiRippert.jpg",
-      "credit": "PVSBond",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "title": "ValentiRippert.jpg",
-      "changes": "Eric Ripert with Tom Valenti in New York in 2015. Full image resized for display."
-    },
-    "nini": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22%2C_Union_Square_Greenmarket%2C_2024-09-07%2C_Manhattan%2C_New_York.jpg/500px-American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22%2C_Union_Square_Greenmarket%2C_2024-09-07%2C_Manhattan%2C_New_York.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22,_Union_Square_Greenmarket,_2024-09-07,_Manhattan,_New_York.jpg",
-      "credit": "Deans Charbal",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "title": "American chef Nini Nguyen at her book signing \"Dac Biet\", Union Square Greenmarket, 2024-09-07, Manhattan, New York.jpg",
-      "changes": "Nguyen at a New York book signing in September 2024. Full image resized for display."
-    },
-    "christina-wilson": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/CWilson.jpg/500px-CWilson.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:CWilson.jpg",
-      "credit": "ColoradotoLA",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "title": "CWilson.jpg",
-      "changes": "Christina Wilson at the 2017 relaunch of Plane Food at Heathrow. Full image resized for display."
-    },
-    "cat": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cat_Cora_with_Navy.jpg/500px-Cat_Cora_with_Navy.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Cat_Cora_with_Navy.jpg",
-      "credit": "Mass Communication Specialist 1st Class Toiete Jackson, U.S. Navy",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "title": "Cat Cora with Navy.jpg",
-      "changes": "Cat Cora at a Navy culinary competition in Mayport, Florida, in 2007. Full image resized for display.",
-      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
-    },
-    "karen": {
-      "url": "https://live.staticflickr.com/65535/55649670862_1d03cb259f_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/55649670862/",
-      "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2304841721",
-      "changes": "Karen Akunowicz on the right with Tiffany Derry at Capital Food Fight 2026. Full image resized for display."
-    },
-    "tiffany-derry": {
-      "url": "https://live.staticflickr.com/65535/55649670607_162fce7cc9_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/55649670607/",
-      "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2304850022",
-      "changes": "Tiffany Derry on the right with Spike Mendelsohn at Capital Food Fight 2026. Full image resized for display."
-    },
-    "amanda": {
-      "url": "https://live.staticflickr.com/65535/54919464653_c524b69061_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/54919464653/",
-      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2245413968",
-      "changes": "Amanda Freitag on the left with Tommy McFly at Capital Food Fight 2025. Full image resized for display."
-    },
-    "rocco": {
-      "url": "https://live.staticflickr.com/65535/54919555025_b02df44b96_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/54919555025/",
-      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2245413228",
-      "changes": "Rocco DiSpirito on the left with Eric Adjepong at Capital Food Fight 2025. Full image resized for display."
-    },
-    "eric": {
-      "url": "https://live.staticflickr.com/65535/54919501239_50e01fdef1_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/54919501239/",
-      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2245414093",
-      "changes": "Eric Adjepong on the left at Capital Food Fight 2025. Full image resized for display."
-    },
-    "elizabeth": {
-      "url": "https://live.staticflickr.com/2522/3820792720_79f74cd053_z.jpg",
-      "source": "https://www.flickr.com/photos/41120469@N04/3820792720/",
-      "credit": "Rick Camargo Photography / SF Chefs",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Out in Fog Hosts",
-      "changes": "Elizabeth Falkner on the far left at an SF Chefs event. Full image resized for display."
-    },
-    "jet": {
-      "url": "https://live.staticflickr.com/6189/6118136765_a6170f9825_z.jpg",
-      "source": "https://www.flickr.com/photos/42757699@N04/6118136765/",
-      "credit": "Emily Rifkin for Neon Tommy",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Street Eats, September 4",
-      "changes": "Jet Tila, second from left, on a panel about Los Angeles food culture. Full image resized for display."
-    },
-    "marcus": {
-      "url": "https://live.staticflickr.com/4130/4949228462_cc805666b1_z.jpg",
-      "source": "https://www.flickr.com/photos/43321797@N06/4949228462/",
-      "credit": "Sodexo USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chefs Move to Schools",
-      "changes": "Marcus Samuelsson on the right with Jackie Craig. Full image resized for display."
-    },
-    "dominique": {
-      "url": "https://live.staticflickr.com/2893/10397617783_e10067d0b1_z.jpg",
-      "source": "https://www.flickr.com/photos/89060048@N03/10397617783/",
-      "credit": "City Foodsters",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chef Dominique Crenn inside the kitchen",
-      "changes": "Dominique Crenn on the left in the kitchen at Atelier Crenn in 2013. Full image resized for display."
-    },
-    "morimoto": {
-      "url": "https://live.staticflickr.com/21/35908787_e146fba692_z.jpg",
-      "source": "https://www.flickr.com/photos/87605170@N00/35908787/",
-      "credit": "Kyle T.",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Morimoto!",
-      "changes": "Morimoto preparing dinner at the counter. Full image resized for display."
-    },
-    "gordon": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gordon_Ramsay_Allan_Warren.jpg/500px-Gordon_Ramsay_Allan_Warren.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_Allan_Warren.jpg",
-      "credit": "Allan Warren",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "title": "Gordon Ramsay Allan Warren.jpg",
-      "changes": "Gordon Ramsay in London. Full image resized for display."
-    },
-    "grant": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alinea_-_Grant_Achatz.jpg/500px-Alinea_-_Grant_Achatz.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Alinea_-_Grant_Achatz.jpg",
-      "credit": "star5112",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Alinea - Grant Achatz.jpg",
-      "changes": "Grant Achatz preparing dessert at Alinea. Full image resized for display."
-    },
-    "bobby": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg/500px-Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
-      "credit": "Brooksbetz",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "title": "Bobby Flay and Owner Maria Kallas Broad Street Diner.jpg",
-      "changes": "Bobby Flay with Maria Kallas at Broad Street Diner. Full image resized for display."
-    },
-    "nancy": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nancy_Silverton_2019.jpg/500px-Nancy_Silverton_2019.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_2019.jpg",
-      "credit": "US Embassy",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "title": "Nancy Silverton 2019.jpg",
-      "changes": "Nancy Silverton at St Mary’s College in 2019. Full image resized for display."
-    },
-    "susan": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg/500px-Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
-      "credit": "Kristin Yinger / Neon Tommy",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Susan Feniger giving a cooking demo on the Cooking Stage.jpg",
-      "changes": "Susan Feniger cooking at the 2013 Los Angeles Times Festival of Books. Full image resized for display."
-    },
-    "daniel": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Daniel_Boulud-ed.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Boulud-ed.jpg",
-      "credit": "winestem",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Daniel Boulud-ed.jpg",
-      "changes": "Daniel Boulud. Full image resized for display."
-    },
-    "emeril": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Emeril_Lagasse_in_2010.jpg/500px-Emeril_Lagasse_in_2010.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_in_2010.jpg",
-      "credit": "Staff Sgt. Stephen J. Otero, U.S. Air Force",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "title": "Emeril Lagasse in 2010.jpg",
-      "changes": "Emeril Lagasse giving a demonstration in 2010. Full image resized for display.",
-      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
-    },
-    "curtis": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CurtisStone.jpg/500px-CurtisStone.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:CurtisStone.jpg",
-      "credit": "Joseph Trotz from Atlanta, GA, United States",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "CurtisStone.jpg",
-      "changes": "Curtis Stone at the Indian Market in Santa Fe in 2007. Full image resized for display."
-    },
-    "michael": {
-      "url": "https://live.staticflickr.com/3715/9720193198_0d0b4d2fd9_z.jpg",
-      "source": "https://www.flickr.com/photos/38102750@N06/9720193198/",
-      "credit": "Breville USA / Share Our Strength",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Breville's Adele Schober with Chef Michael Voltaggio",
-      "changes": "Michael Voltaggio on the right with Adele Schober. Full image resized for display."
-    },
-    "bryan": {
-      "url": "https://live.staticflickr.com/7062/6964636321_9816980bf0_z.jpg",
-      "source": "https://www.flickr.com/photos/59832207@N04/6964636321/",
-      "credit": "DrivingtheNortheast",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Bloggers with BVoltaggio",
-      "changes": "Bryan Voltaggio in the center with food bloggers at Lunchbox. Full image resized for display."
-    },
-    "thomas": {
-      "url": "https://live.staticflickr.com/2713/4202807846_f23d05cba4_z.jpg",
-      "source": "https://www.flickr.com/photos/58819758@N00/4202807846/",
-      "credit": "Arnold Gatilao",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chef Keller bids us Farewell",
-      "changes": "Thomas Keller in the kitchen. Full image resized for display."
-    },
-    "michael-mina": {
-      "url": "https://live.staticflickr.com/6151/6147267324_81f50cb02a_z.jpg",
-      "source": "https://www.flickr.com/photos/51005181@N05/6147267324/",
-      "credit": "Drew Altizer / Financial Times",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "John Ridding, Financial Times, The Honorable Willie L. Brown, Jr.,  Jim Clerkin, Moët Hennessy USA, and Chef Michael Mina",
-      "changes": "Michael Mina at far right with guests. Full image resized for display."
-    },
-    "chris-cosentino": {
-      "url": "https://live.staticflickr.com/3482/3820858190_6a9f2d542b_z.jpg",
-      "source": "https://www.flickr.com/photos/41120469@N04/3820858190/",
-      "credit": "SF Chefs",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Chris Cosentino and Jamie Lauren",
-      "changes": "Chris Cosentino on the left, cooking with Jamie Lauren. Full image resized for display."
-    },
-    "scott": {
-      "url": "https://live.staticflickr.com/4107/5030039739_60bc9e7e2d_z.jpg",
-      "source": "https://www.flickr.com/photos/49869980@N07/5030039739/",
-      "credit": "The Cosmopolitan of Las Vegas",
-      "license": "CC BY-ND 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
-      "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
-      "changes": "Scott Conant on the left with Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
-    },
-    "symon": {
-      "url": "https://live.staticflickr.com/2834/9482019533_3e86873d3a_z.jpg",
-      "source": "https://www.flickr.com/photos/27119975@N00/9482019533/",
-      "credit": "Edsel Little",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Autism Speaks Chef Gala 2013",
-      "changes": "Michael Symon at right at the 2013 Autism Speaks Chef Gala. Full image resized for display."
-    },
-    "edward": {
-      "url": "https://live.staticflickr.com/573/21660521331_157f60423d_z.jpg",
-      "source": "https://www.flickr.com/photos/27119975@N00/21660521331/",
-      "credit": "Edsel Little",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Roots Action 2015 Day 1",
-      "changes": "Edward Lee at left on a panel with Chandra Ram and Seamus Mullen. Full image resized for display."
-    },
-    "viet": {
-      "url": "https://live.staticflickr.com/5345/9285041468_ae5b5bc762_z.jpg",
-      "source": "https://www.flickr.com/photos/27119975@N00/9285041468/",
-      "credit": "Edsel Little",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "NFNS chefs at Veggie U DInner",
-      "changes": "Viet Pham at a Veggie U dinner. Full image resized for display."
-    },
-    "jonathon": {
-      "url": "https://live.staticflickr.com/7525/27116453891_ec9fb1939c_z.jpg",
-      "source": "https://www.flickr.com/photos/27119975@N00/27116453891/",
-      "credit": "Edsel Little",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Fifth Quarter Dinner at Trentina",
-      "changes": "Jonathon Sawyer at a Cleveland Dinner Club event at Trentina. Full image resized for display."
-    },
-    "philip-tessier": {
-      "url": "https://live.staticflickr.com/7406/13219801313_502ff78ff3_z.jpg",
-      "source": "https://www.flickr.com/photos/27119975@N00/13219801313/",
-      "credit": "Edsel Little",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Bocuse d'Or Dinner",
-      "changes": "Philip Tessier plating a dish at a Team USA fundraiser at the Culinary Vegetable Institute. Full image resized for display."
-    },
-    "david-chang": {
-      "url": "https://live.staticflickr.com/8023/7234660610_77e6a6d224_z.jpg",
-      "source": "https://www.flickr.com/photos/33498942@N04/7234660610/",
-      "credit": "Timothy Krause",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "James Murphy, Aziz Ansari, and David Chang at The Great GoogaMooga Festival",
-      "changes": "David Chang at right with Aziz Ansari and James Murphy at the Great GoogaMooga Festival in Brooklyn. Full image resized for display."
-    },
-    "brooke": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Michael_Voltaggio%2C_Brooke_Williamson_and_Ayesha_Nurdjaja_%28Bobby%27s_Triple_Threat%29_0_14.png/500px-Michael_Voltaggio%2C_Brooke_Williamson_and_Ayesha_Nurdjaja_%28Bobby%27s_Triple_Threat%29_0_14.png",
-      "source": "https://commons.wikimedia.org/wiki/File:Michael_Voltaggio,_Brooke_Williamson_and_Ayesha_Nurdjaja_(Bobby%27s_Triple_Threat)_0_14.png",
-      "title": "Michael Voltaggio, Brooke Williamson and Ayesha Nurdjaja (Bobby's Triple Threat) 0 14.png",
-      "credit": "Sidewalks Entertainment",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "changes": "Brooke Williamson at left with Michael Voltaggio and Ayesha Nurdjaja in a 2026 interview. Full video frame resized for display."
-    }
+    "marcel": [
+      {
+        "url": "https://live.staticflickr.com/7004/6843316465_b32fd9d14c_z.jpg",
+        "source": "https://www.flickr.com/photos/54036389@N04/6843316465/",
+        "title": "DSC_0225",
+        "credit": "Tara Griffith / TEDxSantaMonica",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "changes": "Marcel Vigneron speaking at TEDxSantaMonica. Shown in full.",
+        "full_frame": true
+      }
+    ],
+    "geoffrey": [
+      {
+        "url": "https://live.staticflickr.com/8114/8701573081_12ce244437_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8701573081/",
+        "title": "Margaret and Chef Geoffrey Zakarian, Chef Michael Schlow_5933264905_l",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "Geoffrey Zakarian, center, with Margaret Zakarian and Michael Schlow. Shown in full.",
+        "full_frame": true
+      }
+    ],
+    "beverly-kim": [
+      {
+        "url": "https://live.staticflickr.com/7715/17511710893_a22323f520.jpg",
+        "source": "https://www.flickr.com/photos/62558987@N07/17511710893/",
+        "title": "Beverly Kim and husband-partner Jon Clark",
+        "credit": "Kurman Communications LLC",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "Beverly Kim, left, with Johnny Clark. Shown in full.",
+        "full_frame": true
+      }
+    ],
+    "kevin": [
+      {
+        "url": "https://live.staticflickr.com/4050/4538936884_9a7a71c5f6_z.jpg",
+        "source": "https://www.flickr.com/photos/75921150@N00/4538936884/",
+        "title": "Top Chef Cooking Demo @ JCT",
+        "credit": "AVID Vines",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "Kevin Gillespie, left, and Richard Blais giving a cooking demonstration in Atlanta. Shown in full.",
+        "full_frame": true
+      }
+    ],
+    "rick-bayless": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Rick_Bayless_@_Google_Chicago_03.jpg",
+        "credit": "Ben Collins-Sussman",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rick_Bayless_%40_Google_Chicago_03.jpg/500px-Rick_Bayless_%40_Google_Chicago_03.jpg",
+        "title": "Rick Bayless @ Google Chicago 03.jpg",
+        "changes": "Resized for display."
+      }
+    ],
+    "rock-harper": [
+      {
+        "url": "https://live.staticflickr.com/7162/6477238595_900f916ac1_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/6477238595/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "chefrock1282011-2",
+        "changes": "Resized for display."
+      }
+    ],
+    "floyd-cardoz": [
+      {
+        "url": "https://live.staticflickr.com/7296/8735339579_3fab0cce4a_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8735339579/",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Floyd Cardoz",
+        "changes": "Resized for display."
+      }
+    ],
+    "brian-malarkey": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/USMC-110114-M-0807P-033.jpg/500px-USMC-110114-M-0807P-033.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:USMC-110114-M-0807P-033.jpg",
+        "title": "USMC-110114-M-0807P-033.jpg",
+        "credit": "Cpl. Steven H. Posy, U.S. Marine Corps",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "changes": "Malarkey explains his technique to the audience at Miramar. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      }
+    ],
+    "kristen": [
+      {
+        "url": "https://live.staticflickr.com/65535/52310028416_ec8ed99760_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/52310028416/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Capital Food Fight 2022",
+        "changes": "Kristen Kish on the right with Maneet Chauhan. Full image resized for display."
+      }
+    ],
+    "maneet": [
+      {
+        "url": "https://live.staticflickr.com/65535/52310027301_34f0372d2b_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/52310027301/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Capital Food Fight 2022",
+        "changes": "Maneet Chauhan during a Capital Food Fight interview. Full image resized for display."
+      }
+    ],
+    "stephanie": [
+      {
+        "url": "https://live.staticflickr.com/1688/24371427399_9f45f0b7b2_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/24371427399/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Stephanie Izard",
+        "changes": "Stephanie Izard at a Duck Duck Goat preview dinner. Full image resized for display."
+      }
+    ],
+    "carla": [
+      {
+        "url": "https://live.staticflickr.com/4141/4889126074_c389c1dcf5_z.jpg",
+        "source": "https://www.flickr.com/photos/52613848@N05/4889126074/",
+        "credit": "ImaginePhotographyDC",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "_KEA7963",
+        "changes": "Carla Hall. Full image resized for display.",
+        "full_frame": true
+      }
+    ],
+    "fabio": [
+      {
+        "url": "https://live.staticflickr.com/2615/3760314530_5464c2222d_z.jpg",
+        "source": "https://www.flickr.com/photos/87965047@N00/3760314530/",
+        "credit": "Derek Wolfgram",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "P7260028",
+        "changes": "Fabio Viviani with the microphone alongside Jamie Lauren. Full image resized for display."
+      }
+    ],
+    "richard": [
+      {
+        "url": "https://live.staticflickr.com/2216/2493362189_80d0274b16_z.jpg",
+        "source": "https://www.flickr.com/photos/33001084@N00/2493362189/",
+        "credit": "savoryexposure",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "in the kitchen w/ Blais",
+        "changes": "Richard Blais on the right. Full image resized for display."
+      }
+    ],
+    "eric-ripert": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/ValentiRippert.jpg/500px-ValentiRippert.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:ValentiRippert.jpg",
+        "credit": "PVSBond",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "ValentiRippert.jpg",
+        "changes": "Eric Ripert with Tom Valenti in New York in 2015. Full image resized for display."
+      }
+    ],
+    "nini": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22%2C_Union_Square_Greenmarket%2C_2024-09-07%2C_Manhattan%2C_New_York.jpg/500px-American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22%2C_Union_Square_Greenmarket%2C_2024-09-07%2C_Manhattan%2C_New_York.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:American_chef_Nini_Nguyen_at_her_book_signing_%22Dac_Biet%22,_Union_Square_Greenmarket,_2024-09-07,_Manhattan,_New_York.jpg",
+        "credit": "Deans Charbal",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "American chef Nini Nguyen at her book signing \"Dac Biet\", Union Square Greenmarket, 2024-09-07, Manhattan, New York.jpg",
+        "changes": "Nguyen at a New York book signing in September 2024. Full image resized for display."
+      }
+    ],
+    "christina-wilson": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/CWilson.jpg/500px-CWilson.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CWilson.jpg",
+        "credit": "ColoradotoLA",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "CWilson.jpg",
+        "changes": "Christina Wilson at the 2017 relaunch of Plane Food at Heathrow. Full image resized for display."
+      }
+    ],
+    "cat": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cat_Cora_with_Navy.jpg/500px-Cat_Cora_with_Navy.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cat_Cora_with_Navy.jpg",
+        "credit": "Mass Communication Specialist 1st Class Toiete Jackson, U.S. Navy",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "Cat Cora with Navy.jpg",
+        "changes": "Cat Cora at a Navy culinary competition in Mayport, Florida, in 2007. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      }
+    ],
+    "karen": [
+      {
+        "url": "https://live.staticflickr.com/65535/55649670862_1d03cb259f_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55649670862/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304841721",
+        "changes": "Karen Akunowicz on the right with Tiffany Derry at Capital Food Fight 2026. Full image resized for display."
+      }
+    ],
+    "tiffany-derry": [
+      {
+        "url": "https://live.staticflickr.com/65535/55649670607_162fce7cc9_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55649670607/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304850022",
+        "changes": "Tiffany Derry on the right with Spike Mendelsohn at Capital Food Fight 2026. Full image resized for display."
+      }
+    ],
+    "amanda": [
+      {
+        "url": "https://live.staticflickr.com/65535/54919464653_c524b69061_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54919464653/",
+        "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2245413968",
+        "changes": "Amanda Freitag on the left with Tommy McFly at Capital Food Fight 2025. Full image resized for display."
+      }
+    ],
+    "rocco": [
+      {
+        "url": "https://live.staticflickr.com/65535/54919555025_b02df44b96_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54919555025/",
+        "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2245413228",
+        "changes": "Rocco DiSpirito on the left with Eric Adjepong at Capital Food Fight 2025. Full image resized for display."
+      }
+    ],
+    "eric": [
+      {
+        "url": "https://live.staticflickr.com/65535/54919501239_50e01fdef1_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54919501239/",
+        "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2245414093",
+        "changes": "Eric Adjepong on the left at Capital Food Fight 2025. Full image resized for display."
+      }
+    ],
+    "elizabeth": [
+      {
+        "url": "https://live.staticflickr.com/2522/3820792720_79f74cd053_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820792720/",
+        "credit": "Rick Camargo Photography / SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Out in Fog Hosts",
+        "changes": "Elizabeth Falkner on the far left at an SF Chefs event. Full image resized for display."
+      }
+    ],
+    "jet": [
+      {
+        "url": "https://live.staticflickr.com/6189/6118136765_a6170f9825_z.jpg",
+        "source": "https://www.flickr.com/photos/42757699@N04/6118136765/",
+        "credit": "Emily Rifkin for Neon Tommy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Street Eats, September 4",
+        "changes": "Jet Tila, second from left, on a panel about Los Angeles food culture. Full image resized for display."
+      }
+    ],
+    "marcus": [
+      {
+        "url": "https://live.staticflickr.com/4130/4949228462_cc805666b1_z.jpg",
+        "source": "https://www.flickr.com/photos/43321797@N06/4949228462/",
+        "credit": "Sodexo USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chefs Move to Schools",
+        "changes": "Marcus Samuelsson on the right with Jackie Craig. Full image resized for display."
+      }
+    ],
+    "dominique": [
+      {
+        "url": "https://live.staticflickr.com/2893/10397617783_e10067d0b1_z.jpg",
+        "source": "https://www.flickr.com/photos/89060048@N03/10397617783/",
+        "credit": "City Foodsters",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Dominique Crenn inside the kitchen",
+        "changes": "Dominique Crenn on the left in the kitchen at Atelier Crenn in 2013. Full image resized for display."
+      }
+    ],
+    "morimoto": [
+      {
+        "url": "https://live.staticflickr.com/21/35908787_e146fba692_z.jpg",
+        "source": "https://www.flickr.com/photos/87605170@N00/35908787/",
+        "credit": "Kyle T.",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Morimoto!",
+        "changes": "Morimoto preparing dinner at the counter. Full image resized for display."
+      }
+    ],
+    "gordon": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gordon_Ramsay_Allan_Warren.jpg/500px-Gordon_Ramsay_Allan_Warren.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_Allan_Warren.jpg",
+        "credit": "Allan Warren",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "title": "Gordon Ramsay Allan Warren.jpg",
+        "changes": "Gordon Ramsay in London. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gordon_Ramsay_arm_wrestling_with_an_US_Army.jpg/500px-Gordon_Ramsay_arm_wrestling_with_an_US_Army.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_arm_wrestling_with_an_US_Army.jpg",
+        "credit": "Jason Miller, Fort Irwin, U.S. Army",
+        "title": "Gordon Ramsay arm wrestling with an US Army.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "changes": "Gordon Ramsay arm wrestling with Staff Sgt. Jimmy Toun at Fort Irwin. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      }
+    ],
+    "grant": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alinea_-_Grant_Achatz.jpg/500px-Alinea_-_Grant_Achatz.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alinea_-_Grant_Achatz.jpg",
+        "credit": "star5112",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Alinea - Grant Achatz.jpg",
+        "changes": "Grant Achatz preparing dessert at Alinea. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Achatz.jpeg/500px-Achatz.jpeg",
+        "source": "https://commons.wikimedia.org/wiki/File:Achatz.jpeg",
+        "credit": "John",
+        "title": "Achatz.jpeg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "changes": "Grant Achatz finishing a dish at the table. Full image resized for display."
+      }
+    ],
+    "bobby": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg/500px-Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
+        "credit": "Brooksbetz",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "Bobby Flay and Owner Maria Kallas Broad Street Diner.jpg",
+        "changes": "Bobby Flay with Maria Kallas at Broad Street Diner. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bobby_Flay_Throwdown_3.jpg/500px-Bobby_Flay_Throwdown_3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_Throwdown_3.jpg",
+        "credit": "Joshua Dickens from Brooklyn",
+        "title": "Bobby Flay Throwdown 3.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "changes": "Bobby Flay at right during a waterfront cook-off. Full image resized for display."
+      }
+    ],
+    "nancy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nancy_Silverton_2019.jpg/500px-Nancy_Silverton_2019.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_2019.jpg",
+        "credit": "US Embassy",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "title": "Nancy Silverton 2019.jpg",
+        "changes": "Nancy Silverton at St Mary’s College in 2019. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nancy_Silverton_at_work_at_Shepherd%2C_Wellington.jpg/500px-Nancy_Silverton_at_work_at_Shepherd%2C_Wellington.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_at_work_at_Shepherd,_Wellington.jpg",
+        "credit": "Siobhan Leachman",
+        "title": "Nancy Silverton at work at Shepherd, Wellington.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Nancy Silverton at work at Shepherd in Wellington, New Zealand, in 2019. Full image resized for display."
+      }
+    ],
+    "susan": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg/500px-Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
+        "credit": "Kristin Yinger / Neon Tommy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Susan Feniger giving a cooking demo on the Cooking Stage.jpg",
+        "changes": "Susan Feniger cooking at the 2013 Los Angeles Times Festival of Books. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Susan_Feniger.jpg/500px-Susan_Feniger.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Susan_Feniger.jpg",
+        "credit": "Anne Fishbein / Bordergrill",
+        "title": "Susan Feniger.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Susan Feniger at SOCALO in Santa Monica. Full image resized for display."
+      }
+    ],
+    "daniel": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Daniel_Boulud-ed.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Daniel_Boulud-ed.jpg",
+        "credit": "winestem",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Daniel Boulud-ed.jpg",
+        "changes": "Daniel Boulud. Full image resized for display."
+      }
+    ],
+    "emeril": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Emeril_Lagasse_in_2010.jpg/500px-Emeril_Lagasse_in_2010.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_in_2010.jpg",
+        "credit": "Staff Sgt. Stephen J. Otero, U.S. Air Force",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "Emeril Lagasse in 2010.jpg",
+        "changes": "Emeril Lagasse giving a demonstration in 2010. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Air_Force_chef_with_celebrity_chef_Emeril_Lagasse.jpg/500px-Air_Force_chef_with_celebrity_chef_Emeril_Lagasse.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Air_Force_chef_with_celebrity_chef_Emeril_Lagasse.jpg",
+        "credit": "Denise Gould, U.S. Air Force",
+        "title": "Air Force chef with celebrity chef Emeril Lagasse.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "changes": "Emeril Lagasse with Staff Sgt. Kevin Casciano at McGuire Air Force Base. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      }
+    ],
+    "curtis": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CurtisStone.jpg/500px-CurtisStone.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CurtisStone.jpg",
+        "credit": "Joseph Trotz from Atlanta, GA, United States",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "CurtisStone.jpg",
+        "changes": "Curtis Stone at the Indian Market in Santa Fe in 2007. Full image resized for display."
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Curtis_Stone_2012.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Curtis_Stone_2012.jpg",
+        "credit": "Jeff Rowley",
+        "title": "Curtis Stone 2012.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "Curtis Stone in 2012. Cropped and color-corrected by Daniel Case before upload. Full image resized for display."
+      }
+    ],
+    "michael": [
+      {
+        "url": "https://live.staticflickr.com/3715/9720193198_0d0b4d2fd9_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/9720193198/",
+        "credit": "Breville USA / Share Our Strength",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Breville's Adele Schober with Chef Michael Voltaggio",
+        "changes": "Michael Voltaggio on the right with Adele Schober. Full image resized for display."
+      }
+    ],
+    "bryan": [
+      {
+        "url": "https://live.staticflickr.com/7062/6964636321_9816980bf0_z.jpg",
+        "source": "https://www.flickr.com/photos/59832207@N04/6964636321/",
+        "credit": "DrivingtheNortheast",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Bloggers with BVoltaggio",
+        "changes": "Bryan Voltaggio in the center with food bloggers at Lunchbox. Full image resized for display."
+      }
+    ],
+    "thomas": [
+      {
+        "url": "https://live.staticflickr.com/2713/4202807846_f23d05cba4_z.jpg",
+        "source": "https://www.flickr.com/photos/58819758@N00/4202807846/",
+        "credit": "Arnold Gatilao",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Keller bids us Farewell",
+        "changes": "Thomas Keller in the kitchen. Full image resized for display."
+      }
+    ],
+    "michael-mina": [
+      {
+        "url": "https://live.staticflickr.com/6151/6147267324_81f50cb02a_z.jpg",
+        "source": "https://www.flickr.com/photos/51005181@N05/6147267324/",
+        "credit": "Drew Altizer / Financial Times",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "John Ridding, Financial Times, The Honorable Willie L. Brown, Jr.,  Jim Clerkin, Moët Hennessy USA, and Chef Michael Mina",
+        "changes": "Michael Mina at far right with guests. Full image resized for display."
+      }
+    ],
+    "chris-cosentino": [
+      {
+        "url": "https://live.staticflickr.com/3482/3820858190_6a9f2d542b_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820858190/",
+        "credit": "SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chris Cosentino and Jamie Lauren",
+        "changes": "Chris Cosentino on the left, cooking with Jamie Lauren. Full image resized for display."
+      }
+    ],
+    "scott": [
+      {
+        "url": "https://live.staticflickr.com/4107/5030039739_60bc9e7e2d_z.jpg",
+        "source": "https://www.flickr.com/photos/49869980@N07/5030039739/",
+        "credit": "The Cosmopolitan of Las Vegas",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
+        "changes": "Scott Conant on the left with Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
+      }
+    ],
+    "symon": [
+      {
+        "url": "https://live.staticflickr.com/2834/9482019533_3e86873d3a_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/9482019533/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Autism Speaks Chef Gala 2013",
+        "changes": "Michael Symon at right at the 2013 Autism Speaks Chef Gala. Full image resized for display."
+      }
+    ],
+    "edward": [
+      {
+        "url": "https://live.staticflickr.com/573/21660521331_157f60423d_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/21660521331/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Roots Action 2015 Day 1",
+        "changes": "Edward Lee at left on a panel with Chandra Ram and Seamus Mullen. Full image resized for display."
+      }
+    ],
+    "viet": [
+      {
+        "url": "https://live.staticflickr.com/5345/9285041468_ae5b5bc762_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/9285041468/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "NFNS chefs at Veggie U DInner",
+        "changes": "Viet Pham at a Veggie U dinner. Full image resized for display."
+      }
+    ],
+    "jonathon": [
+      {
+        "url": "https://live.staticflickr.com/7525/27116453891_ec9fb1939c_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/27116453891/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Fifth Quarter Dinner at Trentina",
+        "changes": "Jonathon Sawyer at a Cleveland Dinner Club event at Trentina. Full image resized for display."
+      }
+    ],
+    "philip-tessier": [
+      {
+        "url": "https://live.staticflickr.com/7406/13219801313_502ff78ff3_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/13219801313/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Bocuse d'Or Dinner",
+        "changes": "Philip Tessier plating a dish at a Team USA fundraiser at the Culinary Vegetable Institute. Full image resized for display."
+      }
+    ],
+    "david-chang": [
+      {
+        "url": "https://live.staticflickr.com/8023/7234660610_77e6a6d224_z.jpg",
+        "source": "https://www.flickr.com/photos/33498942@N04/7234660610/",
+        "credit": "Timothy Krause",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "James Murphy, Aziz Ansari, and David Chang at The Great GoogaMooga Festival",
+        "changes": "David Chang at right with Aziz Ansari and James Murphy at the Great GoogaMooga Festival in Brooklyn. Full image resized for display."
+      }
+    ],
+    "brooke": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Michael_Voltaggio%2C_Brooke_Williamson_and_Ayesha_Nurdjaja_%28Bobby%27s_Triple_Threat%29_0_14.png/500px-Michael_Voltaggio%2C_Brooke_Williamson_and_Ayesha_Nurdjaja_%28Bobby%27s_Triple_Threat%29_0_14.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Michael_Voltaggio,_Brooke_Williamson_and_Ayesha_Nurdjaja_(Bobby%27s_Triple_Threat)_0_14.png",
+        "title": "Michael Voltaggio, Brooke Williamson and Ayesha Nurdjaja (Bobby's Triple Threat) 0 14.png",
+        "credit": "Sidewalks Entertainment",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "changes": "Brooke Williamson at left with Michael Voltaggio and Ayesha Nurdjaja in a 2026 interview. Full video frame resized for display."
+      }
+    ]
   },
   "photo_pages": {
     "melissa": "https://www.bravotv.com/people/melissa-king",
@@ -13912,7 +14172,6 @@ THIS SOFTWARE.
     "carlos": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-9",
     "justin-yu": "https://trexhouston.com/team/",
     "hosea": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hosea%20Rosenberg%20in%20his%20Top%20Chef%20Season",
-    "hung": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hung%20Huynh%20in%20his%20Top%20Chef%20Season",
     "ken": "https://www.starchefs.com/profiles/ken-oringer",
     "meg-bickford": "https://www.starchefs.com/on-the-ground/meg-bickford",
     "ryan-prewitt": "https://www.southernsmoke.org/chef/ryan-prewitt/",
@@ -14498,6 +14757,21 @@ THIS SOFTWARE.
       "start_time": "20:00",
       "access": "21+ · The separate 7 pm cocktail hour sold out at review (Dec 30, 2026)",
       "start_utc": "20270124T010000Z"
+    },
+    {
+      "id": "lyon-bocuse27",
+      "date": "2027-01-24",
+      "chef_ids": [
+        "matt-peters"
+      ],
+      "title": "Bocuse d’Or final with Matt Peters coaching Team USA",
+      "location": "Eurexpo · Sirha Lyon, France · January 24–25",
+      "source": "https://www.mentorbkb.org/team-usa-overview/",
+      "timezone": "Europe/Paris",
+      "destination": "Lyon, France",
+      "kind": "Competition",
+      "start_time": "",
+      "access": "Ticket inquiries through Ment’or"
     },
     {
       "id": "smoke-symposium27",
@@ -15191,15 +15465,17 @@ function cardCredit(p) {
   if (p?.license !== 'GFDL 1.2') return '';
   return `<small class="card-credit">Photo © ${esc(p.credit)} · ${link(p.license_url,p.license)}</small>`;
 }
-function portrait(c, p, initials, second=false) {
+function portrait(c, p, initials, index=0) {
   const fallback = `<div class="placeholder" ${p?'hidden':''} aria-hidden="true">${initials}</div>`;
   if (!p) {
     const page=d.photo_pages[c.id];
     return `<figure class="profile-portrait">${fallback}${page?`<div class="photo-bio">${link(page,'View photo & bio')}</div>`:''}</figure>`;
   }
-  const nav = d.additional_portraits[c.id] ? `<div class="photo-nav">
-    <span aria-live="polite">Photo ${second?2:1} of 2</span>
-    <button type="button" data-switch-photo="${esc(c.id)}" data-next="${second?'first':'second'}">${second?'← Previous':'Next →'}</button>
+  const count=1+(d.additional_portraits[c.id]?.length || 0);
+  const nav = count>1 ? `<div class="photo-nav" data-chef="${esc(c.id)}" data-index="${index}">
+    <button type="button" data-switch-photo="-1" aria-label="Previous photo">←</button>
+    <span aria-live="polite" aria-atomic="true">Photo ${index+1} of ${count}</span>
+    <button type="button" data-switch-photo="1" aria-label="Next photo">→</button>
   </div>` : '';
   const image = `<img src="${esc(p.url)}" alt="${esc(c.name)}" referrerpolicy="no-referrer">`;
   const photo = flickrPhoto(p) ? `<a ${originalPhoto(p)} aria-label="View ${esc(c.name)} photo on Flickr">${image}</a>` : image;
@@ -15721,7 +15997,7 @@ const eventCalendar = (() => {
   const isOpen = () => location.hash === '#events' || location.hash.startsWith('#events?');
   const monthLabel = month => new Date(month+'-01T12:00:00').toLocaleDateString('en-US',
     {month:'long',year:'numeric'});
-  const eventNames = event => event.chef_ids.map(id=>chefs.get(id).name);
+  const eventNames = event => event.chef_ids.flatMap(id=>[chefs.get(id).name,chefAliases[id] || '']);
   let month = '', months = [], flexible = false, previous;
 
   function saveFilters() {
@@ -16827,11 +17103,21 @@ $('profile').addEventListener('error', e => {
 $('profile').addEventListener('click', e => {
   const button=e.target.closest('[data-switch-photo]');
   if(!button) return;
-  const id=button.dataset.switchPhoto, second=button.dataset.next==='second';
-  const photo=second ? d.additional_portraits[id] : d.portraits[id];
+  const nav=button.closest('.photo-nav');
+  const {chef:id,index}=nav.dataset;
+  const gallery=[d.portraits[id],...d.additional_portraits[id]];
+  const next=(Number(index)+Number(button.dataset.switchPhoto)+gallery.length)%gallery.length;
   const figure=button.closest('figure');
-  figure.outerHTML=portrait(chefs.get(id),photo,esc(figure.querySelector('.placeholder').textContent),second);
-  $('profile').querySelector('[data-switch-photo]').focus({preventScroll:true});
+  const holder=document.createElement('template');
+  holder.innerHTML=portrait(chefs.get(id),gallery[next],esc(figure.querySelector('.placeholder').textContent),next);
+  const updated=holder.content.querySelector('figure');
+  // Keep the focused controls and live counter in place while the image loads.
+  figure.className=updated.className;
+  figure.firstElementChild.replaceWith(updated.firstElementChild);
+  figure.querySelector('.placeholder').hidden=true;
+  figure.querySelector('figcaption').replaceWith(updated.querySelector('figcaption'));
+  nav.dataset.index=next;
+  nav.querySelector('span').textContent=updated.querySelector('.photo-nav span').textContent;
 });
 $('profile').addEventListener('click',e=>{const b=e.target.closest('[data-profile-save]');if(!b)return;const id=b.dataset.profileSave;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}showProfile();if(view!=='map'||category==='Saved')render();$('profile').querySelector('[data-profile-save]')?.focus()});
 let returnTo;

@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.26 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.27 (development).
 
 ## Run locally
 
@@ -257,8 +257,14 @@ Open [Las Vegas](index.html#guide/las-vegas) or [Los Angeles](index.html#guide/l
 
 The six city guides have 71 sourced dining tips. Monthly checks now visit the source links in [guide_notes.csv](data/guide_notes.csv) and flag older notes for editorial review. See the [review decisions and photo credits](research/2026-12-31-v025.md) for 13 remaining research leads, nine former roles and eight more profile photographs.
 
-## v0.26 development · Chef research and photos
+## v0.26 · Chef research and photos
 
 [Ariel Malone](index.html#chef/ariel-malone) has a documented private dining business. Availability is unconfirmed. [Matt Peters](index.html#chef/matt-peters) has a general inquiry link. See [the 13 research decisions and five additional photo credits](research/2026-12-31-v026.md).
 
 For a pending chef, add the chef ID and a public HTTPS operator page to [chef_watch.csv](data/chef_watch.csv). Include an alternate full name only when the chef uses one. The monthly report flags a matching name for manual review. Confirm the role and service dates before updating the directory. Monitoring stops when the chef leaves `unresolved`. The watch list stays out of the published directory data.
+
+## v0.27 development · Lyon and profile galleries
+
+Search [the calendar](index.html#events?q=Mathew%20Peters) for Matt Peters or Mathew Peters to find the 2027 Bocuse d’Or final. The competition runs January 24–25 in Lyon. The calendar lists its start date. [Cara Stadler](index.html#chef/cara-stadler) has five more former affiliations. See the [12 research decisions and eight photo credits](research/2026-12-31-v027.md).
+
+Use the previous and next buttons on [Gordon Ramsay’s profile](index.html#chef/gordon) to cycle through three photographs and their credits. In [meta.json](data/meta.json), `additional_portraits` accepts one photo object or an ordered list per chef. The builder checks each photo’s attribution and commercial reuse license, rejects repeated image or source URLs within a gallery and writes the extra photos as lists in `directory.json`.

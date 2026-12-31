@@ -384,6 +384,12 @@ async function checkEvents(page) {
   for (const width of [320,375,600,760,768,1024,1280]) await checkWidth(width);
   const sources = () => entries.locator('.source').evaluateAll(nodes=>nodes.map(n=>n.href));
   assert.deepEqual(await sources(),data.events.filter(e=>e.date.length===10).map(e=>e.source));
+  for(const name of ['Matt Peters','Mathew Peters']){
+    await page.fill('#eventSearch',name);
+    await page.waitForSelector('#agenda [data-trip-add="e-lyon-bocuse27"]');
+    assert.match(await entries.first().innerText(),/coaching Team USA/);
+  }
+  await page.fill('#eventSearch','');
   const puglia = entries.filter({hasText:'Bountiful Puglia'});
   assert.match(await puglia.locator('.event-access').innerText(),/Fully booked/);
   assert.match(await puglia.locator('.source').innerText(),/Organizer details/);
@@ -756,10 +762,11 @@ async function check(page) {
     const bio = page.locator('.photo-bio a');
     assert.deepEqual(await bio.evaluateAll(a => a.map(n => n.getAttribute('href'))),
       data.photo_pages[chef.id] ? [data.photo_pages[chef.id]] : []);
-    if (data.additional_portraits[chef.id]) {
-      await page.click('[data-switch-photo]');
+    const extras=data.additional_portraits[chef.id] || [];
+    for(let i=0;i<extras.length;i++){
+      await page.click('[data-switch-photo="1"]');
       await page.waitForSelector('.profile-portrait .placeholder:visible');
-      assert.match(await page.innerText('.photo-nav'), /Photo 2 of 2/);
+      assert.equal(await page.innerText('.photo-nav span'), 'Photo '+(i+2)+' of '+(1+extras.length));
     }
     await layout();
     const rows = data.affiliations.filter(a => a.chef_id === chef.id);

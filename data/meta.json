@@ -614,6 +614,16 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "title": "CMachamer.jpg",
       "changes": "Christina Machamer in 2009. Cropped on cards. Full image on profile."
+    },
+    "hung": {
+      "url": "https://live.staticflickr.com/3268/2380934133_980747c9de_z.jpg",
+      "source": "https://www.flickr.com/photos/40689227@N00/2380934133/",
+      "credit": "Will (InfoMofo)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Top Chefs!",
+      "changes": "Hung Huynh and Marcel Vigneron with guests. Full group photo, brightened for display under CC BY-SA 2.0.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -876,51 +886,107 @@
       "title": "Morimoto!",
       "changes": "Morimoto preparing dinner at the counter. Full image resized for display."
     },
-    "gordon": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gordon_Ramsay_Allan_Warren.jpg/500px-Gordon_Ramsay_Allan_Warren.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_Allan_Warren.jpg",
-      "credit": "Allan Warren",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "title": "Gordon Ramsay Allan Warren.jpg",
-      "changes": "Gordon Ramsay in London. Full image resized for display."
-    },
-    "grant": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alinea_-_Grant_Achatz.jpg/500px-Alinea_-_Grant_Achatz.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Alinea_-_Grant_Achatz.jpg",
-      "credit": "star5112",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Alinea - Grant Achatz.jpg",
-      "changes": "Grant Achatz preparing dessert at Alinea. Full image resized for display."
-    },
-    "bobby": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg/500px-Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
-      "credit": "Brooksbetz",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "title": "Bobby Flay and Owner Maria Kallas Broad Street Diner.jpg",
-      "changes": "Bobby Flay with Maria Kallas at Broad Street Diner. Full image resized for display."
-    },
-    "nancy": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nancy_Silverton_2019.jpg/500px-Nancy_Silverton_2019.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_2019.jpg",
-      "credit": "US Embassy",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "title": "Nancy Silverton 2019.jpg",
-      "changes": "Nancy Silverton at St Mary’s College in 2019. Full image resized for display."
-    },
-    "susan": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg/500px-Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
-      "credit": "Kristin Yinger / Neon Tommy",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "Susan Feniger giving a cooking demo on the Cooking Stage.jpg",
-      "changes": "Susan Feniger cooking at the 2013 Los Angeles Times Festival of Books. Full image resized for display."
-    },
+    "gordon": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gordon_Ramsay_Allan_Warren.jpg/500px-Gordon_Ramsay_Allan_Warren.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_Allan_Warren.jpg",
+        "credit": "Allan Warren",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "title": "Gordon Ramsay Allan Warren.jpg",
+        "changes": "Gordon Ramsay in London. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gordon_Ramsay_arm_wrestling_with_an_US_Army.jpg/500px-Gordon_Ramsay_arm_wrestling_with_an_US_Army.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_arm_wrestling_with_an_US_Army.jpg",
+        "credit": "Jason Miller, Fort Irwin, U.S. Army",
+        "title": "Gordon Ramsay arm wrestling with an US Army.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "changes": "Gordon Ramsay arm wrestling with Staff Sgt. Jimmy Toun at Fort Irwin. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      }
+    ],
+    "grant": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alinea_-_Grant_Achatz.jpg/500px-Alinea_-_Grant_Achatz.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alinea_-_Grant_Achatz.jpg",
+        "credit": "star5112",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Alinea - Grant Achatz.jpg",
+        "changes": "Grant Achatz preparing dessert at Alinea. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Achatz.jpeg/500px-Achatz.jpeg",
+        "source": "https://commons.wikimedia.org/wiki/File:Achatz.jpeg",
+        "credit": "John",
+        "title": "Achatz.jpeg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "changes": "Grant Achatz finishing a dish at the table. Full image resized for display."
+      }
+    ],
+    "bobby": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg/500px-Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_and_Owner_Maria_Kallas_Broad_Street_Diner.jpg",
+        "credit": "Brooksbetz",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "Bobby Flay and Owner Maria Kallas Broad Street Diner.jpg",
+        "changes": "Bobby Flay with Maria Kallas at Broad Street Diner. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bobby_Flay_Throwdown_3.jpg/500px-Bobby_Flay_Throwdown_3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bobby_Flay_Throwdown_3.jpg",
+        "credit": "Joshua Dickens from Brooklyn",
+        "title": "Bobby Flay Throwdown 3.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "changes": "Bobby Flay at right during a waterfront cook-off. Full image resized for display."
+      }
+    ],
+    "nancy": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nancy_Silverton_2019.jpg/500px-Nancy_Silverton_2019.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_2019.jpg",
+        "credit": "US Embassy",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "title": "Nancy Silverton 2019.jpg",
+        "changes": "Nancy Silverton at St Mary’s College in 2019. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nancy_Silverton_at_work_at_Shepherd%2C_Wellington.jpg/500px-Nancy_Silverton_at_work_at_Shepherd%2C_Wellington.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nancy_Silverton_at_work_at_Shepherd,_Wellington.jpg",
+        "credit": "Siobhan Leachman",
+        "title": "Nancy Silverton at work at Shepherd, Wellington.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Nancy Silverton at work at Shepherd in Wellington, New Zealand, in 2019. Full image resized for display."
+      }
+    ],
+    "susan": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg/500px-Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Susan_Feniger_giving_a_cooking_demo_on_the_Cooking_Stage.jpg",
+        "credit": "Kristin Yinger / Neon Tommy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Susan Feniger giving a cooking demo on the Cooking Stage.jpg",
+        "changes": "Susan Feniger cooking at the 2013 Los Angeles Times Festival of Books. Full image resized for display."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Susan_Feniger.jpg/500px-Susan_Feniger.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Susan_Feniger.jpg",
+        "credit": "Anne Fishbein / Bordergrill",
+        "title": "Susan Feniger.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Susan Feniger at SOCALO in Santa Monica. Full image resized for display."
+      }
+    ],
     "daniel": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Daniel_Boulud-ed.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Daniel_Boulud-ed.jpg",
@@ -930,25 +996,48 @@
       "title": "Daniel Boulud-ed.jpg",
       "changes": "Daniel Boulud. Full image resized for display."
     },
-    "emeril": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Emeril_Lagasse_in_2010.jpg/500px-Emeril_Lagasse_in_2010.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_in_2010.jpg",
-      "credit": "Staff Sgt. Stephen J. Otero, U.S. Air Force",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "title": "Emeril Lagasse in 2010.jpg",
-      "changes": "Emeril Lagasse giving a demonstration in 2010. Full image resized for display.",
-      "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
-    },
-    "curtis": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CurtisStone.jpg/500px-CurtisStone.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:CurtisStone.jpg",
-      "credit": "Joseph Trotz from Atlanta, GA, United States",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "title": "CurtisStone.jpg",
-      "changes": "Curtis Stone at the Indian Market in Santa Fe in 2007. Full image resized for display."
-    },
+    "emeril": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Emeril_Lagasse_in_2010.jpg/500px-Emeril_Lagasse_in_2010.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_in_2010.jpg",
+        "credit": "Staff Sgt. Stephen J. Otero, U.S. Air Force",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "Emeril Lagasse in 2010.jpg",
+        "changes": "Emeril Lagasse giving a demonstration in 2010. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Air_Force_chef_with_celebrity_chef_Emeril_Lagasse.jpg/500px-Air_Force_chef_with_celebrity_chef_Emeril_Lagasse.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Air_Force_chef_with_celebrity_chef_Emeril_Lagasse.jpg",
+        "credit": "Denise Gould, U.S. Air Force",
+        "title": "Air Force chef with celebrity chef Emeril Lagasse.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "changes": "Emeril Lagasse with Staff Sgt. Kevin Casciano at McGuire Air Force Base. Full image resized for display.",
+        "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      }
+    ],
+    "curtis": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CurtisStone.jpg/500px-CurtisStone.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CurtisStone.jpg",
+        "credit": "Joseph Trotz from Atlanta, GA, United States",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "CurtisStone.jpg",
+        "changes": "Curtis Stone at the Indian Market in Santa Fe in 2007. Full image resized for display."
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Curtis_Stone_2012.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Curtis_Stone_2012.jpg",
+        "credit": "Jeff Rowley",
+        "title": "Curtis Stone 2012.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "Curtis Stone in 2012. Cropped and color-corrected by Daniel Case before upload. Full image resized for display."
+      }
+    ],
     "michael": {
       "url": "https://live.staticflickr.com/3715/9720193198_0d0b4d2fd9_z.jpg",
       "source": "https://www.flickr.com/photos/38102750@N06/9720193198/",
@@ -1115,7 +1204,6 @@
     "carlos": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/meet-the-chefs-tournament-of-champions-season-4#item-9",
     "justin-yu": "https://trexhouston.com/team/",
     "hosea": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hosea%20Rosenberg%20in%20his%20Top%20Chef%20Season",
-    "hung": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now#:~:text=Hung%20Huynh%20in%20his%20Top%20Chef%20Season",
     "ken": "https://www.starchefs.com/profiles/ken-oringer",
     "meg-bickford": "https://www.starchefs.com/on-the-ground/meg-bickford",
     "ryan-prewitt": "https://www.southernsmoke.org/chef/ryan-prewitt/",

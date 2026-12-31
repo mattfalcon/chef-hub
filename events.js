@@ -6,7 +6,7 @@ const eventCalendar = (() => {
   const isOpen = () => location.hash === '#events' || location.hash.startsWith('#events?');
   const monthLabel = month => new Date(month+'-01T12:00:00').toLocaleDateString('en-US',
     {month:'long',year:'numeric'});
-  const eventNames = event => event.chef_ids.map(id=>chefs.get(id).name);
+  const eventNames = event => event.chef_ids.flatMap(id=>[chefs.get(id).name,chefAliases[id] || '']);
   let month = '', months = [], flexible = false, previous;
 
   function saveFilters() {

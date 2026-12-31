@@ -38,12 +38,23 @@ def validate_portrait_license(photo):
             "Unapproved commercial reuse license or mismatched URL: " + photo["source"])
 
 def validate_additional_portraits(portraits, additional):
-    for chef_id, photo in additional.items():
+    galleries = {}
+    for chef_id, entries in additional.items():
         primary = portraits.get(chef_id)
         require(primary, "Extra photo needs a primary portrait: " + chef_id)
-        # Two different thumbnail sizes can point back to the same photograph.
-        require(photo["url"] != primary["url"] and photo["source"] != primary["source"],
-                "Duplicate profile photo: " + chef_id)
+        # Support existing single-photo records and ordered lists of additional photos.
+        gallery = entries if isinstance(entries, list) else [entries]
+        require(gallery, "Empty photo gallery: " + chef_id)
+        urls, sources = {primary["url"]}, {primary["source"]}
+        for photo in gallery:
+            require(isinstance(photo, dict) and photo.get("url") and photo.get("source"),
+                    "Invalid additional photo: " + chef_id)
+            require(photo["url"] not in urls and photo["source"] not in sources,
+                    "Duplicate profile photo: " + chef_id)
+            urls.add(photo["url"])
+            sources.add(photo["source"])
+        galleries[chef_id] = gallery
+    return galleries
 
 def unique(rows, key):
     values = [r[key] for r in rows]
@@ -366,20 +377,20 @@ def main():
         require(url.scheme == "https" and bool(url.netloc), "Invalid source URL")
     date.fromisoformat(meta["as_of"])
     portraits = meta.get("portraits", {})
-    additional = meta.get("additional_portraits", {})
+    additional = validate_additional_portraits(portraits, meta.get("additional_portraits", {}))
     pages = meta.get("photo_pages", {})
     for chef_id, page in pages.items():
         require(chef_id in ci and chef_id not in portraits, "Invalid external photo profile")
         url = urlparse(page)
         require(url.scheme == "https" and url.hostname, "Invalid photo page")
-    for chef_id, photo in [*portraits.items(), *additional.items()]:
+    extras = [(key, photo) for key, gallery in additional.items() for photo in gallery]
+    for chef_id, photo in [*portraits.items(), *extras]:
         require(chef_id in ci, "Unknown portrait chef")
         for key in ("url", "source", "license_url"):
             u = urlparse(photo[key])
             require(u.scheme == "https" and bool(u.netloc), "Invalid portrait URL")
         require(all(photo.get(k) for k in ("credit", "license", "changes")), "Missing portrait attribution")
         validate_portrait_license(photo)
-    validate_additional_portraits(portraits, additional)
     points = map_points(venues, affiliations)
     attach_locations(venues, affiliations, points, meta["as_of"])
     attach_reservations(venues, affiliations, read("reservations"), meta["as_of"])

@@ -129,8 +129,8 @@ class ResearchTests(unittest.TestCase):
         self.review.inspect("https://austin.eater.com/venue/104834/prelude-austin",
                             "Prélude in Austin. This restaurant is permanently closed.")
         self.assertIn("Possible closure", self.kinds())
-        self.assertTrue(any(row["subject"] == "Matt Peters" and row["kind"] == "Find venue"
-                            for row in self.review.tasks.values()))
+        self.assertTrue(any(row["subject"] == "Matt Peters" and row["kind"] == "Check appearances"
+                            and "Bocuse" in row["detail"] for row in self.review.tasks.values()))
 
     def test_follow_up_keeps_source_and_context(self):
         self.review = Review(date(2026, 12, 30))

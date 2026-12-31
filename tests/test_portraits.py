@@ -26,6 +26,17 @@ class PortraitLicenseTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "needs a primary"):
             validate_additional_portraits({}, {"a": second})
 
+    def test_galleries_preserve_order_and_check_all_originals(self):
+        first, second, third = [dict(url=f"https://img.example/{i}.jpg", source=f"https://example.org/{i}")
+                                for i in range(3)]
+        primary = {"a": first}
+        self.assertEqual(validate_additional_portraits(primary, {"a": second}), {"a": [second]})
+        self.assertEqual(validate_additional_portraits(primary, {"a": [second, third]}), {"a": [second, third]})
+        for bad in ([], [second, first], [second, dict(third, source=second["source"])],
+                    [second, dict(third, url=second["url"])], [second, None]):
+            with self.subTest(gallery=bad), self.assertRaises(ValueError):
+                validate_additional_portraits(primary, {"a": bad})
+
     def test_reject_noncommercial_unknown_and_mismatched(self):
         for label, path in [
             ("CC BY-NC 2.0", "by-nc/2.0/"),
