@@ -2651,6 +2651,171 @@
           "source": "https://www.jamesbeard.org/sites/default/files/pressreleases/2009_JBF_Award_Winners.pdf#page=8"
         }
       ]
+    },
+    {
+      "id": "jose-andres",
+      "name": "José Andrés",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Spanish chef and restaurateur",
+      "source": "https://www.joseandres.com/jose-andres/",
+      "note": "",
+      "featured": false,
+      "instagram": "chefjoseandres",
+      "awards": [
+        {
+          "year": 2011,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/blog/our-final-winners"
+        }
+      ]
+    },
+    {
+      "id": "wolfgang-puck",
+      "name": "Wolfgang Puck",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Spago founder",
+      "source": "https://wolfgangpuck.com/restaurants/spago-las-vegas/",
+      "note": "",
+      "featured": false,
+      "instagram": "wolfgangpuck",
+      "awards": [
+        {
+          "year": 1991,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/chef/wolfgang-puck"
+        },
+        {
+          "year": 1998,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/chef/wolfgang-puck"
+        },
+        {
+          "year": 2012,
+          "award": "James Beard · Lifetime Achievement",
+          "source": "https://archive.jamesbeard.org/chef/wolfgang-puck"
+        }
+      ]
+    },
+    {
+      "id": "tom-colicchio",
+      "name": "Tom Colicchio",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Top Chef head judge",
+      "source": "https://www.bravotv.com/people/tom-colicchio",
+      "note": "",
+      "featured": false,
+      "instagram": "tomcolicchio",
+      "awards": [
+        {
+          "year": 2010,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/awards/search?categories%5BRestaurant+%26+Chef%5D=1&ranks%5BWinner%5D=1&year=2010"
+        }
+      ]
+    },
+    {
+      "id": "guy-fieri",
+      "name": "Guy Fieri",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Tournament of Champions host",
+      "source": "https://www.foodnetwork.com/shows/tournament-of-champions",
+      "note": "",
+      "featured": false,
+      "instagram": "guyfieri"
+    },
+    {
+      "id": "giada-de-laurentiis",
+      "name": "Giada De Laurentiis",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Television chef and cookbook author",
+      "source": "https://giadzy.com/pages/about",
+      "note": "",
+      "featured": false,
+      "instagram": "giadadelaurentiis"
+    },
+    {
+      "id": "nobu-matsuhisa",
+      "name": "Nobu Matsuhisa",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Nobu co-founder",
+      "source": "https://noburestaurants.com/downtown/careers",
+      "note": "",
+      "featured": false,
+      "instagram": "therealnobu"
+    },
+    {
+      "id": "jean-georges-vongerichten",
+      "name": "Jean-Georges Vongerichten",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Fine dining chef and restaurateur",
+      "source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/jean-georges",
+      "note": "",
+      "featured": false,
+      "instagram": "chefjgv",
+      "awards": [
+        {
+          "year": 1998,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/chef/jean-georges-vongerichten"
+        }
+      ]
+    },
+    {
+      "id": "lidia-bastianich",
+      "name": "Lidia Bastianich",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Television host and restaurateur",
+      "source": "https://www.becco-nyc.com/team-member/lidia-bastianich/",
+      "note": "",
+      "featured": false,
+      "instagram": "lidiabastianich"
+    },
+    {
+      "id": "joe-bastianich",
+      "name": "Joe Bastianich",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "MasterChef judge and restaurateur",
+      "source": "https://www.foxflash.com/shows/masterchef/bio/joe-bastianich",
+      "note": "",
+      "featured": false,
+      "instagram": "jbastianich"
+    },
+    {
+      "id": "christina-tosi",
+      "name": "Christina Tosi",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Milk Bar founder and MasterChef judge",
+      "source": "https://www.foxflash.com/releases/view/fox-orders-up-a-fourth-season-of-masterchef-junior-and-welcomes-renowned-pastry-chef-christina-tosi-to-masterchef-and-masterchef-junior-judging-panels",
+      "note": "",
+      "featured": false,
+      "instagram": "christinatosi",
+      "awards": [
+        {
+          "year": 2015,
+          "award": "James Beard · Outstanding Pastry Chef",
+          "source": "https://archive.jamesbeard.org/index.php/blog/2015-james-beard-award-winners"
+        }
+      ]
     }
   ],
   "venues": [
@@ -9021,7 +9186,41 @@
       "name": "Spago",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://www.meihlin.com/about"
+      "source": "https://wolfgangpuck.com/restaurants/spago-las-vegas/",
+      "location": {
+        "address": "3600 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://wolfgangpuck.com/restaurants/spago-las-vegas/",
+        "latitude": 36.1140616,
+        "longitude": -115.1739397,
+        "precision": "venue",
+        "pin_source": "https://wolfgangpuck.com/restaurants/spago-las-vegas/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/spagobellagio",
+        "source": "https://wolfgangpuck.com/restaurants/spago-las-vegas/",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://wolfgangpuck.com/restaurants/spago-las-vegas/",
+        "price_source": "https://bellagio.mgmresorts.com/en/restaurants/spago-by-wolfgang-puck.html",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "American",
+          "Californian"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Outdoor dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Ask about outdoor seating for a view of the Bellagio fountains.",
+        "source": "https://wolfgangpuck.com/restaurants/spago-las-vegas/",
+        "reviewed_on": "2026-12-31"
+      }
     },
     {
       "id": "ink-la",
@@ -9340,6 +9539,321 @@
       "city": "Las Vegas",
       "state": "NV",
       "source": "https://www.runchickenrun.com/location-page-las-vegas/"
+    },
+    {
+      "id": "jaleo-dc",
+      "name": "Jaleo",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.jaleo.com/location/washington-dc/",
+      "location": {
+        "address": "480 7th St NW, Washington, DC 20004",
+        "source": "https://www.jaleo.com/location/washington-dc/",
+        "latitude": 38.89585,
+        "longitude": -77.02199,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/jaleo-dc-washington",
+        "source": "https://www.opentable.com/r/jaleo-dc-washington",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/jaleo-dc-washington",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Spanish"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Small plates"
+        ]
+      }
+    },
+    {
+      "id": "temple-court",
+      "name": "Temple Court",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.templecourtnyc.com/location/temple-court/",
+      "location": {
+        "address": "5 Beekman St, New York, NY 10038",
+        "source": "https://www.templecourtnyc.com/location/temple-court/",
+        "latitude": 40.711421,
+        "longitude": -74.006779,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/templecourt/reservations/create/search/",
+        "source": "https://www.templecourtnyc.com/location/temple-court/",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.templecourtnyc.com/menus-temple-court-mdr/",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Use the Beekman Street entrance and choose Temple Court when booking. The Bar Room has a separate menu.",
+        "source": "https://www.templecourtnyc.com/location/temple-court/",
+        "reviewed_on": "2026-12-31"
+      }
+    },
+    {
+      "id": "guy-vegas",
+      "name": "Guy Fieri’s Vegas Kitchen & Bar",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.opentable.com/r/guy-fieris-vegas-kitchen-and-bar-the-linq-las-vegas",
+      "location": {
+        "address": "3535 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.opentable.com/r/guy-fieris-vegas-kitchen-and-bar-the-linq-las-vegas",
+        "latitude": 36.117692,
+        "longitude": -115.172778,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/guy-fieris-vegas-kitchen-and-bar-the-linq-las-vegas",
+        "source": "https://www.opentable.com/r/guy-fieris-vegas-kitchen-and-bar-the-linq-las-vegas",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/r/guy-fieris-vegas-kitchen-and-bar-the-linq-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Head to The LINQ for burgers and a plate of Trash Can Nachos to share.",
+        "source": "https://www.opentable.com/r/guy-fieris-vegas-kitchen-and-bar-the-linq-las-vegas",
+        "reviewed_on": "2026-12-31"
+      }
+    },
+    {
+      "id": "giada-vegas",
+      "name": "GIADA",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.opentable.com/r/giada-the-vanderpump-hotel-las-vegas",
+      "location": {
+        "address": "3595 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.opentable.com/r/giada-the-vanderpump-hotel-las-vegas",
+        "latitude": 36.115002,
+        "longitude": -115.172776,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/giada-the-vanderpump-hotel-las-vegas",
+        "source": "https://www.opentable.com/r/giada-the-vanderpump-hotel-las-vegas",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/giada-the-vanderpump-hotel-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for Giada’s signature lemon spaghetti at The Vanderpump Hotel.",
+        "source": "https://www.opentable.com/r/giada-the-vanderpump-hotel-las-vegas",
+        "reviewed_on": "2026-12-31"
+      }
+    },
+    {
+      "id": "nobu-downtown",
+      "name": "Nobu Downtown",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.noburestaurants.com/downtown/contact-and-hours",
+      "location": {
+        "address": "195 Broadway, New York, NY 10007",
+        "source": "https://www.noburestaurants.com/downtown/contact-and-hours",
+        "latitude": 40.710492,
+        "longitude": -74.009496,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://noburestaurants.com/downtown/reservations",
+        "source": "https://noburestaurants.com/downtown/reservations",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/nobu-downtown-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Japanese",
+          "Peruvian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Use the Fulton Street entrance for the Downtown location. Look for black cod with miso on the menu.",
+        "source": "https://www.opentable.com/r/nobu-downtown-new-york",
+        "reviewed_on": "2026-12-31"
+      }
+    },
+    {
+      "id": "jean-georges",
+      "name": "Jean-Georges",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.jean-georgesrestaurant.com/jean-georges/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "1 Central Park W, New York, NY 10023",
+        "source": "https://www.jean-georgesrestaurant.com/jean-georges/contact-and-directions/",
+        "latitude": 40.76907,
+        "longitude": -73.98155,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/jean-georges",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/jeangeorges/reservations/create/search/",
+        "source": "https://www.jean-georgesrestaurant.com/jean-georges/reservations/",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/jean-georges",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "French",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose Jean-Georges for the tasting menu. The reservation page also lists neighboring Nougatine.",
+        "source": "https://www.jean-georgesrestaurant.com/jean-georges/",
+        "reviewed_on": "2026-12-31"
+      }
+    },
+    {
+      "id": "becco",
+      "name": "Becco",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.becco-nyc.com/about/",
+      "location": {
+        "address": "355 W 46th St, New York, NY 10036",
+        "source": "https://www.becco-nyc.com/location/becco/",
+        "latitude": 40.760577,
+        "longitude": -73.989634,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/becco-new-york",
+        "source": "https://www.opentable.com/r/becco-new-york",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/becco-new-york",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the pasta tasting menu on West 46th Street before a show in the Theater District.",
+        "source": "https://www.becco-nyc.com/about/",
+        "reviewed_on": "2026-12-31"
+      }
+    },
+    {
+      "id": "milk-bar-nyc",
+      "name": "Milk Bar NYC Flagship",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://milkbarstore.com/pages/locations",
+      "location": {
+        "address": "1196 Broadway, New York, NY 10001",
+        "source": "https://milkbarstore.com/pages/locations",
+        "latitude": 40.745922,
+        "longitude": -73.988536,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://www.ubereats.com/store/milk-bar-nyc-flagship/uVwbtHwqTpuleYtx8FkkBg",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Desserts",
+          "Bakery"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop at Broadway and 29th Street for a sweet break at the flagship bakery.",
+        "source": "https://milkbarstore.com/pages/locations",
+        "reviewed_on": "2026-12-31"
+      }
     }
   ],
   "affiliations": [
@@ -12182,6 +12696,106 @@
       "note": "At The Venetian after season 16 of Hell’s Kitchen.",
       "event_date": "",
       "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "jose-andres",
+      "venue_id": "jaleo-dc",
+      "role": "Chef and restaurateur",
+      "source": "https://www.joseandres.com/location/jaleo-washington-dc/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "wolfgang-puck",
+      "venue_id": "spago-lv",
+      "role": "Chef and restaurateur",
+      "source": "https://wolfgangpuck.com/restaurants/spago-las-vegas/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "tom-colicchio",
+      "venue_id": "temple-court",
+      "role": "Chef and owner",
+      "source": "https://www.templecourtnyc.com/team-member/tom-colicchio/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "guy-fieri",
+      "venue_id": "guy-vegas",
+      "role": "Chef concept",
+      "source": "https://www.opentable.com/r/guy-fieris-vegas-kitchen-and-bar-the-linq-las-vegas",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "giada-de-laurentiis",
+      "venue_id": "giada-vegas",
+      "role": "Chef and restaurateur",
+      "source": "https://www.opentable.com/r/giada-the-vanderpump-hotel-las-vegas",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "nobu-matsuhisa",
+      "venue_id": "nobu-downtown",
+      "role": "Restaurant group co-founder",
+      "source": "https://noburestaurants.com/downtown/careers",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "jean-georges-vongerichten",
+      "venue_id": "jean-georges",
+      "role": "Chef and restaurateur",
+      "source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/jean-georges",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "lidia-bastianich",
+      "venue_id": "becco",
+      "role": "Co-founder",
+      "source": "https://www.becco-nyc.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "joe-bastianich",
+      "venue_id": "becco",
+      "role": "Restaurateur and co-founder",
+      "source": "https://www.becco-nyc.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "christina-tosi",
+      "venue_id": "milk-bar-nyc",
+      "role": "Pastry chef and founder",
+      "source": "https://milkbarstore.com/pages/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
     }
   ],
   "portraits": {
@@ -12804,6 +13418,106 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "title": "Top Chefs!",
       "changes": "Hung Huynh and Marcel Vigneron with guests. Full group photo, brightened for display under CC BY-SA 2.0.",
+      "full_frame": true
+    },
+    "jose-andres": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Jose_Andres_Puerta_2012_Shankbone.JPG/500px-Jose_Andres_Puerta_2012_Shankbone.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Jose_Andres_Puerta_2012_Shankbone.JPG",
+      "credit": "David Shankbone",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Jose Andres Puerta 2012 Shankbone.JPG",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "wolfgang-puck": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Wolfgang_Puck_2012.jpg/500px-Wolfgang_Puck_2012.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wolfgang_Puck_2012.jpg",
+      "credit": "© Glenn Francis, www.PacificProDigital.com",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Wolfgang Puck 2012.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "tom-colicchio": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tom_Colicchio_-_David_Shankbone.jpg/500px-Tom_Colicchio_-_David_Shankbone.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Colicchio_-_David_Shankbone.jpg",
+      "credit": "David Shankbone",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Tom Colicchio - David Shankbone.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "guy-fieri": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Guy_Fieri_June_2023.png/500px-Guy_Fieri_June_2023.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Guy_Fieri_June_2023.png",
+      "credit": "Big Red Liquors",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Guy Fieri June 2023.png",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "giada-de-laurentiis": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Giada_De_Laurentiis_2010.jpg/500px-Giada_De_Laurentiis_2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Giada_De_Laurentiis_2010.jpg",
+      "credit": "kennejima",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Giada De Laurentiis 2010.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "nobu-matsuhisa": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nobu_Matsuhisa_with_sushi.png/500px-Nobu_Matsuhisa_with_sushi.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Nobu_Matsuhisa_with_sushi.png",
+      "credit": "@Sethluifoodtravel (YouTube)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Nobu Matsuhisa with sushi.png",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "jean-georges-vongerichten": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Jean-Georges_Vongerichten.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Georges_Vongerichten.jpg",
+      "credit": "Stevievong at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Jean-Georges Vongerichten.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "lidia-bastianich": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Lidia_bastianich_2014.jpg/500px-Lidia_bastianich_2014.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lidia_bastianich_2014.jpg",
+      "credit": "© 2014 Larry D. Moore",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Lidia bastianich 2014.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "joe-bastianich": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Joe_Bastianich_Valencia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Joe_Bastianich_Valencia.jpg",
+      "credit": "MorenaClara",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Joe Bastianich Valencia.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "christina-tosi": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Christina-Tosi_%28cropped%29.JPG/500px-Christina-Tosi_%28cropped%29.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Christina-Tosi_(cropped).JPG",
+      "credit": "Christina Tosi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Christina-Tosi (cropped).JPG",
+      "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
     }
   },

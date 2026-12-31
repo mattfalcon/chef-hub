@@ -103,11 +103,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Verify Danny Veltri’s role directly from a current branch source if the Salt Life site remains unavailable to the automated check.
 - Seek first portraits for the 73 profiles with initials. Retain the publisher link for Ellie Parker until a photo with commercial reuse rights is available.
 
-## 19. Past appearances · v0.32 preview
+## 19. Past appearances · v0.32
 
 - Follow up on the [eight open profiles](research/2026-12-31-v032.md) when the watched sources change. Verify identity before linking Michael Wray to Descanso Junction or Christina Wilson to Avenue.
 - Revisit Salt Life’s chef credits and the next OKANAFest lineup. Keep one-off dinners separate from ongoing restaurant service.
 - Seek commercial reuse permission for first portraits, starting with Holli Ugalde and Dave Levey. Keep their external links until rights are confirmed.
+
+## 20. Directory expansion · v0.33 preview
+
+- Ten new profiles include credited portraits, Instagram links and nine distinct dining stops across New York, Las Vegas and Washington, DC.
+- Keep the eight pending profiles in the monthly review queue. Check any leads with the chef or venue before publishing a new affiliation.
+- For future batches, prioritize first portraits for chefs with initials and replace street estimates with venue coordinates when a reliable source provides them.
 
 ## Editorial and maintenance checklist
 
