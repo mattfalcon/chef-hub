@@ -744,8 +744,16 @@ async function check(page) {
       assert.ok((await review.innerText()).includes(chef.review.reviewed_on));
       assert.ok((await page.innerText('#profile .research')).includes(chef.note));
     }
-    assert.equal(await page.locator('#profile .appearances li').count(),
+    assert.equal(await page.locator('#profile .profile-section:not(.past-events) .appearances li').count(),
       upcoming.filter(e => e.chef_ids.includes(chef.id)).length);
+    const history = page.locator('#profile .past-events');
+    const past = data.past_events.filter(e => e.chef_ids.includes(chef.id));
+    assert.equal(await history.count(), past.length ? 1 : 0);
+    if (past.length) {
+      assert.deepEqual(await history.locator('a').evaluateAll(links=>links.map(a=>a.href)), past.map(e=>e.source));
+      assert.equal(await history.locator('button, [data-trip-add], .reserve-link').count(), 0);
+      assert.ok((await history.innerText()).includes(past[0].title));
+    }
     assert.deepEqual(await page.locator('.profile-hero .award').evaluateAll(a => a.map(n => n.href)),
       (chef.awards || []).map(a => a.source));
     assert.equal(await page.title(), chef.name + ' — Chef Hub');

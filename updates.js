@@ -44,6 +44,19 @@ function cardEvent(id, events, query, chefMatch) {
 function calendarLink(id, flexible) {
   return '#events?q='+encodeURIComponent(chefs.get(id).name)+(flexible?'&amp;flex=1':'');
 }
+// Past listings have their own sources and never enter the calendar or My Trips.
+function pastAppearances(id) {
+  const past = d.past_events.filter(e => e.chef_ids.includes(id));
+  if (!past.length) return '';
+  const rows = past.map(e => {
+    const dates = dateLabel(e.date) + (e.end_date ? ' – ' + dateLabel(e.end_date) : '');
+    return `<li><b>${esc(dates)}</b><div><strong>${esc(e.title)}</strong>
+      <div>${esc(e.location)}</div></div>${link(e.source,'Event source')}</li>`;
+  });
+  return `<section class="profile-section past-events"><h2>Past appearances</h2>
+    <ul class="appearances">${rows.join('')}</ul></section>`;
+}
+
 function profileUpdates(id) {
   const events = liveEvents().filter(e => e.chef_ids.includes(id));
   const news = d.news.filter(n => n.chef_ids.includes(id));
