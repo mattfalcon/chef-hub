@@ -24,6 +24,7 @@ DINING_TASKS = {
     "private": ("Check private dining", "Verify inquiries, membership and guest access."),
     "upcoming": ("Check opening", "Confirm an opening date, address and public service."),
     "events": ("Check appearances", "Confirm the next public date or a permanent kitchen."),
+    "hiatus": ("Check for return", "Look for an announced return to restaurant work or a public appearance."),
     "unresolved": ("Find venue", "Look for a current restaurant or another way to dine."),
 }
 
@@ -257,7 +258,7 @@ class Review:
             key, url = row["chef_id"], row["source"]
             if key not in self.chefs or not web_url(url):
                 raise ValueError("Invalid chef watch: " + key)
-            if reviews.get(key, {}).get("dining_group") != "unresolved":
+            if reviews.get(key, {}).get("dining_group") not in {"unresolved", "hiatus"}:
                 continue
             name = self.chefs[key]["name"]
             names = {normalize(name)}

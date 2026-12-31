@@ -330,7 +330,7 @@ async function checkDiningGroups(page) {
     assert.deepEqual(await ids(),expected.map(c=>c.id).sort());
     assert.equal(await cards.locator('.dining-group').count(),expected.length);
     assert.equal(await panel.locator('p').innerText(),info.description);
-    if(key==='private' || key==='events') {
+    if(['private','events','hiatus'].includes(key)) {
       const links=await cards.locator('.dining-action a').evaluateAll(nodes=>nodes.map(a=>a.href).sort());
       assert.deepEqual(links,expected.map(c=>c.review.action_url).filter(Boolean).sort());
       assert.equal(await cards.locator('.reserve-link, a[href^="#map/"]').count(),0);

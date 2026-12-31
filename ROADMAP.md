@@ -85,11 +85,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Look for a public date and host for Darnell Ferguson’s next pop-up. Verify the inquiry form in a browser because the site renders it with JavaScript.
 - Prioritize commercially reusable first portraits for the 73 chefs with initials. For chef-supplied images, retain written permission from the rights holder and the required credit before publication.
 
-## 16. Mount Juliet and SpotOn · v0.29 preview
+## 16. Mount Juliet and SpotOn · v0.29
 
 - Follow up on the [nine pending chefs](research/2026-12-31-v029.md). Review new mentions from Brezza, Texas Woman’s University and Seaweed Week against dated event pages before publishing.
 - Recheck Heather West’s role with Barrel House and confirm that the SpotOn booking page still points to Mount Juliet.
 - Seek first portraits for the 73 profiles with initials. Check rights with the original photographer when a public photo lacks a commercial reuse license.
+
+## 17. Restaurant hiatus · v0.30 preview
+
+- Follow the [eight pending chefs](research/2026-12-31-v030.md), especially Willowbrook Mill’s next dinner series and the OKANAFest 2027 lineup.
+- Keep Cara Stadler on the monthly watch list for a return to service. Check individual appearances separately.
+- Prioritize first portraits for the 73 chefs with initials. Record the photographer, source and commercial reuse terms for each.
 
 ## Editorial and maintenance checklist
 
