@@ -55,11 +55,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 
 - [The v0.23 review](research/2026-12-30-v023.md) added inquiries for Epps, Nakajima and Sobel.
 
-## 11. Dining categories · v0.24 preview
+## 11. Dining categories · v0.24
 
-- [The latest review](research/2026-12-31-v024.md) separates 32 profiles into private dining, upcoming restaurants, events and unresolved research. Check for regular service at Buboy, Rosso and the Central Hotel. Watch for a permanent location for Only Goods.
+- [The v0.24 review](research/2026-12-31-v024.md) separates 32 profiles into private dining, upcoming restaurants, events and unresolved research. Check for regular service at Buboy, Rosso and the Central Hotel. Watch for a permanent location for Only Goods.
 - Recheck Foxwoods’ kitchen team and the Florida locations of Salt Life Food Shack. Revisit member clubs and event contacts before promoting any kitchen to a public listing.
 - Prioritize the 74 chefs still represented by initials when looking for commercially reusable portraits. Revisit incomplete Wikimedia searches and check publisher credits and licenses.
+
+## 12. Las Vegas and Los Angeles · v0.25 preview
+
+- [Review the two new guides](research/2026-12-31-v025.md) and their 18 restaurant tips. Look for confirmed Las Vegas appearances and individual dates for the Malibu festival.
+- Follow up on 13 unresolved chefs and check for a direct private dining inquiry page for Ja’Nel Witt.
+- Check menu changes and redirects in the monthly report. Confirm any change in service with the restaurant before editing a guide.
 
 ## Editorial and maintenance checklist
 

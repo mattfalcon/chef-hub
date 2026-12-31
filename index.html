@@ -571,6 +571,12 @@ nav .eyebrow{margin-left:auto}
 #guideLinks a[href="#guide/new-york"],#guideHub[data-city-guide="new-york"] .guide-banner{
   background:linear-gradient(110deg,#f2e4df,#e1cbd2)
 }
+#guideLinks a[href="#guide/las-vegas"],#guideHub[data-city-guide="las-vegas"] .guide-banner{
+  background:linear-gradient(110deg,#fae6dc,#e6b19a)
+}
+#guideLinks a[href="#guide/los-angeles"],#guideHub[data-city-guide="los-angeles"] .guide-banner{
+  background:linear-gradient(110deg,#f8efcc,#edcf96)
+}
 #guideLinks a{padding:0 10px 0 16px;font:clamp(20px,1.65vw,26px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
@@ -636,7 +642,7 @@ nav .eyebrow{margin-left:auto}
 .guide-actions{flex-wrap:wrap;justify-content:flex-end}
 .guide-actions .source{font-size:14px}
 @media(min-width:1001px){
- #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+ #guideLinks{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
  #guideLinks a{min-height:80px}
  #guideLinks .skyline{width:42%}
  #guideLinks b{display:none}
@@ -679,9 +685,9 @@ nav .eyebrow{margin-left:auto}
 @media(max-width:640px){
  .guide-grid{grid-template-columns:minmax(0,1fr)}
  .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
- #guideLinks .skyline{display:none}
- #guideLinks a{padding:6px 7px 6px 11px;min-height:44px}
- #guideLinks small{display:none}
+ #guideLinks{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ #guideLinks a{justify-content:center;text-align:center;padding:3px;min-height:44px;font-size:clamp(15px,4.2vw,18px);text-wrap:balance}
+ #guideLinks .skyline,#guideLinks small,#guideLinks b{display:none}
 }
 @media(max-width:480px){
  .guide-banner{padding:16px 15px 12px}
@@ -696,7 +702,6 @@ nav .eyebrow{margin-left:auto}
  .guide-filters{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
  #guideTabs span{display:none}
  #guideTabs{gap:10px}
- #guideLinks b{font-size:12px}
 }
 @media(max-width:760px) and (max-height:730px){
  body header{padding-block:5px 9px}
@@ -704,8 +709,10 @@ nav .eyebrow{margin-left:auto}
  .hero h1{font-size:30px}
  #directory .switch{padding-block:5px}
  .news-row{padding-block:3px 6px;gap:2px}
- #guideLinks{margin-block:6px 9px}
- #guideLinks a{padding-block:6px}
+ .update{margin-bottom:5px}
+ #directory .results{margin-block:1px 3px}
+ #cards .chef-card{gap:6px}
+ #guideLinks{margin-block:5px 6px}
 }
 
 .dining-actions{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;flex-basis:100%}
@@ -722,7 +729,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.24</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.25</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -2200,7 +2207,7 @@ THIS SOFTWARE.
       "instagram": "superchef_23",
       "review": {
         "source": "https://communitiesu.org/blog/2024/12/04/road-to-super-brand/",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -2658,7 +2665,7 @@ THIS SOFTWARE.
       "instagram": "chefmattpeters",
       "review": {
         "source": "https://austin.eater.com/venue/104834/prelude-austin",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -2719,7 +2726,7 @@ THIS SOFTWARE.
       "instagram": "carastadler",
       "review": {
         "source": "https://spectrumlocalnews.com/me/maine/human-interest/2026/05/19/maine-celebrity-chef-cara-stadler-looks-to-the-future",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -2949,7 +2956,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S1 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Wray founded the custom knife company Skull and Cleavers. No current public restaurant was confirmed.",
+      "note": "Wray was the opening chef at Tatou in Los Angeles and later started the knife company Skull and Cleavers. No current public restaurant was confirmed.",
       "featured": false,
       "results": [
         {
@@ -2972,7 +2979,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S2 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "West left Ciao Baby in Commack. No current public kitchen was confirmed.",
+      "note": "West cooked at Terra Rossa in Las Vegas and later left Ciao Baby in Commack. A current public kitchen remains unconfirmed.",
       "featured": false,
       "results": [
         {
@@ -2983,7 +2990,7 @@ THIS SOFTWARE.
       ],
       "review": {
         "source": "https://patch.com/new-york/commack/hells-kitchen-chef-leaving-commacks-ciao-baby",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -3038,7 +3045,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S5 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Salt Life Food Shack was a previous lead. A current role at a specific Florida location remains unconfirmed.",
+      "note": "Veltri founded Flip Flops in New Smyrna Beach. His current role at a specific Salt Life Food Shack location remains unconfirmed.",
       "featured": false,
       "results": [
         {
@@ -3154,7 +3161,7 @@ THIS SOFTWARE.
       ],
       "review": {
         "source": "https://www.okanaresort.com/blog/hells-kitchen-champion-christina-wilson-to-headline-okanafest/",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -3166,7 +3173,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S11 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Witt formerly led Corner Table in Houston. No current public kitchen was confirmed.",
+      "note": "Black Chef Table in Houston has featured Witt as a private chef. Current booking availability is unconfirmed.",
       "featured": false,
       "results": [
         {
@@ -3176,9 +3183,9 @@ THIS SOFTWARE.
         }
       ],
       "review": {
-        "source": "https://www.houstonchefchallenge.com/chef/janel-witt/",
-        "reviewed_on": "2026-12-30",
-        "dining_group": "unresolved"
+        "source": "https://www.blackcheftable.com/team-1",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private"
       }
     },
     {
@@ -3264,7 +3271,7 @@ THIS SOFTWARE.
       ],
       "review": {
         "source": "https://vegas.eater.com/2017/1/12/14247678/hells-kitchen-ariel-malone-out-blt-steak",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -3276,7 +3283,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S16 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Ryan has worked as an event chef in Traverse City. A permanent restaurant role remains unconfirmed.",
+      "note": "Ryan ran Lucky Cook Catering and organized guest dinners in northern Michigan in 2021. Check for a new date before planning a visit.",
       "featured": false,
       "results": [
         {
@@ -3286,8 +3293,8 @@ THIS SOFTWARE.
         }
       ],
       "review": {
-        "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
-        "reviewed_on": "2026-12-30",
+        "source": "https://glenarborsun.com/kim-ryans-journey-to-hells-kitchen-and-back/",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -3299,7 +3306,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S17 winner",
       "source": "https://parade.com/1149262/jerylbrunner/hells-kitchen-winners/",
-      "note": "Tribble’s head chef role at Hell’s Kitchen in Las Vegas has ended.",
+      "note": "Tribble cooked at Five Sixty in Dallas before leading Hell’s Kitchen in Las Vegas. Both roles have ended.",
       "featured": false,
       "results": [
         {
@@ -3309,8 +3316,8 @@ THIS SOFTWARE.
         }
       ],
       "review": {
-        "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
-        "reviewed_on": "2026-12-30",
+        "source": "https://twu.edu/hispanic-heritage-month/featured-stories/michelle-tribble-bas-16culinary-artist--student/",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -3444,7 +3451,7 @@ THIS SOFTWARE.
       ],
       "distinction": "Hell’s Kitchen S24 winner",
       "source": "https://neon.reviewjournal.com/?p=3328338",
-      "note": "Parker won the Foxwoods position on Hell’s Kitchen. The resort’s dining page names Kyle Timpson. Check with the restaurant before planning a visit.",
+      "note": "Parker left Main St. Provisions in Las Vegas. She won the Foxwoods job on Hell’s Kitchen, but the resort still names Kyle Timpson. Confirm with Foxwoods before visiting.",
       "featured": false,
       "results": [
         {
@@ -3455,7 +3462,7 @@ THIS SOFTWARE.
       ],
       "review": {
         "source": "https://foxwoods.com/dining/hells-kitchen",
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "dining_group": "unresolved"
       }
     },
@@ -3656,7 +3663,7 @@ THIS SOFTWARE.
       "name": "Playa Provisions",
       "city": "Playa del Rey",
       "state": "CA",
-      "source": "https://www.playaprovisions.com/contactinfo",
+      "source": "https://www.playaprovisions.com/",
       "location": {
         "address": "119 Culver Blvd, Playa del Rey, CA 90293",
         "source": "https://www.playaprovisions.com/contactinfo",
@@ -3684,6 +3691,11 @@ THIS SOFTWARE.
           "Brunch",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Choose King Beach for a casual breakfast or lunch. For a coastal dinner, ask for a patio seat at Dockside.",
+        "source": "https://www.playaprovisions.com/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -3740,7 +3752,7 @@ THIS SOFTWARE.
       "name": "Scopa Italian Roots",
       "city": "Venice",
       "state": "CA",
-      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "source": "https://scopaitalianroots.com/",
       "location": {
         "address": "2905 Washington Blvd, Venice, CA 90292",
         "source": "https://scopaitalianroots.com/",
@@ -3769,6 +3781,11 @@ THIS SOFTWARE.
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Start with the rice ball filled with meat sauce, peas, ricotta and mozzarella. Follow with fresh pasta in Venice.",
+        "source": "https://scopaitalianroots.com/italian-food-in-venice-menu/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -3776,7 +3793,7 @@ THIS SOFTWARE.
       "name": "Black Market Liquor Bar",
       "city": "Studio City",
       "state": "CA",
-      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "source": "https://blackmarketliquorbar.com/",
       "location": {
         "address": "11915 Ventura Blvd, Studio City, CA 91604",
         "source": "https://blackmarketliquorbar.com/",
@@ -3803,6 +3820,11 @@ THIS SOFTWARE.
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Share small plates on Ventura Boulevard. Try the fried cauliflower and deviled quail eggs before the short ribs.",
+        "source": "https://blackmarketliquorbar.com/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -3810,7 +3832,7 @@ THIS SOFTWARE.
       "name": "DAMA",
       "city": "Los Angeles",
       "state": "CA",
-      "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso",
+      "source": "https://damafashiondistrict.com/",
       "location": {
         "address": "612 E 11th St, Los Angeles, CA 90015",
         "source": "https://damafashiondistrict.com/",
@@ -3837,6 +3859,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Start with the whipped heirloom beans. Crispy pork, cotija and pickled pearl onion add crunch and tang.",
+        "source": "https://damafashiondistrict.com/menus/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -3885,7 +3912,7 @@ THIS SOFTWARE.
       "name": "Girl & the Goat",
       "city": "Los Angeles",
       "state": "CA",
-      "source": "https://www.bokagrp.com/stephanie-izard",
+      "source": "https://www.girlandthegoat.com/los-angeles",
       "location": {
         "address": "555 Mateo St, Unit 3, Los Angeles, CA 90013",
         "source": "https://www.girlandthegoat.com/los-angeles",
@@ -3917,6 +3944,11 @@ THIS SOFTWARE.
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Plan a weekend brunch in the Arts District. Order a few plates for the table and leave time for cocktails.",
+        "source": "https://www.girlandthegoat.com/los-angeles",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -4264,6 +4296,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Order a pair of Hell’s Kitchen signatures at Caesars Palace. Start with lobster risotto and follow it with beef Wellington.",
+        "source": "https://investor.caesars.com/news-releases/news-release-details/worlds-first-gordon-ramsay-hells-kitchen-restaurant-marks",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -5028,6 +5065,11 @@ THIS SOFTWARE.
         "experiences": [
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "Build a bowl at the Rampart Boulevard counter. Start with house-made ramen or choose spicy udon for extra heat.",
+        "source": "https://www.dragontigernoodle.com/menu",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -5227,7 +5269,7 @@ THIS SOFTWARE.
       "name": "Stubborn Seed",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://www.stubbornseed.com/about",
+      "source": "https://www.stubbornseed.com/las-vegas",
       "location": {
         "address": "3000 S Las Vegas Blvd, Las Vegas, NV 89109",
         "source": "https://www.stubbornseed.com/las-vegas",
@@ -5255,6 +5297,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Set aside the evening for a seasonal tasting menu at Resorts World. Ask the sommelier about pairings when booking.",
+        "source": "https://www.stubbornseed.com/las-vegas-menu",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -5645,6 +5692,11 @@ THIS SOFTWARE.
         "experiences": [
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "Look for the vegan ramen counter at Grand Central Market. Try spicy garlic katsu in sunflower seed broth with a vegan egg.",
+        "source": "https://ramenhood.com/menu-1",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -6220,6 +6272,11 @@ THIS SOFTWARE.
         "experiences": [
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "Visit the seafood display before you order. Ask the fishmonger what came in and where it was caught.",
+        "source": "https://investor.caesars.com/news-releases/news-release-details/new-restaurant-amalfi-bobby-flay-debut-caesars-palace",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -6257,6 +6314,11 @@ THIS SOFTWARE.
           "Brunch",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Try Bobby Flay’s take on a Parisian steakhouse. Brunch and lunch offer two ways to fit it in before a show.",
+        "source": "https://bobbyflay.com/portfolio/brasserie-b/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -6427,6 +6489,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Reserve a seat at the Amaro Bar for five courses of pasta. The tasting runs Monday through Thursday evenings.",
+        "source": "https://www.osteriamozza.com/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -6581,6 +6648,11 @@ THIS SOFTWARE.
           "Chef’s table",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Heading to a show in Hollywood? Ask about the pre-theatre menu at Curtis Stone’s butcher shop and restaurant.",
+        "source": "https://www.gwenla.com/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -8135,6 +8207,11 @@ THIS SOFTWARE.
           "Brunch",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Come for Border Brunch on Saturday or Sunday for unlimited small plates. Ask for a patio table overlooking the lazy river.",
+        "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -8227,6 +8304,11 @@ THIS SOFTWARE.
         "experiences": [
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "At the Henderson shop, try switching out the usual ramen for rice noodles or shirataki made from yam.",
+        "source": "https://www.dragontigernoodle.com/menu",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -8256,6 +8338,11 @@ THIS SOFTWARE.
         "experiences": [
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "Order takoyaki to share while you put together a noodle bowl on South Rainbow Boulevard.",
+        "source": "https://www.dragontigernoodle.com/menu",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -8399,6 +8486,11 @@ THIS SOFTWARE.
           "Casual dining",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "For an earlier start in the Palisades, book on the weekend. Doors open at 10 a.m., an hour earlier than on weekdays.",
+        "source": "https://www.alphabetpalisades.com/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -9389,6 +9481,11 @@ THIS SOFTWARE.
           "Café",
           "Breakfast"
         ]
+      },
+      "guide_note": {
+        "note": "Stop at the bakery for a morning pastry and take home a loaf of slow-fermented sourdough.",
+        "source": "https://www.thedailybreadlv.com/",
+        "reviewed_on": "2026-12-31"
       }
     },
     {
@@ -9899,6 +9996,69 @@ THIS SOFTWARE.
       "city": "Fort Lauderdale",
       "state": "FL",
       "source": "https://miami.eater.com/2011/5/26/6678575/hells-kitchen-champ-on-ramsay-ft-lauderdale-reality-food-tv"
+    },
+    {
+      "id": "tatou-la",
+      "name": "Tatou",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://la.eater.com/2007/6/8/6815807/update-confirmations-corrections-and-explanations-for-windows-tatou"
+    },
+    {
+      "id": "terra-rossa",
+      "name": "Terra Rossa at Red Rock Resort",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.lasvegasadvisor.com/question/2007-02-07/"
+    },
+    {
+      "id": "flip-flops",
+      "name": "Flip Flops",
+      "city": "New Smyrna Beach",
+      "state": "FL",
+      "source": "https://www.observerlocalnews.com/news/2010/nov/04/there-and-back-again/"
+    },
+    {
+      "id": "araxi",
+      "name": "Araxi Restaurant & Bar",
+      "city": "Whistler",
+      "state": "BC",
+      "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564"
+    },
+    {
+      "id": "drippin-crab",
+      "name": "Tha Drippin’ Crab",
+      "city": "Louisville",
+      "state": "KY",
+      "source": "https://www.wlky.com/article/its-official-louisvilles-superhero-themed-restaurant-superchefs-wont-be-reopening/42787824"
+    },
+    {
+      "id": "five-sixty",
+      "name": "Five Sixty",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://dallas.eater.com/2015/2/13/8033995/hells-kitchen-gordon-ramsay-dallas-contestants-season-14"
+    },
+    {
+      "id": "cooks-house",
+      "name": "The Cooks’ House",
+      "city": "Traverse City",
+      "state": "MI",
+      "source": "https://www.traverseticker.com/news/tc-chef-to-compete-on-hell-s-kitchen/"
+    },
+    {
+      "id": "om-cafe",
+      "name": "Om Café",
+      "city": "Traverse City",
+      "state": "MI",
+      "source": "https://www.traverseticker.com/news/tc-chef-to-compete-on-hell-s-kitchen/"
+    },
+    {
+      "id": "filling-station",
+      "name": "The Filling Station Microbrewery",
+      "city": "Traverse City",
+      "state": "MI",
+      "source": "https://www.traverseticker.com/news/tc-chef-to-compete-on-hell-s-kitchen/"
     }
   ],
   "affiliations": [
@@ -12461,6 +12621,96 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-30"
+    },
+    {
+      "chef_id": "michael-wray",
+      "venue_id": "tatou-la",
+      "role": "Opening executive chef",
+      "source": "https://la.eater.com/2007/6/8/6815807/update-confirmations-corrections-and-explanations-for-windows-tatou",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "heather-west",
+      "venue_id": "terra-rossa",
+      "role": "Senior chef",
+      "source": "https://www.lasvegasadvisor.com/question/2007-02-07/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "danny-veltri",
+      "venue_id": "flip-flops",
+      "role": "Chef / founder",
+      "source": "https://www.observerlocalnews.com/news/2010/nov/04/there-and-back-again/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "dave-levey",
+      "venue_id": "araxi",
+      "role": "Kitchen team",
+      "source": "https://www.thekitchn.com/hells-kitchen-winners-where-are-they-now-23625564",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "darnell",
+      "venue_id": "drippin-crab",
+      "role": "Restaurateur",
+      "source": "https://www.wlky.com/article/its-official-louisvilles-superhero-themed-restaurant-superchefs-wont-be-reopening/42787824",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "michelle-tribble",
+      "venue_id": "five-sixty",
+      "role": "Line cook",
+      "source": "https://dallas.eater.com/2015/2/13/8033995/hells-kitchen-gordon-ramsay-dallas-contestants-season-14",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "kimberly-ann-ryan",
+      "venue_id": "cooks-house",
+      "role": "Kitchen team",
+      "source": "https://www.traverseticker.com/news/tc-chef-to-compete-on-hell-s-kitchen/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "kimberly-ann-ryan",
+      "venue_id": "om-cafe",
+      "role": "Opening team",
+      "source": "https://www.traverseticker.com/news/tc-chef-to-compete-on-hell-s-kitchen/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "kimberly-ann-ryan",
+      "venue_id": "filling-station",
+      "role": "Kitchen team",
+      "source": "https://www.traverseticker.com/news/tc-chef-to-compete-on-hell-s-kitchen/",
+      "status": "former",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
     }
   ],
   "portraits": {
@@ -13408,6 +13658,78 @@ THIS SOFTWARE.
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "title": "CurtisStone.jpg",
       "changes": "Curtis Stone at the Indian Market in Santa Fe in 2007. Full image resized for display."
+    },
+    "michael": {
+      "url": "https://live.staticflickr.com/3715/9720193198_0d0b4d2fd9_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/9720193198/",
+      "credit": "Breville USA / Share Our Strength",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Breville's Adele Schober with Chef Michael Voltaggio",
+      "changes": "Michael Voltaggio on the right with Adele Schober. Full image resized for display."
+    },
+    "bryan": {
+      "url": "https://live.staticflickr.com/7062/6964636321_9816980bf0_z.jpg",
+      "source": "https://www.flickr.com/photos/59832207@N04/6964636321/",
+      "credit": "DrivingtheNortheast",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Bloggers with BVoltaggio",
+      "changes": "Bryan Voltaggio in the center with food bloggers at Lunchbox. Full image resized for display."
+    },
+    "thomas": {
+      "url": "https://live.staticflickr.com/2713/4202807846_f23d05cba4_z.jpg",
+      "source": "https://www.flickr.com/photos/58819758@N00/4202807846/",
+      "credit": "Arnold Gatilao",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Keller bids us Farewell",
+      "changes": "Thomas Keller in the kitchen. Full image resized for display."
+    },
+    "michael-mina": {
+      "url": "https://live.staticflickr.com/6151/6147267324_81f50cb02a_z.jpg",
+      "source": "https://www.flickr.com/photos/51005181@N05/6147267324/",
+      "credit": "Drew Altizer / Financial Times",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "John Ridding, Financial Times, The Honorable Willie L. Brown, Jr.,  Jim Clerkin, Moët Hennessy USA, and Chef Michael Mina",
+      "changes": "Michael Mina at far right with guests. Full image resized for display."
+    },
+    "chris-cosentino": {
+      "url": "https://live.staticflickr.com/3482/3820858190_6a9f2d542b_z.jpg",
+      "source": "https://www.flickr.com/photos/41120469@N04/3820858190/",
+      "credit": "SF Chefs",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chris Cosentino and Jamie Lauren",
+      "changes": "Chris Cosentino on the left, cooking with Jamie Lauren. Full image resized for display."
+    },
+    "scott": {
+      "url": "https://live.staticflickr.com/4107/5030039739_60bc9e7e2d_z.jpg",
+      "source": "https://www.flickr.com/photos/49869980@N07/5030039739/",
+      "credit": "The Cosmopolitan of Las Vegas",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "title": "American Wine & Food Festival: Chef Scott Contant and Barbara Lazaroff",
+      "changes": "Scott Conant on the left with Barbara Lazaroff at the American Wine & Food Festival. Full image resized for display."
+    },
+    "symon": {
+      "url": "https://live.staticflickr.com/2834/9482019533_3e86873d3a_z.jpg",
+      "source": "https://www.flickr.com/photos/27119975@N00/9482019533/",
+      "credit": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Autism Speaks Chef Gala 2013",
+      "changes": "Michael Symon at right at the 2013 Autism Speaks Chef Gala. Full image resized for display."
+    },
+    "edward": {
+      "url": "https://live.staticflickr.com/573/21660521331_157f60423d_z.jpg",
+      "source": "https://www.flickr.com/photos/27119975@N00/21660521331/",
+      "credit": "Edsel Little",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Roots Action 2015 Day 1",
+      "changes": "Edward Lee at left on a panel with Chandra Ram and Seamus Mullen. Full image resized for display."
     }
   },
   "photo_pages": {
@@ -15283,9 +15605,11 @@ const eventCalendar = (() => {
 
   function open() {
     const params = new URLSearchParams(location.hash.split('?')[1]);
+    const live=liveEvents();
     for (const [field,key] of [[fields.place,'destination'],[fields.type,'kind']]) {
       field.options.length = 1;
-      const options = [...new Set(liveEvents().map(e=>e[key]))].sort();
+      const cities=field===fields.place ? guides.calendarCities(live) : [];
+      const options = [...new Set([...live.map(e=>e[key]),...cities])].sort();
       for (const option of options) field.add(new Option(option,option));
     }
     for (const [key, field] of Object.entries(fields)) {
@@ -15354,7 +15678,7 @@ const eventCalendar = (() => {
   function refresh() {
     const q = searchKey(fields.q.value.trim());
     const matches = liveEvents().filter(e=>
-      (!fields.place.value || e.destination===fields.place.value) &&
+      (!fields.place.value || guides.covers(fields.place.value,e.destination)) &&
       (!fields.type.value || e.kind===fields.type.value) &&
       (!savedOnly() || e.chef_ids.some(id=>saved.has(id))) &&
       searchKey([e.title,e.location,e.destination,e.kind,...eventNames(e)].join(' ')).includes(q));
@@ -15911,7 +16235,13 @@ const guides = (() => {
     ['chicago',{city:'Chicago',state:'IL',first:['frontera','goat','alinea'],
       intro:'Try regional Mexican cooking on Clark Street, share plates in the West Loop or settle in for a tasting menu in Lincoln Park.'}],
     ['new-york',{city:'New York',state:'NY',also:['Brooklyn, NY'],first:['red-rooster','le-bernardin','huso'],
-      intro:'Plan a gospel brunch in Harlem, try seafood in Midtown or head across the river for Italian cooking near Brooklyn Bridge Park.'}]
+      intro:'Plan a gospel brunch in Harlem, try seafood in Midtown or head across the river for Italian cooking near Brooklyn Bridge Park.'}],
+    ['las-vegas',{city:'Las Vegas',state:'NV',also:['Henderson, NV'],first:['hell','stubborn-vegas','border-grill'],
+      intro:'Try beef Wellington on the Strip, share brunch at Mandalay Bay or head off the Strip for a bowl of noodles in Henderson.'}],
+    ['los-angeles',{city:'Los Angeles',state:'CA',
+      also:['Venice, CA','Studio City, CA','Playa del Rey, CA','Pacific Palisades, CA','Canoga Park, CA','Malibu, CA'],
+      first:['osteria-mozza','goatla','ramen-hood'],
+      intro:'Start at Grand Central Market, share plates in the Arts District or head west for dinner by the beach. Events include nearby Malibu.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -15929,8 +16259,29 @@ const guides = (() => {
   }
 
   // Original skyline silhouettes shared by the directory and guide banners.
-  function skyline(slug) {
+  function skyline(slug,context='card') {
     const towers = {
+      'las-vegas': `
+      <path d="M0 150v-34h36V85l33-11v55h66V82l22 7v30h19V64h45v31h12V78h31v37h19V99h28v33h75V89h33v36h11v25Z"/>
+      <g stroke="#203a31" fill="none">
+        <path stroke-width="5" d="M299 148l32-56 31 56"/>
+        <circle cx="331" cy="92" r="48" stroke-width="3"/>
+        ${Array.from({length:16},(_,i)=>`<g transform="rotate(${22.5*i} 331 92)"><path d="M331 92V44"/><circle cx="331" cy="44" r="3" fill="#203a31"/></g>`).join('')}
+      </g>
+      <path fill="#fff8dd" d="M86 0h18l-8 86h-2z"/>
+      <path fill="#203a31" d="M6 150l89-69 62 58h51v-30h31v24h17l7-73-9-15h9l5-36 4 36h10l-10 15 7 73h33v12h58v-33h27v25h23v14H0Z"/>
+      <path fill="#e4b675" d="M95 81l9 65h-8zm163-32h19l-2 5h-14zM181 71h6v32h-6zm12 0h6v32h-6zm12 0h6v32h-6z"/>`,
+      'los-angeles': `
+      <path fill="#8ba293" d="M0 111l60-30 37 11 53-26 33 9 37-18 73 41 51-15 76 30v38H0Z"/>
+      <path d="M193 149v-29h28V79h22v27h12V59h8V47h7V36h15v11h7v12h6v69h9V75l28-7v38h15V90h28v39h42v21z"/>
+      <path stroke="#e4b675" stroke-width="3" d="M266 62v61m11-61v61m11-61v61m26-41v20m10-22v22"/>
+      <g fill="#203a31">
+        <path d="M0 138q49-38 121-34t101 23q57 21 111-6t87 5v25H0Z"/>
+        <path d="M76 111V91a14 14 0 0 1 28 0h8V80a24 24 0 0 1 48 0v11h8a14 14 0 0 1 28 0v29z"/>
+        <path id="palm-${context}" d="M37 137Q48 94 38 59Q26 59 21 76Q17 61 31 55Q17 51 9 61Q13 46 31 51Q25 41 16 43Q31 34 39 50Q47 34 61 40Q48 44 45 51Q61 45 69 58Q55 51 45 56Q60 60 57 76Q52 64 43 60Q54 98 45 138Z"/>
+        <use href="#palm-${context}" transform="translate(420 -7) scale(-1 1.1)"/>
+      </g>
+      <path stroke="#fff8dd" stroke-width="3" d="M76 92h120m-84-11h48M85 99h11m79 0h11m-63-1v7m9-7v7m9-7v7m9-7v7"/>`,
       chicago: `
       <path d="M9 150v-32h28V79h23v49h16V89h38v34h28V64h25v51h13V78h18v18h32V56h22v68h15V82h24v17h23V74h21v52h15V89h28v32h31v29Z"/>
       <path fill="#203a31" d="M99 144V80h11V48h13V28h26v38h13v36h9v42zm183 0 12-97h23l12 97zM0 151v-15h41v-18h45v14h107v-15h49v18h20v-17h24v17h65v-18h34v17h35v17Z"/>
@@ -15978,7 +16329,10 @@ const guides = (() => {
   const choices = (g,key) => [...new Set(g.tables.flatMap(v=>tags(v,key)))].sort();
   let slug, city, tab, filters, pin, previous;
   const matches = () => city.tables.filter(v=>fields.every(k=>!filters[k] || tags(v,k).includes(filters[k])));
-  const events = () => liveEvents().filter(e=>city.places.has(e.destination));
+  const areas = new Map([...cities.values()].map(g=>[g.label,g.places]));
+  const covers = (place,destination) => areas.get(place)?.has(destination) ?? place===destination;
+  const events = () => liveEvents().filter(e=>covers(city.label,e.destination));
+  const calendarCities = list => [...areas.keys()].filter(label=>list.some(e=>covers(label,e.destination)));
   function href(section,venue) {
     const query=new URLSearchParams();
     if (section!=='restaurants') query.set('view',section);
@@ -16025,14 +16379,17 @@ const guides = (() => {
       ${tableCard(v,true)}</div>`;
   }
   function schedule(list) {
+    if (!list.length) return `<p>No upcoming appearances listed yet.</p>
+      <div class="guide-calendar"><a href="#events">Browse all destinations →</a></div>`;
+    const flex=list.some(e=>e.date.length===10)?'':'&amp;flex=1';
     const cards=list.map(e=>`<article class="guide-event">
       <div class="guide-date">${e.date?dateLabel(e.date):'Flexible dates'}<small>${esc(e.kind)}</small></div>
       <div><h2>${esc(e.title)}</h2><p>${esc(e.location)}</p>
         <div class="guide-chefs">${e.chef_ids.map(id=>`<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`).join(' · ')}</div></div>
       <div class="guide-actions">${link(e.source,e.date?'Event details':'Check dates')}${trips.event(e)}</div>
     </article>`).join('');
-    return `<div class="guide-calendar"><a href="#events?place=${encodeURIComponent(city.label)}">Open city calendar →</a></div>
-      ${cards||'<p>No upcoming appearances listed yet.</p>'}`;
+    return `<div class="guide-calendar"><a href="#events?place=${encodeURIComponent(city.label)}${flex}">Open city calendar →</a></div>
+      ${cards}`;
   }
   function draw() {
     const list=events(), rows=matches();
@@ -16070,7 +16427,7 @@ const guides = (() => {
       <select id="guideCity" aria-label="Choose city guide">${[...cities].map(([id,g])=>
         `<option value="${id}"${id===slug?' selected':''}>${g.city}</option>`).join('')}</select></div>
       <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
-      <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug)}</div>
+      <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug,'banner')}</div>
       <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
         <button id="shareGuide" aria-expanded="false" aria-controls="guideShare">Share guide ↗</button></div>
       <div id="guideShare" hidden></div><div id="guideFilters">${controls()}</div>
@@ -16125,7 +16482,7 @@ const guides = (() => {
     }else window.scrollTo(0,0);
     previous=null;
   }
-  return {route,restore,returnRoute:id=>previous?.hash==='#chef/'+id?previous.origin:null,refreshEvents:draw};
+  return {route,restore,covers,calendarCities,returnRoute:id=>previous?.hash==='#chef/'+id?previous.origin:null,refreshEvents:draw};
 })();
 
 function render(){

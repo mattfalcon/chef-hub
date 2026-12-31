@@ -26,6 +26,15 @@ class GuideTests(TestCase):
         self.assertTrue(any(t["kind"] == "Guide note due" and "Jūn" in t["subject"]
                             for t in review.tasks.values()))
 
+    def test_guide_sources_join_monthly_checks(self):
+        review = Review(date(2026, 12, 31))
+        review.prepare()
+        for row in read("guide_notes"):
+            with self.subTest(venue=row["venue_id"]):
+                self.assertIn(row["source"], review.sources)
+                self.assertTrue(any(subject.endswith(" / Guide note")
+                                    for subject in review.sources[row["source"]]))
+
     def test_championships_only(self):
         records = read("results")
         for show, chef, season in [("Chopped Champions", "madison", "2"),

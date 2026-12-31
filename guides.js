@@ -9,7 +9,13 @@ const guides = (() => {
     ['chicago',{city:'Chicago',state:'IL',first:['frontera','goat','alinea'],
       intro:'Try regional Mexican cooking on Clark Street, share plates in the West Loop or settle in for a tasting menu in Lincoln Park.'}],
     ['new-york',{city:'New York',state:'NY',also:['Brooklyn, NY'],first:['red-rooster','le-bernardin','huso'],
-      intro:'Plan a gospel brunch in Harlem, try seafood in Midtown or head across the river for Italian cooking near Brooklyn Bridge Park.'}]
+      intro:'Plan a gospel brunch in Harlem, try seafood in Midtown or head across the river for Italian cooking near Brooklyn Bridge Park.'}],
+    ['las-vegas',{city:'Las Vegas',state:'NV',also:['Henderson, NV'],first:['hell','stubborn-vegas','border-grill'],
+      intro:'Try beef Wellington on the Strip, share brunch at Mandalay Bay or head off the Strip for a bowl of noodles in Henderson.'}],
+    ['los-angeles',{city:'Los Angeles',state:'CA',
+      also:['Venice, CA','Studio City, CA','Playa del Rey, CA','Pacific Palisades, CA','Canoga Park, CA','Malibu, CA'],
+      first:['osteria-mozza','goatla','ramen-hood'],
+      intro:'Start at Grand Central Market, share plates in the Arts District or head west for dinner by the beach. Events include nearby Malibu.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -27,8 +33,29 @@ const guides = (() => {
   }
 
   // Original skyline silhouettes shared by the directory and guide banners.
-  function skyline(slug) {
+  function skyline(slug,context='card') {
     const towers = {
+      'las-vegas': `
+      <path d="M0 150v-34h36V85l33-11v55h66V82l22 7v30h19V64h45v31h12V78h31v37h19V99h28v33h75V89h33v36h11v25Z"/>
+      <g stroke="#203a31" fill="none">
+        <path stroke-width="5" d="M299 148l32-56 31 56"/>
+        <circle cx="331" cy="92" r="48" stroke-width="3"/>
+        ${Array.from({length:16},(_,i)=>`<g transform="rotate(${22.5*i} 331 92)"><path d="M331 92V44"/><circle cx="331" cy="44" r="3" fill="#203a31"/></g>`).join('')}
+      </g>
+      <path fill="#fff8dd" d="M86 0h18l-8 86h-2z"/>
+      <path fill="#203a31" d="M6 150l89-69 62 58h51v-30h31v24h17l7-73-9-15h9l5-36 4 36h10l-10 15 7 73h33v12h58v-33h27v25h23v14H0Z"/>
+      <path fill="#e4b675" d="M95 81l9 65h-8zm163-32h19l-2 5h-14zM181 71h6v32h-6zm12 0h6v32h-6zm12 0h6v32h-6z"/>`,
+      'los-angeles': `
+      <path fill="#8ba293" d="M0 111l60-30 37 11 53-26 33 9 37-18 73 41 51-15 76 30v38H0Z"/>
+      <path d="M193 149v-29h28V79h22v27h12V59h8V47h7V36h15v11h7v12h6v69h9V75l28-7v38h15V90h28v39h42v21z"/>
+      <path stroke="#e4b675" stroke-width="3" d="M266 62v61m11-61v61m11-61v61m26-41v20m10-22v22"/>
+      <g fill="#203a31">
+        <path d="M0 138q49-38 121-34t101 23q57 21 111-6t87 5v25H0Z"/>
+        <path d="M76 111V91a14 14 0 0 1 28 0h8V80a24 24 0 0 1 48 0v11h8a14 14 0 0 1 28 0v29z"/>
+        <path id="palm-${context}" d="M37 137Q48 94 38 59Q26 59 21 76Q17 61 31 55Q17 51 9 61Q13 46 31 51Q25 41 16 43Q31 34 39 50Q47 34 61 40Q48 44 45 51Q61 45 69 58Q55 51 45 56Q60 60 57 76Q52 64 43 60Q54 98 45 138Z"/>
+        <use href="#palm-${context}" transform="translate(420 -7) scale(-1 1.1)"/>
+      </g>
+      <path stroke="#fff8dd" stroke-width="3" d="M76 92h120m-84-11h48M85 99h11m79 0h11m-63-1v7m9-7v7m9-7v7m9-7v7"/>`,
       chicago: `
       <path d="M9 150v-32h28V79h23v49h16V89h38v34h28V64h25v51h13V78h18v18h32V56h22v68h15V82h24v17h23V74h21v52h15V89h28v32h31v29Z"/>
       <path fill="#203a31" d="M99 144V80h11V48h13V28h26v38h13v36h9v42zm183 0 12-97h23l12 97zM0 151v-15h41v-18h45v14h107v-15h49v18h20v-17h24v17h65v-18h34v17h35v17Z"/>
@@ -76,7 +103,10 @@ const guides = (() => {
   const choices = (g,key) => [...new Set(g.tables.flatMap(v=>tags(v,key)))].sort();
   let slug, city, tab, filters, pin, previous;
   const matches = () => city.tables.filter(v=>fields.every(k=>!filters[k] || tags(v,k).includes(filters[k])));
-  const events = () => liveEvents().filter(e=>city.places.has(e.destination));
+  const areas = new Map([...cities.values()].map(g=>[g.label,g.places]));
+  const covers = (place,destination) => areas.get(place)?.has(destination) ?? place===destination;
+  const events = () => liveEvents().filter(e=>covers(city.label,e.destination));
+  const calendarCities = list => [...areas.keys()].filter(label=>list.some(e=>covers(label,e.destination)));
   function href(section,venue) {
     const query=new URLSearchParams();
     if (section!=='restaurants') query.set('view',section);
@@ -123,14 +153,17 @@ const guides = (() => {
       ${tableCard(v,true)}</div>`;
   }
   function schedule(list) {
+    if (!list.length) return `<p>No upcoming appearances listed yet.</p>
+      <div class="guide-calendar"><a href="#events">Browse all destinations →</a></div>`;
+    const flex=list.some(e=>e.date.length===10)?'':'&amp;flex=1';
     const cards=list.map(e=>`<article class="guide-event">
       <div class="guide-date">${e.date?dateLabel(e.date):'Flexible dates'}<small>${esc(e.kind)}</small></div>
       <div><h2>${esc(e.title)}</h2><p>${esc(e.location)}</p>
         <div class="guide-chefs">${e.chef_ids.map(id=>`<a href="#chef/${esc(id)}">${esc(chefs.get(id).name)}</a>`).join(' · ')}</div></div>
       <div class="guide-actions">${link(e.source,e.date?'Event details':'Check dates')}${trips.event(e)}</div>
     </article>`).join('');
-    return `<div class="guide-calendar"><a href="#events?place=${encodeURIComponent(city.label)}">Open city calendar →</a></div>
-      ${cards||'<p>No upcoming appearances listed yet.</p>'}`;
+    return `<div class="guide-calendar"><a href="#events?place=${encodeURIComponent(city.label)}${flex}">Open city calendar →</a></div>
+      ${cards}`;
   }
   function draw() {
     const list=events(), rows=matches();
@@ -168,7 +201,7 @@ const guides = (() => {
       <select id="guideCity" aria-label="Choose city guide">${[...cities].map(([id,g])=>
         `<option value="${id}"${id===slug?' selected':''}>${g.city}</option>`).join('')}</select></div>
       <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
-      <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug)}</div>
+      <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug,'banner')}</div>
       <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
         <button id="shareGuide" aria-expanded="false" aria-controls="guideShare">Share guide ↗</button></div>
       <div id="guideShare" hidden></div><div id="guideFilters">${controls()}</div>
@@ -223,5 +256,5 @@ const guides = (() => {
     }else window.scrollTo(0,0);
     previous=null;
   }
-  return {route,restore,returnRoute:id=>previous?.hash==='#chef/'+id?previous.origin:null,refreshEvents:draw};
+  return {route,restore,covers,calendarCities,returnRoute:id=>previous?.hash==='#chef/'+id?previous.origin:null,refreshEvents:draw};
 })();

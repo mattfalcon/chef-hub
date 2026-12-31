@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.24 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.25 (development).
 
 ## Run locally
 
@@ -236,7 +236,7 @@ See the [v0.22 review](research/2026-12-30-v022.md) for appearances, past affili
 
 The builder checks that the second photo on a profile has a distinct image URL and original source. Review the [photo credits and research notes](research/2026-12-30-v023.md) before updating a source.
 
-## v0.24 development · Chefs without a listed restaurant
+## v0.24 · Chefs without a listed restaurant
 
 In **Chefs**, tap an underlined dining badge or choose **No listed restaurant** from **All statuses**. On a phone, open **Filters** first to see the status menu. Choose a group to narrow results. Group totals cover the directory, while the chef count reflects the other filters too.
 
@@ -250,3 +250,9 @@ Maintain `dining_group` in [chef_reviews.csv](data/chef_reviews.csv). Give each 
 | `unresolved` | Research pending | Find a current restaurant or dining option |
 
 The groups describe the evidence in Chef Hub. They do not guarantee availability. See the [review decisions and photo credits](research/2026-12-31-v024.md).
+
+## v0.25 development · Las Vegas and Los Angeles
+
+Open [Las Vegas](index.html#guide/las-vegas) or [Los Angeles](index.html#guide/los-angeles) for nine restaurants each. Tap **Show on map** for a specific branch or **Events** for local appearances. The Las Vegas guide includes Henderson. The Los Angeles calendar includes Canoga Park and Malibu, which also remain individually selectable. When there are no upcoming listings, the guide offers a link to browse events across all destinations.
+
+The six city guides have 71 sourced dining tips. Monthly checks now visit the source links in [guide_notes.csv](data/guide_notes.csv) and flag older notes for editorial review. See the [review decisions and photo credits](research/2026-12-31-v025.md) for 13 remaining research leads, nine former roles and eight more profile photographs.
