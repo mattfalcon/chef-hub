@@ -82,6 +82,7 @@ async function check(page) {
       }
       assert.equal(await img.evaluate(n => getComputedStyle(n).objectFit), 'contain');
       const second = await figure.locator('figcaption').textContent();
+      if (extra.notice) assert.ok(second.includes(extra.notice), id);
       for (const value of [extra.credit, extra.title, extra.license, extra.changes]) assert.ok(second.includes(value), id);
       assert.deepEqual(await figure.locator('figcaption a').evaluateAll(nodes => nodes.map(a => a.getAttribute('href'))),
         [extra.source, extra.license_url]);

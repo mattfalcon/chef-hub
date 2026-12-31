@@ -309,6 +309,9 @@ async function checkEvents(page) {
   for (const width of [320,375,600,760,768,1024,1280]) await checkWidth(width);
   const sources = () => entries.locator('.source').evaluateAll(nodes=>nodes.map(n=>n.href));
   assert.deepEqual(await sources(),data.events.filter(e=>e.date.length===10).map(e=>e.source));
+  const puglia = entries.filter({hasText:'Bountiful Puglia'});
+  assert.match(await puglia.locator('.event-access').innerText(),/Fully booked/);
+  assert.match(await puglia.locator('.source').innerText(),/Organizer details/);
   if ((await page.innerText('#monthName')).includes('December')) await page.click('#monthNext');
   await page.click('#monthNext');
   assert.match(await page.innerText('#monthName'), /February 2027/);
@@ -371,7 +374,11 @@ async function checkEvents(page) {
   await page.goto(url+'#chef/nini');
   await page.click('#profile a[href^="#events?"]');
   await page.waitForSelector('#eventsHub:not([hidden])');
-  assert.match(await entries.innerText(),/Ojai/);
+  const tournament = entries.filter({hasText:'Tournament of Champions LIVE'});
+  assert.equal(await tournament.locator('.event-chefs a').count(),23);
+  assert.match(await tournament.innerText(),/21\+/);
+  assert.match(await entries.filter({hasText:'Ojai'}).innerText(),/Nini Nguyen/);
+  await checkWidth(320);
   await page.click('#flexEvents');
   assert.match(await entries.innerText(),/Supper Club/);
   await page.click('#eventBack');
@@ -642,8 +649,16 @@ async function check(page) {
     assert.equal(await page.textContent('.profile-name'), chef.name);
     const review = page.locator('#profile .dining-review');
     assert.equal(await review.count(), chef.review ? 1 : 0);
+    const action = page.locator('#profile .dining-action a');
+    assert.equal(await action.count(), chef.review?.action_url ? 1 : 0);
     if (chef.review) {
-      assert.equal(await review.locator('a').getAttribute('href'), chef.review.source);
+      if (chef.review.action_url) {
+        assert.ok(await action.isVisible());
+        assert.equal(await action.getAttribute('href'), chef.review.action_url);
+        assert.ok((await action.innerText()).includes(chef.review.action));
+      }
+      const evidence = chef.review.source === chef.review.action_url ? [] : [chef.review.source];
+      assert.deepEqual(await review.locator('a').evaluateAll(links=>links.map(a=>a.getAttribute('href'))), evidence);
       assert.ok((await review.innerText()).includes(chef.review.reviewed_on));
       assert.ok((await page.innerText('#profile .research')).includes(chef.note));
     }

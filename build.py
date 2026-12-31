@@ -286,12 +286,18 @@ def attach_chef_reviews(chefs, reviews, as_of):
     for row in reviews:
         chef = people.get(row["chef_id"])
         require(chef and chef["note"].strip(), "Missing chef or dining note: " + row["chef_id"])
-        source = urlparse(row["source"])
-        require(source.scheme == "https" and source.hostname and source.netloc == source.hostname
-                and not re.search(r"[\s\\]", row["source"]), "Invalid dining note source")
+        action = row.get("action", "").strip()
+        action_url = row.get("action_url", "").strip()
+        require(bool(action) == bool(action_url), "Dining link needs a label and URL")
+        for address in [row["source"]] + ([action_url] if action else []):
+            source = urlparse(address)
+            require(source.scheme == "https" and source.hostname and source.netloc == source.hostname
+                    and not re.search(r"[\s\\]", address), "Invalid dining note link")
         require(date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
                 "Future dining note review")
         chef["review"] = {k: row[k] for k in ("source", "reviewed_on")}
+        if action:
+            chef["review"].update(action=action, action_url=action_url)
 
 
 def main():
