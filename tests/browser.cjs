@@ -256,13 +256,13 @@ async function checkMobile(page) {
   assert.ok(await page.isHidden('#showFilter'));
   assert.ok((await page.locator('.chef-card .venue strong').first().boundingBox()).y<680);
   const button=page.locator('#mapFilters');
-  for (const show of ['Hell’s Kitchen','Top Chef Masters']) {
-    const tag=show+' winner';
+  for (const tag of ['Hell’s Kitchen winner','Top Chef Masters winner','MasterChef winner','Food Network']) {
     await button.click();
     await page.selectOption('#showFilter',tag);
     await button.click();
     assert.equal(await page.locator('.chef-card').count(),data.chefs.filter(c=>c.tags.includes(tag)).length);
-    assert.ok(await page.locator('.chef-card .chip.champ').filter({hasText:tag}).first().isVisible());
+    const chip=tag==='Food Network'?'.chip':'.chip.champ';
+    assert.ok(await page.locator('.chef-card '+chip).filter({hasText:tag}).first().isVisible());
     await page.click('[data-remove="show"]');
   }
   const before=await button.boundingBox();
@@ -633,7 +633,7 @@ async function check(page) {
   await page.click('#clear');
   console.log('Directory, totals, venue grouping, status filters and responsive widths passed.');
 
-  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'America’s Culinary Cup', 'Iron Chef', 'Top Chef winner', 'Top Chef runner-up', '24 in 24 winner', '24 in 24 runner-up', 'The Final Table winner', 'Chopped Grand Champion', 'Top Chef Masters winner', 'Hell’s Kitchen winner', 'Top Chef alum', 'Culinary icon']) {
+  for (const tag of ['TOC champion', 'TOC qualifier', 'TOC judge', 'TOC alum', 'America’s Culinary Cup', 'Iron Chef', 'Top Chef winner', 'Top Chef runner-up', '24 in 24 winner', '24 in 24 runner-up', 'The Final Table winner', 'Chopped Grand Champion', 'Top Chef Masters winner', 'Hell’s Kitchen winner', 'MasterChef winner', 'Food Network', 'Top Chef alum', 'Culinary icon']) {
     await page.click('[data-cat="' + tag + '"]');
     const expected = data.chefs.filter(c => c.tags.includes(tag) ||
       (tag === 'TOC alum' && c.tags.includes('TOC champion')) ||
@@ -761,6 +761,10 @@ async function check(page) {
     assert.equal(await hero.locator('.posts').count(), chef.instagram ? 1 : 0);
     assert.deepEqual(await hero.locator('.instagram').evaluateAll(nodes => nodes.map(n=>n.href)),
       chef.instagram ? ['https://www.instagram.com/' + chef.instagram + '/'] : []);
+    if (chef.food_network) {
+      const show = hero.locator('a.chip').filter({hasText: 'Food Network · ' + chef.food_network.show});
+      assert.equal(await show.getAttribute('href'), chef.food_network.source);
+    }
     for (const result of chef.results || []) {
       const stamp = hero.getByRole('link', {name: result.tag + ', season ' + result.season + ', view source'});
       assert.equal(await stamp.getAttribute('href'), result.source);

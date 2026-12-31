@@ -109,11 +109,18 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Revisit Salt Life’s chef credits and the next OKANAFest lineup. Keep one-off dinners separate from ongoing restaurant service.
 - Seek commercial reuse permission for first portraits, starting with Holli Ugalde and Dave Levey. Keep their external links until rights are confirmed.
 
-## 20. Directory expansion · v0.33 preview
+## 20. Directory expansion · v0.33
 
 - Ten new profiles include credited portraits, Instagram links and nine distinct dining stops across New York, Las Vegas and Washington, DC.
 - Keep the eight pending profiles in the monthly review queue. Check any leads with the chef or venue before publishing a new affiliation.
 - For future batches, prioritize first portraits for chefs with initials and replace street estimates with venue coordinates when a reliable source provides them.
+
+## 21. MasterChef and Food Network · v0.34 preview
+
+- The U.S. MasterChef filter covers seasons 1–16, including both winners of Dynamic Duos. Check FOX for the next completed season before extending the list.
+- The Food Network filter covers 24 personalities. Review the representative show links when adding new hosts or judges.
+- Prioritize licensed first portraits for the MasterChef champions with external photo links. Check for dated pop-ups from Jake Kelley and new Flavor Studio listings from Gerron Hurt.
+- Seven new street locations need more precise pins when venue coordinates become available. The existing monthly job continues to track the eight unresolved profiles.
 
 ## Editorial and maintenance checklist
 

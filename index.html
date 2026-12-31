@@ -453,6 +453,10 @@ body:has(.post-preview[open]){overflow:hidden}
    #cards .monogram{width:46px;height:46px}
  }
 }
+@media (max-width:360px){
+ #cards .chips{gap:4px}
+ #cards .chips .chip{padding-inline:4px}
+}
 
 nav .eyebrow{margin-left:auto}
 .trip-nav,#tripCount,.trip-add,.trip-actions,.trip-top,#tripMapBar{display:flex;align-items:center}
@@ -731,7 +735,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.33</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.34</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -926,7 +930,8 @@ THIS SOFTWARE.
       "name": "Michael Voltaggio",
       "tags": [
         "Top Chef winner",
-        "TOC alum"
+        "TOC alum",
+        "Food Network"
       ],
       "distinction": "Top Chef S6 winner",
       "source": "https://www.visitationhotel.com/savor/the-voltaggio-brothers",
@@ -939,7 +944,11 @@ THIS SOFTWARE.
           "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
         }
       ],
-      "instagram": "mvoltaggio"
+      "instagram": "mvoltaggio",
+      "food_network": {
+        "show": "Bobby’s Triple Threat",
+        "source": "https://www.foodnetwork.com/shows/bobbys-triple-threat/articles/bobby_s-triple-threat-season-two"
+      }
     },
     {
       "id": "mei",
@@ -993,7 +1002,8 @@ THIS SOFTWARE.
       "tags": [
         "Top Chef winner",
         "TOC champion",
-        "Top Chef runner-up"
+        "Top Chef runner-up",
+        "Food Network"
       ],
       "distinction": "Top Chef S14 · TOC I winner",
       "source": "https://www.chefbrookewilliamson.com/bio",
@@ -1011,19 +1021,28 @@ THIS SOFTWARE.
           "source": "https://www.bravotv.com/the-daily-dish/top-chef-winners-now"
         }
       ],
-      "instagram": "chefbrookew"
+      "instagram": "chefbrookew",
+      "food_network": {
+        "show": "Bobby’s Triple Threat",
+        "source": "https://www.foodnetwork.com/shows/bobbys-triple-threat/articles/bobby_s-triple-threat-season-two"
+      }
     },
     {
       "id": "maneet",
       "name": "Maneet Chauhan",
       "tags": [
-        "TOC champion"
+        "TOC champion",
+        "Food Network"
       ],
       "distinction": "TOC II & V winner",
       "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027",
       "note": "",
       "featured": true,
-      "instagram": "maneetchauhan"
+      "instagram": "maneetchauhan",
+      "food_network": {
+        "show": "Chopped",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/meet-the-host-and-judges-of-chopped"
+      }
     },
     {
       "id": "tiffani",
@@ -1051,13 +1070,18 @@ THIS SOFTWARE.
       "name": "Antonia Lofaso",
       "tags": [
         "Top Chef alum",
-        "TOC champion"
+        "TOC champion",
+        "Food Network"
       ],
       "distinction": "TOC VI winner",
       "source": "https://parade.com/tv/tournament-of-champions-season-8-renewed-2027",
       "note": "",
       "featured": true,
-      "instagram": "chefantonia"
+      "instagram": "chefantonia",
+      "food_network": {
+        "show": "Tournament of Champions",
+        "source": "https://www.foodnetwork.com/profiles/talent/antonia-lofaso"
+      }
     },
     {
       "id": "stephanie",
@@ -1448,25 +1472,35 @@ THIS SOFTWARE.
       "id": "jet",
       "name": "Jet Tila",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Food Network"
       ],
       "distinction": "Food Network mainstay",
       "source": "https://www.foodnetwork.com/profiles/talent/jet-tila",
       "note": "",
       "featured": false,
-      "instagram": "jettila"
+      "instagram": "jettila",
+      "food_network": {
+        "show": "Ready Jet Cook",
+        "source": "https://www.foodnetwork.com/profiles/talent/jet-tila"
+      }
     },
     {
       "id": "amanda",
       "name": "Amanda Freitag",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Food Network"
       ],
       "distinction": "Chopped judge · TOC contender",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/meet-the-chefs-competing-in-tournament-of-champions-season-six",
       "note": "",
       "featured": false,
-      "instagram": "chefamandaf"
+      "instagram": "chefamandaf",
+      "food_network": {
+        "show": "Chopped",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/meet-the-host-and-judges-of-chopped"
+      }
     },
     {
       "id": "tobias",
@@ -1851,13 +1885,18 @@ THIS SOFTWARE.
       "name": "Alex Guarnaschelli",
       "tags": [
         "TOC alum",
-        "Culinary icon"
+        "Culinary icon",
+        "Food Network"
       ],
       "distinction": "The Next Iron Chef winner",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
       "note": "",
       "featured": false,
-      "instagram": "guarnaschelli"
+      "instagram": "guarnaschelli",
+      "food_network": {
+        "show": "Chopped",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/meet-the-host-and-judges-of-chopped"
+      }
     },
     {
       "id": "jose",
@@ -1875,13 +1914,18 @@ THIS SOFTWARE.
       "id": "marc",
       "name": "Marc Murphy",
       "tags": [
-        "TOC alum"
+        "TOC alum",
+        "Food Network"
       ],
       "distinction": "Chopped judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/photos/sneak-peek-tournament-of-champions",
       "note": "",
       "featured": false,
-      "instagram": "chefmarcmurphy"
+      "instagram": "chefmarcmurphy",
+      "food_network": {
+        "show": "Chopped",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/meet-the-host-and-judges-of-chopped"
+      }
     },
     {
       "id": "chris-cosentino",
@@ -2056,13 +2100,18 @@ THIS SOFTWARE.
       "name": "Tiffany Derry",
       "tags": [
         "Top Chef alum",
-        "TOC alum"
+        "TOC alum",
+        "Food Network"
       ],
       "distinction": "Restaurateur and television chef",
       "source": "https://www.foodnetwork.com/fn-dish/shows/guy-fieri-tournament-of-champions-season-3",
       "note": "",
       "featured": false,
-      "instagram": "mastercheftd"
+      "instagram": "mastercheftd",
+      "food_network": {
+        "show": "Bobby’s Triple Threat",
+        "source": "https://www.foodnetwork.com/shows/bobbys-triple-threat/articles/bobby_s-triple-threat-season-two"
+      }
     },
     {
       "id": "phillip",
@@ -2384,26 +2433,36 @@ THIS SOFTWARE.
       "name": "Bobby Flay",
       "tags": [
         "Iron Chef",
-        "Culinary icon"
+        "Culinary icon",
+        "Food Network"
       ],
       "distinction": "Iron Chef and television host",
       "source": "https://www.foodnetwork.com/profiles/talent/bobby-flay",
       "note": "",
       "featured": false,
-      "instagram": "bobbyflay"
+      "instagram": "bobbyflay",
+      "food_network": {
+        "show": "Beat Bobby Flay",
+        "source": "https://www.foodnetwork.com/shows/beat-bobby-flay"
+      }
     },
     {
       "id": "symon",
       "name": "Michael Symon",
       "tags": [
         "Iron Chef",
-        "Culinary icon"
+        "Culinary icon",
+        "Food Network"
       ],
       "distinction": "The Next Iron Chef S1 winner",
       "source": "https://www.foodnetwork.com/profiles/talent/michael-symon",
       "note": "",
       "featured": false,
-      "instagram": "chefsymon"
+      "instagram": "chefsymon",
+      "food_network": {
+        "show": "Symon’s Dinners Cooking Out",
+        "source": "https://www.foodnetwork.com/shows/symons-dinners-cooking-out"
+      }
     },
     {
       "id": "morimoto",
@@ -2438,13 +2497,18 @@ THIS SOFTWARE.
       "tags": [
         "Iron Chef",
         "TOC judge",
-        "Culinary icon"
+        "Culinary icon",
+        "Food Network"
       ],
       "distinction": "Iron Chef America",
       "source": "https://www.foodnetwork.com/shows/iron-chef-america",
       "note": "Zakarian is developing the flagship restaurant at the Central Hotel in St. Petersburg, Florida. Opening details are pending.",
       "featured": false,
       "instagram": "geoffreyzakarian",
+      "food_network": {
+        "show": "Chopped",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/meet-the-host-and-judges-of-chopped"
+      },
       "review": {
         "source": "https://tampamagazines.com/geoffrey-zakarian/",
         "reviewed_on": "2026-12-30",
@@ -2536,7 +2600,8 @@ THIS SOFTWARE.
       "tags": [
         "TOC judge",
         "Culinary icon",
-        "Top Chef Masters winner"
+        "Top Chef Masters winner",
+        "Food Network"
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
@@ -2549,7 +2614,11 @@ THIS SOFTWARE.
           "source": "https://www.prnewswire.com/news-releases/unicef-ambassador-marcus-samuelsson-wins-season-two-of-bravos-top-chef-masters-96060804.html"
         }
       ],
-      "instagram": "marcuscooks"
+      "instagram": "marcuscooks",
+      "food_network": {
+        "show": "Chopped",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/meet-the-host-and-judges-of-chopped"
+      }
     },
     {
       "id": "michelle",
@@ -2589,13 +2658,18 @@ THIS SOFTWARE.
       "name": "Scott Conant",
       "tags": [
         "TOC judge",
-        "Culinary icon"
+        "Culinary icon",
+        "Food Network"
       ],
       "distinction": "Television chef and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
       "featured": false,
-      "instagram": "conantnyc"
+      "instagram": "conantnyc",
+      "food_network": {
+        "show": "Chopped",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/meet-the-host-and-judges-of-chopped"
+      }
     },
     {
       "id": "susan",
@@ -2746,6 +2820,13 @@ THIS SOFTWARE.
       "source": "https://www.theblindgoat.com/",
       "note": "",
       "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 3,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
       "instagram": "theblindcook"
     },
     {
@@ -3611,25 +3692,35 @@ THIS SOFTWARE.
       "id": "guy-fieri",
       "name": "Guy Fieri",
       "tags": [
-        "Culinary icon"
+        "Culinary icon",
+        "Food Network"
       ],
       "distinction": "Tournament of Champions host",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions",
       "note": "",
       "featured": false,
-      "instagram": "guyfieri"
+      "instagram": "guyfieri",
+      "food_network": {
+        "show": "Diners, Drive-Ins and Dives",
+        "source": "https://www.foodnetwork.com/shows/diners-drive-ins-and-dives.htm"
+      }
     },
     {
       "id": "giada-de-laurentiis",
       "name": "Giada De Laurentiis",
       "tags": [
-        "Culinary icon"
+        "Culinary icon",
+        "Food Network"
       ],
       "distinction": "Television chef and cookbook author",
       "source": "https://giadzy.com/pages/about",
       "note": "",
       "featured": false,
-      "instagram": "giadadelaurentiis"
+      "instagram": "giadadelaurentiis",
+      "food_network": {
+        "show": "Everyday Italian",
+        "source": "https://www.foodnetwork.com/shows/everyday-italian"
+      }
     },
     {
       "id": "nobu-matsuhisa",
@@ -3704,6 +3795,540 @@ THIS SOFTWARE.
           "source": "https://archive.jamesbeard.org/index.php/blog/2015-james-beard-award-winners"
         }
       ]
+    },
+    {
+      "id": "whitney-miller",
+      "name": "Whitney Miller",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S1 · Whitney’s Cookies founder",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 1,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "instagram": "chefwhitneymiller"
+    },
+    {
+      "id": "jennifer-behm",
+      "name": "Jennifer Behm-Lazzarini",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S2 · Chef and co-owner of Surf Siren",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 2,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ]
+    },
+    {
+      "id": "luca-manfe",
+      "name": "Luca Manfè",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S4 · Dinner with Luca",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "Dinner with Luca brings a custom menu to your home. Contact Manfè about your location and group size.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 4,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "instagram": "lucamanfe",
+      "review": {
+        "source": "https://dinnerwithluca.com/index.php/dinner-with-luca/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Ask about a dinner",
+        "action_url": "https://dinnerwithluca.com/index.php/contact-me/"
+      }
+    },
+    {
+      "id": "courtney-lapresi",
+      "name": "Courtney Lapresi",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S5 · Everyday Fancy author",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "MasterChef reports that Lapresi moved into sales and marketing after publishing Everyday Fancy. No public dining dates are listed here.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 5,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "review": {
+        "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "hiatus"
+      }
+    },
+    {
+      "id": "claudia-sandoval",
+      "name": "Claudia Sandoval",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S6 · Private chef and cookbook author",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "For a private dinner, send Sandoval your dates, party size and dietary restrictions.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 6,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "instagram": "chefclaudiasandoval",
+      "review": {
+        "source": "https://chefclaudiasandoval.com/new-page",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Request private dining",
+        "action_url": "https://chefclaudiasandoval.com/new-page"
+      }
+    },
+    {
+      "id": "shaun-oneale",
+      "name": "Shaun O’Neale",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S7 · My Modern American Table author",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "O’Neale has hosted dinners in Las Vegas. His Eatwith listing had no available dates at review.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 7,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "review": {
+        "source": "https://www.eatwith.com/events/45278",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Check the host listing",
+        "action_url": "https://www.eatwith.com/events/45278"
+      }
+    },
+    {
+      "id": "dino-luciano",
+      "name": "Dino Angelo Luciano",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S8 · Phoenix private chef",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "Luciano offers private menus in Phoenix. Request a date and a menu directly from the chef.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 8,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "review": {
+        "source": "https://www.chefdinoluciano.com/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Explore private menus",
+        "action_url": "https://www.chefdinoluciano.com/"
+      }
+    },
+    {
+      "id": "gerron-hurt",
+      "name": "Gerron Hurt",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S9 · Flavor Studio founder",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "Flavor Studio in Nashville hosts cooking classes and chef’s table dinners. Check the organizer’s listings for dates before visiting.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 9,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "instagram": "chefgerron",
+      "review": {
+        "source": "https://www.eventbrite.com/o/120871519100",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "events",
+        "action": "Check Flavor Studio events",
+        "action_url": "https://www.eventbrite.com/o/120871519100"
+      }
+    },
+    {
+      "id": "dorian-hunter",
+      "name": "Dorian Hunter",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S10 · Southern chef and caterer",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "Hunter’s team builds a catering menu around your event and budget.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 10,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "instagram": "chefdorianhunter",
+      "review": {
+        "source": "https://www.chefdorian.com/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Ask about catering",
+        "action_url": "https://www.chefdorian.com/contact"
+      }
+    },
+    {
+      "id": "kelsey-murphy",
+      "name": "Kelsey Murphy",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S11 · MasterChef Legends",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "Murphy caters private events. Ask her team about dates and service options.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 11,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "instagram": "chefkelseymurphy",
+      "review": {
+        "source": "https://www.chefkelseymurphy.com/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Contact the chef",
+        "action_url": "https://www.chefkelseymurphy.com/contact"
+      }
+    },
+    {
+      "id": "dara-yu",
+      "name": "Dara Yu",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S12 · Chef and culinary educator",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now",
+      "note": "Yu offers cooking classes and custom culinary experiences for groups.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 12,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/masterchef-us-contestants-where-are-they-now"
+        }
+      ],
+      "instagram": "chefdarayu",
+      "review": {
+        "source": "https://www.foodforyu.com/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Ask about a class",
+        "action_url": "https://www.foodforyu.com/"
+      }
+    },
+    {
+      "id": "grant-gillon",
+      "name": "Grant Gillon",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S13 · Iowa private chef",
+      "source": "https://us.masterchef.com/blogs/masterchef-pantry/meet-the-2023-us-masterchef-winner",
+      "note": "Gillon cooks in clients’ homes in Iowa. Include the event details when requesting a menu.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 13,
+          "source": "https://us.masterchef.com/blogs/masterchef-pantry/meet-the-2023-us-masterchef-winner"
+        }
+      ],
+      "review": {
+        "source": "https://www.grantgillon.com/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Request a private dinner",
+        "action_url": "https://www.grantgillon.com/"
+      }
+    },
+    {
+      "id": "michael-leonard",
+      "name": "Michael Leonard",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S14 · MasterChef Generations",
+      "source": "https://mastercheflivetour.com/all-stars",
+      "note": "Leonard has cooked private dinners since MasterChef. No standing public dining schedule is listed here.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 14,
+          "source": "https://mastercheflivetour.com/all-stars"
+        }
+      ],
+      "review": {
+        "source": "https://mastercheflivetour.com/all-stars",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private"
+      }
+    },
+    {
+      "id": "jessica-bosworth",
+      "name": "Jessica Bosworth",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S15 · Dynamic Duos · JSquaredEatz",
+      "source": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
+      "note": "Bosworth and Rosenwald run JSquaredEatz together, offering private dinners, catering and occasional pop-ups.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 15,
+          "source": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/"
+        }
+      ],
+      "instagram": "jessbosworth628",
+      "review": {
+        "source": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Visit JSquaredEatz",
+        "action_url": "https://linktr.ee/j.squared.eatz"
+      }
+    },
+    {
+      "id": "jesse-rosenwald",
+      "name": "Jesse Rosenwald",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S15 · Dynamic Duos · JSquaredEatz",
+      "source": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
+      "note": "Bosworth and Rosenwald run JSquaredEatz together, offering private dinners, catering and occasional pop-ups.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 15,
+          "source": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/"
+        }
+      ],
+      "instagram": "j_rose383",
+      "review": {
+        "source": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "private",
+        "action": "Visit JSquaredEatz",
+        "action_url": "https://linktr.ee/j.squared.eatz"
+      }
+    },
+    {
+      "id": "jake-kelley",
+      "name": "Jake Kelley",
+      "tags": [
+        "MasterChef winner"
+      ],
+      "distinction": "MasterChef S16 · MasterChef Global Gauntlet",
+      "source": "https://www.tvinsider.com/1291487/masterchef-season-16-winner-interview-jake-kelley-exclusive/",
+      "note": "Kelley has discussed plans for pop-ups with local businesses. No date or location is confirmed here.",
+      "featured": false,
+      "results": [
+        {
+          "tag": "MasterChef winner",
+          "season": 16,
+          "source": "https://www.tvinsider.com/1291487/masterchef-season-16-winner-interview-jake-kelley-exclusive/"
+        }
+      ],
+      "review": {
+        "source": "https://www.thetvcave.com/post/masterchef-winner-jake-kelley",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "events"
+      }
+    },
+    {
+      "id": "tyler-florence",
+      "name": "Tyler Florence",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "The Great Food Truck Race",
+      "source": "https://www.foodnetwork.com/shows/the-great-food-truck-race",
+      "note": "",
+      "featured": false,
+      "instagram": "tylerflorence",
+      "food_network": {
+        "show": "The Great Food Truck Race",
+        "source": "https://www.foodnetwork.com/shows/the-great-food-truck-race"
+      }
+    },
+    {
+      "id": "buddy-valastro",
+      "name": "Buddy Valastro",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Buddy vs. Duff",
+      "source": "https://www.foodnetwork.com/shows/buddy-vs-duff",
+      "note": "",
+      "featured": false,
+      "instagram": "buddyvalastro",
+      "food_network": {
+        "show": "Buddy vs. Duff",
+        "source": "https://www.foodnetwork.com/shows/buddy-vs-duff"
+      }
+    },
+    {
+      "id": "martha-stewart",
+      "name": "Martha Stewart",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Chopped · Martha’s Rules",
+      "source": "https://www.foodnetwork.com/shows/chopped/photos/martha-rules-competitors",
+      "note": "",
+      "featured": false,
+      "instagram": "marthastewart48",
+      "food_network": {
+        "show": "Chopped · Martha’s Rules",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/martha-rules-competitors"
+      }
+    },
+    {
+      "id": "duff-goldman",
+      "name": "Duff Goldman",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Buddy vs. Duff",
+      "source": "https://www.foodnetwork.com/shows/buddy-vs-duff",
+      "note": "",
+      "featured": false,
+      "instagram": "duffgoldman",
+      "food_network": {
+        "show": "Buddy vs. Duff",
+        "source": "https://www.foodnetwork.com/shows/buddy-vs-duff"
+      }
+    },
+    {
+      "id": "ree-drummond",
+      "name": "Ree Drummond",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "The Pioneer Woman",
+      "source": "https://www.foodnetwork.com/shows/the-pioneer-woman",
+      "note": "",
+      "featured": false,
+      "instagram": "thepioneerwoman",
+      "food_network": {
+        "show": "The Pioneer Woman",
+        "source": "https://www.foodnetwork.com/shows/the-pioneer-woman"
+      }
+    },
+    {
+      "id": "jeff-mauro",
+      "name": "Jeff Mauro",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Sandwich King",
+      "source": "https://www.foodnetwork.com/profiles/talent/jeff-mauro",
+      "note": "Mauro has appeared at the South Beach Wine & Food Festival. Check each edition’s lineup for dates.",
+      "featured": false,
+      "instagram": "jeffmauro",
+      "food_network": {
+        "show": "Sandwich King",
+        "source": "https://www.foodnetwork.com/profiles/talent/jeff-mauro"
+      },
+      "review": {
+        "source": "https://sobewff.org/events/foodnetwork/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "events"
+      }
+    },
+    {
+      "id": "aarti-sequeira",
+      "name": "Aarti Sequeira",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Aarti Party",
+      "source": "https://www.foodnetwork.com/profiles/talent/aarti-sequeira",
+      "note": "Sequeira co-hosted the 2026 Asian Night Market in Miami Beach with Jet Tila. Check future festival lineups for new appearances.",
+      "featured": false,
+      "instagram": "aartipaartipics",
+      "food_network": {
+        "show": "Aarti Party",
+        "source": "https://www.foodnetwork.com/profiles/talent/aarti-sequeira"
+      },
+      "review": {
+        "source": "https://worldredeye.com/2026/02/sobewff-2026-asian-night-market-hosted-by-jet-tila-and-aarti-sequeira/",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "events"
+      }
+    },
+    {
+      "id": "robert-irvine",
+      "name": "Robert Irvine",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Restaurant: Impossible",
+      "source": "https://www.foodnetwork.com/shows/restaurant-impossible",
+      "note": "The Robert Irvine Foundation hosts benefit dinners. Check the chef lineup and ticket availability for each event.",
+      "featured": false,
+      "instagram": "chefirvine",
+      "food_network": {
+        "show": "Restaurant: Impossible",
+        "source": "https://www.foodnetwork.com/shows/restaurant-impossible"
+      },
+      "review": {
+        "source": "https://www.robertirvinefoundation.org/events",
+        "reviewed_on": "2026-12-31",
+        "dining_group": "events",
+        "action": "Explore foundation events",
+        "action_url": "https://www.robertirvinefoundation.org/events"
+      }
     }
   ],
   "venues": [
@@ -10192,7 +10817,40 @@ THIS SOFTWARE.
       "name": "The Bedford by Martha Stewart",
       "city": "Las Vegas",
       "state": "NV",
-      "source": "https://lasvegasweekly.com/dining/2026/feb/03/ellie-parker-hells-kitchen-interview-main-st-prov/"
+      "source": "https://www.opentable.com/r/the-bedford-by-martha-stewart-paris-las-vegas",
+      "location": {
+        "address": "3655 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.opentable.com/r/the-bedford-by-martha-stewart-paris-las-vegas",
+        "latitude": 36.111322,
+        "longitude": -115.17291,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/the-bedford-by-martha-stewart-paris-las-vegas",
+        "source": "https://www.opentable.com/r/the-bedford-by-martha-stewart-paris-las-vegas",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/the-bedford-by-martha-stewart-paris-las-vegas",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "American",
+          "French"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "For a special occasion at Paris Las Vegas, ask about the Brown Room, modeled on Stewart’s New York home.",
+        "source": "https://www.opentable.com/r/the-bedford-by-martha-stewart-paris-las-vegas",
+        "reviewed_on": "2026-12-31"
+      }
     },
     {
       "id": "b-ocean-ftl",
@@ -10741,6 +11399,211 @@ THIS SOFTWARE.
         "note": "Stop at Broadway and 29th Street for a sweet break at the flagship bakery.",
         "source": "https://milkbarstore.com/pages/locations",
         "reviewed_on": "2026-12-31"
+      }
+    },
+    {
+      "id": "whitneys-franklin",
+      "name": "Whitney’s Cookies",
+      "city": "Franklin",
+      "state": "TN",
+      "source": "https://whitneyscookies.co/pages/locations",
+      "location": {
+        "address": "100 4th Ave N, Franklin, TN 37064",
+        "source": "https://whitneyscookies.co/pages/locations",
+        "latitude": 35.924965,
+        "longitude": -86.870486,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://whitneyscookies.co/pages/locations",
+        "price_source": "https://www.doordash.com/en/store/whitneys-cookies-franklin-27641204/",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Desserts",
+          "Bakery"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
+      }
+    },
+    {
+      "id": "surf-siren",
+      "name": "Surf Siren Kitchen + Bar",
+      "city": "Millville",
+      "state": "DE",
+      "source": "https://www.surfsirenkitchenbar.com/",
+      "location": {
+        "address": "35308 Atlantic Ave, Millville, DE 19967",
+        "source": "https://spotlightdelaware.org/2026/11/25/celebrity-chef-couple-creates-a-playground-of-coastal-cuisine-at-surf-siren-in-millville/",
+        "latitude": 38.548378,
+        "longitude": -75.118812,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/surf-siren-kitchen-and-bar-millville",
+        "source": "https://www.surfsirenkitchenbar.com/",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://spotlightdelaware.org/2026/11/25/celebrity-chef-couple-creates-a-playground-of-coastal-cuisine-at-surf-siren-in-millville/",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Seafood",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Small plates",
+          "Happy hour"
+        ]
+      }
+    },
+    {
+      "id": "wayfare-tavern",
+      "name": "Wayfare Tavern",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.wayfaretavern.com/",
+      "location": {
+        "address": "201 Pine St, San Francisco, CA 94104",
+        "source": "https://www.wayfaretavern.com/",
+        "latitude": 37.792192,
+        "longitude": -122.399823,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.wayfaretavern.com/reservation",
+        "source": "https://www.wayfaretavern.com/reservation",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/wayfare-tavern/",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch"
+        ]
+      }
+    },
+    {
+      "id": "buddy-v-vegas",
+      "name": "Buddy V’s Ristorante",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://www.venetianlasvegas.com/dining/restaurants/buddy-v-ristorante.html",
+      "location": {
+        "address": "3355 Las Vegas Blvd S, Las Vegas, NV 89109",
+        "source": "https://www.venetianlasvegas.com/dining/restaurants/buddy-v-ristorante.html",
+        "latitude": 36.122595,
+        "longitude": -115.171159,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/buddyvsristorante/reservations/create/search",
+        "source": "https://www.sevenrooms.com/explore/buddyvsristorante/reservations/create/search",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.venetianlasvegas.com/dining/restaurants/buddy-v-ristorante.html",
+        "price_source": "https://www.opentable.com/r/buddy-vs-at-the-venetian-reservations-las-vegas",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Save room for dessert after Italian comfort food at The Venetian.",
+        "source": "https://www.venetianlasvegas.com/dining/restaurants/buddy-v-ristorante.html",
+        "reviewed_on": "2026-12-31"
+      }
+    },
+    {
+      "id": "charm-city-cakes",
+      "name": "Charm City Cakes",
+      "city": "Baltimore",
+      "state": "MD",
+      "source": "https://www.charmcitycakes.com/visit-us",
+      "location": {
+        "address": "2936 Remington Ave, Baltimore, MD 21211",
+        "source": "https://www.charmcitycakes.com/visit-us",
+        "latitude": 39.322499,
+        "longitude": -76.622544,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.charmcitycakes.com/visit-us",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "Bakery",
+          "Desserts"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
+      }
+    },
+    {
+      "id": "pioneer-mercantile",
+      "name": "The Pioneer Woman Mercantile",
+      "city": "Pawhuska",
+      "state": "OK",
+      "source": "https://www.themercantile.com/pages/about-the-mercantile",
+      "location": {
+        "address": "532 Kihekah Ave, Pawhuska, OK 74056",
+        "source": "https://www.travelok.com/listings/view.profile/id.24345",
+        "latitude": 36.663524,
+        "longitude": -96.340483,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2026-12-31"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.themercantile.com/pages/reservations",
+        "source": "https://www.themercantile.com/pages/reservations",
+        "reviewed_on": "2026-12-31"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.themercantile.com/pages/about-the-mercantile",
+        "price_source": "",
+        "reviewed_on": "2026-12-31",
+        "cuisines": [
+          "American",
+          "Bakery"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
       }
     }
   ],
@@ -13684,6 +14547,76 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "whitney-miller",
+      "venue_id": "whitneys-franklin",
+      "role": "Founder",
+      "source": "https://whitneyscookies.co/pages/our-story",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "jennifer-behm",
+      "venue_id": "surf-siren",
+      "role": "Chef and co-owner",
+      "source": "https://spotlightdelaware.org/2026/11/25/celebrity-chef-couple-creates-a-playground-of-coastal-cuisine-at-surf-siren-in-millville/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "tyler-florence",
+      "venue_id": "wayfare-tavern",
+      "role": "Chef and restaurateur",
+      "source": "https://www.wayfaretavern.com/about-us",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "buddy-valastro",
+      "venue_id": "buddy-v-vegas",
+      "role": "Restaurant concept",
+      "source": "https://www.venetianlasvegas.com/dining/restaurants/buddy-v-ristorante.html",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "martha-stewart",
+      "venue_id": "bedford-vegas",
+      "role": "Restaurant concept",
+      "source": "https://www.opentable.com/r/the-bedford-by-martha-stewart-paris-las-vegas",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "duff-goldman",
+      "venue_id": "charm-city-cakes",
+      "role": "Founder",
+      "source": "https://www.charmcitycakes.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
+    },
+    {
+      "chef_id": "ree-drummond",
+      "venue_id": "pioneer-mercantile",
+      "role": "Co-founder",
+      "source": "https://www.themercantile.com/pages/about-the-mercantile",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2026-12-31"
     }
   ],
   "portraits": {
@@ -14406,6 +15339,76 @@ THIS SOFTWARE.
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "title": "Christina-Tosi (cropped).JPG",
       "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "tyler-florence": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tyler_Florence_Sonoma_2025.jpg/500px-Tyler_Florence_Sonoma_2025.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tyler_Florence_Sonoma_2025.jpg",
+      "credit": "TaurusEmerald",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Tyler Florence Sonoma 2025.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "buddy-valastro": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Buddy_Valastro_at_the_Jersey_City_Mayoral_Inauguration.jpg/500px-Buddy_Valastro_at_the_Jersey_City_Mayoral_Inauguration.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Buddy_Valastro_at_the_Jersey_City_Mayoral_Inauguration.jpg",
+      "credit": "May S. Young",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Buddy Valastro at the Jersey City Mayoral Inauguration.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "martha-stewart": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Martha_stewart.jpg/500px-Martha_stewart.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Martha_stewart.jpg",
+      "credit": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Martha stewart.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "jeff-mauro": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Food_Network_Star_Jeff_Mauro_Brings_Flavor_to_COD_Presents_%2854852935545%29.jpg/500px-Food_Network_Star_Jeff_Mauro_Brings_Flavor_to_COD_Presents_%2854852935545%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Food_Network_Star_Jeff_Mauro_Brings_Flavor_to_COD_Presents_(54852935545).jpg",
+      "credit": "COD Newsroom",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Food Network Star Jeff Mauro Brings Flavor to COD Presents (54852935545).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "aarti-sequeira": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Aarti-Sequeira-4436i.jpg/500px-Aarti-Sequeira-4436i.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aarti-Sequeira-4436i.jpg",
+      "credit": "David R. Tribble (Loadmaster)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Aarti-Sequeira-4436i.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "robert-irvine": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Robert_Irvine_Chef.jpg/500px-Robert_Irvine_Chef.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Irvine_Chef.jpg",
+      "credit": "Rickmunroe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Robert Irvine Chef.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "duff-goldman": {
+      "url": "https://live.staticflickr.com/7106/7492352470_3ed4bd094e_z.jpg",
+      "source": "https://www.flickr.com/photos/22007612@N05/7492352470/",
+      "credit": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Duff Goldman",
+      "changes": "Full image as published on Flickr.",
       "full_frame": true
     }
   },
@@ -15363,6 +16366,18 @@ THIS SOFTWARE.
         "title": "Mind of a Chef Season 2 with Sean Brock - Episode 4",
         "changes": "Donald Link at work in the kitchen for The Mind of a Chef. Full image resized for display."
       }
+    ],
+    "duff-goldman": [
+      {
+        "url": "https://live.staticflickr.com/714/21577128203_c424ee6bd8_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/21577128203/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Celebrity Chef Duff Goldman at the 2014 Event",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -15438,7 +16453,24 @@ THIS SOFTWARE.
     "la-tasha-mccutchen": "https://www.wmbfnews.com/story/27714506/lake-city-woman-wins-season-13-of-hells-kitchen/",
     "meghan-gill": "https://www.mashed.com/592319/hells-kitchen-winner-meghan-gill-tells-all-about-the-show-exclusive-interview/",
     "ariel-fox": "https://www.mashed.com/889705/hells-kitchen-winner-ariel-fox-talks-judging-competitions-her-new-book-and-more-exclusive-interview/",
-    "alex-belew": "https://www.mashed.com/1195516/whats-next-for-alex-belew-after-conquering-hells-kitchen-exclusive-interview/"
+    "alex-belew": "https://www.mashed.com/1195516/whats-next-for-alex-belew-after-conquering-hells-kitchen-exclusive-interview/",
+    "ree-drummond": "https://www.foodnetwork.com/profiles/talent/ree-drummond",
+    "whitney-miller": "https://whitneyscookies.co/pages/our-story",
+    "jennifer-behm": "https://spotlightdelaware.org/2026/11/25/celebrity-chef-couple-creates-a-playground-of-coastal-cuisine-at-surf-siren-in-millville/",
+    "luca-manfe": "https://dinnerwithluca.com/index.php/about/",
+    "courtney-lapresi": "https://www.inquirer.com/philly/entertainment/20140917__MasterChef__victor_dishes_on_her_big_win.html",
+    "claudia-sandoval": "https://chefclaudiasandoval.com/about",
+    "shaun-oneale": "https://jcblive.com/guests/chef-shaun-oneale",
+    "dino-luciano": "https://www.chefdinoluciano.com/",
+    "gerron-hurt": "https://mastercheflivetour.com/all-stars",
+    "dorian-hunter": "https://www.chefdorian.com/about",
+    "kelsey-murphy": "https://www.chefkelseymurphy.com/",
+    "dara-yu": "https://www.foodforyu.com/",
+    "grant-gillon": "https://us.masterchef.com/blogs/masterchef-pantry/meet-the-2023-us-masterchef-winner",
+    "michael-leonard": "https://mastercheflivetour.com/all-stars",
+    "jessica-bosworth": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
+    "jesse-rosenwald": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
+    "jake-kelley": "https://www.alma.edu/news/from-the-lab-to-the-kitchen/"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -15732,6 +16764,22 @@ THIS SOFTWARE.
     "Mount Juliet, TN": [
       669.89,
       353.74
+    ],
+    "Franklin, TN": [
+      664.33,
+      360.85
+    ],
+    "Millville, DE": [
+      861.9,
+      268.65
+    ],
+    "Baltimore, MD": [
+      832.91,
+      257.01
+    ],
+    "Pawhuska, OK": [
+      492.05,
+      351.55
     ]
   },
   "news": [
@@ -16763,7 +17811,7 @@ THIS SOFTWARE.
     }
   }
 }</script><script>
-const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef runner-up','Top Chef alum','Top Chef Masters winner','Hell’s Kitchen winner','24 in 24 winner','24 in 24 runner-up','TOC champion','TOC alum','TOC qualifier','TOC judge','The Final Table winner','Chopped Grand Champion','America’s Culinary Cup','Iron Chef','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>['Top Chef alum','Top Chef winner','Top Chef runner-up'].includes(t)):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Chopped Grand Champion'?'Chopped Grand Champions':t.endsWith('winner')?t+'s':t.endsWith('runner-up')?t.replace('runner-up','runners-up'):t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
+const d=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), chefs=new Map(d.chefs.map(x=>[x.id,x])), venues=new Map(d.venues.map(x=>[x.id,x])); const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;const statusLabel={listed:'Source-listed',former:'Former',planned:'Planned',review:'Needs review'};let category='All chefs',view='chefs',saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('chefHubFavorites')||'[]'))}catch{};const categories=['All chefs','Top Chef winner','Top Chef runner-up','Top Chef alum','Top Chef Masters winner','Hell’s Kitchen winner','MasterChef winner','24 in 24 winner','24 in 24 runner-up','TOC champion','TOC alum','TOC qualifier','TOC judge','The Final Table winner','Chopped Grand Champion','America’s Culinary Cup','Iron Chef','Food Network','Culinary icon','Saved'];const matchesCat=c=>category==='All chefs'||(category==='Saved'?saved.has(c.id):category==='TOC alum'?c.tags.some(t=>['TOC alum','TOC champion'].includes(t)):category==='Top Chef alum'?c.tags.some(t=>['Top Chef alum','Top Chef winner','Top Chef runner-up'].includes(t)):c.tags.includes(category));const allLinks=c=>d.affiliations.filter(a=>a.chef_id===c.id);const cityLabel=v=>`${v.city}, ${v.state}`;const label=t=>t==='Top Chef alum'?'Top Chef alumni':t==='TOC alum'?'TOC competitors':t==='TOC qualifier'?'TOC qualifiers':t==='TOC judge'?'TOC judges':t==='TOC champion'?'TOC champions':t==='Chopped Grand Champion'?'Chopped Grand Champions':t.endsWith('winner')?t+'s':t.endsWith('runner-up')?t.replace('runner-up','runners-up'):t==='Culinary icon'?'Culinary icons':t;const mapLink=v=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.name+' '+(v.location?.address || cityLabel(v))+' USA'),'Directions');
 const awards = row => (row.awards || []).map(a =>
   `<a class="award" href="${esc(a.source)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span>${esc(a.award)} · ${a.year} ↗</a>`).join('');
 const awardText = row => (row.awards || []).map(a => a.award+' '+a.year).join(' ');
@@ -16818,6 +17866,9 @@ function chips(c, profile=false) {
   const tags = c.tags.filter(t => t!=='Top Chef alum' || !results.some(r=>['Top Chef winner','Top Chef runner-up'].includes(r.tag)));
   return tags.map(t=>{
     const tone = t.endsWith('runner-up') ? 'runner' : /champion|winner/i.test(t) ? 'champ' : '';
+    if (profile && t==='Food Network' && c.food_network) {
+      return `<a class="chip" href="${esc(c.food_network.source)}" target="_blank" rel="noopener noreferrer">Food Network · ${esc(c.food_network.show)} ↗</a>`;
+    }
     const rows = results.filter(r=>r.tag===t);
     if (!profile || !rows.length) return `<span class="chip ${tone}">${esc(t)}</span>`;
     return rows.map(r=>`<a class="chip ${tone}" href="${esc(r.source)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t)}, season ${r.season}, view source">${esc(t)}<span class="season">S${r.season} ↗</span></a>`).join('');
@@ -17873,6 +18924,7 @@ const mobileDirectory = (() => {
       continue;
     }
     const name = tag.startsWith('Top Chef Masters') ? 'Top Chef Masters' :
+      tag.startsWith('MasterChef') ? 'MasterChef' :
       tag.startsWith('Hell’s Kitchen') ? 'Hell’s Kitchen' :
       tag.startsWith('Top Chef') ? 'Top Chef' :
       tag.startsWith('TOC') ? 'Tournament of Champions' :
@@ -18245,7 +19297,7 @@ const filterLink=a=>{
   return (!st||v.state===st) && (!city||cityLabel(v)===city) &&
     (group ? a.status==='planned' : stat==='all'||(stat==='review'?['review','planned'].includes(a.status):a.status===stat));
 };
-const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
+const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.food_network?.show,c.instagram?'@'+c.instagram:'',c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
 // Event results belong to chef cards only. Keep restaurant filters and pins independent.
 const events = !booking && !foodFilter && view==='chefs' && (stat==='all'||group) ? liveEvents().filter(event => {
   if (!city && !st) return true;
@@ -18258,7 +19310,7 @@ let selected = d.chefs.filter(matchesCat).filter(c=>{
 }).map(c => {
   const all = allLinks(c);
   const a = all.filter(row => filterLink(row) && searchText(c,row));
-  const chefMatch = searchKey([c.name,c.distinction,c.instagram?'@'+c.instagram:'',c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q);
+  const chefMatch = searchKey([c.name,c.distinction,c.food_network?.show,c.instagram?'@'+c.instagram:'',c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q);
   const appearance = all.some(x=>x.status==='listed') ? '' : cardEvent(c.id,events,q,chefMatch);
   const pending = !booking && !foodFilter && !st && !city && chefMatch &&
     (group || (stat==='all' && !all.some(x=>['listed','review','planned'].includes(x.status))));

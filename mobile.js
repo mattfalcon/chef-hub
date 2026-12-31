@@ -15,6 +15,7 @@ const mobileDirectory = (() => {
       continue;
     }
     const name = tag.startsWith('Top Chef Masters') ? 'Top Chef Masters' :
+      tag.startsWith('MasterChef') ? 'MasterChef' :
       tag.startsWith('Hell’s Kitchen') ? 'Hell’s Kitchen' :
       tag.startsWith('Top Chef') ? 'Top Chef' :
       tag.startsWith('TOC') ? 'Tournament of Champions' :

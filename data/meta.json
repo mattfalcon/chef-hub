@@ -724,6 +724,76 @@
       "title": "Christina-Tosi (cropped).JPG",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "tyler-florence": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tyler_Florence_Sonoma_2025.jpg/500px-Tyler_Florence_Sonoma_2025.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tyler_Florence_Sonoma_2025.jpg",
+      "credit": "TaurusEmerald",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Tyler Florence Sonoma 2025.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "buddy-valastro": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Buddy_Valastro_at_the_Jersey_City_Mayoral_Inauguration.jpg/500px-Buddy_Valastro_at_the_Jersey_City_Mayoral_Inauguration.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Buddy_Valastro_at_the_Jersey_City_Mayoral_Inauguration.jpg",
+      "credit": "May S. Young",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Buddy Valastro at the Jersey City Mayoral Inauguration.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "martha-stewart": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Martha_stewart.jpg/500px-Martha_stewart.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Martha_stewart.jpg",
+      "credit": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Martha stewart.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "jeff-mauro": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Food_Network_Star_Jeff_Mauro_Brings_Flavor_to_COD_Presents_%2854852935545%29.jpg/500px-Food_Network_Star_Jeff_Mauro_Brings_Flavor_to_COD_Presents_%2854852935545%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Food_Network_Star_Jeff_Mauro_Brings_Flavor_to_COD_Presents_(54852935545).jpg",
+      "credit": "COD Newsroom",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Food Network Star Jeff Mauro Brings Flavor to COD Presents (54852935545).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "aarti-sequeira": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Aarti-Sequeira-4436i.jpg/500px-Aarti-Sequeira-4436i.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aarti-Sequeira-4436i.jpg",
+      "credit": "David R. Tribble (Loadmaster)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Aarti-Sequeira-4436i.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "robert-irvine": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Robert_Irvine_Chef.jpg/500px-Robert_Irvine_Chef.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Irvine_Chef.jpg",
+      "credit": "Rickmunroe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Robert Irvine Chef.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "duff-goldman": {
+      "url": "https://live.staticflickr.com/7106/7492352470_3ed4bd094e_z.jpg",
+      "source": "https://www.flickr.com/photos/22007612@N05/7492352470/",
+      "credit": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Duff Goldman",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -1640,7 +1710,19 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "title": "Mind of a Chef Season 2 with Sean Brock - Episode 4",
       "changes": "Donald Link at work in the kitchen for The Mind of a Chef. Full image resized for display."
-    }
+    },
+    "duff-goldman": [
+      {
+        "url": "https://live.staticflickr.com/714/21577128203_c424ee6bd8_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/21577128203/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Celebrity Chef Duff Goldman at the 2014 Event",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ]
   },
   "photo_pages": {
     "melissa": "https://www.bravotv.com/people/melissa-king",
@@ -1715,6 +1797,23 @@
     "la-tasha-mccutchen": "https://www.wmbfnews.com/story/27714506/lake-city-woman-wins-season-13-of-hells-kitchen/",
     "meghan-gill": "https://www.mashed.com/592319/hells-kitchen-winner-meghan-gill-tells-all-about-the-show-exclusive-interview/",
     "ariel-fox": "https://www.mashed.com/889705/hells-kitchen-winner-ariel-fox-talks-judging-competitions-her-new-book-and-more-exclusive-interview/",
-    "alex-belew": "https://www.mashed.com/1195516/whats-next-for-alex-belew-after-conquering-hells-kitchen-exclusive-interview/"
+    "alex-belew": "https://www.mashed.com/1195516/whats-next-for-alex-belew-after-conquering-hells-kitchen-exclusive-interview/",
+    "ree-drummond": "https://www.foodnetwork.com/profiles/talent/ree-drummond",
+    "whitney-miller": "https://whitneyscookies.co/pages/our-story",
+    "jennifer-behm": "https://spotlightdelaware.org/2026/11/25/celebrity-chef-couple-creates-a-playground-of-coastal-cuisine-at-surf-siren-in-millville/",
+    "luca-manfe": "https://dinnerwithluca.com/index.php/about/",
+    "courtney-lapresi": "https://www.inquirer.com/philly/entertainment/20140917__MasterChef__victor_dishes_on_her_big_win.html",
+    "claudia-sandoval": "https://chefclaudiasandoval.com/about",
+    "shaun-oneale": "https://jcblive.com/guests/chef-shaun-oneale",
+    "dino-luciano": "https://www.chefdinoluciano.com/",
+    "gerron-hurt": "https://mastercheflivetour.com/all-stars",
+    "dorian-hunter": "https://www.chefdorian.com/about",
+    "kelsey-murphy": "https://www.chefkelseymurphy.com/",
+    "dara-yu": "https://www.foodforyu.com/",
+    "grant-gillon": "https://us.masterchef.com/blogs/masterchef-pantry/meet-the-2023-us-masterchef-winner",
+    "michael-leonard": "https://mastercheflivetour.com/all-stars",
+    "jessica-bosworth": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
+    "jesse-rosenwald": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
+    "jake-kelley": "https://www.alma.edu/news/from-the-lab-to-the-kitchen/"
   }
 }

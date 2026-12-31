@@ -1,6 +1,6 @@
 import unittest
 
-from build import attach_chef_reviews, attach_profiles, read, validate_dining_groups
+from build import attach_chef_reviews, attach_food_network, attach_profiles, read, validate_dining_groups
 
 
 class ProfileTests(unittest.TestCase):
@@ -32,6 +32,34 @@ class ProfileTests(unittest.TestCase):
             chef["tags"] = []
         attach_profiles(people, [dict(r, result="runner-up") for r in rows], [], "2026-12-30")
         self.assertTrue(all(c["tags"] == ["24 in 24 runner-up"] for c in people))
+
+    def test_masterchef_champions(self):
+        rows = [r for r in read("results") if r["show"] == "MasterChef"]
+        for number in range(1, 17):
+            final = [r for r in rows if int(r["season"]) == number]
+            self.assertEqual(len(final), 2 if number == 15 else 1)
+            self.assertTrue(all(r["result"] == "winner" and r["source"] for r in final))
+        self.assertEqual({r["chef_id"] for r in rows if r["season"] == "15"},
+                         {"jessica-bosworth", "jesse-rosenwald"})
+
+    def test_duo_exception_is_limited_to_masterchef_15(self):
+        for show, season, limit in [("MasterChef", "15", 2), ("MasterChef", "14", 1), ("Top Chef", "15", 1)]:
+            people = [dict(id=k, tags=[]) for k in "abc"]
+            rows = [dict(self.result, chef_id=p["id"], show=show, season=season) for p in people]
+            with self.assertRaisesRegex(ValueError, "Multiple winners"):
+                attach_profiles(people, rows[:limit + 1], [], "2026-12-31")
+        with self.assertRaises(ValueError):
+            self.attach([dict(self.result, show="MasterChef", result="runner-up")])
+
+    def test_network_credit_is_separate_from_a_win(self):
+        credit = dict(chef_id="a", show="Chopped", source="https://www.foodnetwork.com/shows/chopped")
+        attach_food_network([self.chef], [credit])
+        self.assertEqual(self.chef["tags"], ["Food Network"])
+        self.assertNotIn("results", self.chef)
+        for rows in [[credit, credit], [dict(credit, chef_id="missing")],
+                     [dict(credit, show="")], [dict(credit, source="https://example.org/")]]:
+            with self.assertRaises(ValueError):
+                attach_food_network([self.chef], rows)
 
     def test_24_in_24_final_pairs(self):
         results = {(r["season"], r["result"]): r["chef_id"] for r in read("results")

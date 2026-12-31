@@ -70,3 +70,7 @@
    #cards .monogram{width:46px;height:46px}
  }
 }
+@media (max-width:360px){
+ #cards .chips{gap:4px}
+ #cards .chips .chip{padding-inline:4px}
+}

@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.33 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.34 (development).
 
 ## Run locally
 
@@ -302,8 +302,16 @@ Use [past_events.csv](data/past_events.csv) for selected historical appearances 
 
 [Research notes and credits](research/2026-12-31-v032.md) cover all eight profiles, two external photo links and eight new gallery images.
 
-## v0.33 development · Ten new profiles
+## v0.33 · Ten new profiles
 
 Start with [Tom Colicchio](index.html#chef/tom-colicchio), [Giada De Laurentiis](index.html#chef/giada-de-laurentiis) or [José Andrés](index.html#chef/jose-andres). Each new profile has a credited portrait, Instagram link and a place to visit. [New York](index.html#guide/new-york) gains five stops and [Las Vegas](index.html#guide/las-vegas) gains three. Look for Jaleo in Washington, DC.
 
 The directory has 156 profiles, 166 current venues and 139 reservation links. The 176 embedded photos include portraits for 83 people and 93 gallery images. See [sources, credits and map precision](research/2026-12-31-v033.md).
+
+## v0.34 development · MasterChef and Food Network
+
+Select **MasterChef winners** to browse all 17 champions of the first 16 U.S. seasons. Each profile links its season stamp to the result. [Jessica Bosworth](index.html#chef/jessica-bosworth) and [Jesse Rosenwald](index.html#chef/jesse-rosenwald) won Dynamic Duos together. In [results.csv](data/results.csv), each has a separate row for season 15.
+
+Select **Food Network** for 24 featured personalities. Choose a profile to follow its show link, or search the directory by show name. Each row of [food_network.csv](data/food_network.csv) identifies one representative show and the network source. Plain text search also finds references in biographies. Keep competition results separate from these credits.
+
+The 180 profiles have 90 embedded lead portraits and 90 external photo links. The galleries contain 94 additional pictures. The directory covers 173 mapped venues in 77 destinations with 144 reservation links. See the [research notes and photo credits](research/2026-12-31-v034.md).
