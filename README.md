@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.32 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.33 (development).
 
 ## Run locally
 
@@ -294,10 +294,16 @@ See **Former affiliations** on [Michael Wray’s profile](index.html#chef/michae
 
 [Bobby Flay](index.html#chef/bobby), [Emeril Lagasse](index.html#chef/emeril) and [Nancy Silverton](index.html#chef/nancy) each have four photos. See [all eight research decisions and seven photo credits](research/2026-12-31-v031.md).
 
-## v0.32 development · Past appearances
+## v0.32 · Past appearances
 
 Open [Kim Ryan’s profile](index.html#chef/kimberly-ann-ryan) to see the Northport dinners under **Past appearances**. Six profiles now show historical listings with dates, venues and sources. These entries stay out of the live calendar, My Trips and map.
 
 Use [past_events.csv](data/past_events.csv) for selected historical appearances only. Include an exact date, an optional end date, chef IDs separated by `|`, title, location and an HTTPS source. The full date range must precede the directory revision date. Keep existing calendar IDs stable for saved trips. Moving expired calendar rows into this file automatically could break those links.
 
 [Research notes and credits](research/2026-12-31-v032.md) cover all eight profiles, two external photo links and eight new gallery images.
+
+## v0.33 development · Ten new profiles
+
+Start with [Tom Colicchio](index.html#chef/tom-colicchio), [Giada De Laurentiis](index.html#chef/giada-de-laurentiis) or [José Andrés](index.html#chef/jose-andres). Each new profile has a credited portrait, Instagram link and a place to visit. [New York](index.html#guide/new-york) gains five stops and [Las Vegas](index.html#guide/las-vegas) gains three. Look for Jaleo in Washington, DC.
+
+The directory has 156 profiles, 166 current venues and 139 reservation links. The 176 embedded photos include portraits for 83 people and 93 gallery images. See [sources, credits and map precision](research/2026-12-31-v033.md).
