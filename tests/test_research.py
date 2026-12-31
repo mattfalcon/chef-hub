@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from research import Review, DINING_TASKS, FEEDS, crawl_host, public_only
+from research import Review, DINING_TASKS, FEEDS, crawl_host, normalize, public_only
 from build import DINING_GROUPS, read
 
 
@@ -16,6 +16,43 @@ class ResearchTests(unittest.TestCase):
 
     def kinds(self):
         return [row["kind"] for row in self.review.tasks.values()]
+
+    def test_host_watch_checks_full_names_without_promoting_a_venue(self):
+        self.review.prepare()
+        pending = {r["chef_id"] for r in read("chef_reviews") if r["dining_group"] == "unresolved"}
+        for row in read("chef_watch"):
+            if row["chef_id"] in pending:
+                names = self.review.chef_watches[row["source"]][row["chef_id"]]
+                if row["alternate_name"]:
+                    self.assertIn(normalize(row["alternate_name"]), names)
+        for url, watches in self.review.chef_watches.items():
+            self.assertIn(url, self.review.sources)
+            for key, names in watches.items():
+                for name in names:
+                    with self.subTest(url=url, name=name):
+                        self.review.tasks.clear()
+                        self.review.inspect(url, f"Last day of service for {name.upper().replace(' ', '-')} at an old pop-up.")
+                        self.assertIn("Check chef mention", self.kinds())
+                        task = self.review.tasks[("Check chef mention", self.review.chefs[key]["name"], url)]
+                        self.assertEqual(task["priority"], 2)
+                        if url not in self.review.source_venues:
+                            self.assertNotIn("Possible closure", self.kinds())
+
+    def test_host_watch_ignores_partial_names_and_hidden_text(self):
+        self.review.chef_watches[self.url]["test"] = {"kim ryan"}
+        self.review.inspect(self.url, "<script>Kim Ryan</script>Chef Kim Ryans hosts a dinner with chef Ryan.")
+        self.assertNotIn("Check chef mention", self.kinds())
+        self.review.inspect(self.url, "Performing security verification for Kim Ryan's event.")
+        self.assertEqual(self.kinds(), ["Source unavailable"])
+
+    def test_host_watch_stops_when_a_chef_leaves_the_pending_group(self):
+        rows = read("chef_reviews")
+        for row in rows:
+            if row["dining_group"] == "unresolved":
+                row["dining_group"] = "private"
+        with patch("research.read", side_effect=lambda name: rows if name == "chef_reviews" else read(name)):
+            self.review.prepare()
+        self.assertFalse(self.review.chef_watches)
 
     def test_closure_but_not_hours(self):
         self.review.inspect(self.url, "<p>Open for dinner on weekdays. Closed for the holidays.</p>")
