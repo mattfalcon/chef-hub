@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.30 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.31 (development).
 
 ## Run locally
 
@@ -262,7 +262,7 @@ The six city guides have 71 sourced dining tips. Monthly checks now visit the so
 
 [Ariel Malone](index.html#chef/ariel-malone) has a documented private dining business. Availability is unconfirmed. [Matt Peters](index.html#chef/matt-peters) has a general inquiry link. See [the 13 research decisions and five additional photo credits](research/2026-12-31-v026.md).
 
-For a chef under review or on a reported break, add the chef ID and a public HTTPS operator page to [chef_watch.csv](data/chef_watch.csv). Include an alternate full name only when the chef uses one. The monthly report flags a matching name for manual review. Confirm the role and service dates before updating the directory. Monitoring stays active while the chef is in `unresolved` or `hiatus`. The watch list stays out of the published directory data.
+For a chef under review or on a reported break, add the chef ID and a public HTTPS operator or local news page to [chef_watch.csv](data/chef_watch.csv). Include an alternate full name only when the chef uses one. The monthly report flags a matching name for manual review. Confirm the role and service dates before updating the directory. Monitoring stays active while the chef is in `unresolved` or `hiatus`. The watch list stays out of the published directory data.
 
 ## v0.27 · Lyon and profile galleries
 
@@ -282,8 +282,14 @@ The [research notes](research/2026-12-31-v028.md) cover all 11 follow-ups, inclu
 
 For SpotOn, follow the restaurant’s official booking link and check the branch name and street address. Save the stable `https://reserve.spoton.com/restaurant/<numeric ID>` URL without a date, party size or tracking codes. See the [research decisions and photo credits](research/2026-12-31-v029.md) for the ten follow-ups and eight additional gallery images.
 
-## v0.30 development · Restaurant hiatus
+## v0.30 · Restaurant hiatus
 
 Use **Restaurant hiatus** for a dated public statement that a chef is taking a break from restaurants. Keep the chef under **Research pending** if the only evidence is a closure or an old biography. The monthly report checks for a return and flags appearances for manual review.
 
 See [Cara Stadler’s profile](index.html#chef/cara-stadler) and [the nine research decisions and seven additional photo credits](research/2026-12-31-v030.md). Eight chefs remain under Research pending.
+
+## v0.31 development · Chef histories and profile photos
+
+See **Former affiliations** on [Michael Wray’s profile](index.html#chef/michael-wray) for White Lotus and on [Kim Ryan’s profile](index.html#chef/kimberly-ann-ryan) for Yardbird in Las Vegas. The monthly watch now includes Foxwoods press releases and Traverse City news.
+
+[Bobby Flay](index.html#chef/bobby), [Emeril Lagasse](index.html#chef/emeril) and [Nancy Silverton](index.html#chef/nancy) each have four photos. See [all eight research decisions and seven photo credits](research/2026-12-31-v031.md).
