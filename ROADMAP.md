@@ -115,12 +115,18 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Keep the eight pending profiles in the monthly review queue. Check any leads with the chef or venue before publishing a new affiliation.
 - For future batches, prioritize first portraits for chefs with initials and replace street estimates with venue coordinates when a reliable source provides them.
 
-## 21. MasterChef and Food Network · v0.34 preview
+## 21. MasterChef and Food Network · v0.34
 
 - The U.S. MasterChef filter covers seasons 1–16, including both winners of Dynamic Duos. Check FOX for the next completed season before extending the list.
 - The Food Network filter covers 24 personalities. Review the representative show links when adding new hosts or judges.
 - Prioritize licensed first portraits for the MasterChef champions with external photo links. Check for dated pop-ups from Jake Kelley and new Flavor Studio listings from Gerron Hurt.
 - Seven new street locations need more precise pins when venue coordinates become available. The existing monthly job continues to track the eight unresolved profiles.
+
+## 22. New restaurants and portraits · v0.35 preview
+
+- Fifteen profiles add 14 current stops, including three in New Orleans. Check access to the new LAX and SEA locations when the airport directories change.
+- Watch the Commodore Tavern & Terrace site for opening news. Add a public pin and reservations only after verifying service.
+- Seek a reusable portrait of Edgar “Dook” Chase IV and first portraits for existing profiles with external links. The monthly review continues to track eight unresolved chefs.
 
 ## Editorial and maintenance checklist
 
