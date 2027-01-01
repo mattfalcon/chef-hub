@@ -134,11 +134,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Check Darling’s brunch hours and the sushi counter and dining room prices at Sushi Nakazawa during the next menu review.
 - Keep looking for commercially reusable portraits for the 91 chefs with external photo links. The eight unresolved chefs remain in monthly monitoring.
 
-## 24. Austin and Nashville · v0.37 preview
+## 24. Austin and Nashville · v0.37
 
 - Recheck Henrietta Red’s last service before April 2027. When service ends, update the affiliation, guide, reservation and map together.
 - Check KG BBQ’s class dates and sold-out notices against the ticket pages. Review Nashville appearances as organizers announce dates.
 - Continue searching for reusable portraits for the 99 profiles with external photo links. Keep the eight unresolved chefs in monthly monitoring.
+
+## 25. San Francisco and Miami · v0.38 preview
+
+- Recheck Miami’s February and April appearances against the organizers’ schedules. Look for San Francisco dates and add them to the shared calendar when confirmed.
+- Revisit the waitlist at Tony’s Pizza Napoletana, booking options at Calico Fish House and menu pricing at Indígena by Owamni.
+- Look for commercially reusable portraits for the 111 profiles with external photo links. Keep the eight unresolved chefs in monthly monitoring.
 
 ## Editorial and maintenance checklist
 

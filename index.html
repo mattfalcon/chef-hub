@@ -562,7 +562,7 @@ nav .eyebrow{margin-left:auto}
 }
 
 /* City illustrations use the same palette on the directory and the city page. */
-#guideLinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+#guideLinks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:20px 0}
 .on-map #guideLinks,.on-guide .hero{display:none}
 #guideLinks a,.guide-banner{
   display:flex;justify-content:space-between;align-items:center;overflow:hidden;
@@ -589,7 +589,13 @@ nav .eyebrow{margin-left:auto}
 #guideLinks a[href="#guide/nashville"],#guideHub[data-city-guide="nashville"] .guide-banner{
   background:linear-gradient(110deg,#ece5ef,#ccc5dc)
 }
-#guideLinks a{padding:0 10px 0 16px;font:clamp(20px,1.65vw,26px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a[href="#guide/san-francisco"],#guideHub[data-city-guide="san-francisco"] .guide-banner{
+  background:linear-gradient(110deg,#e9efee,#bbcfd9)
+}
+#guideLinks a[href="#guide/miami"],#guideHub[data-city-guide="miami"] .guide-banner{
+  background:linear-gradient(110deg,#def3ee,#9ed8ce)
+}
+#guideLinks a{padding:0 10px 0 14px;font:clamp(18px,1.55vw,22px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
 #guideLinks small,.guide-kicker,.guide-date small{
@@ -654,24 +660,25 @@ nav .eyebrow{margin-left:auto}
 .guide-date small{margin-top:5px;letter-spacing:1px}
 .guide-actions{flex-wrap:wrap;justify-content:flex-end}
 .guide-actions .source{font-size:14px}
-@media(min-width:1001px){
- #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(min-width:761px){
  #guideLinks a{min-height:80px}
- #guideLinks .skyline{width:39%}
+ #guideLinks .skyline{width:37%}
  #guideLinks b{display:none}
+}
+@media(min-width:761px) and (max-width:1199px){
+ #guideLinks a{flex-direction:column;text-align:center;justify-content:center;gap:4px;padding:10px 3px 5px}
+ #guideLinks .skyline{width:112px;margin:0}
+ #guideLinks small{display:none}
 }
 @media(max-width:1000px){
  .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .guide-event{grid-template-columns:120px 1fr}
  .guide-actions{grid-column:2;justify-content:start}
- #guideLinks a{padding-left:16px}
 }
 @media(max-width:760px){
- #guideLinks{gap:7px;margin:10px 0 14px}
- #guideLinks a{font-size:clamp(17px,4.7vw,22px);padding:9px 0 9px 10px;position:relative}
- #guideLinks .skyline{width:35%;margin:0}
- #guideLinks small{font-size:9px;letter-spacing:1.4px;margin-bottom:2px}
- #guideLinks b{font-size:15px}
+ #guideLinks{grid-template-columns:1fr .92fr 1.1fr 1.1fr .88fr;gap:clamp(3px,1vw,6px);margin:10px 0 14px}
+ #guideLinks a{justify-content:center;text-align:center;padding:1px;min-height:44px;font-size:clamp(13px,3.85vw,18px);text-wrap:balance;border-radius:10px}
+ #guideLinks .skyline,#guideLinks small,#guideLinks b{display:none}
  .guide-top a,#guideHub button:not(.trip-add){font-size:13px}
  .guide-banner{padding:18px 20px 12px;display:block;position:relative}
  .guide-banner h1{font-size:clamp(35px,8vw,46px);margin:4px 0 8px}
@@ -698,9 +705,6 @@ nav .eyebrow{margin-left:auto}
 @media(max-width:640px){
  .guide-grid{grid-template-columns:minmax(0,1fr)}
  .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
- #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
- #guideLinks a{justify-content:center;text-align:center;padding:2px;min-height:44px;font-size:clamp(14px,4vw,18px);text-wrap:balance;border-radius:10px}
- #guideLinks .skyline,#guideLinks small,#guideLinks b{display:none}
 }
 @media(max-width:480px){
  .guide-banner{padding:16px 15px 12px}
@@ -742,7 +746,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.37</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.38</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -4987,6 +4991,330 @@ THIS SOFTWARE.
       "note": "",
       "featured": false,
       "instagram": "danielhumm"
+    },
+    {
+      "id": "stuart-brioza",
+      "name": "Stuart Brioza",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "State Bird Provisions co-founder",
+      "source": "https://www.commonwealthclub.org/events/2025-09-18/savor-san-francisco-chefs-stories-and-bites",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2015,
+          "award": "James Beard · Best Chef, West",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-12"
+        }
+      ]
+    },
+    {
+      "id": "nicole-krasinski",
+      "name": "Nicole Krasinski",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Pastry chef and State Bird co-founder",
+      "source": "https://www.commonwealthclub.org/events/2025-09-18/savor-san-francisco-chefs-stories-and-bites",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2015,
+          "award": "James Beard · Best Chef, West",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-12"
+        }
+      ]
+    },
+    {
+      "id": "corey-lee",
+      "name": "Corey Lee",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Benu founder",
+      "source": "https://www.benusf.com/team",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2017,
+          "award": "James Beard · Best Chef, West",
+          "source": "https://archive.jamesbeard.org/blog/the-2017-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "pim-techamuanvivit",
+      "name": "Pim Techamuanvivit",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Thai chef behind Kin Khao and Nari",
+      "source": "https://www.kinkhao.com/about-us",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "michael-tusk",
+      "name": "Michael Tusk",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Quince chef and co-owner",
+      "source": "https://guide.michelin.com/en/article/people/michael-tusk-quince-restaurant-michelin-stars",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2011,
+          "award": "James Beard · Best Chef, Pacific",
+          "source": "https://archive.jamesbeard.org/blog/more-winners"
+        }
+      ]
+    },
+    {
+      "id": "brandon-jew",
+      "name": "Brandon Jew",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Chinatown chef and restaurateur",
+      "source": "https://www.misterjius.com/about",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2022,
+          "award": "James Beard · Best Chef, California",
+          "source": "https://www.jamesbeard.org/stories/the-2022-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "gayle-pirie",
+      "name": "Gayle Pirie",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Foreign Cinema chef and co-owner",
+      "source": "https://foreigncinema.com/about-us/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "john-clark",
+      "name": "John Clark",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Foreign Cinema chef and co-owner",
+      "source": "https://foreigncinema.com/about-us/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tony-gemignani",
+      "name": "Tony Gemignani",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "World pizza champion",
+      "source": "https://tonyspizzanapoletana.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "david-barzelay",
+      "name": "David Barzelay",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Lazy Bear founder",
+      "source": "https://www.lazybearsf.com/team-member/david-barzelay/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "david-yoshimura",
+      "name": "David Yoshimura",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Japanese American chef at Nisei",
+      "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/nisei",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "michael-schwartz",
+      "name": "Michael Schwartz",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Miami Design District restaurateur",
+      "source": "https://michaelsgenuine.com/about/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2010,
+          "award": "James Beard · Best Chef, South",
+          "source": "https://archive.jamesbeard.org/chef/michael-schwartz"
+        }
+      ]
+    },
+    {
+      "id": "michael-beltran",
+      "name": "Michael Beltran",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Ariete chef and owner",
+      "source": "https://arietehospitality.com/executive-chef-owner/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "giorgio-rapicavoli",
+      "name": "Giorgio Rapicavoli",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Eating House founder",
+      "source": "https://eatinghousemiami.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "niven-patel",
+      "name": "Niven Patel",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Chef and farmer behind Ghee",
+      "source": "https://www.gheeindiankitchen.com/about-us/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "michael-pirolo",
+      "name": "Michael Pirolo",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Macchialina chef and partner",
+      "source": "https://macchialina.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "francis-mallmann",
+      "name": "Francis Mallmann",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Argentine live-fire chef",
+      "source": "https://www.faena.com/miami-beach/dining/los-fuegos-by-francis-mallmann",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "nusret-gokce",
+      "name": "Nusret Gökçe",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Salt Bae · Nusr-Et Steakhouse",
+      "source": "https://www.nusr-et.com.tr/en/meet-nusret-gokce",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "michael-white",
+      "name": "Michael White",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Italian and Mediterranean chef",
+      "source": "https://www.bbiancohospitality.com/mika.htm",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "norman-van-aken",
+      "name": "Norman Van Aken",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Florida chef and restaurateur",
+      "source": "https://www.normans.com/orlando-norman-s-orlando-chef-aken",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "gavin-kaysen",
+      "name": "Gavin Kaysen",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Demi chef and owner",
+      "source": "https://demimpls.com/about/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2018,
+          "award": "James Beard · Best Chef, Midwest",
+          "source": "https://archive.jamesbeard.org/blog/the-2018-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "sean-sherman",
+      "name": "Sean Sherman",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "The Sioux Chef · Indigenous cooking",
+      "source": "https://owamni.com/blog/owamni-evolves-into-indigena-by-owamni/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "andrew-gruel",
+      "name": "Andrew Gruel",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seafood chef at Calico Fish House",
+      "source": "https://calico-restaurant.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tom-douglas",
+      "name": "Tom Douglas",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seattle chef and restaurateur",
+      "source": "https://www.tomdouglas.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "gabriel-kreuther",
+      "name": "Gabriel Kreuther",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Alsatian chef in New York",
+      "source": "https://www.gknyc.com/chef-gabriel-kreuther",
+      "note": "",
+      "featured": false
     }
   ],
   "venues": [
@@ -6698,6 +7026,13 @@ THIS SOFTWARE.
       "city": "Miami Beach",
       "state": "FL",
       "source": "https://www.stubbornseed.com/about",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-florida-for-2026-and-the-year-s-key-trends-copy1"
+        }
+      ],
       "location": {
         "address": "101 Washington Ave, Miami Beach, FL 33139",
         "source": "https://www.stubbornseed.com/miami",
@@ -6725,6 +7060,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Compare the six-course tasting menu with the longer option before planning the rest of your evening in South Beach.",
+        "source": "https://www.stubbornseed.com/menus/6-courses-miami",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -7646,6 +7986,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Read the dietary restrictions page before committing to the menu. The kitchen asks diners to check what it can accommodate.",
+        "source": "https://www.ateliercrenn.com/our-menu/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -8002,6 +8347,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Heading to a show near Union Square? Look for the two-course pre-theatre menu.",
+        "source": "https://www.bourbonsteak.com/location/san-francisco/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -9379,6 +9729,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look for Paul Qui’s Filipino and Japanese influences on the menu at the Faena Hotel.",
+        "source": "https://www.faena.com/miami-beach/dining/pao-by-paul-qui",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -9607,6 +9962,11 @@ THIS SOFTWARE.
           "Casual dining",
           "Happy hour"
         ]
+      },
+      "guide_note": {
+        "note": "Pair Michelle Bernstein’s Cuban cooking with a cocktail and stay for live music in Little Havana.",
+        "source": "https://www.cafelatrova.com/about/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -9714,6 +10074,11 @@ THIS SOFTWARE.
         "experiences": [
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "Find Kenny Gilbert’s counter at Regatta Grove for fried chicken and Southern drop biscuits.",
+        "source": "https://regattagrove.com/culinary-lineup",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -10056,6 +10421,11 @@ THIS SOFTWARE.
         "experiences": [
           "Airport dining"
         ]
+      },
+      "guide_note": {
+        "note": "This is an airport stop in Terminal 2 near Gate D9. Check your departure gate and allow time for security.",
+        "source": "https://www.flysfo.com/passengers/shop-dine-relax/cat-cora",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -10149,6 +10519,11 @@ THIS SOFTWARE.
           "Polished casual",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Try the steakhouse menu in Wynwood for a mix of West African and Asian flavors.",
+        "source": "https://www.1123miami.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -10315,6 +10690,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Chef’s table"
         ]
+      },
+      "guide_note": {
+        "note": "Explore the restaurant’s connection to Overtown’s history and check the music program before your visit.",
+        "source": "https://www.redroosterovertown.com/about/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -10453,14 +10833,96 @@ THIS SOFTWARE.
       "name": "Quince",
       "city": "San Francisco",
       "state": "CA",
-      "source": "https://www.ucdavis.edu/news/coffee-house-veteran-goes-top-chef-title"
+      "source": "https://www.quincerestaurant.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "470 Pacific Ave, San Francisco, CA 94133",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/quince",
+        "latitude": 37.797505,
+        "longitude": -122.403261,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/quince",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/quince/reservations/create/search/",
+        "source": "https://www.quincerestaurant.com/info-reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/quince",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "Californian"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Check the evening’s menu before you go. Michael Tusk plans the courses around what’s in season.",
+        "source": "https://www.quincerestaurant.com/info-reservations",
+        "reviewed_on": "2027-01-01"
+      }
     },
     {
       "id": "lazy-bear",
       "name": "Lazy Bear",
       "city": "San Francisco",
       "state": "CA",
-      "source": "https://www.bravotv.com/people/joe-sasto"
+      "source": "https://www.lazybearsf.com/dinner/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "3416 19th St, San Francisco, CA 94110",
+        "source": "https://guide.michelin.com/en/california/san-francisco/restaurant/lazy-bear",
+        "latitude": 37.76024,
+        "longitude": -122.419672,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/california/san-francisco/restaurant/lazy-bear",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/lazybearsf",
+        "source": "https://www.lazybearsf.com/dinner/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/en/california/san-francisco/restaurant/lazy-bear",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "American"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Set aside the evening for a tasting menu built around ingredients from the Bay Area.",
+        "source": "https://www.lazybearsf.com/dinner/",
+        "reviewed_on": "2027-01-01"
+      }
     },
     {
       "id": "orson-sf",
@@ -12223,6 +12685,11 @@ THIS SOFTWARE.
           "Polished casual",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Try chicken and waffles for brunch. Use the Pine Street address when planning your route.",
+        "source": "https://www.wayfaretavern.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -13175,6 +13642,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Bar seating"
         ]
+      },
+      "guide_note": {
+        "note": "Choose the main dining room for a set menu or order à la carte at the bar and lounge.",
+        "source": "https://www.boulevardrestaurant.com/about/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -13883,6 +14355,11 @@ THIS SOFTWARE.
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Share a few handmade pastas, then compare them with a Neapolitan-style pizza.",
+        "source": "https://www.flourandwater.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -13917,6 +14394,11 @@ THIS SOFTWARE.
         "experiences": [
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "Plan a longer dinner near Fisherman’s Wharf. The restaurant is on North Point Street.",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/gary-danko",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -13965,6 +14447,902 @@ THIS SOFTWARE.
       "guide_note": {
         "note": "Decide between the hinoki counter and table seating before booking. Lunch has a shorter omakase option.",
         "source": "https://www.masanyc.com/menus",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "state-bird",
+      "name": "State Bird Provisions",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.statebirdsf.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "1529 Fillmore St, San Francisco, CA 94115",
+        "source": "https://www.statebirdsf.com/",
+        "latitude": 37.783737,
+        "longitude": -122.43283,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/state-bird-provisions",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/state-bird-provisions-san-francisco",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/state-bird-provisions",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/state-bird-provisions",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Californian"
+        ],
+        "experiences": [
+          "Small plates"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose small plates as the carts pass. Leave space for another round as new dishes come out.",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/state-bird-provisions",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "benu-sf",
+      "name": "Benu",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.benusf.com/info",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "22 Hawthorne St, San Francisco, CA 94105",
+        "source": "https://www.benusf.com/info",
+        "latitude": 37.785376,
+        "longitude": -122.39906,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/ca/en/california/san-francisco/restaurant/benu",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/benu",
+        "source": "https://www.benusf.com/info",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/ca/en/california/san-francisco/restaurant/benu",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Asian",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Check dietary restrictions with Benu before you book. Reserve for your exact party size because the restaurant can’t reduce it later.",
+        "source": "https://www.benusf.com/reservations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "kin-khao",
+      "name": "Kin Khao",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.kinkhao.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "55 Cyril Magnin St, San Francisco, CA 94102",
+        "source": "https://www.kinkhao.com/",
+        "latitude": 37.785267,
+        "longitude": -122.40951,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/kin-khao",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/san-francisco-ca/venues/kin-khao",
+        "source": "https://www.kinkhao.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/kin-khao",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Thai",
+          "Californian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Use the entrance at Mason and Ellis, around the corner from the hotel’s Cyril Magnin Street address.",
+        "source": "https://www.kinkhao.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "mister-jius",
+      "name": "Mister Jiu’s",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.misterjius.com/about",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "28 Waverly Pl, San Francisco, CA 94108",
+        "source": "https://www.misterjius.com/reservations",
+        "latitude": 37.79371,
+        "longitude": -122.406654,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/mister-jiu%E2%80%99s",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/mister-jius/",
+        "source": "https://www.misterjius.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/mister-jiu%E2%80%99s",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Chinese",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Family style"
+        ]
+      },
+      "guide_note": {
+        "note": "Preorder the Peking duck when you book. Groups of six to eight get a family-style banquet.",
+        "source": "https://www.misterjius.com/reservations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "foreign-cinema",
+      "name": "Foreign Cinema",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://foreigncinema.com/about-us/",
+      "location": {
+        "address": "2534 Mission St, San Francisco, CA 94110",
+        "source": "https://foreigncinema.com/about-us/",
+        "latitude": 37.756459,
+        "longitude": -122.418918,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/foreign-cinema-san-francisco",
+        "source": "https://www.opentable.com/r/foreign-cinema-san-francisco",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/foreign-cinema-san-francisco",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Californian"
+        ],
+        "experiences": [
+          "Outdoor dining",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Check the film schedule before you choose a date and ask for a courtyard table if you want to watch.",
+        "source": "https://foreigncinema.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "tonys-pizza",
+      "name": "Tony’s Pizza Napoletana",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://tonyspizzanapoletana.com/",
+      "location": {
+        "address": "1570 Stockton St, San Francisco, CA 94133",
+        "source": "https://tonyspizzanapoletana.com/location/",
+        "latitude": 37.800156,
+        "longitude": -122.409063,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://tonyspizzanapoletana.com/",
+        "price_source": "https://tonyspizzanapoletana.com/wp-content/uploads/2025/07/TPN_Dinner_Menu_072525.pdf#page=2",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Pizza",
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Join the daily waitlist for this North Beach pizzeria. Tony’s doesn’t take reservations.",
+        "source": "https://tonyspizzanapoletana.com/location/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "nisei-sf",
+      "name": "Nisei",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.restaurantnisei.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "2316 Polk St, San Francisco, CA 94109",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/nisei",
+        "latitude": 37.798158,
+        "longitude": -122.42208,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/nisei",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/nisei-san-francisco",
+        "source": "https://www.restaurantnisei.com/menu",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/nisei",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Browse a sample tasting menu to see how the kitchen combines Japanese technique with seasonal ingredients.",
+        "source": "https://www.restaurantnisei.com/menu",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "michaels-genuine",
+      "name": "Michael’s Genuine Food & Drink",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://michaelsgenuine.com/miami/",
+      "location": {
+        "address": "130 NE 40th St, Miami, FL 33137",
+        "source": "https://michaelsgenuine.com/miami/",
+        "latitude": 25.813357,
+        "longitude": -80.192798,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/florida/miami/restaurant/michael-s-genuine",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/michaels-genuine-food-and-drink-miami",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/michael-s-genuine",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://michaelsgenuine.com/miami/",
+        "price_source": "https://guide.michelin.com/us/en/florida/miami/restaurant/michael-s-genuine",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Brunch",
+          "Happy hour",
+          "Outdoor dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop for brunch between Design District galleries or check the afternoon happy hour menu.",
+        "source": "https://michaelsgenuine.com/miami/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "ariete",
+      "name": "Ariete",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://arietecoconutgrove.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-florida-for-2026-and-the-year-s-key-trends-copy1"
+        }
+      ],
+      "location": {
+        "address": "3540 Main Hwy, Miami, FL 33133",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ariete",
+        "latitude": 25.725091,
+        "longitude": -80.245256,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ariete",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/ariete/reservations/create/search/",
+        "source": "https://arietecoconutgrove.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ariete",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Outdoor dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose the tasting menu to explore Michael Beltran’s cooking. The patio is an option for outdoor dining.",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ariete",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "eating-house",
+      "name": "Eating House",
+      "city": "Coral Gables",
+      "state": "FL",
+      "source": "https://eatinghousemiami.com/",
+      "location": {
+        "address": "128 Giralda Ave, Coral Gables, FL 33134",
+        "source": "https://eatinghousemiami.com/",
+        "latitude": 25.751297,
+        "longitude": -80.25739,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/eating-house",
+        "source": "https://eatinghousemiami.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://eatinghousemiami.com/",
+        "price_source": "https://www.opentable.com/r/eating-house",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Brunch",
+          "Happy hour"
+        ]
+      },
+      "guide_note": {
+        "note": "Look at the brunch and happy hour menus before choosing a time to visit Giralda Avenue.",
+        "source": "https://eatinghousemiami.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "ghee-dadeland",
+      "name": "Ghee Indian Kitchen · Dadeland",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://www.gheeindiankitchen.com/location/ghee-indian-kitchen-downtown-dadeland/",
+      "location": {
+        "address": "8965 SW 72nd Pl, Miami, FL 33156",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ghee-indian-kitchen",
+        "latitude": 25.687032,
+        "longitude": -80.312741,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ghee-indian-kitchen",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/ghee-indian-kitchen-kendall",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ghee-indian-kitchen",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ghee-indian-kitchen",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Indian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the ghost pepper and cheddar naan if you like heat. This is the Dadeland location.",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/ghee-indian-kitchen",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "macchialina",
+      "name": "Macchialina",
+      "city": "Miami Beach",
+      "state": "FL",
+      "source": "https://macchialina.com/",
+      "location": {
+        "address": "810 Alton Rd, Miami Beach, FL 33139",
+        "source": "https://guide.michelin.com/au/en/florida/miami-beach/restaurant/macchialina",
+        "latitude": 25.778511,
+        "longitude": -80.140983,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/au/en/florida/miami-beach/restaurant/macchialina",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/miami-fl/venues/macchialina",
+        "source": "https://macchialina.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/au/en/florida/miami-beach/restaurant/macchialina",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Start with handmade pasta and ask about the house-infused grappa after dinner.",
+        "source": "https://guide.michelin.com/au/en/florida/miami-beach/restaurant/macchialina",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "los-fuegos",
+      "name": "Los Fuegos by Francis Mallmann",
+      "city": "Miami Beach",
+      "state": "FL",
+      "source": "https://www.faena.com/miami-beach/dining/los-fuegos-by-francis-mallmann",
+      "location": {
+        "address": "3201 Collins Ave, Miami Beach, FL 33140",
+        "source": "https://www.faena.com/miami-beach/dining/los-fuegos-by-francis-mallmann",
+        "latitude": 25.807485,
+        "longitude": -80.123592,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/florida/miami-beach/restaurant/los-fuegos-by-francis-mallmann",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/losfuegosfaena",
+        "source": "https://www.faena.com/miami-beach/dining/los-fuegos-by-francis-mallmann",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/florida/miami-beach/restaurant/los-fuegos-by-francis-mallmann",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Argentinian",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Live fire",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the asado at the Faena Hotel to try Francis Mallmann’s open-fire cooking.",
+        "source": "https://guide.michelin.com/us/en/florida/miami-beach/restaurant/los-fuegos-by-francis-mallmann",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "nusret-miami",
+      "name": "Nusr-Et Steakhouse Miami",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://www.nusr-et.com.tr/en/restaurants/miami",
+      "location": {
+        "address": "999 Brickell Ave, Miami, FL 33131",
+        "source": "https://www.nusr-et.com.tr/en/restaurants/miami",
+        "latitude": 25.763987,
+        "longitude": -80.191193,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/nusr-et-steakhouse-miami",
+        "source": "https://www.opentable.com/r/nusr-et-steakhouse-miami",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/nusr-et-steakhouse-miami",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Check the Brickell lunch special before ordering steaks à la carte.",
+        "source": "https://www.nusr-et.com.tr/en/restaurants/miami",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "mika-gables",
+      "name": "MIKA",
+      "city": "Coral Gables",
+      "state": "FL",
+      "source": "https://www.mikacoralgables.com/",
+      "location": {
+        "address": "3007 Ponce De Leon Blvd, Coral Gables, FL 33134",
+        "source": "https://www.mikacoralgables.com/hours-and-location/",
+        "latitude": 25.744577,
+        "longitude": -80.258362,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/miami-fl/venues/mika-fl",
+        "source": "https://resy.com/cities/miami-fl/venues/mika-fl",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.bbiancohospitality.com/mika.htm",
+        "price_source": "https://www.mikacoralgables.com/",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mediterranean",
+          "Italian"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for ricotta gnocchi with tomato and basil or a seafood pasta on the Coral Gables menu.",
+        "source": "https://www.mikacoralgables.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "surf-club",
+      "name": "The Surf Club Restaurant",
+      "city": "Surfside",
+      "state": "FL",
+      "source": "https://www.surfclubrestaurant.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-florida-for-2026-and-the-year-s-key-trends-copy1"
+        }
+      ],
+      "location": {
+        "address": "9011 Collins Ave, Surfside, FL 33154",
+        "source": "https://www.surfclubrestaurant.com/",
+        "latitude": 25.878331,
+        "longitude": -80.121627,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/au/en/florida/surfside/restaurant/the-surf-club-restaurant",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/surfside-fl/venues/the-surf-club-restaurant",
+        "source": "https://www.surfclubrestaurant.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/au/en/florida/surfside/restaurant/the-surf-club-restaurant",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Plan a trip north to Surfside for Thomas Keller’s take on American classics in an Art Deco dining room.",
+        "source": "https://guide.michelin.com/au/en/florida/surfside/restaurant/the-surf-club-restaurant",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "normans-orlando",
+      "name": "Norman’s Florida Kitchen",
+      "city": "Orlando",
+      "state": "FL",
+      "source": "https://www.normans.com/",
+      "location": {
+        "address": "7924 Via Dellagio Way, Orlando, FL 32819",
+        "source": "https://www.normans.com/",
+        "latitude": 28.451089,
+        "longitude": -81.492065,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/normans-orlando-4",
+        "source": "https://www.opentable.com/r/normans-orlando-4",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/normans-orlando-4",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      }
+    },
+    {
+      "id": "demi-mpls",
+      "name": "Demi",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://demimpls.com/about/",
+      "location": {
+        "address": "212 N 2nd St, Minneapolis, MN 55401",
+        "source": "https://demimpls.com/visit/",
+        "latitude": 44.984727,
+        "longitude": -93.270348,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/demi",
+        "source": "https://demimpls.com/reserve/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://demimpls.com/reserve/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Counter seating"
+        ]
+      }
+    },
+    {
+      "id": "indigena",
+      "name": "Indígena by Owamni",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://owamni.com/",
+      "location": {
+        "address": "806 S 2nd St, Minneapolis, MN 55415",
+        "source": "https://owamni.com/",
+        "latitude": 44.978131,
+        "longitude": -93.256298,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/indigena-by-owamni-minneapolis",
+        "source": "https://owamni.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://owamni.com/our-menu/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Indigenous"
+        ],
+        "experiences": [
+          "Brunch"
+        ]
+      }
+    },
+    {
+      "id": "calico-fish",
+      "name": "Calico Fish House",
+      "city": "Huntington Beach",
+      "state": "CA",
+      "source": "https://www.calico-restaurant.com/",
+      "location": {
+        "address": "16600 Pacific Coast Hwy, Huntington Beach, CA 92649",
+        "source": "https://calico-restaurant.com/about",
+        "latitude": 33.719851,
+        "longitude": -118.072562,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://calico-restaurant.com/menu",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Seafood",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      }
+    },
+    {
+      "id": "serious-pie",
+      "name": "Serious Pie Downtown",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://www.seriouspieseattle.com/location/serious-pie-downtown-/",
+      "location": {
+        "address": "2001 4th Ave, Seattle, WA 98121",
+        "source": "https://www.seriouspieseattle.com/location/serious-pie-downtown-/",
+        "latitude": 47.613056,
+        "longitude": -122.340155,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/serious-pie-downtown-seattle",
+        "source": "https://www.opentable.com/r/serious-pie-downtown-seattle",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.seriouspieseattle.com/menu/main-menu-downtown/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Pizza"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      }
+    },
+    {
+      "id": "gabriel-kreuther-ny",
+      "name": "Gabriel Kreuther",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.gknyc.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "41 W 42nd St, New York, NY 10036",
+        "source": "https://www.gknyc.com/",
+        "latitude": 40.75397,
+        "longitude": -73.982025,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/gabriel-kreuther",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/gabriel-kreuther",
+        "source": "https://www.gknyc.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/gabriel-kreuther",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "French",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Across from Bryant Park, look for the warm kugelhopf that recalls the chef’s Alsatian roots.",
+        "source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/gabriel-kreuther",
         "reviewed_on": "2027-01-01"
       }
     }
@@ -17449,6 +18827,266 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "stuart-brioza",
+      "venue_id": "state-bird",
+      "role": "Chef and co-owner",
+      "source": "https://www.commonwealthclub.org/events/2025-09-18/savor-san-francisco-chefs-stories-and-bites",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "nicole-krasinski",
+      "venue_id": "state-bird",
+      "role": "Pastry chef and co-owner",
+      "source": "https://www.commonwealthclub.org/events/2025-09-18/savor-san-francisco-chefs-stories-and-bites",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "corey-lee",
+      "venue_id": "benu-sf",
+      "role": "Chef and founder",
+      "source": "https://www.benusf.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "pim-techamuanvivit",
+      "venue_id": "kin-khao",
+      "role": "Chef and owner",
+      "source": "https://www.kinkhao.com/about-us",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "michael-tusk",
+      "venue_id": "quince",
+      "role": "Chef and co-owner",
+      "source": "https://www.quincerestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "brandon-jew",
+      "venue_id": "mister-jius",
+      "role": "Executive chef and co-owner",
+      "source": "https://www.misterjius.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "gayle-pirie",
+      "venue_id": "foreign-cinema",
+      "role": "Chef and co-owner",
+      "source": "https://foreigncinema.com/about-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "john-clark",
+      "venue_id": "foreign-cinema",
+      "role": "Chef and co-owner",
+      "source": "https://foreigncinema.com/about-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "tony-gemignani",
+      "venue_id": "tonys-pizza",
+      "role": "Founder and pizzaiolo",
+      "source": "https://tonyspizzanapoletana.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "david-barzelay",
+      "venue_id": "lazy-bear",
+      "role": "Executive chef and founder",
+      "source": "https://www.lazybearsf.com/team-member/david-barzelay/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "david-yoshimura",
+      "venue_id": "nisei-sf",
+      "role": "Chef",
+      "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/nisei",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "michael-schwartz",
+      "venue_id": "michaels-genuine",
+      "role": "Chef and founder",
+      "source": "https://michaelsgenuine.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "michael-beltran",
+      "venue_id": "ariete",
+      "role": "Chef and owner",
+      "source": "https://arietehospitality.com/executive-chef-owner/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "giorgio-rapicavoli",
+      "venue_id": "eating-house",
+      "role": "Chef and founder",
+      "source": "https://eatinghousemiami.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "niven-patel",
+      "venue_id": "ghee-dadeland",
+      "role": "Chef and founder",
+      "source": "https://www.gheeindiankitchen.com/about-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "michael-pirolo",
+      "venue_id": "macchialina",
+      "role": "Chef and partner",
+      "source": "https://macchialina.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "francis-mallmann",
+      "venue_id": "los-fuegos",
+      "role": "Chef concept",
+      "source": "https://www.faena.com/miami-beach/dining/los-fuegos-by-francis-mallmann",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "nusret-gokce",
+      "venue_id": "nusret-miami",
+      "role": "Namesake and founder",
+      "source": "https://www.nusr-et.com.tr/en/meet-nusret-gokce",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "michael-white",
+      "venue_id": "mika-gables",
+      "role": "Chef and partner",
+      "source": "https://www.bbiancohospitality.com/mika.htm",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "thomas",
+      "venue_id": "surf-club",
+      "role": "Chef and restaurateur",
+      "source": "https://guide.michelin.com/au/en/florida/surfside/restaurant/the-surf-club-restaurant",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "norman-van-aken",
+      "venue_id": "normans-orlando",
+      "role": "Chef and namesake",
+      "source": "https://www.normans.com/orlando-norman-s-orlando-chef-aken",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "gavin-kaysen",
+      "venue_id": "demi-mpls",
+      "role": "Chef and owner",
+      "source": "https://demimpls.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "sean-sherman",
+      "venue_id": "indigena",
+      "role": "Founder",
+      "source": "https://owamni.com/blog/owamni-evolves-into-indigena-by-owamni/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "andrew-gruel",
+      "venue_id": "calico-fish",
+      "role": "Chef",
+      "source": "https://calico-restaurant.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "tom-douglas",
+      "venue_id": "serious-pie",
+      "role": "Restaurant group founder",
+      "source": "https://www.tomdouglas.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "gabriel-kreuther",
+      "venue_id": "gabriel-kreuther-ny",
+      "role": "Chef and namesake",
+      "source": "https://www.gknyc.com/chef-gabriel-kreuther",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
     }
   ],
   "portraits": {
@@ -18602,6 +20240,136 @@ THIS SOFTWARE.
       "title": "2009-1227-MasaTakayama.jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "michael-tusk": {
+      "url": "https://live.staticflickr.com/1757/41939248294_533e3bc6c9_z.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/41939248294/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Michael Tusk",
+      "changes": "Michael Tusk is on the right. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "tony-gemignani": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tony10.jpg/500px-Tony10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tony10.jpg",
+      "credit": "Sarahinloes",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Tony10.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "david-yoshimura": {
+      "url": "https://live.staticflickr.com/1754/41752876775_d19d5f4ffd_z.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/41752876775/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "David Yoshimura, Chef de Cuisine,  started at Californios after spending time at Asador Etxebarri",
+      "changes": "David Yoshimura at Californios in 2018. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "michael-schwartz": {
+      "url": "https://live.staticflickr.com/7624/28344319092_8ce97d6b32_z.jpg",
+      "source": "https://www.flickr.com/photos/67406666@N00/28344319092/",
+      "credit": "Roderick Eime",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "title": "Michael Schwartz",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "francis-mallmann": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chef_Francis_Mallmann.jpg/500px-Chef_Francis_Mallmann.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Francis_Mallmann.jpg",
+      "credit": "Soulfirelo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Chef Francis Mallmann.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "nusret-gokce": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Salt_Bae.png/500px-Salt_Bae.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Salt_Bae.png",
+      "credit": "Terron F.Beckham",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Salt Bae.png",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "michael-white": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Michael_White_at_James_Beard_Awards_2010.jpg/500px-Michael_White_at_James_Beard_Awards_2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_White_at_James_Beard_Awards_2010.jpg",
+      "credit": "eatTV",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Michael White at James Beard Awards 2010.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "norman-van-aken": {
+      "url": "https://live.staticflickr.com/65535/54387002693_3823121974_z.jpg",
+      "source": "https://www.flickr.com/photos/97623182@N00/54387002693/",
+      "credit": "Richard Watherwax / Florida Keys History Center, Monroe County Public Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "MM00054376x",
+      "changes": "Norman Van Aken in Key West, June 1986. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "gavin-kaysen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2022-0729-GavinKaysen-Demi.jpg/500px-2022-0729-GavinKaysen-Demi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2022-0729-GavinKaysen-Demi.jpg",
+      "credit": "Bobak Ha'Eri",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "2022-0729-GavinKaysen-Demi.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "sean-sherman": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sean_Sherman_at_the_Tatanka_Truck_2021-10-09.jpg/500px-Sean_Sherman_at_the_Tatanka_Truck_2021-10-09.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sean_Sherman_at_the_Tatanka_Truck_2021-10-09.jpg",
+      "credit": "August Schwerdfeger",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Sean Sherman at the Tatanka Truck 2021-10-09.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "andrew-gruel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Andrew_Gruel_2016_%28cropped%29.jpg/500px-Andrew_Gruel_2016_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Andrew_Gruel_2016_(cropped).jpg",
+      "credit": "Lauren Gruel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Andrew Gruel 2016 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "tom-douglas": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tom_Douglas_02.jpg/500px-Tom_Douglas_02.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Douglas_02.jpg",
+      "credit": "Joe Mabel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Tom Douglas 02.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "gabriel-kreuther": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Gabriel_Kreuther.jpg/500px-Gabriel_Kreuther.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Kreuther.jpg",
+      "credit": "GabrielKreuther",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Gabriel Kreuther.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -19642,6 +21410,42 @@ THIS SOFTWARE.
         "changes": "Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "michael-schwartz": [
+      {
+        "url": "https://live.staticflickr.com/3914/14617739299_aa7a768dcf_z.jpg",
+        "source": "https://www.flickr.com/photos/23245739@N02/14617739299/",
+        "credit": "Ines Hegedus-Garcia",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Michael Schwartz at Related Group Launch",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "michael-tusk": [
+      {
+        "url": "https://live.staticflickr.com/3706/10751373354_7393437235_z.jpg",
+        "source": "https://www.flickr.com/photos/89060048@N03/10751373354/",
+        "credit": "City Foodsters",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "With Chef Michael Tusk",
+        "changes": "Michael Tusk at Quince in 2013, center. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "sean-sherman": [
+      {
+        "url": "https://live.staticflickr.com/65535/52499644577_df581ca7aa_z.jpg",
+        "source": "https://www.flickr.com/photos/41284017@N08/52499644577/",
+        "credit": "Christophe D. Paul / U.S. Department of Agriculture",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "20221114-OSEC-CDP-0108",
+        "changes": "Sean Sherman, left, with Crystal Wahpepah at the 2022 Tribal Youth Forum. Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -19743,7 +21547,19 @@ THIS SOFTWARE.
     "philip-krajeck": "https://www.fedguides.com/nashville-1-pros",
     "ford-fry": "https://www.starchefs.com/profiles/ford-fry",
     "arnold-myint": "https://www.bravotv.com/people/arnold-myint",
-    "daniel-humm": "https://www.elevenmadisonpark.com/team"
+    "daniel-humm": "https://www.elevenmadisonpark.com/team",
+    "stuart-brioza": "https://www.commonwealthclub.org/events/2025-09-18/savor-san-francisco-chefs-stories-and-bites",
+    "nicole-krasinski": "https://www.celebratejacques.org/chef/nicole-krasinski/",
+    "corey-lee": "https://guide.michelin.com/en/article/people/the-first-day-i-got-my-michelin-stars-benu-s-corey-lee",
+    "pim-techamuanvivit": "https://guide.michelin.com/tw/en/article/people/secret-ingredients-to-success-thailand-female-michelin-star-chefs",
+    "brandon-jew": "https://www.misterjius.com/about",
+    "gayle-pirie": "https://sf.eater.com/2019/10/2/20895969/foreign-cinema-20th-anniversary",
+    "john-clark": "https://sf.eater.com/2019/10/2/20895969/foreign-cinema-20th-anniversary",
+    "david-barzelay": "https://www.lazybearsf.com/team-member/david-barzelay/",
+    "michael-beltran": "https://arietehospitality.com/executive-chef-owner/",
+    "giorgio-rapicavoli": "https://eatinghousemiami.com/about/",
+    "niven-patel": "https://www.gheeindiankitchen.com/about-us/",
+    "michael-pirolo": "https://macchialina.com/about"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -20069,6 +21885,26 @@ THIS SOFTWARE.
     "West Hollywood, CA": [
       84.68,
       361.76
+    ],
+    "Huntington Beach, CA": [
+      89.31,
+      372.03
+    ],
+    "Coral Gables, FL": [
+      821.61,
+      574.52
+    ],
+    "Surfside, FL": [
+      823.66,
+      569.72
+    ],
+    "Minneapolis, MN": [
+      541.81,
+      161.33
+    ],
+    "Seattle, WA": [
+      97.42,
+      45.95
     ]
   },
   "news": [
@@ -22439,7 +24275,12 @@ const guides = (() => {
     ['austin',{city:'Austin',state:'TX',first:['franklin-bbq','suerte-austin','uchi-austin'],
       intro:'Get in line for brisket on East 11th, share suadero tacos on East 6th or sit down for omakase on South Lamar.'}],
     ['nashville',{city:'Nashville',state:'TN',first:['princes-south','chauhan','henrietta-red'],
-      intro:'Pick your heat at Prince’s, stop for Indian cooking in the Gulch or spend an evening at a Germantown oyster bar.'}]
+      intro:'Pick your heat at Prince’s, stop for Indian cooking in the Gulch or spend an evening at a Germantown oyster bar.'}],
+    ['san-francisco',{city:'San Francisco',state:'CA',first:['state-bird','mister-jius','tonys-pizza'],
+      intro:'Try the small plates on Fillmore, head to Chinatown for a banquet or join the pizza waitlist in North Beach.'}],
+    ['miami',{city:'Miami',state:'FL',also:['Miami Beach, FL','Coral Gables, FL','Surfside, FL'],calendarLabel:'Miami area, FL',
+      first:['la-trova','los-fuegos','ariete'],
+      intro:'Spend an evening in Little Havana or try live-fire cooking in Miami Beach. The guide also covers Coral Gables and Surfside.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -22449,8 +24290,8 @@ const guides = (() => {
     people.get(row.venue_id).push(chefs.get(row.chef_id));
   }
   for (const guide of cities.values()) {
-    guide.label=cityLabel(guide);
-    guide.places=new Set([guide.label,...(guide.also||[])]);
+    guide.label=guide.calendarLabel || cityLabel(guide);
+    guide.places=new Set([cityLabel(guide),...(guide.also||[])]);
     const rank=v=>guide.first.includes(v.id)?guide.first.indexOf(v.id):Infinity;
     guide.tables=d.venues.filter(v=>people.has(v.id) && guide.places.has(cityLabel(v)))
       .sort((a,b)=>rank(a)-rank(b) || a.name.localeCompare(b.name));
@@ -22459,6 +24300,25 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      'san-francisco': `
+      <path fill="#91ada7" d="M0 124Q64 69 129 112T238 93q42-27 90 3t92 16v39H0Z"/>
+      <path d="M217 151v-39h21V84h13v22h11l10-76 10 76h11V78h19v39h19V64q0-15 9-22 10 7 10 22v59h9V77h16v24h23v36h22v14Z"/>
+      <path stroke="#f7d591" stroke-width="3" d="M271 66v39m32-19v22m35-49v53m6-53v53m22-26v26"/>
+      <g stroke="#a84932" fill="none">
+        <path stroke-width="3" d="M0 114Q36 88 59 39q72 135 148-11 33 88 118 103"/>
+        <path stroke-width="2" d="M15 102v28m14-44v44m15-65v65m34-61v59m15-40v40m15-30v30m15-25v25m15-26v26m15-30v30m15-40v40m15-56v56m39-64v64m14-42v42m15-28v28m15-17v17"/>
+        <path stroke-width="5" d="M51 151V30m16 121V30m131 121V18m18 133V18M51 40h16M51 63h16M51 89h16m131-60h18m-18 28h18m-18 31h18"/>
+      </g>
+      <path fill="#203a31" d="M0 126h337v7H0zm0 25v-12h34l15 5h25v7zm179 0v-7h53v7zm98 0q43-26 75-20 33-24 68-12v32Z"/>`,
+      miami: `
+      <path d="M0 150v-26h25V96h24v15h44V75h19V50h24v61h10V81h24v46h47V74h11V57h25v58h18V92h23v30h31V81h32v29h20v-8h18v32h25v16Z"/>
+      <path stroke="#ffe4ac" stroke-width="3" d="M118 61v49m6-49v49m6-49v49m102-45h17m-17 9h17m-17 9h17m-17 9h17m83-4h18m-18 8h18m-18 8h18"/>
+      <g fill="#203a31">
+        <path d="M0 142h118v-28h38V98h20V81h12V67h16v14h12v17h20v16h44v28h140v9H0Z"/>
+        <path id="miami-palm-${context}" d="M47 144Q66 101 55 58Q34 60 23 85q-3-22 19-33-21-3-34 9 11-24 39-16-9-17-28-18 25-11 39 14 14-27 40-16-20 2-30 19 27-11 39 12-21-9-34-2 20 10 17 30-13-23-28-26 12 38-4 86Z"/>
+        <use href="#miami-palm-${context}" transform="translate(373 16) scale(-.83 .9)"/>
+      </g>
+      <path stroke="#f5b697" stroke-width="4" d="M126 123h56m28 0h62m-146 9h56m28 0h62m-90-25h28m-20-17h12m-10 52v-26h9v26"/>`,
       austin: `
       <path d="M0 148v-32h27V89h24v21h12V72h30v28h18v22h94V82h24v27h16V50l7-9 6-21 6 21 7 9v62h12V79h26v36h29V57h28v44h24V82h18v34h12v32Z"/>
       <path stroke="#efc887" stroke-width="3" d="M70 79v28m8-28v28m8-28v28m165-52v48m7-62v62m7-48v48m80-80v55m7-55v55m7-55v55"/>
@@ -22543,7 +24403,7 @@ const guides = (() => {
   const choices = (g,key) => [...new Set(g.tables.flatMap(v=>tags(v,key)))].sort();
   let slug, city, tab, filters, pin, previous;
   const matches = () => city.tables.filter(v=>fields.every(k=>!filters[k] || tags(v,k).includes(filters[k])));
-  const areas = new Map([...cities.values()].map(g=>[g.label,g.places]));
+  const areas = new Map([...cities.values()].map(g=>[g.label,new Set([g.label,...g.places])]));
   const covers = (place,destination) => areas.get(place)?.has(destination) ?? place===destination;
   const events = () => liveEvents().filter(e=>covers(city.label,e.destination));
   const calendarCities = list => [...areas.keys()].filter(label=>list.some(e=>covers(label,e.destination)));
