@@ -36,11 +36,13 @@ const mobileDirectory = (() => {
   function position() {
     if (small.matches) {
       directory.prepend(switcher);
+      $('quickTools').prepend($('nearToggle'));
       show.before(discover);
       $('quickTools').append($('clear'));
     } else {
       directory.querySelector('.results').append(switcher);
       bar.before(discover);
+      $('quickTools').before($('nearToggle'));
       bar.append($('clear'));
     }
     $('q').placeholder=small.matches?'Search directory':searchHint;
@@ -83,7 +85,7 @@ const mobileDirectory = (() => {
     for(const id of dining.fields) if($(id).value) add(id,$(id).selectedOptions[0].text);
     if($('booking').value) add('booking',$('booking').selectedOptions[0].text);
     if(view!=='map' && $('status').selectedIndex>0) add('status',$('status').selectedOptions[0].text);
-    if(view==='chefs' && $('sort').selectedIndex>0) add('sort',$('sort').selectedOptions[0].text);
+    if(view==='chefs' && !nearby.active && $('sort').selectedIndex>0) add('sort',$('sort').selectedOptions[0].text);
     $('activeChoices').innerHTML=active.map(([key,value])=>
       `<button data-remove="${key}" aria-label="Remove ${esc(value)} filter">${esc(value)} <span aria-hidden="true">×</span></button>`).join('');
     show.value=category==='Saved'?'All chefs':category;

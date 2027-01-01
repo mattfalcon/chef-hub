@@ -8,7 +8,8 @@ header{background:radial-gradient(ellipse at 84% 10%,#47634e 0,transparent 55%),
 body.on-profile header{padding-bottom:20px}
 body.on-profile nav{padding-bottom:0;border:0}
 body.on-profile .hero{display:none}
-#cards .card:not(.chef-card),.chef-card .identity{container-type:inline-size}
+.venue-card .venues,.chef-card .identity{container-type:inline-size}
+.venue-card .venues{align-content:start}
 .cardtop>div:nth-child(2){min-width:min-content}
 .cardtop h3,.profile-name{overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
 .cardtop h3 span,.profile-name span{white-space:nowrap}
@@ -182,6 +183,7 @@ __mobile.css__
 __trips.css__
 __dining.css__
 __guides.css__
+__nearby.css__
 .dining-actions{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;flex-basis:100%}
 .reserve-link{display:inline-flex;align-items:center;justify-content:center;min-height:35px;padding:6px 13px;border-radius:22px;background:var(--green);color:#fffdf8;font-size:13px;font-weight:600;text-decoration:none}
 .reserve-link:hover{background:#385d46}
@@ -196,7 +198,7 @@ __guides.css__
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.40</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.41</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef. <br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -211,10 +213,24 @@ __guides.css__
 <select id="price" aria-label="Filter by estimated price" aria-describedby="priceGuide"><option value="">All prices</option></select>
 <select id="experience" aria-label="Filter by dining experience"><option value="">All experiences</option></select>
 <select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Planned or under review</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><p id="priceGuide" hidden>Estimated food cost per person · Budget up to $15 · Moderate $16–30 · Upscale $31–50 · Splurge over $50. Prices vary by menu.</p>
-<div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div class="result-name"><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div id="quickTools">
+<div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div class="result-name"><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><button id="nearToggle" aria-expanded="false" aria-controls="nearPanel">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 0v4m0 16v4M0 12h4m16 0h4"/>
+  </svg>Near Me</button><div id="quickTools">
   <button id="quickSaved" aria-pressed="false"><span aria-hidden="true">♡</span> Saved</button>
 </div>
 <div class="switch" role="group" aria-label="Explore Chef Hub"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button> <button id="eventsView">Events</button></div></div>
+<section id="nearPanel" aria-label="Restaurants near me" hidden>
+  <p>Find nearby restaurants. Chef Hub uses your location once to calculate distances in this tab. You can also choose a city.</p>
+  <button id="nearLocate">Use my location</button>
+  <select id="nearCity" aria-label="Distance from city center"><option value="">Or choose a city…</option></select>
+  <label>Within <select id="nearRadius" aria-label="Search radius">
+    <option value="1">1 mile</option><option value="5">5 miles</option><option value="10" selected>10 miles</option>
+    <option value="25">25 miles</option><option value="50">50 miles</option><option value="100">100 miles</option>
+  </select></label>
+  <button id="nearClose">Clear &amp; close</button>
+  <p id="nearMessage" role="status"></p>
+</section>
 <div id="activeChoices" aria-label="Active filters"></div>
 <section id="diningGroups" hidden aria-label="Chefs without a listed restaurant">
   <div role="group" aria-label="Dining category"></div>
@@ -429,12 +445,14 @@ __dining.js__
 __trips.js__
 __events.js__
 __updates.js__
+__nearby.js__
 __map.js__
 __mobile.js__
 __guides.js__
 function render(){
 const mapping=view==='map';
 const tripMap=trips.mapFilter(mapping);
+if(tripMap) nearby.reset();
 groupOptions.disabled=groupOptions.hidden=view!=='chefs';
 if (view!=='chefs' && groupInfo[$('status').value]) $('status').value='all';
 const group=groupInfo[$('status').value];
@@ -449,11 +467,15 @@ $('mapView').setAttribute('aria-pressed',mapping);
 $('status').hidden=mapping;
 $('mapPanel').hidden=$('mapNote').hidden=!mapping;
 $('cards').hidden=mapping;
-$('sort').hidden=view!=='chefs';
+// A hidden view must not keep the last proximity results after a reset.
+if(mapping) $('cards').replaceChildren();
+else if($('places').childElementCount) restaurantMap.clearResults();
+$('sort').hidden=nearby.active || view!=='chefs';
 document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;
 const booking=$('booking').value;
 const foodFilter=dining.filter();
 const filterLink=a=>{
+  if(!nearby.accepts(a)) return false;
   const v=venues.get(a.venue_id);
   if(foodFilter && (a.status!=='listed' || !foodFilter(v))) return false;
   if(booking && (a.status!=='listed' || !v.reservation || (booking!=='any' && v.reservation.provider!==booking))) return false;
@@ -462,7 +484,7 @@ const filterLink=a=>{
 };
 const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.food_network?.show,c.instagram?'@'+c.instagram:'',c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
 // Event results belong to chef cards only. Keep restaurant filters and pins independent.
-const events = !booking && !foodFilter && view==='chefs' && (stat==='all'||group) ? liveEvents().filter(event => {
+const events = !nearby.active && !booking && !foodFilter && view==='chefs' && (stat==='all'||group) ? liveEvents().filter(event => {
   if (!city && !st) return true;
   const destination = city || st;
   return event.location.split(' · ').some(part => part===destination || part.endsWith(', '+destination));
@@ -473,20 +495,21 @@ let selected = d.chefs.filter(matchesCat).filter(c=>{
 }).map(c => {
   const all = allLinks(c);
   const a = all.filter(row => filterLink(row) && searchText(c,row));
+  if(nearby.active) a.sort((x,y)=>nearby.compare(x.venue_id,y.venue_id));
   const chefMatch = searchKey([c.name,c.distinction,c.food_network?.show,c.instagram?'@'+c.instagram:'',c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q);
   const appearance = all.some(x=>x.status==='listed') ? '' : cardEvent(c.id,events,q,chefMatch);
-  const pending = !booking && !foodFilter && !st && !city && chefMatch &&
+  const pending = !nearby.active && !booking && !foodFilter && !st && !city && chefMatch &&
     (group || (stat==='all' && !all.some(x=>['listed','review','planned'].includes(x.status))));
   return {c,a,appearance,pending};
 }).filter(row => row.a.length || row.appearance || row.pending);
-const sort=$('sort').value;selected.sort((a,b)=>(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
+const sort=$('sort').value;selected.sort((a,b)=>nearby.compare(a.a[0]?.venue_id,b.a[0]?.venue_id)||(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
 $('tabs').innerHTML=categories.map(t=>`<button data-cat="${esc(t)}" aria-pressed="${category===t}">${esc(label(t))}</button>`).join('');$('heading').textContent=mapping?'Restaurant map':view==='chefs'?'Explore the chefs':'Explore the venues';$('chefView').setAttribute('aria-pressed',view==='chefs');$('venueView').setAttribute('aria-pressed',view==='venues');let out=[];
 if(view==='chefs'){
   const venueRow=x=>{
     const v=venues.get(x.venue_id);
     const address=x.status==='listed' && v.location ? v.location.address : cityLabel(v);
     return `<div class="venue">
-      <div><strong>${esc(v.name)}</strong>${awards(v)}${x.status==='listed'?dining.info(v):''}
+      <div><strong>${esc(v.name)}</strong> ${nearby.badge(v.id)}${awards(v)}${x.status==='listed'?dining.info(v):''}
         <div class="meta">${esc(address)} · ${esc(x.role)}</div>
         ${x.note?`<div class="note">${esc(x.note)}</div>`:''}
       </div>
@@ -534,13 +557,49 @@ if(view==='chefs'){
   });
   $('count').textContent=`${out.length} chef${out.length===1?'':'s'}`;
 }
-else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));if(mapping){restaurantMap.update(tripMap || byVenue);return;}
-out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}${rows.some(r=>r.x.status==='listed')?dining.info(v):''}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v)+diningActions(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
-$('cards').innerHTML=out.join('')||'<div class="empty">No matches. Try a different search or filter.</div>'}
-$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',()=>{
- if (!['all','listed'].includes($('status').value)) { $('booking').value=''; dining.clear(); }
+else {
+  const byVenue=new Map();
+  for (const {c,a} of selected) {
+    for (const x of a) {
+      if (!byVenue.has(x.venue_id)) byVenue.set(x.venue_id,[]);
+      byVenue.get(x.venue_id).push({c,x});
+    }
+  }
+  if(mapping){
+    restaurantMap.update(tripMap || byVenue);
+    return;
+  }
+  const ordered=[...byVenue].sort(([a],[b])=>nearby.compare(a,b) || venues.get(a).name.localeCompare(venues.get(b).name));
+  out=ordered.map(([id,rows])=>{
+    const v=venues.get(id);
+    const listed=rows.some(r=>r.x.status==='listed');
+    const address=listed && v.location ? v.location.address : cityLabel(v);
+    return `<article class="card venue-card">
+      <div class="venue-title"><h3>${esc(v.name)}</h3>${nearby.badge(id)}</div>
+      <div>${awards(v)}${listed?dining.info(v):''}
+        <div class="meta">${esc(address)}</div>
+      </div>
+      <div class="venues">${rows.map(({c,x})=>`<div class="venue">
+        <div>
+          <strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong>
+          <div class="meta">${esc(x.role)}</div>
+          <div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div>
+          <div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>
+          ${x.note?`<div class="note">${esc(x.note)}</div>`:''}
+        </div>${link(x.source,'Source')}
+      </div>`).join('')}</div>
+      <div class="cardfooter">${link(v.source,'Venue source')}${listed?pinLink(v)+mapLink(v)+diningActions(v):''}</div>
+    </article>`;
+  });
+  $('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;
+}
+$('cards').innerHTML=out.join('')||(nearby.active?
+  '<div class="empty">No listed restaurants match here. Increase the radius, choose another city or reset filters.</div>':
+  '<div class="empty">No matches. Try a different search or filter.</div>')}
+$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){nearby.reset();$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',()=>{
+ if (!['all','listed'].includes($('status').value)) { nearby.reset(); $('booking').value=''; dining.clear(); }
  render();
-});$('clear').onclick=()=>{dining.clear();$('booking').value='';$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
+});$('clear').onclick=()=>{nearby.reset();dining.clear();$('booking').value='';$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
 $('mapFilters').onclick=()=>{
  mobileDirectory.expand(!$('directory').classList.contains('expanded'));
 };

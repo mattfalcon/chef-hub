@@ -152,11 +152,18 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Confirm branch prices at Kamonegi, Lovely’s Fifty Fifty and Salt & Straw on Alberta. Check Disney Dining options at Homecomin’.
 - Continue the search for reusable photos for 128 chefs with external links. Leave the eight unresolved restaurant searches in monthly monitoring.
 
-## 27. Boston and Philadelphia · v0.40 preview
+## 27. Boston and Philadelphia · v0.40
 
 - Recheck class availability at Sofra Allston and The Smoke Shop at Assembly Row. Verify the Miami Beach festival schedule before the February events.
 - Look for Philadelphia appearances that name a directory chef. Confirm prices for Sarma and Tatte Back Bay and check the two dining formats at Royal Sushi & Izakaya separately.
 - Prioritize reusable portraits for the 145 chefs with external photo links. Keep the eight unresolved restaurant searches in monthly monitoring.
+
+## 28. Near Me, Washington, DC and Atlanta · v0.41 preview
+
+- On the deployed HTTPS site, try device location and the city picker on iOS and Android. Test with location permission denied and with approximate location enabled.
+- Confirm a comparable dinner price range at Southern National. Recheck the street estimates at Gravitas, C. Ellet’s and Kevin Rathbun Steak against venue pins when available.
+- Monitor the Washington, DC event calendar for public appearances. Recheck the Taste America dinner address and Miami Beach schedule before their event dates.
+- Review the 162 external photo pages for new commercial reuse options. Continue monthly monitoring of the eight unresolved restaurant searches.
 
 ## Editorial and maintenance checklist
 

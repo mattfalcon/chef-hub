@@ -135,7 +135,7 @@ const restaurantMap = (() => {
     const details = point ? `<p class="meta">${esc(point.address)}</p>
       <details><summary>Location sources</summary>Checked ${esc(point.reviewed_on)} · ${precision[point.precision]}<br>
       ${link(point.source,'Address')}${point.source !== point.pin_source ? ' · '+link(point.pin_source,'Coordinates') : ''}</details>` : '';
-    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${dining.info(venue)}${chefsHere}${details}
+    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${nearby.badge(venue.id)}${awards(venue)}${dining.info(venue)}${chefsHere}${details}
       <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')} ${diningActions(venue)}</div></article>`;
   }
 
@@ -208,10 +208,18 @@ const restaurantMap = (() => {
     }
     places = [...grouped.values()].sort((a,b) =>
       b.entries.length - a.entries.length || a.name.localeCompare(b.name));
-    for (const p of places) p.entries.sort((a,b) => a.venue.name.localeCompare(b.venue.name));
+    for (const p of places) p.entries.sort((a,b) => nearby.compare(a.venue.id,b.venue.id) || a.venue.name.localeCompare(b.venue.name));
     $('count').textContent = quantity(byVenue.size, 'listed venue') + ' · ' + quantity(places.length, 'destination');
     select([], false);
     zoom(0);
   }
-  return {update, showPin, closePin, streetView, route: () => pinned ? '#map/'+pinned.id : '#map'};
+  function clearResults(){
+    closePin();
+    places=[];
+    active=[];
+    groups=[];
+    panel.replaceChildren();
+    pins.replaceChildren();
+  }
+  return {update, clearResults, showPin, closePin, streetView, route: () => pinned ? '#map/'+pinned.id : '#map'};
 })();

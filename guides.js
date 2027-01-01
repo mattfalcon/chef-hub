@@ -32,7 +32,11 @@ const guides = (() => {
     ['boston',{city:'Boston',state:'MA',also:['Cambridge, MA','Somerville, MA'],first:['row-34-seaport','flour-south-end','sarma'],
       intro:'Start with a sticky bun in the South End, try oysters in the Seaport or cross the Charles for small plates in Cambridge and Somerville.'}],
     ['philadelphia',{city:'Philadelphia',state:'PA',also:['Bala Cynwyd, PA'],first:['kalaya','zahav','friday-saturday-sunday'],
-      intro:'Try southern Thai cooking in Fishtown, look for a bar seat at Zahav or plan a tasting menu near Rittenhouse Square. The guide also covers Bala Cynwyd.'}]
+      intro:'Try southern Thai cooking in Fishtown, look for a bar seat at Zahav or plan a tasting menu near Rittenhouse Square. The guide also covers Bala Cynwyd.'}],
+    ['washington-dc',{city:'Washington',title:'Washington, DC',state:'DC',first:['dogon','the-dabney','rasika-penn'],
+      intro:'Start on the Southwest waterfront at Dōgon, try a wood-fired dinner in Blagden Alley or head to Penn Quarter for Indian cooking.'}],
+    ['atlanta',{city:'Atlanta',state:'GA',also:['Decatur, GA','Norcross, GA'],first:['gun','talat-market','lazy-betty'],
+      intro:'Meet the cooks at your table at Gunshow, try Thai dishes in Summerhill or plan a tasting menu in Midtown. Explore Decatur and Norcross, too.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -52,6 +56,24 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      'washington-dc': `
+      <path fill="#79949a" d="M0 145v-25h25v-16h28v16h23v-7h51v13h18v-20h49v18h136v-16h27v12h38v-13h25v38Z"/>
+      <path fill="#f8e6be" d="M90 137 94 32l7-15 7 15 4 105Z"/>
+      <path fill="#b89365" d="M101 17l7 15 4 105h-10Z"/>
+      <path fill="#2a484b" d="M170 141v-28h12V99h47v-6h8V81h4c0-17 10-30 24-34V34h4V23h4v11h4v13c14 4 24 17 24 34h4v12h8v6h47v14h12v28Z"/>
+      <path fill="#eddbb2" d="M236 99l35-15 35 15ZM240 78h62v4h-62zm-53 26h41v4h-41zm127 0h41v4h-41z"/>
+      <path fill="none" stroke="#f4d598" stroke-width="3" d="M254 76q1-17 12-26m5 26V51m17 25q-1-17-12-26m-33 56v26m11-26v26m11-26v26m12-26v26m11-26v26m11-26v26m-108-19v14m10-14v14m10-14v14m10-14v14m100-14v14m10-14v14m10-14v14m10-14v14"/>
+      <path fill="#244438" d="M0 151v-14h420v14ZM12 139q-26-38 9-36 4-30 33-11 33-5 24 23 23 9 7 24Zm96 0q-8-30 15-24 4-24 29-7 26 3 15 30zm247-2q-8-19 13-24-1-27 24-21 21-14 28 14v31z"/>
+      <path fill="#ce8691" d="M4 115q-2-15 18-13 7-29 33-11 25-4 24 16l-26 3-11-7-10 12Zm369-4q-6-24 19-20 19-14 28 8v7l-24-4-4 8z"/>`,
+      atlanta: `
+      <path fill="#957269" d="M0 140v-25h30v-16h41v10h46V78h18v-9h28v36h16V60h23v30h75v16h24V82h22v37h28V93h45v24h24v23Z"/>
+      <path fill="#364d4d" d="M0 144v-15h55v-14h31V78h10l8-19 9 19h9v47h25V91h24V55l14-16 14 16v45h17V49h5V35h6V24l7-18 7 18v11h6v14h5v75h14V78l15-13 16 13v45h52v-16h28v24h43v13Z"/>
+      <path stroke="#efc784" stroke-width="3" d="M222 54v39m8-39v55m8-55v42m8-42v36m-69-28v31m8-31v31m8-31v31m81-16v23m7-23v23m7-23v23M98 86v22m7-22v22m7-22v22"/>
+      <g fill="none" stroke="#263e38"><circle cx="332" cy="99" r="35" stroke-width="3"/><circle cx="332" cy="99" r="38" stroke-width="5" stroke-dasharray="4 8"/>
+      <path d="M332 64v70m-35-35h70m-60-25 50 50m-50 0 50-50m-39 67 14-42 14 42" stroke-width="2"/></g>
+      <path fill="#233f34" d="M0 151v-19h34l28-15 32 12 37-16 27 13h39v-17h34v23h30v-11h28v19h70q-6-24 19-22 12-30 42-8v41Z"/>
+      <path fill="#e9b076" d="M9 132l57-19 68 7 18 13-47-7-20 8-28-7z"/>`,
+
       boston: `
       <path fill="#739098" d="M0 144v-20h45v-21h19v21h22V92h23v22h18V68h33V40l38-16v89h23V86h22V58h28v53h33v23h116v10Z"/>
       <path fill="#395665" d="M188 29l10-5v99h-10zm57 27V42h23v14zm-30 73V96h5V84l5-21 5 21v12h5v33z"/>
@@ -182,7 +204,7 @@ const guides = (() => {
     </svg>`;
   }
   $('guideLinks').innerHTML=[...cities].map(([id,g])=>`<a href="${base(id)}">
-    <span><small>City guide</small>${g.city} <b>→</b></span>${skyline(id)}</a>`).join('');
+    <span><small>City guide</small>${g.title || g.city} <b>→</b></span>${skyline(id)}</a>`).join('');
 
   const fields = ['cuisine','price','experience'];
   const fieldLabels = ['All cuisines','All prices','All experiences'];
@@ -283,12 +305,12 @@ const guides = (() => {
     filters={};
     for(const k of fields) if(choices(city,k).includes(query.get(k))) filters[k]=query.get(k);
     pin=matches().find(v=>v.id===query.get('pin'))?.id;
-    document.title=city.city+' dining guide — Chef Hub';
+    document.title=(city.title || city.city)+' dining guide — Chef Hub';
     hub.innerHTML=`<div class="guide-top"><a href="#">← Directory</a>
       <select id="guideCity" aria-label="Choose city guide">${[...cities].map(([id,g])=>
-        `<option value="${id}"${id===slug?' selected':''}>${g.city}</option>`).join('')}</select></div>
+        `<option value="${id}"${id===slug?' selected':''}>${g.title || g.city}</option>`).join('')}</select></div>
       <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
-      <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug,'banner')}</div>
+      <h1>${city.title || city.city}</h1><p>${city.intro}</p></div>${skyline(slug,'banner')}</div>
       <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
         <button id="shareGuide" aria-expanded="false" aria-controls="guideShare">Share guide ↗</button></div>
       <div id="guideShare" hidden></div><div id="guideFilters">${controls()}</div>
