@@ -146,11 +146,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Revisit the waitlist at Tony’s Pizza Napoletana, booking options at Calico Fish House and menu pricing at Indígena by Owamni.
 - Look for commercially reusable portraits for the 111 profiles with external photo links. Keep the eight unresolved chefs in monthly monitoring.
 
-## 26. Seattle and Portland · v0.39 preview
+## 26. Seattle and Portland · v0.39
 
 - Check the September 2027 Alaska cruise lineup and departure details. Look for Portland appearances from restaurant and festival organizers.
 - Confirm branch prices at Kamonegi, Lovely’s Fifty Fifty and Salt & Straw on Alberta. Check Disney Dining options at Homecomin’.
 - Continue the search for reusable photos for 128 chefs with external links. Leave the eight unresolved restaurant searches in monthly monitoring.
+
+## 27. Boston and Philadelphia · v0.40 preview
+
+- Recheck class availability at Sofra Allston and The Smoke Shop at Assembly Row. Verify the Miami Beach festival schedule before the February events.
+- Look for Philadelphia appearances that name a directory chef. Confirm prices for Sarma and Tatte Back Bay and check the two dining formats at Royal Sushi & Izakaya separately.
+- Prioritize reusable portraits for the 145 chefs with external photo links. Keep the eight unresolved restaurant searches in monthly monitoring.
 
 ## Editorial and maintenance checklist
 

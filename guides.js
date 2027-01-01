@@ -28,7 +28,11 @@ const guides = (() => {
     ['seattle',{city:'Seattle',state:'WA',also:['Bellevue, WA','SeaTac, WA'],first:['sushi-kashiba','musang','joule'],
       intro:'Try sushi at Pike Place Market, head to Beacon Hill for Filipino cooking or cross the lake for dinner in Bellevue. The SeaTac stop is past security.'}],
     ['portland',{city:'Portland',state:'OR',first:['kann','nongs-ankeny','le-pigeon'],
-      intro:'Share Haitian dishes cooked over fire, pick up Thai chicken and rice on Ankeny Street or book a seat at the chef’s counter at Le Pigeon.'}]
+      intro:'Share Haitian dishes cooked over fire, pick up Thai chicken and rice on Ankeny Street or book a seat at the chef’s counter at Le Pigeon.'}],
+    ['boston',{city:'Boston',state:'MA',also:['Cambridge, MA','Somerville, MA'],first:['row-34-seaport','flour-south-end','sarma'],
+      intro:'Start with a sticky bun in the South End, try oysters in the Seaport or cross the Charles for small plates in Cambridge and Somerville.'}],
+    ['philadelphia',{city:'Philadelphia',state:'PA',also:['Bala Cynwyd, PA'],first:['kalaya','zahav','friday-saturday-sunday'],
+      intro:'Try southern Thai cooking in Fishtown, look for a bar seat at Zahav or plan a tasting menu near Rittenhouse Square. The guide also covers Bala Cynwyd.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -48,6 +52,24 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      boston: `
+      <path fill="#739098" d="M0 144v-20h45v-21h19v21h22V92h23v22h18V68h33V40l38-16v89h23V86h22V58h28v53h33v23h116v10Z"/>
+      <path fill="#395665" d="M188 29l10-5v99h-10zm57 27V42h23v14zm-30 73V96h5V84l5-21 5 21v12h5v33z"/>
+      <path stroke="#395665" stroke-width="3" d="M257 43V13m-6 29V27m11 15V29"/>
+      <path stroke="#ffe4ac" stroke-width="3" d="M137 76v31m9-31v31m20-53 15-6m-15 17 15-6m-15 17 15-6m-15 17 15-6m69-13v35m7-35v35m7-35v35"/>
+      <path fill="none" stroke="#f6ebd5" stroke-width="2" d="M0 126 58 53l63 73M18 126l40-73 42 73m-62 0 20-73 21 73"/>
+      <path fill="#203a31" d="M0 124h136v-12h19V97h20v20h36v16h25v-12h48v-15h34v28h27v-21h35v14h40v19H0Zm52 0 4-82h4l5 82zm62-13V96h3V79l6-14 6 14v17h3v15z"/>
+      <path fill="#fff5dc" d="M320 130h-32l32-46zm5 0V96l21 34zM54 137H15l39-58zm5 0v-38l20 38z"/>
+      <path fill="#ad5938" d="M282 134h70l-12 10h-48zm-273 7h77l-9 10H17z"/>`,
+      philadelphia: `
+      <path fill="#89988d" d="M0 145v-33h24V91h20v39h16V76h17v33h48V89h23v28h20V65h17v19h28V44h28v73h21V82h20v45h68V88h22v20h22v-9h26v46Z"/>
+      <path d="M68 136V82l12-9 9-24 11 24 8 9v54zm42 0V61l10-8 12-30 11 30 11 8v75zm74 0V50h8V29h15v107zm58 0V68h23v68z"/>
+      <path fill="none" stroke="#314c47" stroke-width="3" d="M132 27V6m-43 47V31m107 0V13m5 18V9"/>
+      <path stroke="#f5d79d" stroke-width="3" d="M79 86v32m10-48v47m10-32v31m22-49v42m11-65v65m11-42v42m49-58v57m9-71v71m19-56v50m10-50v50"/>
+      <path fill="#203a31" d="M0 151v-18h51v-22h20v18h29v-15h31v23h32v-33h21v15h18v-9h36v15h32v-21h18v14h35V98h25v32h29v-12h17v20h26v13Z"/>
+      <path fill="#995236" d="M229 149v-30h17v-11h39V90h8V67h6V52l8-14 8 14v15h6v23h8v18h39v11h16v30Z"/>
+      <circle cx="307" cy="83" r="10" fill="#fff5dc"/><path stroke="#203a31" stroke-width="2" d="M307 76v7l6 2m-6-47V24"/>
+      <path stroke="#f9daa3" stroke-width="4" d="M251 123v19m10-19v19m10-19v19m21-36v35m10-35v35m10-35v35m10-35v35m21-18v19m10-19v19m10-19v19"/>`,
       seattle: `
       <path fill="#8fa9af" d="M117 133l80-36 38-9 35-33 16-3 14 10 20 27 42 15 58 26v14H117Z"/>
       <path fill="#fcf7e8" d="M221 102l49-47 16-3 14 10 20 27-28-16 4 11-19-16-24 25 7-17Z"/>

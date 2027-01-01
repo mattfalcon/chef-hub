@@ -4715,6 +4715,359 @@
           "source": "https://archive.jamesbeard.org/index.php/blog/the-2019-james-beard-award-winners"
         }
       ]
+    },
+    {
+      "id": "joanne-chang",
+      "name": "Joanne Chang",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Pastry chef and Flour co-owner",
+      "source": "https://www.flourbakery.com/about-us",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2016,
+          "award": "James Beard · Outstanding Baker",
+          "source": "https://archive.jamesbeard.org/blog/2016-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "jody-adams",
+      "name": "Jody Adams",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "La Padrona co-founder",
+      "source": "https://www.lapadronaboston.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jamie-bissonnette",
+      "name": "Jamie Bissonnette",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Somaek chef and partner",
+      "source": "https://www.somaek.com/team-member/jamie-bissonnette/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2014,
+          "award": "James Beard · Best Chef, Northeast",
+          "source": "https://www.somaek.com/team-member/jamie-bissonnette/"
+        }
+      ]
+    },
+    {
+      "id": "ana-sortun",
+      "name": "Ana Sortun",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Eastern Mediterranean cooking at Oleana",
+      "source": "https://www.oleanarestaurant.com/new-page",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2005,
+          "award": "James Beard · Best Chef, Northeast",
+          "source": "https://archive.jamesbeard.org/chef/ana-sortun"
+        }
+      ]
+    },
+    {
+      "id": "cassie-piuma",
+      "name": "Cassie Piuma",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Sarma chef and owner",
+      "source": "https://www.sarmarestaurant.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jeremy-sewall",
+      "name": "Jeremy Sewall",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "New England seafood at Row 34",
+      "source": "https://www.row34.com/team-member/jeremy-sewall/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "andy-husbands",
+      "name": "Andy Husbands",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "The Smoke Shop BBQ founder",
+      "source": "https://thesmokeshopbbq.com/andy-husbands/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tzurit-or",
+      "name": "Tzurit Or",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Baker and Tatte founder",
+      "source": "https://tattebakery.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "lydia-shire",
+      "name": "Lydia Shire",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Scampo chef and owner",
+      "source": "https://www.scampoboston.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "douglass-williams",
+      "name": "Douglass Williams",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "MIDA chef and owner",
+      "source": "https://www.douglasswilliamsboston.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "wei-fa-chen",
+      "name": "Wei Fa Chen",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Boston sushi chef at 311 Omakase",
+      "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/311-omakase",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "marc-vetri",
+      "name": "Marc Vetri",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Vetri Cucina founder",
+      "source": "https://vetricucina.com/about/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2005,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://archive.jamesbeard.org/chef/marc-vetri-0"
+        }
+      ]
+    },
+    {
+      "id": "nok-suntaranon",
+      "name": "Chutatip “Nok” Suntaranon",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Southern Thai cooking at Kalaya",
+      "source": "https://kalayaphilly.com/about",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2023,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://archive.jamesbeard.org/blog/the-2023-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "amanda-shulman",
+      "name": "Amanda Shulman",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Her Place Supper Club chef and owner",
+      "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/philadelphia-is-amanda-shulman-s-place",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "chad-williams",
+      "name": "Chad Williams",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Friday Saturday Sunday chef and co-owner",
+      "source": "https://guide.michelin.com/en/article/dining-out/chef-chad-williams-philadelphia",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "greg-vernick",
+      "name": "Greg Vernick",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Vernick Food & Drink founder",
+      "source": "https://www.vernickfish.com/team-member/greg-vernick/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2017,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://archive.jamesbeard.org/chef/greg-vernick"
+        }
+      ]
+    },
+    {
+      "id": "cristina-martinez",
+      "name": "Cristina Martínez",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "South Philly Barbacoa chef",
+      "source": "https://chefcristinamartinez.com/en/restaurants-and-experiences/south-philly-barbacoa-en/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2022,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://archive.jamesbeard.org/index.php/blog/the-2022-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "omar-tate",
+      "name": "Omar Tate",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Honeysuckle co-founder",
+      "source": "https://www.honeysucklephl.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "cybille-st-aude-tate",
+      "name": "Cybille St. Aude-Tate",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Honeysuckle co-founder",
+      "source": "https://www.honeysucklephl.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "rich-landau",
+      "name": "Rich Landau",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Plant-based cooking at Vedge",
+      "source": "https://www.vedgerestaurant.com/chefs",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kate-jacoby",
+      "name": "Kate Jacoby",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Vedge chef and co-founder",
+      "source": "https://www.vedgerestaurant.com/chefs",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jesse-ito",
+      "name": "Jesse Ito",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Sushi chef at Royal Sushi & Izakaya",
+      "source": "https://www.starchefs.com/profiles/jesse-ito",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2026,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://www.jamesbeard.org/stories/james-beard-award-winners-2026"
+        }
+      ]
+    },
+    {
+      "id": "nicholas-bazik",
+      "name": "Nicholas Bazik",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Provenance tasting menus",
+      "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/provenance",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "rachael-ray",
+      "name": "Rachael Ray",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "30 Minute Meals host",
+      "source": "https://sobewff.org/personality/rachael-ray-2/",
+      "note": "Hosting Burger Bash in Miami Beach in February 2027. See the festival for tickets and schedule changes.",
+      "featured": false,
+      "food_network": {
+        "show": "30 Minute Meals",
+        "source": "https://www.foodnetwork.com/shows/30-minute-meals"
+      },
+      "review": {
+        "source": "https://sobewff.org/events/burger/",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "events",
+        "action": "View festival details",
+        "action_url": "https://sobewff.org/events/burger/"
+      }
+    },
+    {
+      "id": "andrew-zimmern",
+      "name": "Andrew Zimmern",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Bizarre Foods host",
+      "source": "https://sobewff.org/personality/andrew-zimmern/",
+      "note": "Hosting Classic American Eats in Miami Beach in February 2027. See the festival for tickets and schedule changes.",
+      "featured": false,
+      "food_network": {
+        "show": "24 in 24 guest judge",
+        "source": "https://www.foodnetwork.com/profiles/talent/andrew-zimmern/bio"
+      },
+      "review": {
+        "source": "https://sobewff.org/events/american/",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "events",
+        "action": "View festival details",
+        "action_url": "https://sobewff.org/events/american/"
+      }
     }
   ],
   "venues": [
@@ -6124,6 +6477,11 @@
           "Outdoor dining",
           "Chef’s table"
         ]
+      },
+      "guide_note": {
+        "note": "Pair one of the handmade pastas with an antipasto. Check the amaro list after dinner.",
+        "source": "https://www.foxandtheknife.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -6155,6 +6513,11 @@
           "Happy hour",
           "Chef’s table"
         ]
+      },
+      "guide_note": {
+        "note": "Try the pasta in South Boston or pick up some fresh pasta to make at home.",
+        "source": "https://www.barvolpe.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -8856,6 +9219,11 @@
           "Wine bar",
           "Small plates"
         ]
+      },
+      "guide_note": {
+        "note": "Stop for Champagne at Tiffani Faison’s wine bar inside High Street Place food hall.",
+        "source": "https://www.highstreetplace.com/food-and-beverage/bubble-bath-2/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -8890,6 +9258,11 @@
         "experiences": [
           "Bar seating"
         ]
+      },
+      "guide_note": {
+        "note": "Head to Bala Cynwyd for a weekday happy hour. Check Monday’s longer hours before choosing a date.",
+        "source": "https://www.larkpa.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -9002,6 +9375,11 @@
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Order a few Andalusian tapas to share at José Garces’s Old City restaurant.",
+        "source": "https://www.opentable.com/restaurant/profile/5129",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -9331,6 +9709,11 @@
           "Small plates",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Come for Spanish tapas or check the Sunday brunch hours before heading to the South End.",
+        "source": "https://www.toro-restaurant.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -13016,6 +13399,11 @@
           "Bar seating",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "For a last-minute visit, try the walk-in Gold Bar. The chef’s counter serves only the tasting menu.",
+        "source": "https://www.zahavrestaurant.com/about",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -15686,6 +16074,871 @@
       "guide_note": {
         "note": "Set aside the evening for Michael Cimarusti’s seafood tasting menu on Melrose Avenue.",
         "source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/providence",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "flour-south-end",
+      "name": "Flour Bakery + Cafe · South End",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.flourbakery.com/",
+      "location": {
+        "address": "1595 Washington St, Boston, MA 02118",
+        "source": "https://order.toasttab.com/online/floursouthend",
+        "latitude": 42.338341,
+        "longitude": -71.074516,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://www.flourbakery.com/menu",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Bakery"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
+      },
+      "guide_note": {
+        "note": "Order a sticky bun topped with dark caramel and toasted pecans at the South End bakery.",
+        "source": "https://www.flourbakery.com/menu",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "la-padrona",
+      "name": "La Padrona",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.lapadronaboston.com/",
+      "location": {
+        "address": "38 Trinity Pl, Boston, MA 02116",
+        "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/la-padrona",
+        "latitude": 42.348571,
+        "longitude": -71.075255,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/la-padrona",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/boston-ma/venues/la-padrona",
+        "source": "https://www.lapadronaboston.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/la-padrona",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop for a drink downstairs at Raffles or take the grand staircase up to the main dining room.",
+        "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/la-padrona",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "somaek",
+      "name": "Somaek",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.somaek.com/",
+      "location": {
+        "address": "11 Temple Pl, Boston, MA 02111",
+        "source": "https://www.somaek.com/",
+        "latitude": 42.355434,
+        "longitude": -71.06269,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/somaek",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/boston-ma/venues/somaek",
+        "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/somaek",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/somaek",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Korean"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Just off Boston Common, try a Korean dinner with the restaurant’s namesake mix of soju and beer.",
+        "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/somaek",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "oleana",
+      "name": "Oleana",
+      "city": "Cambridge",
+      "state": "MA",
+      "source": "https://www.oleanarestaurant.com/",
+      "location": {
+        "address": "134 Hampshire St, Cambridge, MA 02139",
+        "source": "https://www.oleanarestaurant.com/",
+        "latitude": 42.370595,
+        "longitude": -71.097109,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/massachusetts/cambridge_2914793/restaurant/oleana",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/boston-ma/venues/oleana",
+        "source": "https://guide.michelin.com/us/en/massachusetts/cambridge_2914793/restaurant/oleana",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/massachusetts/cambridge_2914793/restaurant/oleana",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Middle Eastern",
+          "Turkish"
+        ],
+        "experiences": [
+          "Small plates"
+        ]
+      },
+      "guide_note": {
+        "note": "Build a table of small plates from the vegetable, seafood and meat sections of the menu.",
+        "source": "https://guide.michelin.com/us/en/massachusetts/cambridge_2914793/restaurant/oleana",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "sarma",
+      "name": "Sarma",
+      "city": "Somerville",
+      "state": "MA",
+      "source": "https://www.sarmarestaurant.com/",
+      "location": {
+        "address": "249 Pearl St, Somerville, MA 02145",
+        "source": "https://www.sarmarestaurant.com/reservations",
+        "latitude": 42.38818,
+        "longitude": -71.095545,
+        "precision": "venue",
+        "pin_source": "https://www.sarmarestaurant.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/boston-ma/venues/sarma",
+        "source": "https://www.sarmarestaurant.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.sarmarestaurant.com/about-us",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mediterranean",
+          "Middle Eastern"
+        ],
+        "experiences": [
+          "Small plates"
+        ]
+      },
+      "guide_note": {
+        "note": "For a party of six or fewer, check online for tables up to 30 days ahead. Read the kitchen’s allergy guidance before booking.",
+        "source": "https://www.sarmarestaurant.com/reservations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "row-34-seaport",
+      "name": "Row 34 · Seaport",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.row34.com/location/row34-seaport/",
+      "location": {
+        "address": "383 Congress St, Boston, MA 02210",
+        "source": "https://www.row34.com/location/row34-seaport/",
+        "latitude": 42.349583,
+        "longitude": -71.047548,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/114622",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/114622",
+        "source": "https://www.opentable.com/restaurant/profile/114622",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/114622",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Oyster bar",
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Compare the oyster selection at the raw bar before ordering the rest of your seafood dinner.",
+        "source": "https://www.opentable.com/restaurant/profile/114622",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "smoke-shop-seaport",
+      "name": "The Smoke Shop BBQ · Seaport",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://thesmokeshopbbq.com/boston-seaport/",
+      "location": {
+        "address": "343 Congress St, Boston, MA 02210",
+        "source": "https://thesmokeshopbbq.com/boston-seaport/",
+        "latitude": 42.350742,
+        "longitude": -71.049179,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/boston-ma/venues/the-smoke-shop-bbq-seaport",
+        "source": "https://thesmokeshopbbq.com/boston-seaport/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://thesmokeshopbbq.com/food-menu-2/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Barbecue"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the Texas-style brisket and burnt ends, or start with brisket and cheddar spring rolls.",
+        "source": "https://thesmokeshopbbq.com/food-menu-2/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "tatte-back-bay",
+      "name": "Tatte Bakery & Café · Back Bay",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://tattebakery.com/locations/ma/boston/399-boylston-st/",
+      "location": {
+        "address": "399 Boylston St, Boston, MA 02116",
+        "source": "https://tattebakery.com/locations/ma/boston/399-boylston-st/",
+        "latitude": 42.351813,
+        "longitude": -71.072095,
+        "precision": "venue",
+        "pin_source": "https://tattebakery.com/locations/ma/boston/399-boylston-st/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://tattebakery.com/locations/ma/boston/399-boylston-st/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Bakery"
+        ],
+        "experiences": [
+          "Brunch",
+          "Outdoor dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Pick up coffee and pastries near Boston Common or try for a patio seat at brunch.",
+        "source": "https://tattebakery.com/locations/ma/boston/399-boylston-st/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "scampo",
+      "name": "Scampo",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://www.scampoboston.com/",
+      "location": {
+        "address": "215 Charles St, Boston, MA 02114",
+        "source": "https://www.opentable.com/restaurant/profile/20527",
+        "latitude": 42.362035,
+        "longitude": -71.070361,
+        "precision": "venue",
+        "pin_source": "https://www.scampoboston.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/20527",
+        "source": "https://www.opentable.com/restaurant/profile/20527",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/20527",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for Lydia Shire’s Italian restaurant inside the Liberty Hotel on Charles Street.",
+        "source": "https://www.scampoboston.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "mida-fenway",
+      "name": "MIDA Fenway",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://midarestaurant.com/mida-fenway",
+      "location": {
+        "address": "1391 Boylston St, Boston, MA 02215",
+        "source": "https://midarestaurant.com/mida-fenway",
+        "latitude": 42.343756,
+        "longitude": -71.101791,
+        "precision": "venue",
+        "pin_source": "https://midarestaurant.com/mida-fenway",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/mida-fenway-boston",
+        "source": "https://midarestaurant.com/mida-fenway",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://midarestaurant.com/mida-fenway",
+        "price_source": "https://www.opentable.com/r/mida-fenway-boston",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "For a patio table at the Fenway location, call on the day you plan to eat.",
+        "source": "https://midarestaurant.com/mida-fenway",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "311-omakase",
+      "name": "311 Omakase",
+      "city": "Boston",
+      "state": "MA",
+      "source": "https://311boston.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "605 Tremont St, Boston, MA 02118",
+        "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/311-omakase",
+        "latitude": 42.34305,
+        "longitude": -71.073662,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/311-omakase",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/three-1-one-boston/",
+        "source": "https://311boston.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/311-omakase",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "New seats open at noon Eastern on the 15th of each month. Tell the restaurant about dietary restrictions in advance.",
+        "source": "https://311boston.com/reservations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "vetri-cucina",
+      "name": "Vetri Cucina",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://vetricucina.com/",
+      "location": {
+        "address": "1312 Spruce St, Philadelphia, PA 19107",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/vetri-cucina",
+        "latitude": 39.946746,
+        "longitude": -75.163113,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/vetri-cucina",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/vetricucina",
+        "source": "https://vetricucina.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/vetri-cucina",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the small sign on Spruce Street and ask about the classic split to try two pastas.",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/vetri-cucina",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "kalaya",
+      "name": "Kalaya",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://kalayaphilly.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "James Beard · Outstanding Restaurant",
+          "source": "https://www.jamesbeard.org/stories/james-beard-award-winners-2026"
+        }
+      ],
+      "location": {
+        "address": "4 W Palmer St, Philadelphia, PA 19125",
+        "source": "https://kalayaphilly.com/",
+        "latitude": 39.975675,
+        "longitude": -75.133055,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/kalaya",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/philadelphia-pa/venues/kalaya",
+        "source": "https://kalayaphilly.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/kalaya",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Thai"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Head to Fishtown for the southern Thai cooking Nok Suntaranon grew up with. She named Kalaya after her mother.",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/kalaya",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "her-place",
+      "name": "Her Place Supper Club",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.herplacephilly.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "1740 Sansom St, Philadelphia, PA 19103",
+        "source": "https://www.herplacephilly.com/",
+        "latitude": 39.950825,
+        "longitude": -75.170117,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/her-place-supper-club",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/philadelphia-pa/venues/her-place-supper-club",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/her-place-supper-club",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/her-place-supper-club",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "European"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Arrive on time. Amanda Shulman introduces each course to the room before everyone eats together.",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/her-place-supper-club",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "friday-saturday-sunday",
+      "name": "Friday Saturday Sunday",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.fridaysaturdaysunday.com/",
+      "awards": [
+        {
+          "year": 2023,
+          "award": "James Beard · Outstanding Restaurant",
+          "source": "https://archive.jamesbeard.org/blog/the-2023-james-beard-award-winners"
+        },
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "261 S 21st St, Philadelphia, PA 19103",
+        "source": "https://www.fridaysaturdaysunday.com/",
+        "latitude": 39.948979,
+        "longitude": -75.176081,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/friday-saturday-sunday",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/friday-saturday-sunday-reservations-philadelphia",
+        "source": "https://www.fridaysaturdaysunday.com/visit",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/friday-saturday-sunday",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "The upstairs dining room has no elevator. Tables open at 10 a.m. on the first of the month before your visit.",
+        "source": "https://www.fridaysaturdaysunday.com/visit",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "vernick-food-drink",
+      "name": "Vernick Food & Drink",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.vernickphilly.com/vernick-food-and-drink",
+      "location": {
+        "address": "2031 Walnut St, Philadelphia, PA 19103",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/vernick-food-drink",
+        "latitude": 39.950749,
+        "longitude": -75.174841,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/vernick-food-drink",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/philadelphia-pa/venues/vernick-food-and-drink",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/vernick-food-drink",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.vernickphilly.com/vernick-food-and-drink",
+        "price_source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/vernick-food-drink",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Counter seating",
+          "Bar seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Pick a seat at the bar or book the chef’s counter for a view of the open kitchen.",
+        "source": "https://www.vernickphilly.com/vernick-food-and-drink",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "casa-mexico-philly",
+      "name": "Casa México & South Philly Barbacoa",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://chefcristinamartinez.com/en/restaurants-and-experiences/south-philly-barbacoa-en/",
+      "location": {
+        "address": "1134 S 9th St, Philadelphia, PA 19147",
+        "source": "https://www.visitphilly.com/things-to-do/food-drink/south-philly-barbacoa/",
+        "latitude": 39.935493,
+        "longitude": -75.158745,
+        "precision": "venue",
+        "pin_source": "https://www.visitphilly.com/things-to-do/food-drink/south-philly-barbacoa/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1073746",
+        "source": "https://www.opentable.com/restaurant/profile/1073746",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/1073746",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Find South Philly Barbacoa at Casa México on South 9th Street. Check which dishes are available on the day you visit.",
+        "source": "https://www.visitphilly.com/things-to-do/food-drink/south-philly-barbacoa/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "honeysuckle-phl",
+      "name": "Honeysuckle",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.honeysucklephl.com/",
+      "location": {
+        "address": "631 N Broad St, Philadelphia, PA 19123",
+        "source": "https://www.honeysucklephl.com/",
+        "latitude": 39.964552,
+        "longitude": -75.16071,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/honeysuckle-1219221",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/honeysuckle-philadelphia",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/honeysuckle-1219221",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/honeysuckle-1219221",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American",
+          "African"
+        ],
+        "experiences": [
+          "Prix fixe"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose lunch or dinner on North Broad Street. Lunch runs Wednesday through Friday.",
+        "source": "https://www.honeysucklephl.com/about",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "vedge",
+      "name": "Vedge",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.vedgerestaurant.com/",
+      "location": {
+        "address": "1221 Locust St, Philadelphia, PA 19107",
+        "source": "https://www.vedgerestaurant.com/",
+        "latitude": 39.947873,
+        "longitude": -75.161458,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/vedge",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/philadelphia-pa/venues/vedge",
+        "source": "https://www.vedgerestaurant.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/vedge",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Vegan",
+          "Vegetarian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Explore the plant-based menu in a Center City brownstone. The dining rooms each have a different feel.",
+        "source": "https://guide.michelin.com/us/en/pennsylvania/philadelphia_2942787/restaurant/vedge",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "royal-sushi",
+      "name": "Royal Sushi & Izakaya",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://www.royalizakaya.com/",
+      "location": {
+        "address": "780 S 2nd St, Philadelphia, PA 19147",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/royal-sushi-izakaya",
+        "latitude": 39.938063,
+        "longitude": -75.146476,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/royal-sushi-izakaya",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/philadelphia-pa/venues/royal-sushi",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/royal-sushi-izakaya",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/royal-sushi-izakaya",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Walk in for the izakaya menu. The booking link is for the separate omakase counter in the back.",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/royal-sushi-izakaya",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "provenance-phl",
+      "name": "Provenance",
+      "city": "Philadelphia",
+      "state": "PA",
+      "source": "https://provenancephl.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "408 S 2nd St, Philadelphia, PA 19147",
+        "source": "https://provenancephl.com/",
+        "latitude": 39.942842,
+        "longitude": -75.145511,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/provenance",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/provenance-philadelphia",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/provenance",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/provenance",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "Korean",
+          "French"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose the kitchen counter to watch dinner come together or look for the later seating in the wine cellar.",
+        "source": "https://provenancephl.com/",
         "reviewed_on": "2027-01-01"
       }
     }
@@ -19680,6 +20933,236 @@
       "note": "",
       "event_date": "",
       "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "joanne-chang",
+      "venue_id": "flour-south-end",
+      "role": "Pastry chef and co-owner",
+      "source": "https://www.flourbakery.com/about-us",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jody-adams",
+      "venue_id": "la-padrona",
+      "role": "Chef and co-founder",
+      "source": "https://www.lapadronaboston.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jamie-bissonnette",
+      "venue_id": "somaek",
+      "role": "Chef and partner",
+      "source": "https://www.somaek.com/team-member/jamie-bissonnette/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ana-sortun",
+      "venue_id": "oleana",
+      "role": "Executive chef",
+      "source": "https://www.oleanarestaurant.com/new-page",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "cassie-piuma",
+      "venue_id": "sarma",
+      "role": "Chef and owner",
+      "source": "https://www.sarmarestaurant.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jeremy-sewall",
+      "venue_id": "row-34-seaport",
+      "role": "Chef and partner",
+      "source": "https://www.row34.com/team-member/jeremy-sewall/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "andy-husbands",
+      "venue_id": "smoke-shop-seaport",
+      "role": "Chef and founder",
+      "source": "https://thesmokeshopbbq.com/andy-husbands/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "tzurit-or",
+      "venue_id": "tatte-back-bay",
+      "role": "Founder",
+      "source": "https://tattebakery.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "lydia-shire",
+      "venue_id": "scampo",
+      "role": "Executive chef and owner",
+      "source": "https://www.scampoboston.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "douglass-williams",
+      "venue_id": "mida-fenway",
+      "role": "Chef and owner",
+      "source": "https://www.douglasswilliamsboston.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "wei-fa-chen",
+      "venue_id": "311-omakase",
+      "role": "Chef",
+      "source": "https://guide.michelin.com/us/en/massachusetts/boston_2914838/restaurant/311-omakase",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "marc-vetri",
+      "venue_id": "vetri-cucina",
+      "role": "Chef and founder",
+      "source": "https://vetricucina.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "nok-suntaranon",
+      "venue_id": "kalaya",
+      "role": "Chef and founder",
+      "source": "https://kalayaphilly.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "amanda-shulman",
+      "venue_id": "her-place",
+      "role": "Chef and owner",
+      "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/philadelphia-is-amanda-shulman-s-place",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "chad-williams",
+      "venue_id": "friday-saturday-sunday",
+      "role": "Chef and co-owner",
+      "source": "https://guide.michelin.com/en/article/dining-out/chef-chad-williams-philadelphia",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "greg-vernick",
+      "venue_id": "vernick-food-drink",
+      "role": "Chef and owner",
+      "source": "https://www.vernickfish.com/team-member/greg-vernick/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "cristina-martinez",
+      "venue_id": "casa-mexico-philly",
+      "role": "Chef",
+      "source": "https://chefcristinamartinez.com/en/restaurants-and-experiences/south-philly-barbacoa-en/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "omar-tate",
+      "venue_id": "honeysuckle-phl",
+      "role": "Chef and co-founder",
+      "source": "https://www.honeysucklephl.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "cybille-st-aude-tate",
+      "venue_id": "honeysuckle-phl",
+      "role": "Chef and co-founder",
+      "source": "https://www.honeysucklephl.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "rich-landau",
+      "venue_id": "vedge",
+      "role": "Chef and co-founder",
+      "source": "https://www.vedgerestaurant.com/chefs",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "kate-jacoby",
+      "venue_id": "vedge",
+      "role": "Chef and co-founder",
+      "source": "https://www.vedgerestaurant.com/chefs",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jesse-ito",
+      "venue_id": "royal-sushi",
+      "role": "Chef and partner",
+      "source": "https://www.starchefs.com/profiles/jesse-ito",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "nicholas-bazik",
+      "venue_id": "provenance-phl",
+      "role": "Chef",
+      "source": "https://guide.michelin.com/en/pennsylvania/philadelphia_2942787/restaurant/provenance",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
     }
   ],
   "portraits": {
@@ -21043,6 +22526,86 @@
       "title": "The Closing Panel",
       "changes": "Ree Drummond, left, with David Lebovitz and Elise Bauer. Full image as published on Flickr.",
       "full_frame": true
+    },
+    "jamie-bissonnette": {
+      "url": "https://live.staticflickr.com/8405/8702697734_2a7c96a15b_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8702697734/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Jamie Bissonnette's heirloom tomato salad_6009470923_l",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "jeremy-sewall": {
+      "url": "https://live.staticflickr.com/7300/8735318823_49ab6e8b03_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8735318823/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Jeremy Sewall",
+      "changes": "Jeremy Sewall in the kitchen. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "andy-husbands": {
+      "url": "https://live.staticflickr.com/8551/8702698020_8156cb4fbf_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8702698020/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Andy Husbands prepares his Nacho Shrimp recipe_6009073008_l",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "tzurit-or": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tzurit_Or%2C_Founder_of_Tatte_Bakery_%26_Cafe.jpg/500px-Tzurit_Or%2C_Founder_of_Tatte_Bakery_%26_Cafe.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tzurit_Or,_Founder_of_Tatte_Bakery_%26_Cafe.jpg",
+      "credit": "Litalbr",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Tzurit Or, Founder of Tatte Bakery & Cafe.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "lydia-shire": {
+      "url": "https://live.staticflickr.com/65535/52868240859_62d26ff928_z.jpg",
+      "source": "https://www.flickr.com/photos/59832923@N02/52868240859/",
+      "credit": "Nile Hawver / The Huntington",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Lydia Shire",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "marc-vetri": {
+      "url": "https://live.staticflickr.com/2947/15438881066_2cb8c36354_z.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/15438881066/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "PAUL KAHAN | One Off Hospitality & MARC VETRI | Vetri FamilySMOKED SHORT RIBS I with Spicy Pickles",
+      "changes": "Marc Vetri with Paul Kahan at Taste Talks Chicago in 2014. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "rachael-ray": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rachael_Ray%2C_Red_Dress_Collection_2007.jpg/500px-Rachael_Ray%2C_Red_Dress_Collection_2007.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rachael_Ray,_Red_Dress_Collection_2007.jpg",
+      "credit": "The Heart Truth",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Rachael Ray, Red Dress Collection 2007.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "andrew-zimmern": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Andrew_Zimmern_and_Potash_twins%2C_Adeev_and_Ezra_-_34097876723_%28cropped%29.jpg/500px-Andrew_Zimmern_and_Potash_twins%2C_Adeev_and_Ezra_-_34097876723_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Andrew_Zimmern_and_Potash_twins,_Adeev_and_Ezra_-_34097876723_(cropped).jpg",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Andrew Zimmern and Potash twins, Adeev and Ezra - 34097876723 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -21086,6 +22649,16 @@
         "license_url": "https://creativecommons.org/licenses/by/3.0/",
         "title": "10.12.12GeoffreyZakarianByLuigiNovi2.jpg",
         "changes": "Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/8399/8701575089_3c89bd22f8_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8701575089/",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Geoffrey Zakarian in action_5933266353_l",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "beverly-kim": [
@@ -21300,6 +22873,16 @@
         "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
         "title": "_KEA7972",
         "changes": "Carla Hall at an African Ancestry presentation. Full image resized for display.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/768/22010040560_5135ecc37e_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/22010040560/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Carla Hall on Stage with Andrew Zimmern and Jose Andres on Stage in 2013",
+        "changes": "Carla Hall with Andrew Zimmern and José Andrés. Full image as published on Flickr.",
         "full_frame": true
       }
     ],
@@ -22050,6 +23633,16 @@
         "title": "Celebrity Chef Duff Goldman at the 2014 Event",
         "changes": "Full image as published on Flickr.",
         "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/634/22010368028_c92bddd24e_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/22010368028/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chefs Duff Goldman and Christina Tosi Work their Pastry Magic at our 2014 Event",
+        "changes": "Duff Goldman with Christina Tosi at Capital Food Fight in 2014. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "christina-tosi": [
@@ -22207,6 +23800,100 @@
         "changes": "Spike Mendelsohn, left, with Karen Akunowicz and Tommy McFly at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "jamie-bissonnette": [
+      {
+        "url": "https://live.staticflickr.com/7309/8736381974_4b3d543777_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8736381974/",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Jamie Bissonnette breaking down pork ribs",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "lydia-shire": [
+      {
+        "url": "https://live.staticflickr.com/65535/52868456775_14d2accda6_z.jpg",
+        "source": "https://www.flickr.com/photos/59832923@N02/52868456775/",
+        "credit": "Nile Hawver / The Huntington",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Lydia Shire and Matt Newsom",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "andy-husbands": [
+      {
+        "url": "https://live.staticflickr.com/8261/8701575433_396a02f713_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8701575433/",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Andy Husband with the ribbon_5998633062_l",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "rachael-ray": [
+      {
+        "url": "https://live.staticflickr.com/7283/8736641469_a7af293a43_z.jpg",
+        "source": "https://www.flickr.com/photos/23349893@N08/8736641469/",
+        "credit": "Anna Hanks",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Rachael Ray Feedback Party, SXSW 2013",
+        "changes": "Rachael Ray at SXSW in 2013. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "andrew-zimmern": [
+      {
+        "url": "https://live.staticflickr.com/5769/21604609880_cd2a9c74ed_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/21604609880/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Andrew Zimmern Judges a Dish at the 2012 Competition",
+        "changes": "Andrew Zimmern judging Capital Food Fight in 2012. Full image as published on Flickr.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55651081495_1dedb29dc9_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55651081495/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304857052",
+        "changes": "Andrew Zimmern judging Capital Food Fight in 2026. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "paul-kahan": [
+      {
+        "url": "https://live.staticflickr.com/2950/15275219449_5a3e266255_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/15275219449/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "PAUL KAHAN | One Off Hospitality & MARC VETRI | Vetri FamilySMOKED SHORT RIBS I with Spicy Pickles",
+        "changes": "Paul Kahan and Marc Vetri at Taste Talks Chicago in 2014. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "giada-de-laurentiis": [
+      {
+        "url": "https://live.staticflickr.com/5208/5322010875_7f539c60e5_z.jpg",
+        "source": "https://www.flickr.com/photos/49869980@N07/5322010875/",
+        "credit": "Colson Griffith / The Cosmopolitan of Las Vegas",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "Giada De Laurentiis at The Cosmopolitan Grand Opening and New Year's Eve Celebration",
+        "changes": "Giada De Laurentiis in Las Vegas in 2010. Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -22337,7 +24024,24 @@
     "peter-cho": "https://www.hanoakpdx.com/about",
     "thomas-pisha-duffly": "https://www.aapifoodandwine.com/thomas-pisha-duffly",
     "tyler-malek": "https://saltandstraw.com/pages/about",
-    "michael-cimarusti": "https://providencela.com/team/"
+    "michael-cimarusti": "https://providencela.com/team/",
+    "joanne-chang": "https://www.flourbakery.com/about-us",
+    "jody-adams": "https://www.lapadronaboston.com/about",
+    "ana-sortun": "https://www.oleanarestaurant.com/new-page",
+    "cassie-piuma": "https://www.starchefs.com/profiles/cassie-piuma",
+    "douglass-williams": "https://www.douglasswilliamsboston.com/about",
+    "wei-fa-chen": "https://311boston.com/about",
+    "nok-suntaranon": "https://kalayaphilly.com/about",
+    "amanda-shulman": "https://guide.michelin.com/en/article/michelin-guide-ceremony/philadelphia-is-amanda-shulman-s-place",
+    "chad-williams": "https://guide.michelin.com/en/article/dining-out/chef-chad-williams-philadelphia",
+    "greg-vernick": "https://www.vernickfish.com/team-member/greg-vernick/",
+    "cristina-martinez": "https://www.visitphilly.com/things-to-do/food-drink/south-philly-barbacoa/",
+    "omar-tate": "https://guide.michelin.com/us/en/article/features/an-exciting-new-wave-of-black-chefs-in-the-u.s",
+    "cybille-st-aude-tate": "https://guide.michelin.com/us/en/article/features/an-exciting-new-wave-of-black-chefs-in-the-u.s",
+    "rich-landau": "https://www.vedgerestaurant.com/chefs",
+    "kate-jacoby": "https://www.vedgerestaurant.com/chefs",
+    "jesse-ito": "https://www.starchefs.com/profiles/jesse-ito",
+    "nicholas-bazik": "https://www.starchefs.com/on-the-ground/nicholas-bazik"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -22687,6 +24391,14 @@
     "Bellevue, WA": [
       100.18,
       47.24
+    ],
+    "Cambridge, MA": [
+      907.62,
+      166.99
+    ],
+    "Somerville, MA": [
+      907.82,
+      166.6
     ]
   },
   "news": [
@@ -22849,6 +24561,22 @@
       "start_utc": "20270101T160000Z"
     },
     {
+      "id": "sofra-270107",
+      "date": "2027-01-07",
+      "chef_ids": [
+        "ana-sortun"
+      ],
+      "title": "Spice Lab cocktail hour with Ana Sortun",
+      "location": "Sofra Allston, 210 North Harvard St, Boston, MA · 6–8 pm ET",
+      "source": "https://www.sofrabakery.com/classes/spice-lab-27",
+      "timezone": "America/New_York",
+      "destination": "Boston, MA",
+      "kind": "Cooking class",
+      "start_time": "18:00",
+      "access": "Ticket required",
+      "start_utc": "20270107T230000Z"
+    },
+    {
       "id": "kg-bbq-270110",
       "date": "2027-01-10",
       "chef_ids": [
@@ -22879,6 +24607,22 @@
       "start_time": "19:00",
       "access": "",
       "start_utc": "20270115T000000Z"
+    },
+    {
+      "id": "assembly-bbq-270115",
+      "date": "2027-01-15",
+      "chef_ids": [
+        "andy-husbands"
+      ],
+      "title": "Two-day brisket challenge with Andy Husbands",
+      "location": "The Smoke Shop BBQ, 325 Assembly Row, Somerville, MA · Jan 15, 6–9:30 pm and Jan 16, 11:30 am–2 pm ET · Sold out at review (Jan 1, 2027) · Waitlist",
+      "source": "https://thesmokeshopbbq.com/product/two-day-brisket-challenge-with-pitmaster-andy-husbands-2027/",
+      "timezone": "America/New_York",
+      "destination": "Somerville, MA",
+      "kind": "Cooking class",
+      "start_time": "18:00",
+      "access": "Sold out at review (Jan 1, 2027) · Waitlist",
+      "start_utc": "20270115T230000Z"
     },
     {
       "id": "kg-bbq-270117",
@@ -23062,6 +24806,22 @@
       "start_utc": "20270128T183000Z"
     },
     {
+      "id": "sofra-270128",
+      "date": "2027-01-28",
+      "chef_ids": [
+        "ana-sortun"
+      ],
+      "title": "Fish Tales demonstration with Ana Sortun",
+      "location": "Sofra Allston, 210 North Harvard St, Boston, MA · 6–8:30 pm ET",
+      "source": "https://www.sofrabakery.com/classes/fish-tales-2027",
+      "timezone": "America/New_York",
+      "destination": "Boston, MA",
+      "kind": "Cooking class",
+      "start_time": "18:00",
+      "access": "Ticket required",
+      "start_utc": "20270128T230000Z"
+    },
+    {
       "id": "sun-winter27",
       "date": "2027-01-28",
       "chef_ids": [
@@ -23094,6 +24854,22 @@
       "start_time": "19:00",
       "access": "",
       "start_utc": "20270129T000000Z"
+    },
+    {
+      "id": "assembly-bbq-270129",
+      "date": "2027-01-29",
+      "chef_ids": [
+        "andy-husbands"
+      ],
+      "title": "Wing competition and rib class with Andy Husbands",
+      "location": "The Smoke Shop BBQ, 325 Assembly Row, Somerville, MA · 6–9:30 pm ET · Sold out at review (Jan 1, 2027) · Waitlist",
+      "source": "https://thesmokeshopbbq.com/product/the-great-wing-competition-and-rib-clas-with-pitmaster-andy-husbands-2027/",
+      "timezone": "America/New_York",
+      "destination": "Somerville, MA",
+      "kind": "Cooking class",
+      "start_time": "18:00",
+      "access": "Sold out at review (Jan 1, 2027) · Waitlist",
+      "start_utc": "20270129T230000Z"
     },
     {
       "id": "sun-empower27",
@@ -23145,6 +24921,22 @@
       "start_time": "18:30",
       "access": "21+ · Advance reservations required",
       "start_utc": "20270204T233000Z"
+    },
+    {
+      "id": "assembly-bbq-270211",
+      "date": "2027-02-11",
+      "chef_ids": [
+        "andy-husbands"
+      ],
+      "title": "Fried chicken class with Andy Husbands",
+      "location": "The Smoke Shop BBQ, 325 Assembly Row, Somerville, MA · 6–9:30 pm ET · Sold out at review (Jan 1, 2027) · Waitlist",
+      "source": "https://thesmokeshopbbq.com/product/sold-out-the-secrets-of-fried-chicken-and-beyond-bbq-class-with-pitmaster-andy-husbands-2-11-27/",
+      "timezone": "America/New_York",
+      "destination": "Somerville, MA",
+      "kind": "Cooking class",
+      "start_time": "18:00",
+      "access": "Sold out at review (Jan 1, 2027) · Waitlist",
+      "start_utc": "20270211T230000Z"
     },
     {
       "id": "lapin-history27",
@@ -23215,9 +25007,10 @@
       "id": "miami-burger27",
       "date": "2027-02-25",
       "chef_ids": [
-        "geoffrey"
+        "geoffrey",
+        "rachael-ray"
       ],
-      "title": "Burger Bash with guest judge Geoffrey Zakarian",
+      "title": "Burger Bash with hosts Rachael Ray and Bert Kreischer and guest judge Geoffrey Zakarian",
       "location": "American Airlines North Venue, Miami Beach, FL · Beach entrance at 17th Street · 7:30–10:30 pm ET · 21+",
       "source": "https://sobewff.org/events/burger/",
       "timezone": "America/New_York",
@@ -23241,6 +25034,22 @@
       "kind": "Fundraiser",
       "start_time": "",
       "access": ""
+    },
+    {
+      "id": "assembly-bbq-270226",
+      "date": "2027-02-26",
+      "chef_ids": [
+        "andy-husbands"
+      ],
+      "title": "Two-day brisket challenge with Andy Husbands",
+      "location": "The Smoke Shop BBQ, 325 Assembly Row, Somerville, MA · Feb 26, 6–9:30 pm and Feb 27, 11:30 am–2 pm ET",
+      "source": "https://thesmokeshopbbq.com/product/the-smoke-shop-two-day-brisket-challenge-with-pitmaster-andy-husbands-2-26-27-2-27-27/",
+      "timezone": "America/New_York",
+      "destination": "Somerville, MA",
+      "kind": "Cooking class",
+      "start_time": "18:00",
+      "access": "Ticket required",
+      "start_utc": "20270226T230000Z"
     },
     {
       "id": "miami-pauline27",
@@ -23366,6 +25175,22 @@
       "start_time": "11:00",
       "access": "",
       "start_utc": "20270228T160000Z"
+    },
+    {
+      "id": "miami-american27",
+      "date": "2027-02-28",
+      "chef_ids": [
+        "andrew-zimmern"
+      ],
+      "title": "Classic American Eats with Andrew Zimmern and a performance by Rev Run",
+      "location": "American Airlines North Venue, Miami Beach, FL · Beach entrance at 17th Street · 6–9 pm ET · 21+",
+      "source": "https://sobewff.org/events/american/",
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Festival",
+      "start_time": "18:00",
+      "access": "21+ · Ticket required",
+      "start_utc": "20270228T230000Z"
     },
     {
       "id": "ojai-opening27",
