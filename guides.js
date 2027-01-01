@@ -19,7 +19,12 @@ const guides = (() => {
     ['austin',{city:'Austin',state:'TX',first:['franklin-bbq','suerte-austin','uchi-austin'],
       intro:'Get in line for brisket on East 11th, share suadero tacos on East 6th or sit down for omakase on South Lamar.'}],
     ['nashville',{city:'Nashville',state:'TN',first:['princes-south','chauhan','henrietta-red'],
-      intro:'Pick your heat at Prince’s, stop for Indian cooking in the Gulch or spend an evening at a Germantown oyster bar.'}]
+      intro:'Pick your heat at Prince’s, stop for Indian cooking in the Gulch or spend an evening at a Germantown oyster bar.'}],
+    ['san-francisco',{city:'San Francisco',state:'CA',first:['state-bird','mister-jius','tonys-pizza'],
+      intro:'Try the small plates on Fillmore, head to Chinatown for a banquet or join the pizza waitlist in North Beach.'}],
+    ['miami',{city:'Miami',state:'FL',also:['Miami Beach, FL','Coral Gables, FL','Surfside, FL'],calendarLabel:'Miami area, FL',
+      first:['la-trova','los-fuegos','ariete'],
+      intro:'Spend an evening in Little Havana or try live-fire cooking in Miami Beach. The guide also covers Coral Gables and Surfside.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -29,8 +34,8 @@ const guides = (() => {
     people.get(row.venue_id).push(chefs.get(row.chef_id));
   }
   for (const guide of cities.values()) {
-    guide.label=cityLabel(guide);
-    guide.places=new Set([guide.label,...(guide.also||[])]);
+    guide.label=guide.calendarLabel || cityLabel(guide);
+    guide.places=new Set([cityLabel(guide),...(guide.also||[])]);
     const rank=v=>guide.first.includes(v.id)?guide.first.indexOf(v.id):Infinity;
     guide.tables=d.venues.filter(v=>people.has(v.id) && guide.places.has(cityLabel(v)))
       .sort((a,b)=>rank(a)-rank(b) || a.name.localeCompare(b.name));
@@ -39,6 +44,25 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      'san-francisco': `
+      <path fill="#91ada7" d="M0 124Q64 69 129 112T238 93q42-27 90 3t92 16v39H0Z"/>
+      <path d="M217 151v-39h21V84h13v22h11l10-76 10 76h11V78h19v39h19V64q0-15 9-22 10 7 10 22v59h9V77h16v24h23v36h22v14Z"/>
+      <path stroke="#f7d591" stroke-width="3" d="M271 66v39m32-19v22m35-49v53m6-53v53m22-26v26"/>
+      <g stroke="#a84932" fill="none">
+        <path stroke-width="3" d="M0 114Q36 88 59 39q72 135 148-11 33 88 118 103"/>
+        <path stroke-width="2" d="M15 102v28m14-44v44m15-65v65m34-61v59m15-40v40m15-30v30m15-25v25m15-26v26m15-30v30m15-40v40m15-56v56m39-64v64m14-42v42m15-28v28m15-17v17"/>
+        <path stroke-width="5" d="M51 151V30m16 121V30m131 121V18m18 133V18M51 40h16M51 63h16M51 89h16m131-60h18m-18 28h18m-18 31h18"/>
+      </g>
+      <path fill="#203a31" d="M0 126h337v7H0zm0 25v-12h34l15 5h25v7zm179 0v-7h53v7zm98 0q43-26 75-20 33-24 68-12v32Z"/>`,
+      miami: `
+      <path d="M0 150v-26h25V96h24v15h44V75h19V50h24v61h10V81h24v46h47V74h11V57h25v58h18V92h23v30h31V81h32v29h20v-8h18v32h25v16Z"/>
+      <path stroke="#ffe4ac" stroke-width="3" d="M118 61v49m6-49v49m6-49v49m102-45h17m-17 9h17m-17 9h17m-17 9h17m83-4h18m-18 8h18m-18 8h18"/>
+      <g fill="#203a31">
+        <path d="M0 142h118v-28h38V98h20V81h12V67h16v14h12v17h20v16h44v28h140v9H0Z"/>
+        <path id="miami-palm-${context}" d="M47 144Q66 101 55 58Q34 60 23 85q-3-22 19-33-21-3-34 9 11-24 39-16-9-17-28-18 25-11 39 14 14-27 40-16-20 2-30 19 27-11 39 12-21-9-34-2 20 10 17 30-13-23-28-26 12 38-4 86Z"/>
+        <use href="#miami-palm-${context}" transform="translate(373 16) scale(-.83 .9)"/>
+      </g>
+      <path stroke="#f5b697" stroke-width="4" d="M126 123h56m28 0h62m-146 9h56m28 0h62m-90-25h28m-20-17h12m-10 52v-26h9v26"/>`,
       austin: `
       <path d="M0 148v-32h27V89h24v21h12V72h30v28h18v22h94V82h24v27h16V50l7-9 6-21 6 21 7 9v62h12V79h26v36h29V57h28v44h24V82h18v34h12v32Z"/>
       <path stroke="#efc887" stroke-width="3" d="M70 79v28m8-28v28m8-28v28m165-52v48m7-62v62m7-48v48m80-80v55m7-55v55m7-55v55"/>
@@ -123,7 +147,7 @@ const guides = (() => {
   const choices = (g,key) => [...new Set(g.tables.flatMap(v=>tags(v,key)))].sort();
   let slug, city, tab, filters, pin, previous;
   const matches = () => city.tables.filter(v=>fields.every(k=>!filters[k] || tags(v,k).includes(filters[k])));
-  const areas = new Map([...cities.values()].map(g=>[g.label,g.places]));
+  const areas = new Map([...cities.values()].map(g=>[g.label,new Set([g.label,...g.places])]));
   const covers = (place,destination) => areas.get(place)?.has(destination) ?? place===destination;
   const events = () => liveEvents().filter(e=>covers(city.label,e.destination));
   const calendarCities = list => [...areas.keys()].filter(label=>list.some(e=>covers(label,e.destination)));

@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.37 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.38 (development).
 
 ## Run locally
 
@@ -332,10 +332,16 @@ All ten new profiles have credited portraits and mapped restaurants. The directo
 
 See the [restaurant sources, map precision, awards and portrait credits](research/2027-01-01-v036.md).
 
-## v0.37 development · Austin and Nashville
+## v0.37 · Austin and Nashville
 
 The [Austin guide](index.html#guide/austin) has 11 stops. Filter by **Barbecue** to compare Franklin Barbecue and KG BBQ. The Events tab links to Kareem El-Ghayesh’s brisket and lamb classes at Oddwood Brewing. In the [Nashville guide](index.html#guide/nashville), explore eight restaurants, including Prince’s Hot Chicken, International Market and Henrietta Red. Check Henrietta Red’s closing plans before making a spring trip.
 
 The directory has 225 chefs, 216 mapped dining stops, 178 booking links and eight city guides. The new profiles add 12 lead portraits, two gallery photos and eight external photo links. See [research and credits](research/2027-01-01-v037.md) for sources, photo terms and follow-up dates.
 
 For Toast Tables bookings, use the branch’s own time picker at `tables.toasttab.com`. Keep reservation URLs free of personal details, dates and tracking parameters.
+
+## v0.38 development · San Francisco and Miami
+
+The [San Francisco guide](index.html#guide/san-francisco) covers 16 stops. Try the small plates at State Bird Provisions or plan a Chinatown banquet at Mister Jiu’s. The [Miami guide](index.html#guide/miami) covers 15 restaurants across Miami, Miami Beach, Coral Gables and Surfside. Its Events tab includes appearances listed under Miami area in the calendar. Save a restaurant and an appearance to the same trip.
+
+Chef Hub now has 250 chefs, 240 mapped restaurants, 200 reservation links and ten city guides. The 25 new profiles add 13 lead portraits, three gallery photos and 12 links to external photo pages. See the [restaurant sources, awards and photo credits](research/2027-01-01-v038.md).

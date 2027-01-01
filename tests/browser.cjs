@@ -32,7 +32,9 @@ async function checkGuides(page) {
       ['las-vegas','Las Vegas, NV','Henderson, NV'],
       ['los-angeles','Los Angeles, CA','Venice, CA','Studio City, CA','Playa del Rey, CA',
         'Pacific Palisades, CA','Canoga Park, CA','Malibu, CA'],
-      ['austin','Austin, TX'],['nashville','Nashville, TN']]){
+      ['austin','Austin, TX'],['nashville','Nashville, TN'],
+      ['san-francisco','San Francisco, CA'],
+      ['miami','Miami, FL','Miami Beach, FL','Surfside, FL','Coral Gables, FL']]){
     const places=new Set([place,...nearby]);
     await page.click('#guideLinks a[href="#guide/'+slug+'"]');
     await page.waitForSelector('#guideHub:not([hidden])');
@@ -56,13 +58,14 @@ async function checkGuides(page) {
     await layout(320);
     await choose('Events');
     await page.waitForSelector('.guide-calendar');
-    const local=data.events.filter(e=>places.has(e.destination) && e.date>='2026-12-30'.slice(0,e.date.length));
+    const calendarPlace=slug==='miami'?'Miami area, FL':place;
+    const local=data.events.filter(e=>(places.has(e.destination)||e.destination===calendarPlace) && e.date>='2026-12-30'.slice(0,e.date.length));
     assert.deepEqual(await page.locator('.guide-event .trip-add').evaluateAll(nodes=>nodes.map(b=>b.dataset.tripAdd)),
       local.map(e=>'e-'+e.id));
     await layout(320);
     await page.click('.guide-calendar a');
     await page.waitForSelector('#eventsHub:not([hidden])');
-    assert.equal(await page.inputValue('#eventPlace'),local.length?place:'');
+    assert.equal(await page.inputValue('#eventPlace'),local.length?calendarPlace:'');
     if(local.length){
       for(const [id,fixed] of [['fixedEvents',true],['flexEvents',false]]){
         const expected=local.filter(e=>(e.date.length===10)===fixed);
@@ -146,7 +149,7 @@ async function checkGuides(page) {
   await page.goto(url+'#guide/unknown');
   await page.waitForSelector('#directory:not([hidden])');
   assert.deepEqual(errors,[]);
-  console.log('All eight city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
+  console.log('All ten city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
 }
 
 async function checkDining(page) {
@@ -266,7 +269,7 @@ async function checkMobile(page) {
   await page.goto(url);
   assert.ok(await page.isHidden('#showFilter'));
   const guides = page.locator('#guideLinks a');
-  assert.equal(await guides.count(),8);
+  assert.equal(await guides.count(),10);
   assert.ok(await guides.evaluateAll(links=>links.every(a=>
     a.scrollWidth<=a.clientWidth && a.getBoundingClientRect().height>=44)));
   assert.ok((await page.locator('.chef-card .venue strong').first().boundingBox()).y<680);

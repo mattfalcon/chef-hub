@@ -1,5 +1,5 @@
 /* City illustrations use the same palette on the directory and the city page. */
-#guideLinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+#guideLinks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:20px 0}
 .on-map #guideLinks,.on-guide .hero{display:none}
 #guideLinks a,.guide-banner{
   display:flex;justify-content:space-between;align-items:center;overflow:hidden;
@@ -26,7 +26,13 @@
 #guideLinks a[href="#guide/nashville"],#guideHub[data-city-guide="nashville"] .guide-banner{
   background:linear-gradient(110deg,#ece5ef,#ccc5dc)
 }
-#guideLinks a{padding:0 10px 0 16px;font:clamp(20px,1.65vw,26px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a[href="#guide/san-francisco"],#guideHub[data-city-guide="san-francisco"] .guide-banner{
+  background:linear-gradient(110deg,#e9efee,#bbcfd9)
+}
+#guideLinks a[href="#guide/miami"],#guideHub[data-city-guide="miami"] .guide-banner{
+  background:linear-gradient(110deg,#def3ee,#9ed8ce)
+}
+#guideLinks a{padding:0 10px 0 14px;font:clamp(18px,1.55vw,22px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
 #guideLinks small,.guide-kicker,.guide-date small{
@@ -91,24 +97,25 @@
 .guide-date small{margin-top:5px;letter-spacing:1px}
 .guide-actions{flex-wrap:wrap;justify-content:flex-end}
 .guide-actions .source{font-size:14px}
-@media(min-width:1001px){
- #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(min-width:761px){
  #guideLinks a{min-height:80px}
- #guideLinks .skyline{width:39%}
+ #guideLinks .skyline{width:37%}
  #guideLinks b{display:none}
+}
+@media(min-width:761px) and (max-width:1199px){
+ #guideLinks a{flex-direction:column;text-align:center;justify-content:center;gap:4px;padding:10px 3px 5px}
+ #guideLinks .skyline{width:112px;margin:0}
+ #guideLinks small{display:none}
 }
 @media(max-width:1000px){
  .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .guide-event{grid-template-columns:120px 1fr}
  .guide-actions{grid-column:2;justify-content:start}
- #guideLinks a{padding-left:16px}
 }
 @media(max-width:760px){
- #guideLinks{gap:7px;margin:10px 0 14px}
- #guideLinks a{font-size:clamp(17px,4.7vw,22px);padding:9px 0 9px 10px;position:relative}
- #guideLinks .skyline{width:35%;margin:0}
- #guideLinks small{font-size:9px;letter-spacing:1.4px;margin-bottom:2px}
- #guideLinks b{font-size:15px}
+ #guideLinks{grid-template-columns:1fr .92fr 1.1fr 1.1fr .88fr;gap:clamp(3px,1vw,6px);margin:10px 0 14px}
+ #guideLinks a{justify-content:center;text-align:center;padding:1px;min-height:44px;font-size:clamp(13px,3.85vw,18px);text-wrap:balance;border-radius:10px}
+ #guideLinks .skyline,#guideLinks small,#guideLinks b{display:none}
  .guide-top a,#guideHub button:not(.trip-add){font-size:13px}
  .guide-banner{padding:18px 20px 12px;display:block;position:relative}
  .guide-banner h1{font-size:clamp(35px,8vw,46px);margin:4px 0 8px}
@@ -135,9 +142,6 @@
 @media(max-width:640px){
  .guide-grid{grid-template-columns:minmax(0,1fr)}
  .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
- #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
- #guideLinks a{justify-content:center;text-align:center;padding:2px;min-height:44px;font-size:clamp(14px,4vw,18px);text-wrap:balance;border-radius:10px}
- #guideLinks .skyline,#guideLinks small,#guideLinks b{display:none}
 }
 @media(max-width:480px){
  .guide-banner{padding:16px 15px 12px}
