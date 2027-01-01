@@ -1285,6 +1285,86 @@
       "title": "Gabriel Kreuther.jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "john-howie": {
+      "url": "https://live.staticflickr.com/1318/4608660323_e0e71ac13f_z.jpg",
+      "source": "https://www.flickr.com/photos/76261724@N00/4608660323/",
+      "credit": "Elliott P.",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Chef John Howie serving it up",
+      "changes": "John Howie serving a plate. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "jason-wilson": {
+      "url": "https://live.staticflickr.com/3516/3885427147_c661a51c79_z.jpg",
+      "source": "https://www.flickr.com/photos/93512023@N00/3885427147/",
+      "credit": "Jason Lam",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "10 Chef Jason Wilson of Crush Restaurant",
+      "changes": "Jason Wilson at work with the Crush team. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "gabriel-rucker": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Chef_Rucker_-_4321627484_%28cropped%29.jpg/500px-Chef_Rucker_-_4321627484_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Rucker_-_4321627484_(cropped).jpg",
+      "credit": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Chef Rucker - 4321627484 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "art-smith": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Art_Smith_%28chef%29.jpg/500px-Art_Smith_%28chef%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Art_Smith_(chef).jpg",
+      "credit": "Stefan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Art Smith (chef).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "tetsuya-wakuda": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Tetsuya_Wakuda.jpg/500px-Tetsuya_Wakuda.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tetsuya_Wakuda.jpg",
+      "credit": "Eva Rinaldi",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Tetsuya Wakuda.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "charlie-palmer": {
+      "url": "https://live.staticflickr.com/65535/48659274941_59efc0c890_z.jpg",
+      "source": "https://www.flickr.com/photos/7633518@N08/48659274941/",
+      "credit": "Sarah Stierch",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Chef Charlie Palmer",
+      "changes": "Charlie Palmer at the 2019 Paulée dinner at DeLoach Vineyards. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "massimo-bottura": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Massimo_Bottura_Rimini.jpg/500px-Massimo_Bottura_Rimini.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Massimo_Bottura_Rimini.jpg",
+      "credit": "Pietro Luca Cassarino",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Massimo Bottura Rimini.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "ree-drummond": {
+      "url": "https://live.staticflickr.com/2572/3965015334_d38d1f0dab_z.jpg",
+      "source": "https://www.flickr.com/photos/58819758@N00/3965015334/",
+      "credit": "Arnold Gatilao",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "The Closing Panel",
+      "changes": "Ree Drummond, left, with David Lebovitz and Elise Bauer. Full image as published on Flickr.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -1636,24 +1716,48 @@
       "changes": "Cat Cora at a Navy culinary competition in Mayport, Florida, in 2007. Full image resized for display.",
       "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
     },
-    "karen": {
-      "url": "https://live.staticflickr.com/65535/55649670862_1d03cb259f_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/55649670862/",
-      "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2304841721",
-      "changes": "Karen Akunowicz on the right with Tiffany Derry at Capital Food Fight 2026. Full image resized for display."
-    },
-    "tiffany-derry": {
-      "url": "https://live.staticflickr.com/65535/55649670607_162fce7cc9_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/55649670607/",
-      "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2304850022",
-      "changes": "Tiffany Derry on the right with Spike Mendelsohn at Capital Food Fight 2026. Full image resized for display."
-    },
+    "karen": [
+      {
+        "url": "https://live.staticflickr.com/65535/55649670862_1d03cb259f_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55649670862/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304841721",
+        "changes": "Karen Akunowicz on the right with Tiffany Derry at Capital Food Fight 2026. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55651080810_01202b8469_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55651080810/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304861459",
+        "changes": "Karen Akunowicz cooking at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "tiffany-derry": [
+      {
+        "url": "https://live.staticflickr.com/65535/55649670607_162fce7cc9_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55649670607/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304850022",
+        "changes": "Tiffany Derry on the right with Spike Mendelsohn at Capital Food Fight 2026. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55649670472_236baf1f07_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55649670472/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304852508",
+        "changes": "Tiffany Derry, second from left, with Karen Akunowicz, Eric Adjepong and Jen Carroll at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
     "amanda": {
       "url": "https://live.staticflickr.com/65535/54919464653_c524b69061_z.jpg",
       "source": "https://www.flickr.com/photos/9470628@N07/54919464653/",
@@ -1663,15 +1767,27 @@
       "title": "2245413968",
       "changes": "Amanda Freitag on the left with Tommy McFly at Capital Food Fight 2025. Full image resized for display."
     },
-    "rocco": {
-      "url": "https://live.staticflickr.com/65535/54919555025_b02df44b96_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/54919555025/",
-      "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "2245413228",
-      "changes": "Rocco DiSpirito on the left with Eric Adjepong at Capital Food Fight 2025. Full image resized for display."
-    },
+    "rocco": [
+      {
+        "url": "https://live.staticflickr.com/65535/54919555025_b02df44b96_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54919555025/",
+        "credit": "Tasos Katopodis / Getty Images for DC Central Kitchen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2245413228",
+        "changes": "Rocco DiSpirito on the left with Eric Adjepong at Capital Food Fight 2025. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55650786253_c78c8f7918_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55650786253/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304861441",
+        "changes": "Rocco DiSpirito, left, with Karen Akunowicz at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
     "eric": [
       {
         "url": "https://live.staticflickr.com/65535/54919501239_50e01fdef1_z.jpg",
@@ -1908,15 +2024,27 @@
         "changes": "Susan Feniger at SOCALO in Santa Monica. Full image resized for display."
       }
     ],
-    "daniel": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Daniel_Boulud-ed.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Boulud-ed.jpg",
-      "credit": "winestem",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Daniel Boulud-ed.jpg",
-      "changes": "Daniel Boulud. Full image resized for display."
-    },
+    "daniel": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Daniel_Boulud-ed.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Daniel_Boulud-ed.jpg",
+        "credit": "winestem",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Daniel Boulud-ed.jpg",
+        "changes": "Daniel Boulud. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/4027/4580705986_53caf71335_z.jpg",
+        "source": "https://www.flickr.com/photos/67132301@N00/4580705986/",
+        "credit": "djjewelz",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "Daniel Boulud and Daniel Humm Celebrating at the Eleven Madison Park",
+        "changes": "Daniel Boulud with Daniel Humm at Eleven Madison Park. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
     "emeril": [
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Emeril_Lagasse_in_2010.jpg/500px-Emeril_Lagasse_in_2010.jpg",
@@ -2321,6 +2449,54 @@
         "changes": "Sean Sherman, left, with Crystal Wahpepah at the 2022 Tribal Youth Forum. Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "gabriel-rucker": [
+      {
+        "url": "https://live.staticflickr.com/2780/4321648466_db01394796_z.jpg",
+        "source": "https://www.flickr.com/photos/35034346243@N01/4321648466/",
+        "credit": "stu_spivack",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Chef Rucker",
+        "changes": "Gabriel Rucker in the kitchen in Portland. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "massimo-bottura": [
+      {
+        "url": "https://live.staticflickr.com/5572/30727692490_24c2842887_z.jpg",
+        "source": "https://www.flickr.com/photos/61919533@N06/30727692490/",
+        "credit": "Italy in US",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "World best chef Massimo Bottura at Villa Firenze - November 15, 2016",
+        "changes": "Massimo Bottura at Villa Firenze in November 2016. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "sean-brock": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sean_Brock_-_2013.jpg/500px-Sean_Brock_-_2013.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sean_Brock_-_2013.jpg",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Sean Brock - 2013.jpg",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
+      }
+    ],
+    "spike-mendelsohn": [
+      {
+        "url": "https://live.staticflickr.com/65535/55650855884_1d5e841e95_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55650855884/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304849993",
+        "changes": "Spike Mendelsohn, left, with Karen Akunowicz and Tommy McFly at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -2397,7 +2573,6 @@
     "meghan-gill": "https://www.mashed.com/592319/hells-kitchen-winner-meghan-gill-tells-all-about-the-show-exclusive-interview/",
     "ariel-fox": "https://www.mashed.com/889705/hells-kitchen-winner-ariel-fox-talks-judging-competitions-her-new-book-and-more-exclusive-interview/",
     "alex-belew": "https://www.mashed.com/1195516/whats-next-for-alex-belew-after-conquering-hells-kitchen-exclusive-interview/",
-    "ree-drummond": "https://www.foodnetwork.com/profiles/talent/ree-drummond",
     "whitney-miller": "https://whitneyscookies.co/pages/our-story",
     "jennifer-behm": "https://spotlightdelaware.org/2026/11/25/celebrity-chef-couple-creates-a-playground-of-coastal-cuisine-at-surf-siren-in-millville/",
     "luca-manfe": "https://dinnerwithluca.com/index.php/about/",
@@ -2434,6 +2609,24 @@
     "michael-beltran": "https://arietehospitality.com/executive-chef-owner/",
     "giorgio-rapicavoli": "https://eatinghousemiami.com/about/",
     "niven-patel": "https://www.gheeindiankitchen.com/about-us/",
-    "michael-pirolo": "https://macchialina.com/about"
+    "michael-pirolo": "https://macchialina.com/about",
+    "renee-erickson": "https://www.reneeerickson.com/",
+    "ethan-stowell": "https://www.farestart.org/events/guest-chef-night-12-19-24/",
+    "shiro-kashiba": "https://sushikashiba.com/story",
+    "rachel-yang": "https://www.ice.edu/about/alumni-profiles/rachel-yang",
+    "seif-chirchi": "https://www.relayrestaurantgroup.com/",
+    "melissa-miranda": "https://www.musangseattle.com/our-story",
+    "kristi-brown": "https://visitseattle.org/explore/seattle-localist/seattle-ambassadors/seattle-ambassador-chef-kristi-brown/",
+    "mutsuko-soma": "https://www.kamonegiseattle.com/our-story",
+    "johnny-courtney": "https://www.atomaseattle.com/team-member/johnny-courtney/",
+    "james-huffman": "https://canlis.com/media",
+    "bonnie-morales": "https://www.kachkapdx.com/about-us/",
+    "nong-poonsukwattana": "https://www.starchefs.com/on-the-ground/nong-poonsukwattana",
+    "sarah-minnick": "https://www.lovelys5050.com/about",
+    "earl-ninsom": "https://www.langbaanportland.com/team",
+    "peter-cho": "https://www.hanoakpdx.com/about",
+    "thomas-pisha-duffly": "https://www.aapifoodandwine.com/thomas-pisha-duffly",
+    "tyler-malek": "https://saltandstraw.com/pages/about",
+    "michael-cimarusti": "https://providencela.com/team/"
   }
 }

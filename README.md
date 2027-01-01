@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.38 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.39 (development).
 
 ## Run locally
 
@@ -340,8 +340,16 @@ The directory has 225 chefs, 216 mapped dining stops, 178 booking links and eigh
 
 For Toast Tables bookings, use the branch’s own time picker at `tables.toasttab.com`. Keep reservation URLs free of personal details, dates and tracking parameters.
 
-## v0.38 development · San Francisco and Miami
+## v0.38 · San Francisco and Miami
 
 The [San Francisco guide](index.html#guide/san-francisco) covers 16 stops. Try the small plates at State Bird Provisions or plan a Chinatown banquet at Mister Jiu’s. The [Miami guide](index.html#guide/miami) covers 15 restaurants across Miami, Miami Beach, Coral Gables and Surfside. Its Events tab includes appearances listed under Miami area in the calendar. Save a restaurant and an appearance to the same trip.
 
 Chef Hub now has 250 chefs, 240 mapped restaurants, 200 reservation links and ten city guides. The 25 new profiles add 13 lead portraits, three gallery photos and 12 links to external photo pages. See the [restaurant sources, awards and photo credits](research/2027-01-01-v038.md).
+
+## v0.39 development · Seattle and Portland
+
+The [Seattle guide](index.html#guide/seattle) covers 13 stops, including two in Bellevue and one past security at SeaTac. Try the **Airport dining** filter to find Sam Choy’s counter. The Events tab includes the September 2027 sailing of Chefs Making Waves.
+
+In the [Portland guide](index.html#guide/portland), explore nine restaurants from kann to Le Pigeon. Choose **Thai** to see Nong’s Khao Man Gai and Langbaan together. Add **Tasting menu** to narrow the list to Langbaan.
+
+The directory has 275 chefs, 264 mapped restaurants, 220 direct booking links and 12 guides. The photo collection now includes 147 lead photos and 111 gallery images. See the [restaurant sources, awards and photo credits](research/2027-01-01-v039.md).

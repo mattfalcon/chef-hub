@@ -24,7 +24,11 @@ const guides = (() => {
       intro:'Try the small plates on Fillmore, head to Chinatown for a banquet or join the pizza waitlist in North Beach.'}],
     ['miami',{city:'Miami',state:'FL',also:['Miami Beach, FL','Coral Gables, FL','Surfside, FL'],calendarLabel:'Miami area, FL',
       first:['la-trova','los-fuegos','ariete'],
-      intro:'Spend an evening in Little Havana or try live-fire cooking in Miami Beach. The guide also covers Coral Gables and Surfside.'}]
+      intro:'Spend an evening in Little Havana or try live-fire cooking in Miami Beach. The guide also covers Coral Gables and Surfside.'}],
+    ['seattle',{city:'Seattle',state:'WA',also:['Bellevue, WA','SeaTac, WA'],first:['sushi-kashiba','musang','joule'],
+      intro:'Try sushi at Pike Place Market, head to Beacon Hill for Filipino cooking or cross the lake for dinner in Bellevue. The SeaTac stop is past security.'}],
+    ['portland',{city:'Portland',state:'OR',first:['kann','nongs-ankeny','le-pigeon'],
+      intro:'Share Haitian dishes cooked over fire, pick up Thai chicken and rice on Ankeny Street or book a seat at the chef’s counter at Le Pigeon.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -44,6 +48,23 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      seattle: `
+      <path fill="#8fa9af" d="M117 133l80-36 38-9 35-33 16-3 14 10 20 27 42 15 58 26v14H117Z"/>
+      <path fill="#fcf7e8" d="M221 102l49-47 16-3 14 10 20 27-28-16 4 11-19-16-24 25 7-17Z"/>
+      <path d="M0 150v-31h20v-18h24v26h57V91h15V67h20v37h20V55l5-11h15l5 11v36h13V77h19v46h14V97h24v39h48v-21h22v14h42v-20h19v21h38v20Z"/>
+      <path stroke="#fbe6b3" stroke-width="3" d="M121 74v22m8-22v22m35-39v50m9-50v50m29-23v20m32 1v14m9-14v14"/>
+      <g fill="#1f403b"><path d="M69 42l2-39 3 39 22 6 12 3-13 4-9 9H57l-9-9-13-4 11-3Z"/>
+      <path fill="none" stroke="#1f403b" stroke-width="5" d="M58 61q15 30-9 83m36-83q-15 30 9 83M71 61v83"/>
+      <path stroke="#edba79" stroke-width="3" d="M51 54h41M60 59h23"/>
+      <path d="M0 149v-17h97v-19h14v10h33v-13h22v16h20v-19h25v15h44v10h31v17Zm286 0 15-15h23v-10h29v10h47l-10 15Zm-12 4h146v-4H274Z"/></g>`,
+      portland: `
+      <path fill="#8a9e93" d="M159 127l56-28 37-17 35-37 13 12 14 21 66 29 40 22v18H159Z"/>
+      <path fill="#fff8e9" d="M227 94l25-12 35-37 13 12 14 21 28 13-33-9-16-15 4 17-15-19-18 26 5-17Z"/>
+      <path d="M0 146v-35h24V79h23v41h12V98h15V55h15V41h10v14h12v49h14V76h24v29h20V89h25v28h32V95h22v27h28v-17h16v36Z"/>
+      <path stroke="#f9d097" stroke-width="3" d="M31 85v19m8-19v19m45-42v31m8-31v31m8-31v31m33-10v11m8-11v11"/>
+      <path fill="#203a31" d="M0 145v-10h26l10-17 10 17h47l12-28 14 28h22v10Zm329 0 18-38-8 3 13-28 14 28-9-3 17 33 14-30-9 3 16-37 17 37-10-3 18 35Z"/>
+      <g fill="none" stroke="#793f35"><path stroke-width="5" d="M0 125h420m-332 25V84h68v66m70 0V84h68v66M88 95h68m70 0h68"/>
+      <path stroke-width="2" d="M0 120l88-26 68 26 70-26 68 26 126-26M88 125l68-30v30l-68-30m138 30 68-30v30l-68-30M0 135h420"/></g>`,
       'san-francisco': `
       <path fill="#91ada7" d="M0 124Q64 69 129 112T238 93q42-27 90 3t92 16v39H0Z"/>
       <path d="M217 151v-39h21V84h13v22h11l10-76 10 76h11V78h19v39h19V64q0-15 9-22 10 7 10 22v59h9V77h16v24h23v36h22v14Z"/>
