@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "memorials": [
     "floyd-cardoz",
     "leah-chase"
@@ -933,6 +933,106 @@
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "title": "Graham Elliot at the Fort Irwin.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "aaron-franklin": {
+      "url": "https://live.staticflickr.com/6169/6181903236_5656dbd5eb_z.jpg",
+      "source": "https://www.flickr.com/photos/37004777@N03/6181903236/",
+      "credit": "Mike Merrill",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Meet Aaron Franklin, owner of @FranklinBBQ and meat whisperer. #chevymancations",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "sean-brock": {
+      "url": "https://live.staticflickr.com/2557/3716437451_e3cdc3932d_z.jpg",
+      "source": "https://www.flickr.com/photos/25257922@N07/3716437451/",
+      "credit": "Jeff Moore / Green Olive Media for Southern Foodways Alliance",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Sean Brock",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "paul-kahan": {
+      "url": "https://live.staticflickr.com/5610/15526053919_d000b37f14_z.jpg",
+      "source": "https://www.flickr.com/photos/62558987@N07/15526053919/",
+      "credit": "Kurman Communications LLC",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Paul Kahan",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "vikas-khanna": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vikas_Khanna_-_1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vikas_Khanna_-_1.jpg",
+      "credit": "Doctor Deepali",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Vikas Khanna - 1.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "daisuke-nakazawa": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Daisuke_Nakazawa.jpg/500px-Daisuke_Nakazawa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Daisuke_Nakazawa.jpg",
+      "credit": "AaronRoe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Daisuke Nakazawa.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "alain-ducasse": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Alain_Ducasse.jpg/500px-Alain_Ducasse.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alain_Ducasse.jpg",
+      "credit": "Bruno Cordioli for CIBVS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Alain Ducasse.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "michael-solomonov": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Michael_solomonov_chef_by_bill_cramer_2_of_2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_solomonov_chef_by_bill_cramer_2_of_2.jpg",
+      "credit": "Bill Cramer (BillCramer)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Michael solomonov chef by bill cramer 2 of 2.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "nancy-oakes": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Chef_Nancy_Oakes_%287986570491%29.jpg/500px-Chef_Nancy_Oakes_%287986570491%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Nancy_Oakes_(7986570491).jpg",
+      "credit": "Drew Altizer / Financial Times",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Nancy Oakes (7986570491).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "patrick-oconnell": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Patrick_O%27Connell_-_2015_National_Book_Festival_%284%29.JPG/500px-Patrick_O%27Connell_-_2015_National_Book_Festival_%284%29.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Patrick_O%27Connell_-_2015_National_Book_Festival_(4).JPG",
+      "credit": "Fourandsixty",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Patrick O'Connell - 2015 National Book Festival (4).JPG",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "todd-english": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Todd_English_at_James_Beard_Awards_2010.jpg/500px-Todd_English_at_James_Beard_Awards_2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Todd_English_at_James_Beard_Awards_2010.jpg",
+      "credit": "eatTV",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Todd English at James Beard Awards 2010.jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
     }
