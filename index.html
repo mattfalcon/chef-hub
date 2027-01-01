@@ -583,6 +583,12 @@ nav .eyebrow{margin-left:auto}
 #guideLinks a[href="#guide/los-angeles"],#guideHub[data-city-guide="los-angeles"] .guide-banner{
   background:linear-gradient(110deg,#f8efcc,#edcf96)
 }
+#guideLinks a[href="#guide/austin"],#guideHub[data-city-guide="austin"] .guide-banner{
+  background:linear-gradient(110deg,#f8e5cb,#e9bba8)
+}
+#guideLinks a[href="#guide/nashville"],#guideHub[data-city-guide="nashville"] .guide-banner{
+  background:linear-gradient(110deg,#ece5ef,#ccc5dc)
+}
 #guideLinks a{padding:0 10px 0 16px;font:clamp(20px,1.65vw,26px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
@@ -636,6 +642,7 @@ nav .eyebrow{margin-left:auto}
 .guide-address{font-size:13px;padding-top:10px;border-top:1px solid var(--line)}
 .guide-address div{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:3px}
 .guide-address a,.guide-caption a,.guide-table p a{color:#385d46;font-size:13px}
+.guide-table p .source{white-space:nowrap}
 #guideHub :is(.trip-add,.reserve-link){min-height:40px;padding-inline:16px}
 .guide-map{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:16px;align-items:start}
 .guide-map iframe{display:block;border:none;border-radius:12px;background:#d8e1d3;width:100%;height:clamp(330px,48vh,520px);margin-top:10px}
@@ -648,9 +655,9 @@ nav .eyebrow{margin-left:auto}
 .guide-actions{flex-wrap:wrap;justify-content:flex-end}
 .guide-actions .source{font-size:14px}
 @media(min-width:1001px){
- #guideLinks{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+ #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
  #guideLinks a{min-height:80px}
- #guideLinks .skyline{width:42%}
+ #guideLinks .skyline{width:39%}
  #guideLinks b{display:none}
 }
 @media(max-width:1000px){
@@ -691,8 +698,8 @@ nav .eyebrow{margin-left:auto}
 @media(max-width:640px){
  .guide-grid{grid-template-columns:minmax(0,1fr)}
  .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
- #guideLinks{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
- #guideLinks a{justify-content:center;text-align:center;padding:3px;min-height:44px;font-size:clamp(15px,4.2vw,18px);text-wrap:balance}
+ #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ #guideLinks a{justify-content:center;text-align:center;padding:2px;min-height:44px;font-size:clamp(14px,4vw,18px);text-wrap:balance;border-radius:10px}
  #guideLinks .skyline,#guideLinks small,#guideLinks b{display:none}
 }
 @media(max-width:480px){
@@ -735,7 +742,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.36</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.37</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -2676,13 +2683,18 @@ THIS SOFTWARE.
       "name": "Susan Feniger",
       "tags": [
         "TOC judge",
-        "Culinary icon"
+        "Culinary icon",
+        "Food Network"
       ],
       "distinction": "Restaurateur and TOC judge",
       "source": "https://www.foodnetwork.com/shows/tournament-of-champions/articles/toc-vii-comes-to-food-network",
       "note": "",
       "featured": false,
-      "instagram": "susanfeniger"
+      "instagram": "susanfeniger",
+      "food_network": {
+        "show": "Too Hot Tamales",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/chopped-all-stars-season-4-meet-the-chefs"
+      }
     },
     {
       "id": "eric-ripert",
@@ -4714,6 +4726,267 @@ THIS SOFTWARE.
       "note": "",
       "featured": false,
       "instagram": "cheftoddenglish"
+    },
+    {
+      "id": "tyson-cole",
+      "name": "Tyson Cole",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Uchi founder and sushi chef",
+      "source": "https://uchi.uchirestaurants.com/our-story/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2011,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://archive.jamesbeard.org/chef/tyson-cole"
+        }
+      ]
+    },
+    {
+      "id": "bryce-gilmore",
+      "name": "Bryce Gilmore",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Barley Swine founder",
+      "source": "https://www.barleyswine.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "edgar-rico",
+      "name": "Edgar Rico",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Nixta Taqueria chef and owner",
+      "source": "https://www.nixtataqueria.com/about-team",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2022,
+          "award": "James Beard · Emerging Chef",
+          "source": "https://www.jamesbeard.org/stories/the-2022-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "fermin-nunez",
+      "name": "Fermín Núñez",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Executive chef at Suerte",
+      "source": "https://www.suerteatx.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "reyna-vazquez",
+      "name": "Reyna Vázquez",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Veracruz All Natural co-founder",
+      "source": "https://www.veracruzallnatural.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kareem-el-ghayesh",
+      "name": "Kareem El-Ghayesh",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Egyptian barbecue pitmaster",
+      "source": "https://www.kgbbq.com/store/event/brisket-101-jan-10/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "amir-hajimaleki",
+      "name": "Amir Hajimaleki",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Austin chef and restaurateur",
+      "source": "https://oasthouseaustin.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "julia-sullivan",
+      "name": "Julia Sullivan",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Henrietta Red chef and co-owner",
+      "source": "https://www.henriettared.com/ourteam",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "philip-krajeck",
+      "name": "Philip Krajeck",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Rolf and Daughters chef and owner",
+      "source": "https://guide.michelin.com/us/en/tennessee/nashville_2790527/restaurant/rolf-and-daughters",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "ford-fry",
+      "name": "Ford Fry",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "The Optimist chef and restaurateur",
+      "source": "https://www.fordfry.com/about",
+      "note": "",
+      "featured": false,
+      "instagram": "fordfry"
+    },
+    {
+      "id": "arnold-myint",
+      "name": "Arnold Myint",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef · Food Network Star",
+      "source": "https://www.im2nashville.com/our-story",
+      "note": "",
+      "featured": false,
+      "instagram": "arnoldmyint"
+    },
+    {
+      "id": "andre-prince-jeffries",
+      "name": "André Prince Jeffries",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Nashville hot chicken pioneer",
+      "source": "https://www.princeshotchicken.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "paula-deen",
+      "name": "Paula Deen",
+      "tags": [
+        "Culinary icon",
+        "Food Network"
+      ],
+      "distinction": "Southern cooking and family dining",
+      "source": "https://www.pauladeen.com/restaurants/",
+      "note": "",
+      "featured": false,
+      "food_network": {
+        "show": "Paula’s Home Cooking",
+        "source": "https://www.foodnetwork.com/profiles/talent/patrick-and-gina-neely/bio"
+      }
+    },
+    {
+      "id": "ludo-lefebvre",
+      "name": "Ludo Lefebvre",
+      "tags": [
+        "Culinary icon",
+        "Food Network"
+      ],
+      "distinction": "French chef behind Petit Trois",
+      "source": "https://www.petittrois.com/about",
+      "note": "",
+      "featured": false,
+      "instagram": "chefludo",
+      "food_network": {
+        "show": "Next Baking Master: Paris",
+        "source": "https://www.foodnetwork.com/fn-dish/shows/next-baking-master-paris-stephanie-boswell-ludo-lefebvre"
+      }
+    },
+    {
+      "id": "suzanne-goin",
+      "name": "Suzanne Goin",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "A.O.C. chef and co-founder",
+      "source": "https://www.aocwinebar.com/suzanne-goin",
+      "note": "",
+      "featured": false,
+      "instagram": "suzannegoin",
+      "awards": [
+        {
+          "year": 2016,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://www.jamesbeard.org/stories/the-2016-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "mary-sue-milliken",
+      "name": "Mary Sue Milliken",
+      "tags": [
+        "Culinary icon",
+        "Food Network"
+      ],
+      "distinction": "Border Grill co-founder",
+      "source": "https://www.bordergrill.com/about/",
+      "note": "",
+      "featured": false,
+      "food_network": {
+        "show": "Too Hot Tamales",
+        "source": "https://www.foodnetwork.com/shows/chopped/photos/chopped-all-stars-season-4-meet-the-chefs"
+      }
+    },
+    {
+      "id": "thomas-mcnaughton",
+      "name": "Thomas McNaughton",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Flour + Water founding partner",
+      "source": "https://www.flourandwater.com/our-team/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "gary-danko",
+      "name": "Gary Danko",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "San Francisco fine dining chef",
+      "source": "https://www.relaischateaux.com/us/restaurant/gary-danko/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "masa-takayama",
+      "name": "Masa Takayama",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Masa chef and sushi master",
+      "source": "https://www.masanyc.com/chef-masa",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "daniel-humm",
+      "name": "Daniel Humm",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Eleven Madison Park chef and owner",
+      "source": "https://www.elevenmadisonpark.com/ourrestaurant",
+      "note": "",
+      "featured": false,
+      "instagram": "danielhumm"
     }
   ],
   "venues": [
@@ -4911,6 +5184,11 @@ THIS SOFTWARE.
           "Polished casual",
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Share the nachos topped with spiced ground lamb, lemon yogurt and tamarind chutney.",
+        "source": "https://www.chauhannashville.com/items/nachos-2",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -5911,6 +6189,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Chef’s table"
         ]
+      },
+      "guide_note": {
+        "note": "Look for the macaroni with toasted corn and long pepper on the pasta menu.",
+        "source": "https://www.thelinehotel.com/austin/restaurants-bars/arlo-grey/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -6623,6 +6906,11 @@ THIS SOFTWARE.
         "experiences": [
           "Polished casual"
         ]
+      },
+      "guide_note": {
+        "note": "Start with the rabbit and rattlesnake sausage. The garlic-stuffed beef tenderloin comes with a potato hash.",
+        "source": "https://www.lonesomedoveaustin.com/menus",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -6983,6 +7271,11 @@ THIS SOFTWARE.
           "Omakase",
           "Tasting menu"
         ]
+      },
+      "guide_note": {
+        "note": "Leave room for dessert after the nigiri. The tasting menu price excludes drinks and extra bites.",
+        "source": "https://www.sushibyscratchrestaurants.com/austin",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -9631,6 +9924,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Try weekend brunch downtown or split a pizza and a bowl of homemade pasta later in the day.",
+        "source": "https://www.ellason2nd.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -10059,7 +10357,47 @@ THIS SOFTWARE.
       "name": "Eleven Madison Park",
       "city": "New York",
       "state": "NY",
-      "source": "https://www.bravotv.com/people/nini-nguyen"
+      "source": "https://www.elevenmadisonpark.com/ourrestaurant",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "11 Madison Ave, New York, NY 10010",
+        "source": "https://www.elevenmadisonpark.com/contact",
+        "latitude": 40.741549,
+        "longitude": -73.987426,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/new-york-ny/venues/eleven-madison-park",
+        "source": "https://www.elevenmadisonpark.com/ourrestaurant",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.elevenmadisonpark.com/faq",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Compare the full tasting menu with the shorter bar menu if you have plans after dinner.",
+        "source": "https://www.elevenmadisonpark.com/faq",
+        "reviewed_on": "2027-01-01"
+      }
     },
     {
       "id": "comedor",
@@ -12554,6 +12892,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Arrive before the 11 a.m. opening for a better shot at brisket. The counter closes when the meat runs out.",
+        "source": "https://franklinbbq.com/contact/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -12911,6 +13254,718 @@ THIS SOFTWARE.
         "experiences": [
           "Polished casual"
         ]
+      }
+    },
+    {
+      "id": "uchi-austin",
+      "name": "Uchi Austin",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://uchi.uchirestaurants.com/location/sushi-austin/",
+      "location": {
+        "address": "801 S Lamar Blvd, Austin, TX 78704",
+        "source": "https://uchi.uchirestaurants.com/location/sushi-austin/",
+        "latitude": 30.257575,
+        "longitude": -97.760058,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/uchiaustin/reservations/create/search/",
+        "source": "https://uchi.uchirestaurants.com/location/sushi-austin/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://uchi.uchirestaurants.com/location/sushi-austin/",
+        "price_source": "https://www.opentable.com/r/uchi-austin-austin",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Happy hour"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the early happy hour for a shorter visit, or let the chefs choose a seasonal omakase.",
+        "source": "https://uchi.uchirestaurants.com/location/sushi-austin/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "barley-swine",
+      "name": "Barley Swine",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.barleyswine.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-texas-for-2026"
+        }
+      ],
+      "location": {
+        "address": "6555 Burnet Rd, Suite 400, Austin, TX 78757",
+        "source": "https://www.barleyswine.com/",
+        "latitude": 30.341507,
+        "longitude": -97.738703,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/barley-swine",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/barleyswine",
+        "source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/barley-swine",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/barley-swine",
+        "price_source": "https://www.barleyswine.com/faqs",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "American"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Compare the standard and premier wine pairings before you book the tasting menu.",
+        "source": "https://www.barleyswine.com/faqs",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "nixta",
+      "name": "Nixta Taqueria",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.nixtataqueria.com/menu",
+      "location": {
+        "address": "2512 E 12th St, Austin, TX 78702",
+        "source": "https://www.nixtataqueria.com/generalinfo",
+        "latitude": 30.274928,
+        "longitude": -97.713113,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/nixta-taqueria",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/nixta-taqueria-austin",
+        "source": "https://www.nixtataqueria.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.nixtataqueria.com/reservations",
+        "price_source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/nixta-taqueria",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Counter service",
+          "Tasting menu",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Order tacos at the counter or book a tasting menu in advance. Check the seating times before planning dinner.",
+        "source": "https://www.nixtataqueria.com/reservations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "suerte-austin",
+      "name": "Suerte",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.suerteatx.com/",
+      "location": {
+        "address": "1800 E 6th St, Austin, TX 78702",
+        "source": "https://www.suerteatx.com/",
+        "latitude": 30.26195,
+        "longitude": -97.723283,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/suerte",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1017895",
+        "source": "https://www.opentable.com/restaurant/profile/1017895",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/suerte",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Order the suadero tacos to try the kitchen’s brisket confit on house-made tortillas.",
+        "source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/suerte",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "veracruz-fonda",
+      "name": "Veracruz Fonda & Bar",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.veracruzfonda.com/",
+      "location": {
+        "address": "1905 Aldrich St, Suite 125, Austin, TX 78723",
+        "source": "https://www.veracruzfonda.com/location",
+        "latitude": 30.298224,
+        "longitude": -97.705221,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/veracruz-fonda-bar",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Toast Tables",
+        "url": "https://tables.toasttab.com/restaurants/27374f46-767b-4591-b7d5-00867fd217e4/findTime",
+        "source": "https://www.veracruzfonda.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/veracruz-fonda-bar",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Outdoor dining",
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the cochinita taco with fried plantain and red onion. There’s outdoor seating in Mueller.",
+        "source": "https://guide.michelin.com/us/en/texas/austin_2958315/restaurant/veracruz-fonda-bar",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "kg-bbq",
+      "name": "KG BBQ",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://www.kgbbq.com/",
+      "location": {
+        "address": "3108 Manor Rd, Austin, TX 78723",
+        "source": "https://www.kgbbq.com/location/kg-bbq/",
+        "latitude": 30.286571,
+        "longitude": -97.70493,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.kgbbq.com/menu/menu/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Barbecue",
+          "Egyptian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the brisket rice bowl for smoked beef over turmeric rice, or share the pomegranate-glazed ribs.",
+        "source": "https://www.kgbbq.com/menu/menu/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "oasthouse-north",
+      "name": "Oasthouse Kitchen + Bar · North",
+      "city": "Austin",
+      "state": "TX",
+      "source": "https://oasthouseaustin.com/locations-and-hours/",
+      "location": {
+        "address": "8300 N FM 620, Unit E, Austin, TX 78726",
+        "source": "https://oasthouseaustin.com/locations-and-hours/",
+        "latitude": 30.421279,
+        "longitude": -97.845325,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/oasthouse-kitchen-and-bar-north-austin",
+        "source": "https://www.opentable.com/r/oasthouse-kitchen-and-bar-north-austin",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://oasthouseaustin.com/about/",
+        "price_source": "https://www.opentable.com/r/oasthouse-kitchen-and-bar-north-austin",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American",
+          "German"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose the North location on FM 620. The second Oasthouse is across town on West Slaughter Lane.",
+        "source": "https://oasthouseaustin.com/locations-and-hours/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "henrietta-red",
+      "name": "Henrietta Red",
+      "city": "Nashville",
+      "state": "TN",
+      "source": "https://www.henriettared.com/",
+      "location": {
+        "address": "1200 4th Ave N, Nashville, TN 37208",
+        "source": "https://www.henriettared.com/",
+        "latitude": 36.175883,
+        "longitude": -86.786786,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/henrietta-red-nashville-3",
+        "source": "https://www.henriettared.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.henriettared.com/menu",
+        "price_source": "https://www.opentable.com/r/henrietta-red-nashville-3",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Seafood",
+          "American"
+        ],
+        "experiences": [
+          "Brunch",
+          "Happy hour",
+          "Cocktails"
+        ]
+      },
+      "guide_note": {
+        "note": "The oyster bar plans to close in April 2027 when its lease ends. Confirm service before booking a spring trip.",
+        "source": "https://www.nashvillescene.com/food_drink/bites/henrietta-red-nashville-julia-sullivan-closes/article_0fbe75f9-a7d8-4496-960c-e5e3f8d1b949.html",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "rolf-daughters",
+      "name": "Rolf and Daughters",
+      "city": "Nashville",
+      "state": "TN",
+      "source": "https://www.rolfanddaughters.com/contact",
+      "location": {
+        "address": "700 Taylor St, Nashville, TN 37208",
+        "source": "https://www.rolfanddaughters.com/contact",
+        "latitude": 36.177213,
+        "longitude": -86.793243,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/rolf-and-daughters-nashville",
+        "source": "https://www.rolfanddaughters.com/contact",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/tennessee/nashville_2790527/restaurant/rolf-and-daughters",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Order a house-made pasta for the table and share a few more plates in Germantown.",
+        "source": "https://guide.michelin.com/us/en/tennessee/nashville_2790527/restaurant/rolf-and-daughters",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "optimist-nashville",
+      "name": "The Optimist",
+      "city": "Nashville",
+      "state": "TN",
+      "source": "https://www.theoptimistrestaurant.com/nashville/",
+      "location": {
+        "address": "1400 Adams St, Nashville, TN 37208",
+        "source": "https://www.theoptimistrestaurant.com/nashville/",
+        "latitude": 36.180859,
+        "longitude": -86.783907,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/the-optimist-nashville-reservations-nashville",
+        "source": "https://www.theoptimistrestaurant.com/nashville/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.theoptimistrestaurant.com/nashville/",
+        "price_source": "https://www.opentable.com/r/the-optimist-nashville-reservations-nashville",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Compare the oyster list with the day’s dinner menu. The kitchen posts sample menus, so the catch can change.",
+        "source": "https://www.theoptimistrestaurant.com/nashville/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "international-market",
+      "name": "International Market",
+      "city": "Nashville",
+      "state": "TN",
+      "source": "https://www.im2nashville.com/",
+      "location": {
+        "address": "2013 Belmont Blvd, Nashville, TN 37212",
+        "source": "https://www.im2nashville.com/",
+        "latitude": 36.131798,
+        "longitude": -86.795576,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/international-market-nashville-reservations-nashville",
+        "source": "https://www.im2nashville.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.im2nashville.com/our-story",
+        "price_source": "https://www.opentable.com/r/international-market-nashville-reservations-nashville",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Thai"
+        ],
+        "experiences": [
+          "Casual dining",
+          "Counter service"
+        ]
+      },
+      "guide_note": {
+        "note": "Go early for the lunch steam table. It closes before lunch service ends. Dinner is full service.",
+        "source": "https://www.im2nashville.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "princes-south",
+      "name": "Prince’s Hot Chicken · South",
+      "city": "Nashville",
+      "state": "TN",
+      "source": "https://www.princeshotchicken.com/locations",
+      "location": {
+        "address": "5814 Nolensville Pike, Nashville, TN 37211",
+        "source": "https://www.princeshotchicken.com/locations",
+        "latitude": 36.042041,
+        "longitude": -86.712838,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.princeshotchicken.com/press",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Fried chicken",
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Start at the mild end of the heat scale if it’s your first visit. Allow time for the chicken to cook to order.",
+        "source": "https://www.princeshotchicken.com/press",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "paula-deen-nashville",
+      "name": "Paula Deen’s Family Kitchen",
+      "city": "Nashville",
+      "state": "TN",
+      "source": "https://pauladeensfamilykitchen.com/location/paula-deens-family-kitchen-in-nashville-tn/",
+      "location": {
+        "address": "575 Opry Mills Dr, Nashville, TN 37214",
+        "source": "https://pauladeensfamilykitchen.com/location/paula-deens-family-kitchen-in-nashville-tn/",
+        "latitude": 36.197752,
+        "longitude": -86.691713,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://pauladeensfamilykitchen.com/location/paula-deens-family-kitchen-in-nashville-tn/",
+        "price_source": "https://pauladeensfamilykitchen.com/top-10-southern-comfort-foods-you-must-try-at-paula-deens-family-kitchen-in-nashville/",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Southern",
+          "Fried chicken"
+        ],
+        "experiences": [
+          "Family style"
+        ]
+      },
+      "guide_note": {
+        "note": "Bring a group for family-style fried chicken at Opry Mills and save room for butter cake.",
+        "source": "https://pauladeensfamilykitchen.com/location/paula-deens-family-kitchen-in-nashville-tn/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "petit-trois-original",
+      "name": "Petit Trois L’Original",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://www.petittrois.com/loriginal",
+      "location": {
+        "address": "718 N Highland Ave, Los Angeles, CA 90038",
+        "source": "https://www.petittrois.com/loriginal",
+        "latitude": 34.083964,
+        "longitude": -118.33825,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/petit-trois",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/petit-trois-loriginal-los-angeles",
+        "source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/petit-trois",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/petit-trois",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "French"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the French omelet at the original Highland Avenue bistro.",
+        "source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/petit-trois",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "aoc-third",
+      "name": "A.O.C. · 3rd Street",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://www.aocwinebar.com/",
+      "location": {
+        "address": "8700 W 3rd St, Los Angeles, CA 90048",
+        "source": "https://www.aocwinebar.com/",
+        "latitude": 34.073522,
+        "longitude": -118.381711,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/aoc-3rd-street-los-angeles",
+        "source": "https://www.opentable.com/r/aoc-3rd-street-los-angeles",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.aocwinebar.com/",
+        "price_source": "https://www.opentable.com/r/aoc-3rd-street-los-angeles",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Californian",
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Small plates",
+          "Wine bar",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Build a meal from seasonal small plates at the wine bar, or come for weekend brunch.",
+        "source": "https://www.aocwinebar.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "flour-water-sf",
+      "name": "Flour + Water",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://www.flourandwater.com/",
+      "location": {
+        "address": "2401 Harrison St, San Francisco, CA 94110",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/flour-water",
+        "latitude": 37.75893,
+        "longitude": -122.412357,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/flour-water",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/san-francisco-ca/venues/flour-and-water",
+        "source": "https://resy.com/cities/san-francisco-ca/venues/flour-and-water",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/flour-water",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian",
+          "Californian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      }
+    },
+    {
+      "id": "gary-danko-sf",
+      "name": "Gary Danko",
+      "city": "San Francisco",
+      "state": "CA",
+      "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/gary-danko",
+      "location": {
+        "address": "800 North Point St, San Francisco, CA 94109",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/gary-danko",
+        "latitude": 37.805812,
+        "longitude": -122.420686,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/gary-danko",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/193603",
+        "source": "https://www.opentable.com/restaurant/profile/193603",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/gary-danko",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      }
+    },
+    {
+      "id": "masa-ny",
+      "name": "Masa",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.masanyc.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "10 Columbus Cir, 4th Floor, New York, NY 10019",
+        "source": "https://www.masanyc.com/menus",
+        "latitude": 40.768425,
+        "longitude": -73.982194,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/masa",
+        "source": "https://www.masanyc.com/menus",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.masanyc.com/menus",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Fine dining",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Decide between the hinoki counter and table seating before booking. Lunch has a shorter omakase option.",
+        "source": "https://www.masanyc.com/menus",
+        "reviewed_on": "2027-01-01"
       }
     }
   ],
@@ -16194,6 +17249,206 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "tyson-cole",
+      "venue_id": "uchi-austin",
+      "role": "Chef and owner",
+      "source": "https://uchi.uchirestaurants.com/our-story/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "bryce-gilmore",
+      "venue_id": "barley-swine",
+      "role": "Chef and founder",
+      "source": "https://www.barleyswine.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "edgar-rico",
+      "venue_id": "nixta",
+      "role": "Chef and owner",
+      "source": "https://www.nixtataqueria.com/about-team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "fermin-nunez",
+      "venue_id": "suerte-austin",
+      "role": "Executive chef",
+      "source": "https://www.suerteatx.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "reyna-vazquez",
+      "venue_id": "veracruz-fonda",
+      "role": "Co-founder with Maritza Vázquez",
+      "source": "https://www.veracruzallnatural.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "kareem-el-ghayesh",
+      "venue_id": "kg-bbq",
+      "role": "Pitmaster and owner",
+      "source": "https://www.kgbbq.com/store/event/brisket-101-jan-10/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "amir-hajimaleki",
+      "venue_id": "oasthouse-north",
+      "role": "Executive chef and owner",
+      "source": "https://oasthouseaustin.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "julia-sullivan",
+      "venue_id": "henrietta-red",
+      "role": "Executive chef and co-owner",
+      "source": "https://www.henriettared.com/ourteam",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "philip-krajeck",
+      "venue_id": "rolf-daughters",
+      "role": "Chef and owner",
+      "source": "https://guide.michelin.com/us/en/tennessee/nashville_2790527/restaurant/rolf-and-daughters",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ford-fry",
+      "venue_id": "optimist-nashville",
+      "role": "Chef and restaurateur",
+      "source": "https://www.theoptimistrestaurant.com/nashville/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "arnold-myint",
+      "venue_id": "international-market",
+      "role": "Chef and co-owner",
+      "source": "https://www.im2nashville.com/our-story",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "andre-prince-jeffries",
+      "venue_id": "princes-south",
+      "role": "Family operator",
+      "source": "https://www.princeshotchicken.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "paula-deen",
+      "venue_id": "paula-deen-nashville",
+      "role": "Namesake and recipe inspiration",
+      "source": "https://www.pauladeen.com/restaurants/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ludo-lefebvre",
+      "venue_id": "petit-trois-original",
+      "role": "Chef and founder",
+      "source": "https://www.petittrois.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "suzanne-goin",
+      "venue_id": "aoc-third",
+      "role": "Chef and co-founder",
+      "source": "https://www.aocwinebar.com/suzanne-goin",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "thomas-mcnaughton",
+      "venue_id": "flour-water-sf",
+      "role": "Co-executive chef and founding partner",
+      "source": "https://www.flourandwater.com/our-team/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "gary-danko",
+      "venue_id": "gary-danko-sf",
+      "role": "Chef and namesake",
+      "source": "https://www.relaischateaux.com/us/restaurant/gary-danko/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "masa-takayama",
+      "venue_id": "masa-ny",
+      "role": "Chef and namesake",
+      "source": "https://www.masanyc.com/chef-masa",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "daniel-humm",
+      "venue_id": "eleven-madison",
+      "role": "Chef and owner",
+      "source": "https://www.elevenmadisonpark.com/ourrestaurant",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "mary-sue-milliken",
+      "venue_id": "border-grill",
+      "role": "Chef and co-founder",
+      "source": "https://www.bordergrill.com/location/border-grill-mandalay-bay/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
     }
   ],
   "portraits": {
@@ -17227,6 +18482,126 @@ THIS SOFTWARE.
       "title": "Todd English at James Beard Awards 2010.jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "bryce-gilmore": {
+      "url": "https://live.staticflickr.com/3915/14555747112_8ff0459532_z.jpg",
+      "source": "https://www.flickr.com/photos/110514648@N08/14555747112/",
+      "credit": "American Institute in Taiwan",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Chef Bryce Gilmore presents his special dish: Pork Belly Sliders.",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "kareem-el-ghayesh": {
+      "url": "https://live.staticflickr.com/65535/55649665140_cb609fc8c1_z.jpg",
+      "source": "https://www.flickr.com/photos/100836534@N04/55649665140/",
+      "credit": "Jay Godwin / LBJ Library",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "DIG15609-009 · Kareem El-Ghayesh",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "amir-hajimaleki": {
+      "url": "https://live.staticflickr.com/65535/55648260007_29bc795cd4_z.jpg",
+      "source": "https://www.flickr.com/photos/100836534@N04/55648260007/",
+      "credit": "Jay Godwin / LBJ Library",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "DIG15609-012 · Amir Hajimaleki",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "julia-sullivan": {
+      "url": "https://live.staticflickr.com/4511/36824730074_ca1a41965f_z.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/36824730074/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Julia Sullivan of Henrietta Red",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "andre-prince-jeffries": {
+      "url": "https://live.staticflickr.com/5059/5541043550_202cea4c81_z.jpg",
+      "source": "https://www.flickr.com/photos/60211531@N08/5541043550/",
+      "credit": "Glory Foods",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Willie Jemison and Ms. Andre Prince-Jeffries",
+      "changes": "André Prince Jeffries is on the right. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "paula-deen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Fleet_Week_New_York_City_2009_090521-N-DG679-144_%28cropped%29.jpg/500px-Fleet_Week_New_York_City_2009_090521-N-DG679-144_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fleet_Week_New_York_City_2009_090521-N-DG679-144_(cropped).jpg",
+      "credit": "Mass Communication Specialist 1st Class Toiete Jackson, U.S. Navy",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Fleet Week New York City 2009 090521-N-DG679-144 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "ludo-lefebvre": {
+      "url": "https://live.staticflickr.com/2791/4356854052_e351fa6df8_z.jpg",
+      "source": "https://www.flickr.com/photos/26025405@N00/4356854052/",
+      "credit": "Roberta Stardust",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "title": "Ludo Lefebvre",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "suzanne-goin": {
+      "url": "https://live.staticflickr.com/9/74606574_1854f86b27_z.jpg",
+      "source": "https://www.flickr.com/photos/40954726@N00/74606574/",
+      "credit": "Curt Gibbs",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Suzanne Goin of AOC and Lucques Book Signing",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "mary-sue-milliken": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Mary_Sue_Milliken_Visits_University_of_West_London_2019_%28cropped%29.jpg/500px-Mary_Sue_Milliken_Visits_University_of_West_London_2019_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Sue_Milliken_Visits_University_of_West_London_2019_(cropped).jpg",
+      "credit": "U.S. Embassy London",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Mary Sue Milliken Visits University of West London 2019 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "thomas-mcnaughton": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Thomas_McNaughton_headshot_1_%28web_size%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Thomas_McNaughton_headshot_1_(web_size).jpg",
+      "credit": "Brizenter",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Thomas McNaughton headshot 1 (web size).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "gary-danko": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gary_Danko_Massachusetts.jpg/500px-Gary_Danko_Massachusetts.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gary_Danko_Massachusetts.jpg",
+      "credit": "Whoisjohngalt",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Gary Danko Massachusetts.jpg",
+      "changes": "Gary Danko is in the center. Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "masa-takayama": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2009-1227-MasaTakayama.jpg/500px-2009-1227-MasaTakayama.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2009-1227-MasaTakayama.jpg",
+      "credit": "Bobak Ha'Eri",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "2009-1227-MasaTakayama.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -18243,6 +19618,30 @@ THIS SOFTWARE.
         "changes": "José Andrés with the World Central Kitchen team in Deir al-Balah. Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "julia-sullivan": [
+      {
+        "url": "https://live.staticflickr.com/4447/36824729544_8936ef6db5_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/36824729544/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Julia Sullivan of Henrietta Red",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "ludo-lefebvre": [
+      {
+        "url": "https://live.staticflickr.com/4042/4501837691_74c38736f9_z.jpg",
+        "source": "https://www.flickr.com/photos/67132301@N00/4501837691/",
+        "credit": "djjewelz",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "Ludo at work at Ludobites 4.0",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -18336,7 +19735,15 @@ THIS SOFTWARE.
     "jessica-bosworth": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
     "jesse-rosenwald": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
     "jake-kelley": "https://www.alma.edu/news/from-the-lab-to-the-kitchen/",
-    "dook-chase": "https://louisianafoodandwinefestival.com/talent/edgar-dook-chase-iv/"
+    "dook-chase": "https://louisianafoodandwinefestival.com/talent/edgar-dook-chase-iv/",
+    "tyson-cole": "https://uchi.uchirestaurants.com/our-story/",
+    "edgar-rico": "https://www.nixtataqueria.com/about-team",
+    "fermin-nunez": "https://www.suerteatx.com/about/",
+    "reyna-vazquez": "https://www.veracruzallnatural.com/about",
+    "philip-krajeck": "https://www.fedguides.com/nashville-1-pros",
+    "ford-fry": "https://www.starchefs.com/profiles/ford-fry",
+    "arnold-myint": "https://www.bravotv.com/people/arnold-myint",
+    "daniel-humm": "https://www.elevenmadisonpark.com/team"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -18715,6 +20122,14 @@ THIS SOFTWARE.
       "source": "https://sanantonioreport.org/smoke-and-fire-event-to-offer-first-taste-of-new-pearl-concept-rosso/"
     },
     {
+      "date": "2026-11-03",
+      "chef_ids": [
+        "julia-sullivan"
+      ],
+      "headline": "Julia Sullivan plans to close Henrietta Red in Nashville in April 2027 when the lease ends.",
+      "source": "https://www.nashvillescene.com/food_drink/bites/henrietta-red-nashville-julia-sullivan-closes/article_0fbe75f9-a7d8-4496-960c-e5e3f8d1b949.html"
+    },
+    {
       "date": "2026-10-21",
       "chef_ids": [
         "emeril",
@@ -18816,6 +20231,22 @@ THIS SOFTWARE.
       "start_utc": "20270101T160000Z"
     },
     {
+      "id": "kg-bbq-270110",
+      "date": "2027-01-10",
+      "chef_ids": [
+        "kareem-el-ghayesh"
+      ],
+      "title": "Brisket 101 with Kareem El-Ghayesh",
+      "location": "Oddwood Brewing, Austin, TX · 9:30 am–12:30 pm CT · Sold out at review (Jan 1, 2027)",
+      "source": "https://www.kgbbq.com/store/event/brisket-101-jan-10/",
+      "timezone": "America/Chicago",
+      "destination": "Austin, TX",
+      "kind": "Cooking class",
+      "start_time": "09:30",
+      "access": "Sold out at review (Jan 1, 2027)",
+      "start_utc": "20270110T153000Z"
+    },
+    {
       "id": "cayman-bbq27",
       "date": "2027-01-14",
       "chef_ids": [
@@ -18830,6 +20261,22 @@ THIS SOFTWARE.
       "start_time": "19:00",
       "access": "",
       "start_utc": "20270115T000000Z"
+    },
+    {
+      "id": "kg-bbq-270117",
+      "date": "2027-01-17",
+      "chef_ids": [
+        "kareem-el-ghayesh"
+      ],
+      "title": "Lambassador cooking class with Kareem El-Ghayesh",
+      "location": "Oddwood Brewing, Austin, TX · 9:30 am–12:30 pm CT · Ticket required",
+      "source": "https://www.kgbbq.com/store/event/lambassador-class-jan-17/",
+      "timezone": "America/Chicago",
+      "destination": "Austin, TX",
+      "kind": "Cooking class",
+      "start_time": "09:30",
+      "access": "Ticket required",
+      "start_utc": "20270117T153000Z"
     },
     {
       "id": "united-bludorn27",
@@ -18932,6 +20379,22 @@ THIS SOFTWARE.
       "start_time": "20:00",
       "access": "21+ · The separate 7 pm cocktail hour sold out at review (Dec 30, 2026)",
       "start_utc": "20270124T010000Z"
+    },
+    {
+      "id": "kg-bbq-270124",
+      "date": "2027-01-24",
+      "chef_ids": [
+        "kareem-el-ghayesh"
+      ],
+      "title": "Brisket 101 with Kareem El-Ghayesh",
+      "location": "Oddwood Brewing, Austin, TX · 9:30 am–12:30 pm CT · Ticket required",
+      "source": "https://www.kgbbq.com/store/event/brisket-101-jan-24/",
+      "timezone": "America/Chicago",
+      "destination": "Austin, TX",
+      "kind": "Cooking class",
+      "start_time": "09:30",
+      "access": "Ticket required",
+      "start_utc": "20270124T153000Z"
     },
     {
       "id": "lyon-bocuse27",
@@ -19390,6 +20853,22 @@ THIS SOFTWARE.
       "start_utc": "20270307T203000Z"
     },
     {
+      "id": "kg-bbq-270314",
+      "date": "2027-03-14",
+      "chef_ids": [
+        "kareem-el-ghayesh"
+      ],
+      "title": "Brisket 101 with Kareem El-Ghayesh",
+      "location": "Oddwood Brewing, Austin, TX · 9:30 am–12:30 pm CT · Ticket required",
+      "source": "https://www.kgbbq.com/store/event/brisket-101-with-the-egyptian-cowboy-11/",
+      "timezone": "America/Chicago",
+      "destination": "Austin, TX",
+      "kind": "Cooking class",
+      "start_time": "09:30",
+      "access": "Ticket required",
+      "start_utc": "20270314T143000Z"
+    },
+    {
       "id": "cater-keynote27",
       "date": "2027-03-24",
       "chef_ids": [
@@ -19495,6 +20974,38 @@ THIS SOFTWARE.
       "access": ""
     },
     {
+      "id": "kg-bbq-270425",
+      "date": "2027-04-25",
+      "chef_ids": [
+        "kareem-el-ghayesh"
+      ],
+      "title": "Lambassador cooking class with Kareem El-Ghayesh",
+      "location": "Oddwood Brewing, Austin, TX · 9:30 am–12:30 pm CT · Ticket required",
+      "source": "https://www.kgbbq.com/store/event/lambassador-class-with-the-egyptian-cowboy/",
+      "timezone": "America/Chicago",
+      "destination": "Austin, TX",
+      "kind": "Cooking class",
+      "start_time": "09:30",
+      "access": "Ticket required",
+      "start_utc": "20270425T143000Z"
+    },
+    {
+      "id": "kg-bbq-270516",
+      "date": "2027-05-16",
+      "chef_ids": [
+        "kareem-el-ghayesh"
+      ],
+      "title": "Brisket 101 with Kareem El-Ghayesh",
+      "location": "Oddwood Brewing, Austin, TX · 9:30 am–12:30 pm CT · Ticket required",
+      "source": "https://www.kgbbq.com/store/event/brisket-101-with-the-egyptian-cowboy-12/",
+      "timezone": "America/Chicago",
+      "destination": "Austin, TX",
+      "kind": "Cooking class",
+      "start_time": "09:30",
+      "access": "Ticket required",
+      "start_utc": "20270516T143000Z"
+    },
+    {
       "id": "puglia27",
       "date": "2027-05-16",
       "chef_ids": [
@@ -19508,6 +21019,22 @@ THIS SOFTWARE.
       "kind": "Tour",
       "start_time": "",
       "access": "Fully booked at review (Dec 30, 2026)"
+    },
+    {
+      "id": "kg-bbq-270613",
+      "date": "2027-06-13",
+      "chef_ids": [
+        "kareem-el-ghayesh"
+      ],
+      "title": "Brisket 101 with Kareem El-Ghayesh",
+      "location": "Oddwood Brewing, Austin, TX · 9:30 am–12:30 pm CT · Ticket required",
+      "source": "https://www.kgbbq.com/store/event/brisket-101-with-the-egyptian-cowboy-13/",
+      "timezone": "America/Chicago",
+      "destination": "Austin, TX",
+      "kind": "Cooking class",
+      "start_time": "09:30",
+      "access": "Ticket required",
+      "start_utc": "20270613T143000Z"
     },
     {
       "id": "malibu27",
@@ -20908,7 +22435,11 @@ const guides = (() => {
     ['los-angeles',{city:'Los Angeles',state:'CA',
       also:['Venice, CA','Studio City, CA','Playa del Rey, CA','Pacific Palisades, CA','Canoga Park, CA','Malibu, CA'],
       first:['osteria-mozza','goatla','ramen-hood'],
-      intro:'Start at Grand Central Market, share plates in the Arts District or head west for dinner by the beach. Events include nearby Malibu.'}]
+      intro:'Start at Grand Central Market, share plates in the Arts District or head west for dinner by the beach. Events include nearby Malibu.'}],
+    ['austin',{city:'Austin',state:'TX',first:['franklin-bbq','suerte-austin','uchi-austin'],
+      intro:'Get in line for brisket on East 11th, share suadero tacos on East 6th or sit down for omakase on South Lamar.'}],
+    ['nashville',{city:'Nashville',state:'TN',first:['princes-south','chauhan','henrietta-red'],
+      intro:'Pick your heat at Prince’s, stop for Indian cooking in the Gulch or spend an evening at a Germantown oyster bar.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -20928,6 +22459,22 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      austin: `
+      <path d="M0 148v-32h27V89h24v21h12V72h30v28h18v22h94V82h24v27h16V50l7-9 6-21 6 21 7 9v62h12V79h26v36h29V57h28v44h24V82h18v34h12v32Z"/>
+      <path stroke="#efc887" stroke-width="3" d="M70 79v28m8-28v28m8-28v28m165-52v48m7-62v62m7-48v48m80-80v55m7-55v55m7-55v55"/>
+      <g fill="#203a31">
+        <path d="M89 134v-27h28V91h15V78h-4v-5h5q1-23 19-29v-9h4V24h3v11h4v9q18 6 19 29h5v5h-4v13h15v16h28v27Z"/>
+        <path d="M0 126h420v26h-14q-28-32-56 0h-12q-28-32-56 0h-12q-28-32-56 0h-12q-28-32-56 0h-12q-28-32-56 0H66q-28-32-56 0H0Z"/>
+        <path d="M288 51q7-2 12 3l4-4 3 4q6-6 13-5-8 4-9 10l-7 4-7-4q-2-5-9-8zm32-24q8 0 11 4 4-6 11-5-9 4-11 11-3-7-11-10z"/>
+      </g>
+      <path stroke="#f3cc8b" stroke-width="3" d="M139 81v10m9-10v10m10-10v10m10-10v10m9-10v10m-61 21h86M0 130h420"/> `,
+      nashville: `
+      <path d="M0 149v-29h28V81h22v15h20V71h22v52h20V88h34v21h41V68h23v33h28V84h15v-9h21v29h22V66h23v37h26V86h22v28h22V94h15v28h16v27Z"/>
+      <path fill="#203a31" d="M106 135V70h9V39l7 5 7 15h22l7-15 7-5v31h9v65zM0 151v-37l38-20 38 20v11h18v26z"/>
+      <path stroke="#203a31" stroke-width="3" d="M118 45V10m44 35V10"/>
+      <path stroke="#e4b675" stroke-width="3" d="M118 73v43m44-43v43m-35-49h26m-26 9h26m-26 9h26m-26 9h26M12 119v17m12-17v17m13-17v17m13-17v17m13-17v17"/>
+      <path fill="none" stroke="#203a31" stroke-width="5" d="M174 135l43-29h63l43 29 31-24h34l32 24M85 136h335m-224 1v15m105-15v15m103-15v15"/>
+      <path fill="none" stroke="#203a31" stroke-width="3" d="M217 107v28l31-28 32 28v-28l-32 28zm137 4v24l17-24 17 24v-24"/> `,
       'las-vegas': `
       <path d="M0 150v-34h36V85l33-11v55h66V82l22 7v30h19V64h45v31h12V78h31v37h19V99h28v33h75V89h33v36h11v25Z"/>
       <g stroke="#203a31" fill="none">

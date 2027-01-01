@@ -245,6 +245,7 @@ RESERVATION_HOSTS = {
     "SevenRooms": ("www.sevenrooms.com", r"/(?:explore/[a-z0-9-]+/reservations/create/search|reservations/[a-z0-9-]+)"),
     "Tock": ("www.exploretock.com", r"/[a-z0-9-]+"),
     "Toast": ("toast.app", r"/r/[a-z0-9-]+"),
+    "Toast Tables": ("tables.toasttab.com", r"/restaurants/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}/findTime"),
     "CAKE": ("book.w8li.st", r"/reservations/[a-z0-9-]+"),
     "Wisely": ("reservations.getwisely.com", r"/[a-z0-9-]+"),
     "SpotOn": ("reserve.spoton.com", r"/restaurant/[0-9]+"),

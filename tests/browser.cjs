@@ -31,12 +31,14 @@ async function checkGuides(page) {
       ['chicago','Chicago, IL'],['new-york','New York, NY','Brooklyn, NY'],
       ['las-vegas','Las Vegas, NV','Henderson, NV'],
       ['los-angeles','Los Angeles, CA','Venice, CA','Studio City, CA','Playa del Rey, CA',
-        'Pacific Palisades, CA','Canoga Park, CA','Malibu, CA']]){
+        'Pacific Palisades, CA','Canoga Park, CA','Malibu, CA'],
+      ['austin','Austin, TX'],['nashville','Nashville, TN']]){
     const places=new Set([place,...nearby]);
     await page.click('#guideLinks a[href="#guide/'+slug+'"]');
     await page.waitForSelector('#guideHub:not([hidden])');
     const venues=data.venues.filter(v=>places.has(locationOf(v)) && listed.some(a=>a.venue_id===v.id));
     assert.ok(venues.length>0);
+    assert.ok(await page.locator('#guideHub .skyline path').count()>3,slug+' skyline');
     assert.deepEqual(await tables(),venues.map(v=>v.id).sort());
     assert.equal(await page.locator('#guideHub .reserve-link').count(),venues.filter(v=>v.reservation).length);
     for(const v of venues){
@@ -77,6 +79,15 @@ async function checkGuides(page) {
   }
   await page.fill('#q','Tiffany');
   await page.click('#guideLinks a:first-child');
+  await page.selectOption('#guideCity','austin');
+  await page.waitForSelector('[data-table="franklin-bbq"]');
+  await page.selectOption('#guide-cuisine','Barbecue');
+  assert.deepEqual(await tables(),['franklin-bbq','kg-bbq']);
+  await page.selectOption('#guideCity','nashville');
+  await page.waitForSelector('[data-table="princes-south"]');
+  assert.equal(await page.inputValue('#guide-cuisine'),'');
+  await page.selectOption('#guide-cuisine','Thai');
+  assert.deepEqual(await tables(),['international-market']);
   await page.selectOption('#guideCity','new-york');
   await page.waitForSelector('[data-table="barbuto-brooklyn"]');
   await page.selectOption('#guide-experience','Brunch');
@@ -135,7 +146,7 @@ async function checkGuides(page) {
   await page.goto(url+'#guide/unknown');
   await page.waitForSelector('#directory:not([hidden])');
   assert.deepEqual(errors,[]);
-  console.log('All six city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
+  console.log('All eight city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
 }
 
 async function checkDining(page) {
@@ -254,6 +265,10 @@ async function checkMobile(page) {
   await page.setViewportSize({width:320,height:680});
   await page.goto(url);
   assert.ok(await page.isHidden('#showFilter'));
+  const guides = page.locator('#guideLinks a');
+  assert.equal(await guides.count(),8);
+  assert.ok(await guides.evaluateAll(links=>links.every(a=>
+    a.scrollWidth<=a.clientWidth && a.getBoundingClientRect().height>=44)));
   assert.ok((await page.locator('.chef-card .venue strong').first().boundingBox()).y<680);
   const button=page.locator('#mapFilters');
   for (const tag of ['Hell’s Kitchen winner','Top Chef Masters winner','MasterChef winner','Food Network']) {

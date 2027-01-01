@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.36 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.37 (development).
 
 ## Run locally
 
@@ -324,10 +324,18 @@ The 195 profiles include 104 lead portraits and 91 external photo links. With 98
 
 See the [restaurant sources, awards and image credits](research/2026-12-31-v035.md).
 
-## v0.36 development · 205 chefs
+## v0.36 · 205 chefs
 
 Find [Aaron Franklin](index.html#chef/aaron-franklin) in Austin with the Barbecue filter, or [Michael Solomonov](index.html#chef/michael-solomonov) in Philadelphia with Israeli. The [New York guide](index.html#guide/new-york) adds Bungalow, Sushi Nakazawa and Benoit. The [Chicago guide](index.html#guide/chicago) adds The Publican.
 
 All ten new profiles have credited portraits and mapped restaurants. The directory now has 197 mapped stops, 162 reservation links and 81 destinations. There are 114 lead portraits, 98 gallery images and 91 external photo links.
 
 See the [restaurant sources, map precision, awards and portrait credits](research/2027-01-01-v036.md).
+
+## v0.37 development · Austin and Nashville
+
+The [Austin guide](index.html#guide/austin) has 11 stops. Filter by **Barbecue** to compare Franklin Barbecue and KG BBQ. The Events tab links to Kareem El-Ghayesh’s brisket and lamb classes at Oddwood Brewing. In the [Nashville guide](index.html#guide/nashville), explore eight restaurants, including Prince’s Hot Chicken, International Market and Henrietta Red. Check Henrietta Red’s closing plans before making a spring trip.
+
+The directory has 225 chefs, 216 mapped dining stops, 178 booking links and eight city guides. The new profiles add 12 lead portraits, two gallery photos and eight external photo links. See [research and credits](research/2027-01-01-v037.md) for sources, photo terms and follow-up dates.
+
+For Toast Tables bookings, use the branch’s own time picker at `tables.toasttab.com`. Keep reservation URLs free of personal details, dates and tracking parameters.
