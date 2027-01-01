@@ -37,7 +37,8 @@ async function checkGuides(page) {
       ['miami','Miami, FL','Miami Beach, FL','Surfside, FL','Coral Gables, FL'],
       ['seattle','Seattle, WA','Bellevue, WA','SeaTac, WA'],['portland','Portland, OR'],
       ['boston','Boston, MA','Cambridge, MA','Somerville, MA'],
-      ['philadelphia','Philadelphia, PA','Bala Cynwyd, PA']]){
+      ['philadelphia','Philadelphia, PA','Bala Cynwyd, PA'],
+      ['washington-dc','Washington, DC'],['atlanta','Atlanta, GA','Decatur, GA','Norcross, GA']]){
     const places=new Set([place,...nearby]);
     await page.click('#guideLinks a[href="#guide/'+slug+'"]');
     await page.waitForSelector('#guideHub:not([hidden])');
@@ -85,6 +86,16 @@ async function checkGuides(page) {
   }
   await page.fill('#q','Tiffany');
   await page.click('#guideLinks a:first-child');
+  await page.selectOption('#guideCity','washington-dc');
+  await page.waitForSelector('[data-table="dogon"]');
+  assert.ok(!(await tables()).includes('inn-little-washington'));
+  await page.selectOption('#guide-cuisine','Indian');
+  assert.deepEqual(await tables(),['rasika-penn']);
+  await page.selectOption('#guideCity','atlanta');
+  await page.waitForSelector('[data-table="deer-and-dove"]');
+  await page.selectOption('#guide-cuisine','Thai');
+  assert.deepEqual(await tables(),['talat-market']);
+  assert.equal(await page.locator('[data-table="talat-market"] .guide-chefs a').count(),2);
   await page.selectOption('#guideCity','boston');
   await page.waitForSelector('[data-table="oleana"]');
   await page.selectOption('#guide-cuisine','Middle Eastern');
@@ -173,7 +184,7 @@ async function checkGuides(page) {
   await page.goto(url+'#guide/unknown');
   await page.waitForSelector('#directory:not([hidden])');
   assert.deepEqual(errors,[]);
-  console.log('All fourteen city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
+  console.log('All sixteen city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
 }
 
 async function checkDining(page) {
@@ -293,8 +304,8 @@ async function checkMobile(page) {
   await page.goto(url);
   assert.ok(await page.isHidden('#showFilter'));
   const guides = page.locator('#guideLinks a');
-  assert.equal(await guides.count(),14);
-  for (const width of [390,700,701,761,1320,320]) {
+  assert.equal(await guides.count(),16);
+  for (const width of [370,390,441,760,761,960,961,1320,320]) {
     await page.setViewportSize({width,height:680});
     assert.ok(await guides.evaluateAll(links=>links.every(a=>
       a.scrollWidth<=a.clientWidth && a.getBoundingClientRect().height>=44)), 'City guide links at '+width);

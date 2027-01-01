@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.40 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.41 (development).
 
 ## Run locally
 
@@ -22,6 +22,7 @@ npm install --prefix .cache/qa --no-save playwright@1.61.1
 .cache/qa/node_modules/.bin/playwright install chromium
 NODE_PATH=.cache/qa/node_modules node tests/browser.cjs
 NODE_PATH=.cache/qa/node_modules node tests/trips.cjs
+NODE_PATH=.cache/qa/node_modules node tests/nearby.cjs
 ```
 
 The test opens the generated file in a fresh browser. To check a served build against the same local dataset, append its URL, for example `http://localhost:8000/`. It checks page startup, filters, favorites, responsive layouts, every profile and the affiliation links. It blocks Wikimedia and Flickr images to test the initials fallback and substitutes a local response for the street map iframe to check each marker without repeated tile requests. Run the optional online check with `NODE_PATH=.cache/qa/node_modules node tests/portraits.cjs` to load each real photo and verify its profile credits and license links. The tests compare link targets with the directory data and do not verify restaurant operations.
@@ -354,10 +355,22 @@ In the [Portland guide](index.html#guide/portland), explore nine restaurants fro
 
 The directory has 275 chefs, 264 mapped restaurants, 220 direct booking links and 12 guides. The photo collection now includes 147 lead photos and 111 gallery images. See the [restaurant sources, awards and photo credits](research/2027-01-01-v039.md).
 
-## v0.40 development · Boston and Philadelphia
+## v0.40 · Boston and Philadelphia
 
 The [Boston guide](index.html#guide/boston) has 15 stops. Choose **Middle Eastern** to compare Oleana in Cambridge with Sarma in Somerville. The Events tab includes six winter classes with Ana Sortun and Andy Husbands. Check the class address before you go. The Smoke Shop hosts these classes at Assembly Row in Somerville, while the dining guide features the Seaport restaurant.
 
 Explore 13 stops in the [Philadelphia guide](index.html#guide/philadelphia), from Kalaya in Fishtown to Lark in Bala Cynwyd. Choose **Vegan** to see Vedge and both chef profiles. Saving the restaurant adds one stop to My Trips.
 
 The directory now includes 300 chefs, 285 mapped restaurants, 239 direct booking links and 14 guides. Eight new profile photos and 11 gallery images bring the collection to 277. See the [restaurant sources, appearances, awards and photo credits](research/2027-01-01-v040.md).
+
+## v0.41 development · Near Me, Washington, DC and Atlanta
+
+Choose **Near Me** in the directory, then select **Use my location** or pick one of 90 cities. Nearby restaurants appear closest first. Start with 10 miles or choose 1, 5, 25, 50 or 100 miles. Use the cuisine, price, booking and chef filters to narrow the list. Switch to the map to explore destinations or to chefs to see the closest matching branch first.
+
+- **Distance** is a straight-line estimate from the position supplied by your browser or a Census reference point for the selected city. Street and property pins are approximate. Use Directions to check the actual route.
+- **Privacy** is built into the search. Chef Hub requests one position only when you press the location button. It calculates distances locally and keeps them in memory. The app never adds your position to its URLs, saved trips or browser storage. Clear & close, Reset or reload to discard the distances. Browser location permission is managed separately in your browser settings.
+- **Testing** uses simulated coordinates in Chromium with a secure test origin. The [Near Me suite](tests/nearby.cjs) checks distance order, radius changes, maps, filters, mobile layouts, permission errors, late responses and reset behavior. The city picker works even if device location is unavailable. See [nearby.js](nearby.js) and [nearby.css](nearby.css).
+
+The [Washington, DC guide](index.html#guide/washington-dc) includes 16 restaurants in the District. The [Atlanta guide](index.html#guide/atlanta) includes 14 stops across Atlanta, Decatur and Norcross. The Events tab lists a March 2027 dinner at Some Luck with Talat Market’s chefs.
+
+The directory has 325 chefs, 307 mapped restaurants, 261 reservation links and 16 city guides. The collection includes 163 lead photos and 129 gallery photos. See the [restaurant sources, appearances, awards and photo credits](research/2027-01-01-v041.md).

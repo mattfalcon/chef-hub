@@ -425,11 +425,14 @@ def main():
     attach_guide_notes(venues, affiliations, read("guide_notes"), meta["as_of"])
     d = dict(as_of=meta["as_of"], chefs=chefs, venues=venues, affiliations=affiliations,
              portraits=portraits, additional_portraits=additional, photo_pages=pages,
-             destinations=points, news=news, events=events, past_events=past, dining_groups=DINING_GROUPS)
+             destinations=points,
+             city_centers={f"{r['city']}, {r['state']}": dict(latitude=float(r["latitude"]), longitude=float(r["longitude"]))
+                           for r in read("destinations")},
+             news=news, events=events, past_events=past, dining_groups=DINING_GROUPS)
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css",
-                 "trips.js", "trips.css", "dining.js", "dining.css", "guides.js", "guides.css"):
+                 "trips.js", "trips.css", "dining.js", "dining.css", "nearby.js", "nearby.css", "guides.js", "guides.css"):
         marker = f"__{name}__"
         require(template.count(marker) == 1, f"Expected one {marker}")
         template = template.replace(marker, (ROOT / name).read_text(encoding="utf-8"))

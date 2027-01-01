@@ -1,0 +1,44 @@
+#nearToggle,#nearPanel :is(button,select){
+ border:1px solid #c9d1c3;border-radius:9px;min-height:44px;background:#fffdf9;
+ padding:8px 13px;color:var(--green);font-family:inherit;font-weight:600;font-size:14px;cursor:pointer
+}
+#nearToggle{display:flex;align-items:center;gap:6px;font-weight:650;white-space:nowrap}
+#nearToggle:is(:hover,[aria-expanded=true]),#nearPanel #nearLocate{background:var(--green);color:white}
+#nearPanel:not([hidden]){display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+ margin:6px 0 16px;padding:16px 18px;background:#ecf0e6;border-radius:14px;scroll-margin:64px}
+#nearPanel p{flex:1 0 100%;font-size:13px;line-height:1.45;color:#485941;margin:0}
+#nearPanel:has(#nearMessage:not(:empty)) p:first-child{display:none}
+#nearPanel #nearMessage{font-weight:650;color:var(--green)}
+#nearMessage:empty{display:none}
+#nearPanel label{display:flex;align-items:center;gap:8px;font-size:14px}
+#nearPanel #nearClose{margin-left:auto;border:none;background:none;text-decoration:underline}
+.venue-title{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.venue-title h3{min-width:0;overflow-wrap:anywhere;text-wrap:balance}
+@supports(grid-template-rows:subgrid){
+ @media(min-width:761px){
+  #cards .venue-card{display:grid;grid-row:span 4;grid-template-rows:subgrid}
+ }
+}
+.near-distance{display:inline-block;white-space:nowrap;align-self:flex-start;font-size:13px;font-weight:700;color:#285138;
+ background:#e5eddf;padding:3px 8px;border-radius:6px;margin:4px 0}
+.trip-map :is(#nearPanel,#nearToggle){display:none!important}
+@media(max-width:980px){
+ .results{flex-wrap:wrap}
+ #nearPanel:not([hidden]){gap:6px;padding:12px}
+ #nearPanel select{font-size:16px;min-width:0;max-width:100%;flex:1}
+ #nearPanel label{flex:1}
+}
+@media(max-width:760px){
+ #directory #quickTools{gap:0}
+ #directory #quickTools button{padding:0 6px}
+ #directory #quickTools #nearToggle{gap:3px;background:#e5eddf}
+ #directory #quickTools #nearToggle[aria-expanded=true]{background:var(--green);color:white}
+ #nearPanel #nearLocate,#nearPanel #nearCity{flex-basis:100%}
+ #nearPanel label{flex:1 0 146px}
+ #nearPanel #nearClose{padding-inline:4px}
+ #nearPanel p{font-size:12px}
+}
+@media(max-width:370px){
+ #directory #quickTools button{padding:0 4px}
+ #nearToggle svg{display:none}
+}

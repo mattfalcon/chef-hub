@@ -1445,6 +1445,86 @@
       "title": "Andrew Zimmern and Potash twins, Adeev and Ezra - 34097876723 (cropped).jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "vikram-sunderam": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Indian_Prime_Minister_Modi_Greets_Chef_Sunderam_of_Rasika_who_Prepared_the_Luncheon.jpg/500px-Indian_Prime_Minister_Modi_Greets_Chef_Sunderam_of_Rasika_who_Prepared_the_Luncheon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_Prime_Minister_Modi_Greets_Chef_Sunderam_of_Rasika_who_Prepared_the_Luncheon.jpg",
+      "credit": "U.S. Department of State",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Indian Prime Minister Modi Greets Chef Sunderam of Rasika who Prepared the Luncheon.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "kwame-onwuachi": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kwame_Onwuachi_at_the_2026_New_York_Film_Festival-027.jpg/500px-Kwame_Onwuachi_at_the_2026_New_York_Film_Festival-027.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kwame_Onwuachi_at_the_2026_New_York_Film_Festival-027.jpg",
+      "credit": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Kwame Onwuachi at the 2026 New York Film Festival-027.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "erik-bruner-yang": {
+      "url": "https://live.staticflickr.com/714/22198073225_670dbedf1f_z.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/22198073225/",
+      "credit": "DC Central Kitchen",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Erik Bruner-Yang Competes in 2013",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "kevin-rathbun": {
+      "url": "https://live.staticflickr.com/8004/7627649238_1fe0f64d62_z.jpg",
+      "source": "https://www.flickr.com/photos/75921150@N00/7627649238/",
+      "credit": "AVID Vines",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Kevin Rathbun",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "linton-hopkins": {
+      "url": "https://live.staticflickr.com/8323/29210294024_64d40bf52c_z.jpg",
+      "source": "https://www.flickr.com/photos/142938205@N05/29210294024/",
+      "credit": "Delta News Hub",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Delta ATL Sky Club, Concourse B Grand Opening",
+      "changes": "Chef Linton Hopkins. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "duane-nutter": {
+      "url": "https://live.staticflickr.com/3250/2693357886_a6999b2eff_z.jpg",
+      "source": "https://www.flickr.com/photos/25257922@N07/2693357886/",
+      "credit": "Fred Sauceman / Southern Foodways Alliance",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chefs Duane Nutter and Todd Richards at the Seelbach",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "alton-brown": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Alton_Brown_Hopelink_4_%28cropped%29.JPG/500px-Alton_Brown_Hopelink_4_%28cropped%29.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Alton_Brown_Hopelink_4_(cropped).JPG",
+      "credit": "Brianhe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Alton Brown Hopelink 4 (cropped).JPG",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "ina-garten": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/MFF24_Ina_Garten_Grabowsky_TTL_3492_%2854135420705%29_%28cropped%29.jpg/500px-MFF24_Ina_Garten_Grabowsky_TTL_3492_%2854135420705%29_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MFF24_Ina_Garten_Grabowsky_TTL_3492_(54135420705)_(cropped).jpg",
+      "credit": "Neil Grabowsky / Montclair Film",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "MFF24 Ina Garten Grabowsky TTL 3492 (54135420705) (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -1716,6 +1796,26 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Carla Hall on Stage with Andrew Zimmern and Jose Andres on Stage in 2013",
         "changes": "Carla Hall with Andrew Zimmern and José Andrés. Full image as published on Flickr.",
+        "full_frame": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/CarlaHall-byPhilipRomano.jpg/500px-CarlaHall-byPhilipRomano.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CarlaHall-byPhilipRomano.jpg",
+        "credit": "PhilipRomano",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "CarlaHall-byPhilipRomano.jpg",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/54133964357_8ff02a0155_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54133964357/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "2183599215",
+        "changes": "Carla Hall with Ris Lacoste and Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
         "full_frame": true
       }
     ],
@@ -2606,6 +2706,16 @@
         "title": "2304849993",
         "changes": "Spike Mendelsohn, left, with Karen Akunowicz and Tommy McFly at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
         "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/54135269070_edfcce7230_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54135269070/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "2183595675",
+        "changes": "Spike Mendelsohn with Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "jamie-bissonnette": [
@@ -2699,6 +2809,54 @@
         "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
         "title": "Giada De Laurentiis at The Cosmopolitan Grand Opening and New Year's Eve Celebration",
         "changes": "Giada De Laurentiis in Las Vegas in 2010. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "erik-bruner-yang": [
+      {
+        "url": "https://live.staticflickr.com/569/21171658993_0e025f116c_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/21171658993/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Erik Bruner-Yang Competes in 2013",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "kwame-onwuachi": [
+      {
+        "url": "https://live.staticflickr.com/65535/54135096123_9ab871a286_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54135096123/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "2183595700",
+        "changes": "Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "sara": [
+      {
+        "url": "https://live.staticflickr.com/65535/54135147994_4ca65567ca_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54135147994/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "2183600949",
+        "changes": "Sara Bradley with Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "tom-colicchio": [
+      {
+        "url": "https://live.staticflickr.com/65535/53362401635_b49d97b62f_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/53362401635/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "1785017197",
+        "changes": "Tom Colicchio at Capital Food Fight in 2023. Full image as published on Flickr.",
         "full_frame": true
       }
     ]
@@ -2848,6 +3006,23 @@
     "rich-landau": "https://www.vedgerestaurant.com/chefs",
     "kate-jacoby": "https://www.vedgerestaurant.com/chefs",
     "jesse-ito": "https://www.starchefs.com/profiles/jesse-ito",
-    "nicholas-bazik": "https://www.starchefs.com/on-the-ground/nicholas-bazik"
+    "nicholas-bazik": "https://www.starchefs.com/on-the-ground/nicholas-bazik",
+    "aaron-silverman": "https://dc.eater.com/2014/10/6/6882537/aaron-silverman-roses-luxury-one-year",
+    "jeremiah-langhorne": "https://www.finedininglovers.com/experts/jeremiah-langhorne",
+    "amy-brandwein": "https://www.centrolinadc.com/team",
+    "fabio-trabocchi": "https://www.fioladc.com/the-team",
+    "peter-chang": "https://changchangdc.com/our-team",
+    "matt-baker": "https://www.gravitasdc.com/the-team",
+    "ryan-ratino": "https://www.brescadc.com/team-member/ryan-ratino/",
+    "rob-rubba": "https://www.stadiumchefseries.com/rob-rubba",
+    "anne-quatrano": "https://www.starprovisions.com/bacchanalia/",
+    "clifford-harrison": "https://www.starprovisions.com/bacchanalia/",
+    "pano-karatassos": "https://kymaatlanta.com/about/",
+    "steven-satterfield": "https://www.millerunion.com/about",
+    "terry-koval": "https://www.deerdove.com/team-dd",
+    "ron-hsu": "https://www.lazybettyatl.com/about-us",
+    "deborah-vantrece": "https://www.chefdeborahvantrece.com/about",
+    "parnass-savang": "https://www.starchefs.com/profiles/parnass-savang",
+    "rod-lassiter": "https://www.jamesbeard.org/events/taste-america-atlanta"
   }
 }

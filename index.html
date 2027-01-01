@@ -8,7 +8,8 @@ header{background:radial-gradient(ellipse at 84% 10%,#47634e 0,transparent 55%),
 body.on-profile header{padding-bottom:20px}
 body.on-profile nav{padding-bottom:0;border:0}
 body.on-profile .hero{display:none}
-#cards .card:not(.chef-card),.chef-card .identity{container-type:inline-size}
+.venue-card .venues,.chef-card .identity{container-type:inline-size}
+.venue-card .venues{align-content:start}
 .cardtop>div:nth-child(2){min-width:min-content}
 .cardtop h3,.profile-name{overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
 .cardtop h3 span,.profile-name span{white-space:nowrap}
@@ -457,6 +458,23 @@ body:has(.post-preview[open]){overflow:hidden}
  #cards .chips{gap:4px}
  #cards .chips .chip{padding-inline:4px}
 }
+/* Share the top line with the date so the first result stays in reach. */
+@media(max-width:760px){
+ .news-row{position:relative;display:block}
+ .news-row .stamp{display:none}
+ #headlines .current b{display:flex;align-items:center;min-height:40px;padding-right:194px}
+ #newsTools{position:absolute;right:10px;top:6px}
+}
+@media(max-width:410px){
+ #newsTools #position{display:none}
+ #headlines .current b{padding-right:144px;font-size:10px;letter-spacing:0}
+}
+@media(max-width:760px) and (max-height:730px){
+ #newsTools{top:3px}
+ #headlines{line-height:1.25}
+ #cards .chef-card{padding-top:10px;gap:4px}
+ #cards .chef-card .venues{padding-top:6px}
+}
 
 nav .eyebrow{margin-left:auto}
 .trip-nav,#tripCount,.trip-add,.trip-actions,.trip-top,#tripMapBar{display:flex;align-items:center}
@@ -562,7 +580,7 @@ nav .eyebrow{margin-left:auto}
 }
 
 /* City illustrations use the same palette on the directory and the city page. */
-#guideLinks{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin:20px 0}
+#guideLinks{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin:20px 0}
 .on-map #guideLinks,.on-guide .hero{display:none}
 #guideLinks a,.guide-banner{
   display:flex;justify-content:space-between;align-items:center;overflow:hidden;
@@ -674,7 +692,7 @@ nav .eyebrow{margin-left:auto}
 .guide-actions .source{font-size:14px}
 @media(min-width:761px){
  #guideLinks a{min-height:80px;flex-direction:column;text-align:center;justify-content:flex-end;gap:4px;padding:10px 2px 5px}
- #guideLinks .skyline{width:min(120px,10.8vw);margin:0}
+ #guideLinks .skyline{width:min(120px,9.3vw);margin:0}
  #guideLinks small,#guideLinks b{display:none}
 }
 @media(max-width:1000px){
@@ -713,16 +731,20 @@ nav .eyebrow{margin-left:auto}
  .guide-grid{grid-template-columns:minmax(0,1fr)}
  .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
 }
-@media(min-width:701px) and (max-width:960px){
- #guideLinks{grid-template-columns:repeat(6,minmax(0,1fr)) 1.28fr;gap:6px}
- #guideLinks a{font-size:16px}
+#guideLinks a[href="#guide/washington-dc"],#guideHub[data-city-guide="washington-dc"] .guide-banner{
+ background:linear-gradient(110deg,#f5e8e6,#c2d7df)
 }
-@media(max-width:700px){
- #guideLinks{grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin:5px 0 8px}
- #guideLinks a{grid-column:span 4;font-size:clamp(13px,3.65vw,18px);letter-spacing:-.25px}
- #guideLinks a:nth-last-child(-n+4){grid-column:span 5}
- #guideLinks a:nth-last-child(2){grid-column:span 4}
- #guideLinks a:last-child{grid-column:span 6}
+#guideLinks a[href="#guide/atlanta"],#guideHub[data-city-guide="atlanta"] .guide-banner{
+ background:linear-gradient(110deg,#f8ebda,#ecc19f)
+}
+@media(max-width:960px){
+ #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:6px 0}
+ #guideLinks a{justify-content:center;min-height:44px;text-align:center;padding:1px;letter-spacing:-.25px;font-size:clamp(12px,3.65vw,18px)}
+ #guideLinks .skyline{display:none}
+}
+@media(max-width:370px){
+ #guideLinks{gap:3px;grid-template-columns:1fr 1.14fr 1.08fr 1fr}
+ #guideLinks a{letter-spacing:-.45px}
 }
 @media(max-width:480px){
  .guide-banner{padding:16px 15px 12px}
@@ -754,6 +776,51 @@ nav .eyebrow{margin-left:auto}
  .hero h1 br{display:none}
 }
 
+#nearToggle,#nearPanel :is(button,select){
+ border:1px solid #c9d1c3;border-radius:9px;min-height:44px;background:#fffdf9;
+ padding:8px 13px;color:var(--green);font-family:inherit;font-weight:600;font-size:14px;cursor:pointer
+}
+#nearToggle{display:flex;align-items:center;gap:6px;font-weight:650;white-space:nowrap}
+#nearToggle:is(:hover,[aria-expanded=true]),#nearPanel #nearLocate{background:var(--green);color:white}
+#nearPanel:not([hidden]){display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+ margin:6px 0 16px;padding:16px 18px;background:#ecf0e6;border-radius:14px;scroll-margin:64px}
+#nearPanel p{flex:1 0 100%;font-size:13px;line-height:1.45;color:#485941;margin:0}
+#nearPanel:has(#nearMessage:not(:empty)) p:first-child{display:none}
+#nearPanel #nearMessage{font-weight:650;color:var(--green)}
+#nearMessage:empty{display:none}
+#nearPanel label{display:flex;align-items:center;gap:8px;font-size:14px}
+#nearPanel #nearClose{margin-left:auto;border:none;background:none;text-decoration:underline}
+.venue-title{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.venue-title h3{min-width:0;overflow-wrap:anywhere;text-wrap:balance}
+@supports(grid-template-rows:subgrid){
+ @media(min-width:761px){
+  #cards .venue-card{display:grid;grid-row:span 4;grid-template-rows:subgrid}
+ }
+}
+.near-distance{display:inline-block;white-space:nowrap;align-self:flex-start;font-size:13px;font-weight:700;color:#285138;
+ background:#e5eddf;padding:3px 8px;border-radius:6px;margin:4px 0}
+.trip-map :is(#nearPanel,#nearToggle){display:none!important}
+@media(max-width:980px){
+ .results{flex-wrap:wrap}
+ #nearPanel:not([hidden]){gap:6px;padding:12px}
+ #nearPanel select{font-size:16px;min-width:0;max-width:100%;flex:1}
+ #nearPanel label{flex:1}
+}
+@media(max-width:760px){
+ #directory #quickTools{gap:0}
+ #directory #quickTools button{padding:0 6px}
+ #directory #quickTools #nearToggle{gap:3px;background:#e5eddf}
+ #directory #quickTools #nearToggle[aria-expanded=true]{background:var(--green);color:white}
+ #nearPanel #nearLocate,#nearPanel #nearCity{flex-basis:100%}
+ #nearPanel label{flex:1 0 146px}
+ #nearPanel #nearClose{padding-inline:4px}
+ #nearPanel p{font-size:12px}
+}
+@media(max-width:370px){
+ #directory #quickTools button{padding:0 4px}
+ #nearToggle svg{display:none}
+}
+
 .dining-actions{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;flex-basis:100%}
 .reserve-link{display:inline-flex;align-items:center;justify-content:center;min-height:35px;padding:6px 13px;border-radius:22px;background:var(--green);color:#fffdf8;font-size:13px;font-weight:600;text-decoration:none}
 .reserve-link:hover{background:#385d46}
@@ -768,7 +835,7 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.40</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.41</span></div><div class="eyebrow">Independent culinary directory</div>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef. <br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -783,10 +850,24 @@ nav .eyebrow{margin-left:auto}
 <select id="price" aria-label="Filter by estimated price" aria-describedby="priceGuide"><option value="">All prices</option></select>
 <select id="experience" aria-label="Filter by dining experience"><option value="">All experiences</option></select>
 <select id="status" aria-label="Filter by affiliation status"><option value="all">All statuses</option><option value="listed">Listed affiliations</option><option value="review">Planned or under review</option><option value="former">Former affiliations</option></select><select id="sort" aria-label="Sort chefs"><option value="featured">Featured</option><option value="alpha">A–Z</option><option value="venues">Most matching venues</option></select><button class="clear" id="clear" type="button">Reset filters</button></div><p id="priceGuide" hidden>Estimated food cost per person · Budget up to $15 · Moderate $16–30 · Upscale $31–50 · Splurge over $50. Prices vary by menu.</p>
-<div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div class="result-name"><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><div id="quickTools">
+<div class="tabs" id="tabs" aria-label="Filter by chef category"></div><div class="results"><div class="result-name"><h2 id="heading">Explore the chefs</h2><span id="count" aria-live="polite"></span></div><button id="nearToggle" aria-expanded="false" aria-controls="nearPanel">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 0v4m0 16v4M0 12h4m16 0h4"/>
+  </svg>Near Me</button><div id="quickTools">
   <button id="quickSaved" aria-pressed="false"><span aria-hidden="true">♡</span> Saved</button>
 </div>
 <div class="switch" role="group" aria-label="Explore Chef Hub"><button id="chefView" aria-pressed="true">Chefs</button> <button id="venueView" aria-pressed="false">Venues</button> <button id="mapView" aria-pressed="false">Map</button> <button id="eventsView">Events</button></div></div>
+<section id="nearPanel" aria-label="Restaurants near me" hidden>
+  <p>Find nearby restaurants. Chef Hub uses your location once to calculate distances in this tab. You can also choose a city.</p>
+  <button id="nearLocate">Use my location</button>
+  <select id="nearCity" aria-label="Distance from city center"><option value="">Or choose a city…</option></select>
+  <label>Within <select id="nearRadius" aria-label="Search radius">
+    <option value="1">1 mile</option><option value="5">5 miles</option><option value="10" selected>10 miles</option>
+    <option value="25">25 miles</option><option value="50">50 miles</option><option value="100">100 miles</option>
+  </select></label>
+  <button id="nearClose">Clear &amp; close</button>
+  <p id="nearMessage" role="status"></p>
+</section>
 <div id="activeChoices" aria-label="Active filters"></div>
 <section id="diningGroups" hidden aria-label="Chefs without a listed restaurant">
   <div role="group" aria-label="Dining category"></div>
@@ -5993,6 +6074,373 @@ THIS SOFTWARE.
         "action": "View festival details",
         "action_url": "https://sobewff.org/events/american/"
       }
+    },
+    {
+      "id": "aaron-silverman",
+      "name": "Aaron Silverman",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Rose’s Luxury founder",
+      "source": "https://thebestchefawards.com/chefs/aaron-silverman/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2016,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://www.jamesbeard.org/stories/the-2016-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-langhorne",
+      "name": "Jeremiah Langhorne",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Mid-Atlantic cooking at The Dabney",
+      "source": "https://thedabney.com/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2018,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://archive.jamesbeard.org/chef/jeremiah-langhorne"
+        }
+      ]
+    },
+    {
+      "id": "amy-brandwein",
+      "name": "Amy Brandwein",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Chef and owner of Centrolina",
+      "source": "https://www.centrolinadc.com/team",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "fabio-trabocchi",
+      "name": "Fabio Trabocchi",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Fiola founder",
+      "source": "https://www.fioladc.com/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2006,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://archive.jamesbeard.org/awards/search?categories%5BRestaurant+%26+Chef%5D=1&ranks%5BWinner%5D=1&year=2006"
+        }
+      ]
+    },
+    {
+      "id": "vikram-sunderam",
+      "name": "Vikram Sunderam",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Rasika group executive chef",
+      "source": "https://www.rasikarestaurant.com/penn-quarter-team",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2014,
+          "award": "James Beard · Best Chef, Mid-Atlantic",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-7"
+        }
+      ]
+    },
+    {
+      "id": "kwame-onwuachi",
+      "name": "Kwame Onwuachi",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef S13 · Dōgon",
+      "source": "https://www.bravotv.com/people/kwame-onwuachi",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2019,
+          "award": "James Beard · Rising Star Chef of the Year",
+          "source": "https://www.jamesbeard.org/stories/the-2019-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "peter-chang",
+      "name": "Peter Chang",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Sichuan cooking at Chang Chang",
+      "source": "https://changchangdc.com/our-team",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "matt-baker",
+      "name": "Matt Baker",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Gravitas chef and owner",
+      "source": "https://www.gravitasdc.com/the-team",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "ryan-ratino",
+      "name": "Ryan Ratino",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Bresca chef and owner",
+      "source": "https://www.brescadc.com/team-member/ryan-ratino/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "rob-rubba",
+      "name": "Rob Rubba",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Plant-forward cooking at Oyster Oyster",
+      "source": "https://www.oysteroysterdc.com/about/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2023,
+          "award": "James Beard · Outstanding Chef",
+          "source": "https://archive.jamesbeard.org/blog/the-2023-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "erik-bruner-yang",
+      "name": "Erik Bruner-Yang",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Maketto founder",
+      "source": "https://entertainment.dc.gov/release/lotm-july-2025",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "anne-quatrano",
+      "name": "Anne Quatrano",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Bacchanalia chef and co-owner",
+      "source": "https://www.starprovisions.com/bacchanalia/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2003,
+          "award": "James Beard · Best Chef, Southeast",
+          "source": "https://archive.jamesbeard.org/awards/search?categories%5BRestaurant+%26+Chef%5D=1&ranks%5BWinner%5D=1&year=2003"
+        }
+      ]
+    },
+    {
+      "id": "clifford-harrison",
+      "name": "Clifford Harrison",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Bacchanalia chef and co-owner",
+      "source": "https://www.starprovisions.com/bacchanalia/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "pano-karatassos",
+      "name": "Pano Karatassos",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Greek seafood at Kyma",
+      "source": "https://kymaatlanta.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kevin-rathbun",
+      "name": "Kevin Rathbun",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Kevin Rathbun Steak chef and owner",
+      "source": "https://www.kevinrathbunsteak.com/about-us/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "steven-satterfield",
+      "name": "Steven Satterfield",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seasonal Southern cooking at Miller Union",
+      "source": "https://www.millerunion.com/about",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2017,
+          "award": "James Beard · Best Chef, Southeast",
+          "source": "https://archive.jamesbeard.org/chef/steven-satterfield"
+        }
+      ]
+    },
+    {
+      "id": "linton-hopkins",
+      "name": "Linton Hopkins",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Hopkins and Company co-founder",
+      "source": "https://hopkins-co.com/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2012,
+          "award": "James Beard · Best Chef, Southeast (tie)",
+          "source": "https://archive.jamesbeard.org/blog/tie-best-chef-southeast-hugh-acheson-and-linton-hopkins"
+        }
+      ]
+    },
+    {
+      "id": "terry-koval",
+      "name": "Terry Koval",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "The Deer and the Dove chef and owner",
+      "source": "https://www.deerdove.com/team-dd",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2023,
+          "award": "James Beard · Best Chef, Southeast",
+          "source": "https://archive.jamesbeard.org/blog/the-2023-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "ron-hsu",
+      "name": "Ron Hsu",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Lazy Betty executive chef",
+      "source": "https://www.lazybettyatl.com/about-us",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "duane-nutter",
+      "name": "Duane Nutter",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Southern National chef and co-owner",
+      "source": "https://www.southernational.com/chef-duane-nutter-1",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "deborah-vantrece",
+      "name": "Deborah VanTrece",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Twisted Soul Cookhouse & Pours founder",
+      "source": "https://www.chefdeborahvantrece.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "parnass-savang",
+      "name": "Parnass Savang",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Thai cooking at Talat Market",
+      "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "rod-lassiter",
+      "name": "Rod Lassiter",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Talat Market chef and co-owner",
+      "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "alton-brown",
+      "name": "Alton Brown",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Good Eats host",
+      "source": "https://altonbrown.com/about/",
+      "note": "Touring with An Evening of Alton Brown in March 2027. Check the tour schedule for tickets.",
+      "featured": false,
+      "food_network": {
+        "show": "Good Eats",
+        "source": "https://www.foodnetwork.com/profiles/talent/alton-brown/bio"
+      },
+      "review": {
+        "source": "https://altonbrownlive.com/",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "events",
+        "action": "View tour dates",
+        "action_url": "https://altonbrownlive.com/"
+      }
+    },
+    {
+      "id": "ina-garten",
+      "name": "Ina Garten",
+      "tags": [
+        "Food Network"
+      ],
+      "distinction": "Barefoot Contessa host",
+      "source": "https://barefootcontessa.com/events",
+      "note": "On stage for the Simply Ina book tour in April 2027. Check the schedule for cities and tickets.",
+      "featured": false,
+      "food_network": {
+        "show": "Barefoot Contessa",
+        "source": "https://www.foodnetwork.com/profiles/talent/ina-garten"
+      },
+      "review": {
+        "source": "https://barefootcontessa.com/events",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "events",
+        "action": "View tour dates",
+        "action_url": "https://barefootcontessa.com/events"
+      }
     }
   ],
   "venues": [
@@ -6724,6 +7172,11 @@ THIS SOFTWARE.
           "Small plates",
           "Cocktails"
         ]
+      },
+      "guide_note": {
+        "note": "Chefs bring dishes to your table, and a rolling bar cart brings the cocktails.",
+        "source": "https://gunshowatl.com/atlanta-glenwood-park-gunshow-about",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -7480,6 +7933,11 @@ THIS SOFTWARE.
           "Brunch",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Try Eric Adjepong’s contemporary Ghanaian cooking on 14th Street.",
+        "source": "https://www.elminarestaurant.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -10716,6 +11174,11 @@ THIS SOFTWARE.
           "Fine dining",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Check the handmade pasta selection, including Scott Conant’s gnocchi with tomato sauce.",
+        "source": "https://www.theamericanoatlanta.com/menus",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -11105,6 +11568,11 @@ THIS SOFTWARE.
         "experiences": [
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "Pick a sauce for a crispy Southern fried chicken sandwich on Capitol Hill.",
+        "source": "https://www.bumblebirdsdc.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -11735,6 +12203,11 @@ THIS SOFTWARE.
           "Brunch",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Find Michael Mina’s steakhouse inside the Four Seasons in Georgetown.",
+        "source": "https://www.bourbonsteak.com/location/washington-dc/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -12145,6 +12618,11 @@ THIS SOFTWARE.
           "Breakfast",
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "Look for a breakfast biscuit or wrap at this stop in Norcross. Confirm breakfast hours before you go.",
+        "source": "https://thelocalpeach.com/collections/hot-breakfast",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -13017,6 +13495,11 @@ THIS SOFTWARE.
           "Polished casual",
           "Small plates"
         ]
+      },
+      "guide_note": {
+        "note": "Reserve lunch or dinner on 7th Street. Check the restaurant calendar for Sangría Hour.",
+        "source": "https://www.jaleo.com/location/washington-dc/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -13655,6 +14138,11 @@ THIS SOFTWARE.
         "experiences": [
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "Pair your burger with a hand-spun toasted marshmallow shake at the Georgetown counter.",
+        "source": "https://goodstuffeatery.com/locations/georgetown",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -17864,6 +18352,921 @@ THIS SOFTWARE.
       "guide_note": {
         "note": "Choose the kitchen counter to watch dinner come together or look for the later seating in the wine cellar.",
         "source": "https://provenancephl.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "roses-luxury",
+      "name": "Rose’s Luxury",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.rosesluxury.com/",
+      "location": {
+        "address": "717 8th St SE, Washington, DC 20003",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/rose-s-luxury",
+        "latitude": 38.8806478,
+        "longitude": -76.9950588,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/rose-s-luxury",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/washington-dc/venues/roses-luxury",
+        "source": "https://www.rosesluxury.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/rose-s-luxury",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Prix fixe"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the pork and lychee salad on the family-style menu.",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/rose-s-luxury",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "the-dabney",
+      "name": "The Dabney",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://thedabney.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "122 Blagden Alley NW, Washington, DC 20001",
+        "source": "https://guide.michelin.com/en/district-of-columbia/washington-dc/restaurant/the-dabney",
+        "latitude": 38.9062921,
+        "longitude": -77.0245936,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/district-of-columbia/washington-dc/restaurant/the-dabney",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/washington-dc/venues/the-dabney",
+        "source": "https://thedabney.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/en/district-of-columbia/washington-dc/restaurant/the-dabney",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "In Blagden Alley, watch the kitchen cook Mid-Atlantic ingredients over a wood fire.",
+        "source": "https://guide.michelin.com/en/district-of-columbia/washington-dc/restaurant/the-dabney",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "centrolina",
+      "name": "Centrolina",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.centrolinadc.com/",
+      "location": {
+        "address": "974 Palmer Alley NW, Washington, DC 20001",
+        "source": "https://www.opentable.com/restaurant/profile/169819",
+        "latitude": 38.9002695,
+        "longitude": -77.0255203,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/169819",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/169819",
+        "source": "https://www.centrolinadc.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/restaurant/profile/169819",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Find Amy Brandwein’s Italian restaurant on Palmer Alley in CityCenterDC.",
+        "source": "https://www.opentable.com/restaurant/profile/169819",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "fiola-dc",
+      "name": "Fiola",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.fioladc.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "601 Pennsylvania Ave NW, Washington, DC 20004",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/fiola",
+        "latitude": 38.89283,
+        "longitude": -77.01991,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/fiola",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/washington-dc/venues/fiola-dc",
+        "source": "https://www.fioladc.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/fiola",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Use the entrance at 678 Indiana Avenue. Check the shorter menu alongside the nine-course option.",
+        "source": "https://www.fioladc.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "rasika-penn",
+      "name": "Rasika · Penn Quarter",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.rasikarestaurant.com/",
+      "location": {
+        "address": "633 D St NW, Washington, DC 20004",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/rasika",
+        "latitude": 38.894913,
+        "longitude": -77.02162,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/rasika",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/washington-dc/venues/rasika",
+        "source": "https://www.rasikarestaurant.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/rasika",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Indian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose Penn Quarter when booking for D Street. The West End dining room has a separate calendar.",
+        "source": "https://www.rasikarestaurant.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "dogon",
+      "name": "Dōgon",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.dogondc.com/",
+      "location": {
+        "address": "1330 Maryland Ave SW, Washington, DC 20024",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/dogon",
+        "latitude": 38.8837174,
+        "longitude": -77.0301089,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/dogon",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/washington-dc/venues/dogon-by-kwame-onwuachi",
+        "source": "https://www.dogondc.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/dogon",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "African",
+          "Caribbean"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Try Kwame Onwuachi’s Afro-Caribbean cooking at the Salamander near the Southwest waterfront.",
+        "source": "https://www.dogondc.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "chang-chang",
+      "name": "Chang Chang",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://changchangdc.com/",
+      "location": {
+        "address": "1200 19th St NW, Washington, DC 20036",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/chang-chang",
+        "latitude": 38.9061,
+        "longitude": -77.04344,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/chang-chang",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/changchang",
+        "source": "https://changchangdc.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/chang-chang",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Chinese"
+        ],
+        "experiences": [
+          "Brunch",
+          "Happy hour"
+        ]
+      },
+      "guide_note": {
+        "note": "Check the weekend dim sum menu before heading to the restaurant south of Dupont Circle.",
+        "source": "https://changchangdc.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "gravitas",
+      "name": "Gravitas",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.gravitasdc.com/home",
+      "location": {
+        "address": "1401 Okie St NE, Washington, DC 20002",
+        "source": "https://www.gravitasdc.com/reservations",
+        "latitude": 38.914499,
+        "longitude": -76.9845,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/gravitasdc",
+        "source": "https://www.gravitasdc.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.gravitasdc.com/6course-tasting-menu",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Compare the three-, four- and six-course options before choosing a dinner in Ivy City.",
+        "source": "https://www.gravitasdc.com/home",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "bresca",
+      "name": "Bresca",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.brescadc.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "1906 14th St NW, Washington, DC 20009",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/bresca",
+        "latitude": 38.915782,
+        "longitude": -77.03195,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/bresca",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bresca-washington",
+        "source": "https://www.brescadc.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/bresca",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "American"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for Ryan Ratino’s bistro on 14th Street. Check the events page for special dinners.",
+        "source": "https://www.brescadc.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "oyster-oyster",
+      "name": "Oyster Oyster",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://www.oysteroysterdc.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/michelin-starred-restaurant-in-northeast-cities-2026"
+        }
+      ],
+      "location": {
+        "address": "1440 8th St NW, Washington, DC 20001",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/oyster-oyster",
+        "latitude": 38.909302,
+        "longitude": -77.023015,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/oyster-oyster",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/washington-dc/venues/oyster-oyster",
+        "source": "https://www.oysteroysterdc.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/oyster-oyster",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Vegetarian",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Expect a vegetable tasting menu with an emphasis on mushrooms and Chesapeake oysters.",
+        "source": "https://www.oysteroysterdc.com/about/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "maketto",
+      "name": "Maketto",
+      "city": "Washington",
+      "state": "DC",
+      "source": "https://maketto1351.com/restaurant/",
+      "location": {
+        "address": "1351 H St NE, Washington, DC 20002",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/maketto",
+        "latitude": 38.900124,
+        "longitude": -76.986694,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/maketto",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/maketto",
+        "source": "https://maketto1351.com/reservations/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/maketto",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Cambodian",
+          "Taiwanese"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Explore the retail space and café alongside the Cambodian and Taiwanese restaurant on H Street.",
+        "source": "https://maketto1351.com/restaurant/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "bacchanalia",
+      "name": "Bacchanalia",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.starprovisions.com/bacchanalia/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-the-american-south-for-2026"
+        }
+      ],
+      "location": {
+        "address": "1460 Ellsworth Industrial Blvd NW, Suite A, Atlanta, GA 30318",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/bacchanalia-1196004",
+        "latitude": 33.7948042,
+        "longitude": -84.4273895,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/bacchanalia-1196004",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/atlanta-ga/venues/bacchanalia",
+        "source": "https://www.starprovisions.com/bacchanalia/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/bacchanalia-1196004",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Prix fixe"
+        ]
+      },
+      "guide_note": {
+        "note": "Plan for four courses. The kitchen changes the menu with the seasons.",
+        "source": "https://www.starprovisions.com/bacchanalia/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "kyma",
+      "name": "Kyma",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://kymaatlanta.com/",
+      "location": {
+        "address": "3085 Piedmont Rd NE, Atlanta, GA 30305",
+        "source": "https://www.opentable.com/restaurant/profile/14887",
+        "latitude": 33.8398581,
+        "longitude": -84.369037,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/14887",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/14887",
+        "source": "https://www.opentable.com/kyma",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/kyma",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Greek",
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Ask about the day’s whole fish and confirm the market price before ordering.",
+        "source": "https://www.opentable.com/kyma",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "kevin-rathbun-steak",
+      "name": "Kevin Rathbun Steak",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.kevinrathbunsteak.com/",
+      "location": {
+        "address": "154 Krog St NE, Suite 200, Atlanta, GA 30307",
+        "source": "https://www.kevinrathbunsteak.com/",
+        "latitude": 33.758167,
+        "longitude": -84.363959,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/atlanta-ga/venues/kevin-rathbun-steak",
+        "source": "https://www.kevinrathbunsteak.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.kevinrathbunsteak.com/dine-in",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Compare the smaller filet and ribeye cuts with the dry-aged steaks for two.",
+        "source": "https://www.kevinrathbunsteak.com/dine-in",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "miller-union",
+      "name": "Miller Union",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.millerunion.com/",
+      "location": {
+        "address": "999 Brady Ave NW, Atlanta, GA 30318",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/miller-union",
+        "latitude": 33.782123,
+        "longitude": -84.4129161,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/miller-union",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/atlanta-ga/venues/miller-union",
+        "source": "https://www.millerunion.com/appointments",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/miller-union",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American",
+          "Southern"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Try Steven Satterfield’s seasonal cooking in a former warehouse on the Westside.",
+        "source": "https://www.millerunion.com/about",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "c-ellets",
+      "name": "C. Ellet’s",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.c-ellets.com/",
+      "location": {
+        "address": "2605 Circle 75 Pkwy, Suite 400, Atlanta, GA 30339",
+        "source": "https://www.c-ellets.com/",
+        "latitude": 33.887392,
+        "longitude": -84.469369,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/c-ellets-steakhouse-atlanta",
+        "source": "https://www.opentable.com/r/c-ellets-steakhouse-atlanta",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/c-ellets-steakhouse-atlanta",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Steakhouse",
+          "Seafood"
+        ],
+        "experiences": [
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Pair brunch with a visit to The Battery. The Red Deck is closest to the restaurant.",
+        "source": "https://www.c-ellets.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "deer-and-dove",
+      "name": "The Deer and the Dove",
+      "city": "Decatur",
+      "state": "GA",
+      "source": "https://www.deerdove.com/deerdove",
+      "location": {
+        "address": "155 Sycamore St, Decatur, GA 30030",
+        "source": "https://guide.michelin.com/us/en/georgia/decatur_2884157/restaurant/the-deer-and-the-dove",
+        "latitude": 33.7747044,
+        "longitude": -84.2951899,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/georgia/decatur_2884157/restaurant/the-deer-and-the-dove",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/atlanta-ga/venues/the-deer-and-dove",
+        "source": "https://www.deerdove.com/deerdove",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/georgia/decatur_2884157/restaurant/the-deer-and-the-dove",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "Southern"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Head to Decatur Square and check the dinner menu for the latest seasonal dishes.",
+        "source": "https://www.deerdove.com/deerdove",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "lazy-betty",
+      "name": "Lazy Betty",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.lazybettyatl.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-the-american-south-for-2026"
+        }
+      ],
+      "location": {
+        "address": "999 Peachtree St NE, Atlanta, GA 30309",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/lazy-betty",
+        "latitude": 33.7815172,
+        "longitude": -84.3837962,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/lazy-betty",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/lazy-betty-atlanta",
+        "source": "https://www.opentable.com/r/lazy-betty-atlanta",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/lazy-betty",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Allow time for Ron Hsu’s tasting menu in Midtown. The kitchen draws on regional ingredients.",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/lazy-betty",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "southern-national",
+      "name": "Southern National",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.southernational.com/",
+      "location": {
+        "address": "72 Georgia Ave SE, Suite 100, Atlanta, GA 30312",
+        "source": "https://www.southernational.com/",
+        "latitude": 33.736898,
+        "longitude": -84.3858392,
+        "precision": "venue",
+        "pin_source": "https://www.southernational.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/atlanta-ga/venues/southern-national-ga",
+        "source": "https://www.southernational.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.southernational.com/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Southern"
+        ],
+        "experiences": [
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Try Sunday brunch in Summerhill or check the dinner menu before your visit.",
+        "source": "https://www.southernational.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "twisted-soul",
+      "name": "Twisted Soul Cookhouse & Pours",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.chefdeborahvantrece.com/about",
+      "location": {
+        "address": "1133 Huff Rd NW, Suite D, Atlanta, GA 30318",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/twisted-soul-cookhouse-pours",
+        "latitude": 33.7891524,
+        "longitude": -84.4256743,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/twisted-soul-cookhouse-pours",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1279552",
+        "source": "https://www.opentable.com/restaurant/profile/1279552",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/twisted-soul-cookhouse-pours",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Southern"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Head to Huff Road for Deborah VanTrece’s take on Southern cooking.",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/twisted-soul-cookhouse-pours",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "talat-market",
+      "name": "Talat Market",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+      "location": {
+        "address": "112 Ormond St SE, Suite A, Atlanta, GA 30315",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+        "latitude": 33.731689,
+        "longitude": -84.3842659,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/atlanta-ga/venues/talat-market",
+        "source": "https://resy.com/cities/atlanta-ga/venues/talat-market",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Thai"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for Georgia produce in both the Thai dishes and the drinks at this Summerhill restaurant.",
+        "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "optimist-atlanta",
+      "name": "The Optimist · Atlanta",
+      "city": "Atlanta",
+      "state": "GA",
+      "source": "https://www.theoptimistrestaurant.com/atlanta",
+      "location": {
+        "address": "914 Howell Mill Rd NW, Atlanta, GA 30318",
+        "source": "https://www.opentable.com/restaurant/profile/79366",
+        "latitude": 33.7798305,
+        "longitude": -84.4107339,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/79366",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/79366",
+        "source": "https://www.opentable.com/restaurant/profile/79366",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/the-optimist",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Oyster bar"
+        ]
+      },
+      "guide_note": {
+        "note": "Start at the oyster bar at Ford Fry’s West Midtown seafood restaurant.",
+        "source": "https://www.theoptimistrestaurant.com/atlanta",
         "reviewed_on": "2027-01-01"
       }
     }
@@ -22088,6 +23491,246 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "aaron-silverman",
+      "venue_id": "roses-luxury",
+      "role": "Chef and founder",
+      "source": "https://thebestchefawards.com/chefs/aaron-silverman/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jeremiah-langhorne",
+      "venue_id": "the-dabney",
+      "role": "Chef and owner",
+      "source": "https://thedabney.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "amy-brandwein",
+      "venue_id": "centrolina",
+      "role": "Chef and owner",
+      "source": "https://www.centrolinadc.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "fabio-trabocchi",
+      "venue_id": "fiola-dc",
+      "role": "Chef and founder",
+      "source": "https://www.fioladc.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "vikram-sunderam",
+      "venue_id": "rasika-penn",
+      "role": "Group executive chef",
+      "source": "https://www.rasikarestaurant.com/penn-quarter-team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "kwame-onwuachi",
+      "venue_id": "dogon",
+      "role": "Chef",
+      "source": "https://www.dogondc.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "peter-chang",
+      "venue_id": "chang-chang",
+      "role": "Chef and brand ambassador",
+      "source": "https://changchangdc.com/our-team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "matt-baker",
+      "venue_id": "gravitas",
+      "role": "Executive chef and owner",
+      "source": "https://www.gravitasdc.com/the-team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ryan-ratino",
+      "venue_id": "bresca",
+      "role": "Chef and owner",
+      "source": "https://www.brescadc.com/team-member/ryan-ratino/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "rob-rubba",
+      "venue_id": "oyster-oyster",
+      "role": "Chef and co-founder",
+      "source": "https://www.oysteroysterdc.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "erik-bruner-yang",
+      "venue_id": "maketto",
+      "role": "Chef and founder",
+      "source": "https://entertainment.dc.gov/release/lotm-july-2025",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "anne-quatrano",
+      "venue_id": "bacchanalia",
+      "role": "Chef and co-owner",
+      "source": "https://www.starprovisions.com/bacchanalia/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "clifford-harrison",
+      "venue_id": "bacchanalia",
+      "role": "Chef and co-owner",
+      "source": "https://www.starprovisions.com/bacchanalia/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "pano-karatassos",
+      "venue_id": "kyma",
+      "role": "Executive chef",
+      "source": "https://kymaatlanta.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "kevin-rathbun",
+      "venue_id": "kevin-rathbun-steak",
+      "role": "Chef and owner",
+      "source": "https://www.kevinrathbunsteak.com/about-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "steven-satterfield",
+      "venue_id": "miller-union",
+      "role": "Chef and co-owner",
+      "source": "https://www.millerunion.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "linton-hopkins",
+      "venue_id": "c-ellets",
+      "role": "Chef and restaurant group co-founder",
+      "source": "https://hopkins-co.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "terry-koval",
+      "venue_id": "deer-and-dove",
+      "role": "Chef and owner",
+      "source": "https://www.deerdove.com/team-dd",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ron-hsu",
+      "venue_id": "lazy-betty",
+      "role": "Executive chef and owner",
+      "source": "https://www.lazybettyatl.com/about-us",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "duane-nutter",
+      "venue_id": "southern-national",
+      "role": "Chef and co-owner",
+      "source": "https://www.southernational.com/chef-duane-nutter-1",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "deborah-vantrece",
+      "venue_id": "twisted-soul",
+      "role": "Chef and founder",
+      "source": "https://www.chefdeborahvantrece.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "parnass-savang",
+      "venue_id": "talat-market",
+      "role": "Chef and co-owner",
+      "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "rod-lassiter",
+      "venue_id": "talat-market",
+      "role": "Chef and co-owner",
+      "source": "https://guide.michelin.com/us/en/georgia/atlanta_2884144/restaurant/talat-market",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ford-fry",
+      "venue_id": "optimist-atlanta",
+      "role": "Chef and founder",
+      "source": "https://www.theoptimistrestaurant.com/atlanta",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
     }
   ],
   "portraits": {
@@ -23531,6 +25174,86 @@ THIS SOFTWARE.
       "title": "Andrew Zimmern and Potash twins, Adeev and Ezra - 34097876723 (cropped).jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "vikram-sunderam": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Indian_Prime_Minister_Modi_Greets_Chef_Sunderam_of_Rasika_who_Prepared_the_Luncheon.jpg/500px-Indian_Prime_Minister_Modi_Greets_Chef_Sunderam_of_Rasika_who_Prepared_the_Luncheon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_Prime_Minister_Modi_Greets_Chef_Sunderam_of_Rasika_who_Prepared_the_Luncheon.jpg",
+      "credit": "U.S. Department of State",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Indian Prime Minister Modi Greets Chef Sunderam of Rasika who Prepared the Luncheon.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "kwame-onwuachi": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kwame_Onwuachi_at_the_2026_New_York_Film_Festival-027.jpg/500px-Kwame_Onwuachi_at_the_2026_New_York_Film_Festival-027.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kwame_Onwuachi_at_the_2026_New_York_Film_Festival-027.jpg",
+      "credit": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Kwame Onwuachi at the 2026 New York Film Festival-027.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "erik-bruner-yang": {
+      "url": "https://live.staticflickr.com/714/22198073225_670dbedf1f_z.jpg",
+      "source": "https://www.flickr.com/photos/9470628@N07/22198073225/",
+      "credit": "DC Central Kitchen",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Erik Bruner-Yang Competes in 2013",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "kevin-rathbun": {
+      "url": "https://live.staticflickr.com/8004/7627649238_1fe0f64d62_z.jpg",
+      "source": "https://www.flickr.com/photos/75921150@N00/7627649238/",
+      "credit": "AVID Vines",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Kevin Rathbun",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "linton-hopkins": {
+      "url": "https://live.staticflickr.com/8323/29210294024_64d40bf52c_z.jpg",
+      "source": "https://www.flickr.com/photos/142938205@N05/29210294024/",
+      "credit": "Delta News Hub",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Delta ATL Sky Club, Concourse B Grand Opening",
+      "changes": "Chef Linton Hopkins. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "duane-nutter": {
+      "url": "https://live.staticflickr.com/3250/2693357886_a6999b2eff_z.jpg",
+      "source": "https://www.flickr.com/photos/25257922@N07/2693357886/",
+      "credit": "Fred Sauceman / Southern Foodways Alliance",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chefs Duane Nutter and Todd Richards at the Seelbach",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "alton-brown": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Alton_Brown_Hopelink_4_%28cropped%29.JPG/500px-Alton_Brown_Hopelink_4_%28cropped%29.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Alton_Brown_Hopelink_4_(cropped).JPG",
+      "credit": "Brianhe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Alton Brown Hopelink 4 (cropped).JPG",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "ina-garten": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/MFF24_Ina_Garten_Grabowsky_TTL_3492_%2854135420705%29_%28cropped%29.jpg/500px-MFF24_Ina_Garten_Grabowsky_TTL_3492_%2854135420705%29_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MFF24_Ina_Garten_Grabowsky_TTL_3492_(54135420705)_(cropped).jpg",
+      "credit": "Neil Grabowsky / Montclair Film",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "MFF24 Ina Garten Grabowsky TTL 3492 (54135420705) (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -23808,6 +25531,26 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Carla Hall on Stage with Andrew Zimmern and Jose Andres on Stage in 2013",
         "changes": "Carla Hall with Andrew Zimmern and José Andrés. Full image as published on Flickr.",
+        "full_frame": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/CarlaHall-byPhilipRomano.jpg/500px-CarlaHall-byPhilipRomano.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CarlaHall-byPhilipRomano.jpg",
+        "credit": "PhilipRomano",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "CarlaHall-byPhilipRomano.jpg",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/54133964357_8ff02a0155_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54133964357/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "2183599215",
+        "changes": "Carla Hall with Ris Lacoste and Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
         "full_frame": true
       }
     ],
@@ -24724,6 +26467,16 @@ THIS SOFTWARE.
         "title": "2304849993",
         "changes": "Spike Mendelsohn, left, with Karen Akunowicz and Tommy McFly at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
         "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/54135269070_edfcce7230_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54135269070/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "2183595675",
+        "changes": "Spike Mendelsohn with Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "jamie-bissonnette": [
@@ -24817,6 +26570,54 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
         "title": "Giada De Laurentiis at The Cosmopolitan Grand Opening and New Year's Eve Celebration",
         "changes": "Giada De Laurentiis in Las Vegas in 2010. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "erik-bruner-yang": [
+      {
+        "url": "https://live.staticflickr.com/569/21171658993_0e025f116c_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/21171658993/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Erik Bruner-Yang Competes in 2013",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "kwame-onwuachi": [
+      {
+        "url": "https://live.staticflickr.com/65535/54135096123_9ab871a286_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54135096123/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "2183595700",
+        "changes": "Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "sara": [
+      {
+        "url": "https://live.staticflickr.com/65535/54135147994_4ca65567ca_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/54135147994/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "2183600949",
+        "changes": "Sara Bradley with Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "tom-colicchio": [
+      {
+        "url": "https://live.staticflickr.com/65535/53362401635_b49d97b62f_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/53362401635/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "1785017197",
+        "changes": "Tom Colicchio at Capital Food Fight in 2023. Full image as published on Flickr.",
         "full_frame": true
       }
     ]
@@ -24966,7 +26767,24 @@ THIS SOFTWARE.
     "rich-landau": "https://www.vedgerestaurant.com/chefs",
     "kate-jacoby": "https://www.vedgerestaurant.com/chefs",
     "jesse-ito": "https://www.starchefs.com/profiles/jesse-ito",
-    "nicholas-bazik": "https://www.starchefs.com/on-the-ground/nicholas-bazik"
+    "nicholas-bazik": "https://www.starchefs.com/on-the-ground/nicholas-bazik",
+    "aaron-silverman": "https://dc.eater.com/2014/10/6/6882537/aaron-silverman-roses-luxury-one-year",
+    "jeremiah-langhorne": "https://www.finedininglovers.com/experts/jeremiah-langhorne",
+    "amy-brandwein": "https://www.centrolinadc.com/team",
+    "fabio-trabocchi": "https://www.fioladc.com/the-team",
+    "peter-chang": "https://changchangdc.com/our-team",
+    "matt-baker": "https://www.gravitasdc.com/the-team",
+    "ryan-ratino": "https://www.brescadc.com/team-member/ryan-ratino/",
+    "rob-rubba": "https://www.stadiumchefseries.com/rob-rubba",
+    "anne-quatrano": "https://www.starprovisions.com/bacchanalia/",
+    "clifford-harrison": "https://www.starprovisions.com/bacchanalia/",
+    "pano-karatassos": "https://kymaatlanta.com/about/",
+    "steven-satterfield": "https://www.millerunion.com/about",
+    "terry-koval": "https://www.deerdove.com/team-dd",
+    "ron-hsu": "https://www.lazybettyatl.com/about-us",
+    "deborah-vantrece": "https://www.chefdeborahvantrece.com/about",
+    "parnass-savang": "https://www.starchefs.com/profiles/parnass-savang",
+    "rod-lassiter": "https://www.jamesbeard.org/events/taste-america-atlanta"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -25324,7 +27142,373 @@ THIS SOFTWARE.
     "Somerville, MA": [
       907.82,
       166.6
+    ],
+    "Decatur, GA": [
+      716.62,
+      404.41
     ]
+  },
+  "city_centers": {
+    "Aberdeen Township, NJ": {
+      "latitude": 40.430068,
+      "longitude": -74.225075
+    },
+    "Asheville, NC": {
+      "latitude": 35.570972,
+      "longitude": -82.552725
+    },
+    "Atlanta, GA": {
+      "latitude": 33.762909,
+      "longitude": -84.422675
+    },
+    "Austin, TX": {
+      "latitude": 30.298622,
+      "longitude": -97.754134
+    },
+    "Bend, OR": {
+      "latitude": 44.056683,
+      "longitude": -121.307991
+    },
+    "Boston, MA": {
+      "latitude": 42.338551,
+      "longitude": -71.018253
+    },
+    "Boulder, CO": {
+      "latitude": 40.024431,
+      "longitude": -105.251251
+    },
+    "Brooklyn, NY": {
+      "latitude": 40.635045,
+      "longitude": -73.95064
+    },
+    "Carlsbad, CA": {
+      "latitude": 33.129284,
+      "longitude": -117.284183
+    },
+    "Cedar Creek, TX": {
+      "latitude": 30.082341,
+      "longitude": -97.51112
+    },
+    "Chicago, IL": {
+      "latitude": 41.837045,
+      "longitude": -87.684939
+    },
+    "Dothan, AL": {
+      "latitude": 31.233698,
+      "longitude": -85.406823
+    },
+    "Farmers Branch, TX": {
+      "latitude": 32.927789,
+      "longitude": -96.878539
+    },
+    "Fort Worth, TX": {
+      "latitude": 32.781954,
+      "longitude": -97.348573
+    },
+    "Frederick, MD": {
+      "latitude": 39.434089,
+      "longitude": -77.414539
+    },
+    "Guerneville, CA": {
+      "latitude": 38.517165,
+      "longitude": -122.989897
+    },
+    "Houston, TX": {
+      "latitude": 29.785743,
+      "longitude": -95.388806
+    },
+    "Indian Wells, CA": {
+      "latitude": 33.699892,
+      "longitude": -116.32955
+    },
+    "Kahului, HI": {
+      "latitude": 20.868471,
+      "longitude": -156.465616
+    },
+    "Ketchum, ID": {
+      "latitude": 43.687221,
+      "longitude": -114.372475
+    },
+    "Lake Buena Vista, FL": {
+      "latitude": 28.377311,
+      "longitude": -81.524813
+    },
+    "Lake Charles, LA": {
+      "latitude": 30.19902,
+      "longitude": -93.210835
+    },
+    "Las Vegas, NV": {
+      "latitude": 36.233499,
+      "longitude": -115.264037
+    },
+    "Los Angeles, CA": {
+      "latitude": 34.019394,
+      "longitude": -118.410825
+    },
+    "Louisville, KY": {
+      "latitude": 38.224728,
+      "longitude": -85.740614
+    },
+    "Miami Beach, FL": {
+      "latitude": 25.810596,
+      "longitude": -80.148852
+    },
+    "Milwaukee, WI": {
+      "latitude": 43.063348,
+      "longitude": -87.966695
+    },
+    "Nashville, TN": {
+      "latitude": 36.1718,
+      "longitude": -86.785002
+    },
+    "New York, NY": {
+      "latitude": 40.662712,
+      "longitude": -73.938677
+    },
+    "Oklahoma City, OK": {
+      "latitude": 35.467079,
+      "longitude": -97.513657
+    },
+    "Old Bridge, NJ": {
+      "latitude": 40.404632,
+      "longitude": -74.308537
+    },
+    "Orlando, FL": {
+      "latitude": 28.40865,
+      "longitude": -81.254805
+    },
+    "Oxon Hill, MD": {
+      "latitude": 38.788793,
+      "longitude": -76.971864
+    },
+    "Paducah, KY": {
+      "latitude": 37.070892,
+      "longitude": -88.644477
+    },
+    "Playa del Rey, CA": {
+      "latitude": 33.947305,
+      "longitude": -118.439841
+    },
+    "Portland, OR": {
+      "latitude": 45.536951,
+      "longitude": -122.649971
+    },
+    "Salt Lake City, UT": {
+      "latitude": 40.776928,
+      "longitude": -111.930991
+    },
+    "San Francisco, CA": {
+      "latitude": 37.779562,
+      "longitude": -122.419293
+    },
+    "Studio City, CA": {
+      "latitude": 34.140187,
+      "longitude": -118.394603
+    },
+    "Sunnyvale, CA": {
+      "latitude": 37.385797,
+      "longitude": -122.026316
+    },
+    "Tarrytown, NY": {
+      "latitude": 41.065205,
+      "longitude": -73.866257
+    },
+    "Venice, CA": {
+      "latitude": 33.993396,
+      "longitude": -118.465193
+    },
+    "Washington, DC": {
+      "latitude": 38.904247,
+      "longitude": -77.016517
+    },
+    "West Hartford, CT": {
+      "latitude": 41.766568,
+      "longitude": -72.754944
+    },
+    "Yountville, CA": {
+      "latitude": 38.393512,
+      "longitude": -122.365536
+    },
+    "St. Helena, CA": {
+      "latitude": 38.512806,
+      "longitude": -122.468076
+    },
+    "Vienna, VA": {
+      "latitude": 38.898576,
+      "longitude": -77.258323
+    },
+    "New Orleans, LA": {
+      "latitude": 29.936406,
+      "longitude": -90.069932
+    },
+    "Monroe, LA": {
+      "latitude": 32.518986,
+      "longitude": -92.07718
+    },
+    "The Woodlands, TX": {
+      "latitude": 30.172562,
+      "longitude": -95.509813
+    },
+    "Waimea, HI": {
+      "latitude": 20.010327,
+      "longitude": -155.625491
+    },
+    "Bala Cynwyd, PA": {
+      "latitude": 40.011608,
+      "longitude": -75.227892
+    },
+    "Dallas, TX": {
+      "latitude": 32.793333,
+      "longitude": -96.766513
+    },
+    "Honolulu, HI": {
+      "latitude": 21.324347,
+      "longitude": -157.84764
+    },
+    "Philadelphia, PA": {
+      "latitude": 40.009376,
+      "longitude": -75.133346
+    },
+    "Marshall, CA": {
+      "latitude": 38.203971,
+      "longitude": -122.891482
+    },
+    "Miami, FL": {
+      "latitude": 25.775163,
+      "longitude": -80.208615
+    },
+    "Atlantic City, NJ": {
+      "latitude": 39.377337,
+      "longitude": -74.45107
+    },
+    "Henderson, NV": {
+      "latitude": 36.008958,
+      "longitude": -115.0268
+    },
+    "Pacific Palisades, CA": {
+      "latitude": 34.092567,
+      "longitude": -118.534363
+    },
+    "Scottsdale, AZ": {
+      "latitude": 33.684272,
+      "longitude": -111.861448
+    },
+    "San Diego, CA": {
+      "latitude": 32.814977,
+      "longitude": -117.135562
+    },
+    "Charleston, SC": {
+      "latitude": 32.828017,
+      "longitude": -79.972896
+    },
+    "Greenwich, CT": {
+      "latitude": 41.027773,
+      "longitude": -73.626931
+    },
+    "Geyserville, CA": {
+      "latitude": 38.717314,
+      "longitude": -122.903423
+    },
+    "Arlington, VA": {
+      "latitude": 38.878337,
+      "longitude": -77.100703
+    },
+    "Norcross, GA": {
+      "latitude": 33.937394,
+      "longitude": -84.205634
+    },
+    "Maplewood, MO": {
+      "latitude": 38.612139,
+      "longitude": -90.323949
+    },
+    "Murfreesboro, TN": {
+      "latitude": 35.853915,
+      "longitude": -86.421224
+    },
+    "Mashantucket, CT": {
+      "latitude": 41.464469,
+      "longitude": -71.974754
+    },
+    "Palm Beach Shores, FL": {
+      "latitude": 26.777352,
+      "longitude": -80.034377
+    },
+    "Jensen Beach, FL": {
+      "latitude": 27.24398,
+      "longitude": -80.241136
+    },
+    "Mount Juliet, TN": {
+      "latitude": 36.1992,
+      "longitude": -86.509489
+    },
+    "Franklin, TN": {
+      "latitude": 35.914025,
+      "longitude": -86.852161
+    },
+    "Millville, DE": {
+      "latitude": 38.537047,
+      "longitude": -75.129362
+    },
+    "Baltimore, MD": {
+      "latitude": 39.300032,
+      "longitude": -76.610476
+    },
+    "Pawhuska, OK": {
+      "latitude": 36.669064,
+      "longitude": -96.331216
+    },
+    "Berkeley, CA": {
+      "latitude": 37.865673,
+      "longitude": -122.298725
+    },
+    "SeaTac, WA": {
+      "latitude": 47.443403,
+      "longitude": -122.298287
+    },
+    "Washington, VA": {
+      "latitude": 38.711733,
+      "longitude": -78.159959
+    },
+    "West Hollywood, CA": {
+      "latitude": 34.088268,
+      "longitude": -118.371831
+    },
+    "Huntington Beach, CA": {
+      "latitude": 33.698007,
+      "longitude": -118.003834
+    },
+    "Coral Gables, FL": {
+      "latitude": 25.683061,
+      "longitude": -80.261659
+    },
+    "Surfside, FL": {
+      "latitude": 25.878819,
+      "longitude": -80.125006
+    },
+    "Minneapolis, MN": {
+      "latitude": 44.963324,
+      "longitude": -93.26832
+    },
+    "Seattle, WA": {
+      "latitude": 47.619335,
+      "longitude": -122.351538
+    },
+    "Bellevue, WA": {
+      "latitude": 47.597837,
+      "longitude": -122.15648
+    },
+    "Cambridge, MA": {
+      "latitude": 42.376043,
+      "longitude": -71.11868
+    },
+    "Somerville, MA": {
+      "latitude": 42.390445,
+      "longitude": -71.101033
+    },
+    "Decatur, GA": {
+      "latitude": 33.771067,
+      "longitude": -84.295784
+    }
   },
   "news": [
     {
@@ -26047,6 +28231,22 @@ THIS SOFTWARE.
       "start_utc": "20270227T003000Z"
     },
     {
+      "id": "miami-linkup27",
+      "date": "2027-02-26",
+      "chef_ids": [
+        "kwame-onwuachi"
+      ],
+      "title": "Link Up with Kwame Onwuachi",
+      "location": "Kimpton Surfcomber Hotel, Miami Beach, FL · 10 pm–1 am ET · 21+",
+      "source": "https://sobewff.org/events/caribbean/",
+      "timezone": "America/New_York",
+      "destination": "Miami area, FL",
+      "kind": "Festival",
+      "start_time": "22:00",
+      "access": "21+ · Ticket required",
+      "start_utc": "20270227T030000Z"
+    },
+    {
       "id": "miami-network27",
       "date": "2027-02-27",
       "chef_ids": [
@@ -26221,6 +28421,23 @@ THIS SOFTWARE.
       "start_utc": "20270307T203000Z"
     },
     {
+      "id": "atl-taste27",
+      "date": "2027-03-10",
+      "chef_ids": [
+        "parnass-savang",
+        "rod-lassiter"
+      ],
+      "title": "Taste America dinner with Parnass Savang and Rod Lassiter",
+      "location": "Some Luck, 644 N Highland Ave, Atlanta, GA · 6:30 pm ET",
+      "source": "https://www.jamesbeard.org/events/taste-america-atlanta",
+      "timezone": "America/New_York",
+      "destination": "Atlanta, GA",
+      "kind": "Dinner",
+      "start_time": "18:30",
+      "access": "Ticket required",
+      "start_utc": "20270310T233000Z"
+    },
+    {
       "id": "kg-bbq-270314",
       "date": "2027-03-14",
       "chef_ids": [
@@ -26235,6 +28452,22 @@ THIS SOFTWARE.
       "start_time": "09:30",
       "access": "Ticket required",
       "start_utc": "20270314T143000Z"
+    },
+    {
+      "id": "alton-wang27",
+      "date": "2027-03-19",
+      "chef_ids": [
+        "alton-brown"
+      ],
+      "title": "An Evening of Alton Brown",
+      "location": "Wang Theatre, Boston, MA · 7:30 pm ET",
+      "source": "https://www.bochcenter.org/events/detail/altonbrown",
+      "timezone": "America/New_York",
+      "destination": "Boston, MA",
+      "kind": "Stage show",
+      "start_time": "19:30",
+      "access": "Ticket required",
+      "start_utc": "20270319T233000Z"
     },
     {
       "id": "cater-keynote27",
@@ -26309,6 +28542,22 @@ THIS SOFTWARE.
       "start_utc": "20270405T220000Z"
     },
     {
+      "id": "ina-peace27",
+      "date": "2027-04-07",
+      "chef_ids": [
+        "ina-garten"
+      ],
+      "title": "Simply Ina with Ina Garten",
+      "location": "Peace Center Concert Hall, Greenville, SC · 7:30 pm ET",
+      "source": "https://www.peacecenter.org/events/detail/27-simply-ina",
+      "timezone": "America/New_York",
+      "destination": "Greenville, SC",
+      "kind": "Book tour",
+      "start_time": "19:30",
+      "access": "Ticket required",
+      "start_utc": "20270407T233000Z"
+    },
+    {
       "id": "emilia27",
       "date": "2027-04-11",
       "chef_ids": [
@@ -26356,6 +28605,22 @@ THIS SOFTWARE.
       "start_time": "09:30",
       "access": "Ticket required",
       "start_utc": "20270425T143000Z"
+    },
+    {
+      "id": "ina-granada27",
+      "date": "2027-04-28",
+      "chef_ids": [
+        "ina-garten"
+      ],
+      "title": "Simply Ina with Ina Garten",
+      "location": "Granada Theatre, Santa Barbara, CA · 7:30 pm PT",
+      "source": "https://barefootcontessa.com/events",
+      "timezone": "America/Los_Angeles",
+      "destination": "Santa Barbara, CA",
+      "kind": "Book tour",
+      "start_time": "19:30",
+      "access": "Ticket required",
+      "start_utc": "20270429T023000Z"
     },
     {
       "id": "kg-bbq-270516",
@@ -27467,6 +29732,112 @@ function profileUpdates(id) {
   },9000);
 })();
 
+// Distances live only in this page. Never put a device position in links or storage.
+const nearby = (() => {
+  const panel=$('nearPanel'), toggle=$('nearToggle'), locate=$('nearLocate');
+  const center=$('nearCity'), radius=$('nearRadius'), message=$('nearMessage');
+  for (const city of Object.keys(d.city_centers).sort()) center.add(new Option(city,city));
+  let miles=null, request=0;
+
+  function distance(a,b) {
+    const rad=Math.PI/180;
+    const h=Math.sin((b.latitude-a.latitude)*rad/2)**2 +
+      Math.cos(a.latitude*rad)*Math.cos(b.latitude*rad)*Math.sin((b.longitude-a.longitude)*rad/2)**2;
+    return 3958.76*2*Math.asin(Math.sqrt(Math.min(1,h)));
+  }
+  function stopWaiting() {
+    request++;
+    locate.disabled=false;
+    locate.textContent='Use my location';
+  }
+  function reset() {
+    stopWaiting();
+    miles=null;
+    panel.hidden=true;
+    toggle.setAttribute('aria-expanded','false');
+    center.value='';
+    radius.value='10';
+    message.textContent='';
+  }
+  function apply(origin,label) {
+    stopWaiting();
+    miles=new Map();
+    for(const v of d.venues) if(v.location) miles.set(v.id,distance(origin,v.location));
+    message.textContent=label+' · Straight-line estimates, not driving distances.';
+    $('state').value='';
+    cityOptions();
+    $('city').value='';
+    $('status').value='all';
+    if(view==='chefs') view='venues';
+    render();
+    panel.scrollIntoView({block:'nearest'});
+  }
+  function close() {
+    reset();
+    render();
+    toggle.focus({preventScroll:true});
+  }
+  toggle.onclick=()=>{
+    if(!panel.hidden) return close();
+    panel.hidden=false;
+    toggle.setAttribute('aria-expanded','true');
+    panel.scrollIntoView({block:'nearest'});
+    locate.focus({preventScroll:true});
+  };
+  $('nearClose').onclick=close;
+  panel.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){e.stopPropagation();close()}
+  });
+  center.onchange=()=>{
+    if(!center.value) {
+      stopWaiting();
+      miles=null;
+      message.textContent='';
+      return render();
+    }
+    apply(d.city_centers[center.value],'From the city center of '+center.value);
+  };
+  radius.onchange=()=>{if(miles)render()};
+  locate.onclick=()=>{
+    const token=++request;
+    const current=()=>token===request && !panel.hidden;
+    function fail(error) {
+      if(!current()) return;
+      stopWaiting();
+      const why=error?.code===1?'Location access was denied.':error?.code===3?
+        'The location request timed out.':'Location is unavailable here.';
+      message.textContent=why+' Choose a city or try again.'+(miles?' Your previous results are still shown.':'');
+    }
+    locate.disabled=true;
+    locate.textContent='Locating…';
+    message.textContent='Waiting for your browser to find your location.';
+    try {
+      if(!navigator.geolocation) return fail();
+      navigator.geolocation.getCurrentPosition(({coords})=>{
+        if(!current()) return;
+        if(!Number.isFinite(coords?.latitude) || !Number.isFinite(coords?.longitude) ||
+          Math.abs(coords.latitude)>90 || Math.abs(coords.longitude)>180) return fail();
+        center.value='';
+        apply(coords,coords.accuracy>1609?'From your approximate location (low accuracy)':'From your location');
+      },fail,{maximumAge:0,timeout:12000,enableHighAccuracy:false});
+    } catch { fail() }
+  };
+  window.addEventListener('hashchange',()=>{
+    if(locate.disabled){
+      stopWaiting();
+      message.textContent=miles?'Previous distances still shown.':'Location request cancelled.';
+    }
+  });
+  const compare=(id,other)=>miles ? miles.get(id)-miles.get(other) : 0;
+  function badge(id) {
+    if(!miles?.has(id)) return '';
+    const value=miles.get(id);
+    return '<span class="near-distance">'+(value<0.1?'&lt;0.1':value.toFixed(1))+' mi</span>';
+  }
+  return {reset,compare,badge,get active(){return !!miles},
+    accepts:row=>!miles || (row.status==='listed' && miles.get(row.venue_id)<=Number(radius.value))};
+})();
+
 // Plot the same filtered, deduplicated venues as the directory, using city-level points.
 const restaurantMap = (() => {
   const viewport = $('viewport'), canvas = $('canvas'), pins = $('pins'), panel = $('places');
@@ -27604,7 +29975,7 @@ const restaurantMap = (() => {
     const details = point ? `<p class="meta">${esc(point.address)}</p>
       <details><summary>Location sources</summary>Checked ${esc(point.reviewed_on)} · ${precision[point.precision]}<br>
       ${link(point.source,'Address')}${point.source !== point.pin_source ? ' · '+link(point.pin_source,'Coordinates') : ''}</details>` : '';
-    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${awards(venue)}${dining.info(venue)}${chefsHere}${details}
+    return `<article class="map-venue"><h4>${esc(venue.name)}</h4>${nearby.badge(venue.id)}${awards(venue)}${dining.info(venue)}${chefsHere}${details}
       <div class="links">${pinLink(venue)} ${mapLink(venue)} ${link(venue.source, 'Venue source')} ${diningActions(venue)}</div></article>`;
   }
 
@@ -27677,12 +30048,20 @@ const restaurantMap = (() => {
     }
     places = [...grouped.values()].sort((a,b) =>
       b.entries.length - a.entries.length || a.name.localeCompare(b.name));
-    for (const p of places) p.entries.sort((a,b) => a.venue.name.localeCompare(b.venue.name));
+    for (const p of places) p.entries.sort((a,b) => nearby.compare(a.venue.id,b.venue.id) || a.venue.name.localeCompare(b.venue.name));
     $('count').textContent = quantity(byVenue.size, 'listed venue') + ' · ' + quantity(places.length, 'destination');
     select([], false);
     zoom(0);
   }
-  return {update, showPin, closePin, streetView, route: () => pinned ? '#map/'+pinned.id : '#map'};
+  function clearResults(){
+    closePin();
+    places=[];
+    active=[];
+    groups=[];
+    panel.replaceChildren();
+    pins.replaceChildren();
+  }
+  return {update, clearResults, showPin, closePin, streetView, route: () => pinned ? '#map/'+pinned.id : '#map'};
 })();
 
 // Reuse the directory's filter state and controls across breakpoints.
@@ -27723,11 +30102,13 @@ const mobileDirectory = (() => {
   function position() {
     if (small.matches) {
       directory.prepend(switcher);
+      $('quickTools').prepend($('nearToggle'));
       show.before(discover);
       $('quickTools').append($('clear'));
     } else {
       directory.querySelector('.results').append(switcher);
       bar.before(discover);
+      $('quickTools').before($('nearToggle'));
       bar.append($('clear'));
     }
     $('q').placeholder=small.matches?'Search directory':searchHint;
@@ -27770,7 +30151,7 @@ const mobileDirectory = (() => {
     for(const id of dining.fields) if($(id).value) add(id,$(id).selectedOptions[0].text);
     if($('booking').value) add('booking',$('booking').selectedOptions[0].text);
     if(view!=='map' && $('status').selectedIndex>0) add('status',$('status').selectedOptions[0].text);
-    if(view==='chefs' && $('sort').selectedIndex>0) add('sort',$('sort').selectedOptions[0].text);
+    if(view==='chefs' && !nearby.active && $('sort').selectedIndex>0) add('sort',$('sort').selectedOptions[0].text);
     $('activeChoices').innerHTML=active.map(([key,value])=>
       `<button data-remove="${key}" aria-label="Remove ${esc(value)} filter">${esc(value)} <span aria-hidden="true">×</span></button>`).join('');
     show.value=category==='Saved'?'All chefs':category;
@@ -27820,7 +30201,11 @@ const guides = (() => {
     ['boston',{city:'Boston',state:'MA',also:['Cambridge, MA','Somerville, MA'],first:['row-34-seaport','flour-south-end','sarma'],
       intro:'Start with a sticky bun in the South End, try oysters in the Seaport or cross the Charles for small plates in Cambridge and Somerville.'}],
     ['philadelphia',{city:'Philadelphia',state:'PA',also:['Bala Cynwyd, PA'],first:['kalaya','zahav','friday-saturday-sunday'],
-      intro:'Try southern Thai cooking in Fishtown, look for a bar seat at Zahav or plan a tasting menu near Rittenhouse Square. The guide also covers Bala Cynwyd.'}]
+      intro:'Try southern Thai cooking in Fishtown, look for a bar seat at Zahav or plan a tasting menu near Rittenhouse Square. The guide also covers Bala Cynwyd.'}],
+    ['washington-dc',{city:'Washington',title:'Washington, DC',state:'DC',first:['dogon','the-dabney','rasika-penn'],
+      intro:'Start on the Southwest waterfront at Dōgon, try a wood-fired dinner in Blagden Alley or head to Penn Quarter for Indian cooking.'}],
+    ['atlanta',{city:'Atlanta',state:'GA',also:['Decatur, GA','Norcross, GA'],first:['gun','talat-market','lazy-betty'],
+      intro:'Meet the cooks at your table at Gunshow, try Thai dishes in Summerhill or plan a tasting menu in Midtown. Explore Decatur and Norcross, too.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -27840,6 +30225,24 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      'washington-dc': `
+      <path fill="#79949a" d="M0 145v-25h25v-16h28v16h23v-7h51v13h18v-20h49v18h136v-16h27v12h38v-13h25v38Z"/>
+      <path fill="#f8e6be" d="M90 137 94 32l7-15 7 15 4 105Z"/>
+      <path fill="#b89365" d="M101 17l7 15 4 105h-10Z"/>
+      <path fill="#2a484b" d="M170 141v-28h12V99h47v-6h8V81h4c0-17 10-30 24-34V34h4V23h4v11h4v13c14 4 24 17 24 34h4v12h8v6h47v14h12v28Z"/>
+      <path fill="#eddbb2" d="M236 99l35-15 35 15ZM240 78h62v4h-62zm-53 26h41v4h-41zm127 0h41v4h-41z"/>
+      <path fill="none" stroke="#f4d598" stroke-width="3" d="M254 76q1-17 12-26m5 26V51m17 25q-1-17-12-26m-33 56v26m11-26v26m11-26v26m12-26v26m11-26v26m11-26v26m-108-19v14m10-14v14m10-14v14m10-14v14m100-14v14m10-14v14m10-14v14m10-14v14"/>
+      <path fill="#244438" d="M0 151v-14h420v14ZM12 139q-26-38 9-36 4-30 33-11 33-5 24 23 23 9 7 24Zm96 0q-8-30 15-24 4-24 29-7 26 3 15 30zm247-2q-8-19 13-24-1-27 24-21 21-14 28 14v31z"/>
+      <path fill="#ce8691" d="M4 115q-2-15 18-13 7-29 33-11 25-4 24 16l-26 3-11-7-10 12Zm369-4q-6-24 19-20 19-14 28 8v7l-24-4-4 8z"/>`,
+      atlanta: `
+      <path fill="#957269" d="M0 140v-25h30v-16h41v10h46V78h18v-9h28v36h16V60h23v30h75v16h24V82h22v37h28V93h45v24h24v23Z"/>
+      <path fill="#364d4d" d="M0 144v-15h55v-14h31V78h10l8-19 9 19h9v47h25V91h24V55l14-16 14 16v45h17V49h5V35h6V24l7-18 7 18v11h6v14h5v75h14V78l15-13 16 13v45h52v-16h28v24h43v13Z"/>
+      <path stroke="#efc784" stroke-width="3" d="M222 54v39m8-39v55m8-55v42m8-42v36m-69-28v31m8-31v31m8-31v31m81-16v23m7-23v23m7-23v23M98 86v22m7-22v22m7-22v22"/>
+      <g fill="none" stroke="#263e38"><circle cx="332" cy="99" r="35" stroke-width="3"/><circle cx="332" cy="99" r="38" stroke-width="5" stroke-dasharray="4 8"/>
+      <path d="M332 64v70m-35-35h70m-60-25 50 50m-50 0 50-50m-39 67 14-42 14 42" stroke-width="2"/></g>
+      <path fill="#233f34" d="M0 151v-19h34l28-15 32 12 37-16 27 13h39v-17h34v23h30v-11h28v19h70q-6-24 19-22 12-30 42-8v41Z"/>
+      <path fill="#e9b076" d="M9 132l57-19 68 7 18 13-47-7-20 8-28-7z"/>`,
+
       boston: `
       <path fill="#739098" d="M0 144v-20h45v-21h19v21h22V92h23v22h18V68h33V40l38-16v89h23V86h22V58h28v53h33v23h116v10Z"/>
       <path fill="#395665" d="M188 29l10-5v99h-10zm57 27V42h23v14zm-30 73V96h5V84l5-21 5 21v12h5v33z"/>
@@ -27970,7 +30373,7 @@ const guides = (() => {
     </svg>`;
   }
   $('guideLinks').innerHTML=[...cities].map(([id,g])=>`<a href="${base(id)}">
-    <span><small>City guide</small>${g.city} <b>→</b></span>${skyline(id)}</a>`).join('');
+    <span><small>City guide</small>${g.title || g.city} <b>→</b></span>${skyline(id)}</a>`).join('');
 
   const fields = ['cuisine','price','experience'];
   const fieldLabels = ['All cuisines','All prices','All experiences'];
@@ -28071,12 +30474,12 @@ const guides = (() => {
     filters={};
     for(const k of fields) if(choices(city,k).includes(query.get(k))) filters[k]=query.get(k);
     pin=matches().find(v=>v.id===query.get('pin'))?.id;
-    document.title=city.city+' dining guide — Chef Hub';
+    document.title=(city.title || city.city)+' dining guide — Chef Hub';
     hub.innerHTML=`<div class="guide-top"><a href="#">← Directory</a>
       <select id="guideCity" aria-label="Choose city guide">${[...cities].map(([id,g])=>
-        `<option value="${id}"${id===slug?' selected':''}>${g.city}</option>`).join('')}</select></div>
+        `<option value="${id}"${id===slug?' selected':''}>${g.title || g.city}</option>`).join('')}</select></div>
       <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
-      <h1>${city.city}</h1><p>${city.intro}</p></div>${skyline(slug,'banner')}</div>
+      <h1>${city.title || city.city}</h1><p>${city.intro}</p></div>${skyline(slug,'banner')}</div>
       <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
         <button id="shareGuide" aria-expanded="false" aria-controls="guideShare">Share guide ↗</button></div>
       <div id="guideShare" hidden></div><div id="guideFilters">${controls()}</div>
@@ -28137,6 +30540,7 @@ const guides = (() => {
 function render(){
 const mapping=view==='map';
 const tripMap=trips.mapFilter(mapping);
+if(tripMap) nearby.reset();
 groupOptions.disabled=groupOptions.hidden=view!=='chefs';
 if (view!=='chefs' && groupInfo[$('status').value]) $('status').value='all';
 const group=groupInfo[$('status').value];
@@ -28151,11 +30555,15 @@ $('mapView').setAttribute('aria-pressed',mapping);
 $('status').hidden=mapping;
 $('mapPanel').hidden=$('mapNote').hidden=!mapping;
 $('cards').hidden=mapping;
-$('sort').hidden=view!=='chefs';
+// A hidden view must not keep the last proximity results after a reset.
+if(mapping) $('cards').replaceChildren();
+else if($('places').childElementCount) restaurantMap.clearResults();
+$('sort').hidden=nearby.active || view!=='chefs';
 document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===$('city').value)));const q=searchKey($('q').value.trim()),st=$('state').value,city=$('city').value,stat=mapping?'listed':$('status').value;
 const booking=$('booking').value;
 const foodFilter=dining.filter();
 const filterLink=a=>{
+  if(!nearby.accepts(a)) return false;
   const v=venues.get(a.venue_id);
   if(foodFilter && (a.status!=='listed' || !foodFilter(v))) return false;
   if(booking && (a.status!=='listed' || !v.reservation || (booking!=='any' && v.reservation.provider!==booking))) return false;
@@ -28164,7 +30572,7 @@ const filterLink=a=>{
 };
 const searchText=(c,a)=>{const v=venues.get(a.venue_id);return searchKey([c.name,c.distinction,c.food_network?.show,c.instagram?'@'+c.instagram:'',c.tags.join(' '),chefAliases[c.id],awardText(c),awardText(v),v.name,v.city,v.state,stateNames[v.state],v.location?.address,a.role].join(' ')).includes(q)};
 // Event results belong to chef cards only. Keep restaurant filters and pins independent.
-const events = !booking && !foodFilter && view==='chefs' && (stat==='all'||group) ? liveEvents().filter(event => {
+const events = !nearby.active && !booking && !foodFilter && view==='chefs' && (stat==='all'||group) ? liveEvents().filter(event => {
   if (!city && !st) return true;
   const destination = city || st;
   return event.location.split(' · ').some(part => part===destination || part.endsWith(', '+destination));
@@ -28175,20 +30583,21 @@ let selected = d.chefs.filter(matchesCat).filter(c=>{
 }).map(c => {
   const all = allLinks(c);
   const a = all.filter(row => filterLink(row) && searchText(c,row));
+  if(nearby.active) a.sort((x,y)=>nearby.compare(x.venue_id,y.venue_id));
   const chefMatch = searchKey([c.name,c.distinction,c.food_network?.show,c.instagram?'@'+c.instagram:'',c.note,awardText(c),chefAliases[c.id],c.tags.join(' ')].join(' ')).includes(q);
   const appearance = all.some(x=>x.status==='listed') ? '' : cardEvent(c.id,events,q,chefMatch);
-  const pending = !booking && !foodFilter && !st && !city && chefMatch &&
+  const pending = !nearby.active && !booking && !foodFilter && !st && !city && chefMatch &&
     (group || (stat==='all' && !all.some(x=>['listed','review','planned'].includes(x.status))));
   return {c,a,appearance,pending};
 }).filter(row => row.a.length || row.appearance || row.pending);
-const sort=$('sort').value;selected.sort((a,b)=>(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
+const sort=$('sort').value;selected.sort((a,b)=>nearby.compare(a.a[0]?.venue_id,b.a[0]?.venue_id)||(sort==='venues'?b.a.length-a.a.length:sort==='featured'?Number(b.c.featured)-Number(a.c.featured):0)||a.c.name.localeCompare(b.c.name));
 $('tabs').innerHTML=categories.map(t=>`<button data-cat="${esc(t)}" aria-pressed="${category===t}">${esc(label(t))}</button>`).join('');$('heading').textContent=mapping?'Restaurant map':view==='chefs'?'Explore the chefs':'Explore the venues';$('chefView').setAttribute('aria-pressed',view==='chefs');$('venueView').setAttribute('aria-pressed',view==='venues');let out=[];
 if(view==='chefs'){
   const venueRow=x=>{
     const v=venues.get(x.venue_id);
     const address=x.status==='listed' && v.location ? v.location.address : cityLabel(v);
     return `<div class="venue">
-      <div><strong>${esc(v.name)}</strong>${awards(v)}${x.status==='listed'?dining.info(v):''}
+      <div><strong>${esc(v.name)}</strong> ${nearby.badge(v.id)}${awards(v)}${x.status==='listed'?dining.info(v):''}
         <div class="meta">${esc(address)} · ${esc(x.role)}</div>
         ${x.note?`<div class="note">${esc(x.note)}</div>`:''}
       </div>
@@ -28236,13 +30645,49 @@ if(view==='chefs'){
   });
   $('count').textContent=`${out.length} chef${out.length===1?'':'s'}`;
 }
-else{const byVenue=new Map();selected.forEach(({c,a})=>a.forEach(x=>{if(!byVenue.has(x.venue_id))byVenue.set(x.venue_id,[]);byVenue.get(x.venue_id).push({c,x})}));if(mapping){restaurantMap.update(tripMap || byVenue);return;}
-out=[...byVenue].sort((a,b)=>venues.get(a[0]).name.localeCompare(venues.get(b[0]).name)).map(([id,rows])=>{const v=venues.get(id);return `<article class="card"><h3>${esc(v.name)}</h3>${awards(v)}${rows.some(r=>r.x.status==='listed')?dining.info(v):''}<div class="meta">${esc(rows.some(r=>r.x.status==="listed") && v.location ? v.location.address : cityLabel(v))}</div><div class="venues">${rows.map(({c,x})=>`<div class="venue"><div><strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong><div class="meta">${esc(x.role)}</div><div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div><div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}</div>${link(x.source,'Source')}</div>`).join('')}</div><div class="cardfooter">${link(v.source,'Venue source')}${rows.some(r=>r.x.status==='listed')?pinLink(v)+mapLink(v)+diningActions(v):''}</div></article>`});$('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;}
-$('cards').innerHTML=out.join('')||'<div class="empty">No matches. Try a different search or filter.</div>'}
-$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',()=>{
- if (!['all','listed'].includes($('status').value)) { $('booking').value=''; dining.clear(); }
+else {
+  const byVenue=new Map();
+  for (const {c,a} of selected) {
+    for (const x of a) {
+      if (!byVenue.has(x.venue_id)) byVenue.set(x.venue_id,[]);
+      byVenue.get(x.venue_id).push({c,x});
+    }
+  }
+  if(mapping){
+    restaurantMap.update(tripMap || byVenue);
+    return;
+  }
+  const ordered=[...byVenue].sort(([a],[b])=>nearby.compare(a,b) || venues.get(a).name.localeCompare(venues.get(b).name));
+  out=ordered.map(([id,rows])=>{
+    const v=venues.get(id);
+    const listed=rows.some(r=>r.x.status==='listed');
+    const address=listed && v.location ? v.location.address : cityLabel(v);
+    return `<article class="card venue-card">
+      <div class="venue-title"><h3>${esc(v.name)}</h3>${nearby.badge(id)}</div>
+      <div>${awards(v)}${listed?dining.info(v):''}
+        <div class="meta">${esc(address)}</div>
+      </div>
+      <div class="venues">${rows.map(({c,x})=>`<div class="venue">
+        <div>
+          <strong><a class="profile-link" href="#chef/${esc(c.id)}">${esc(c.name)}</a></strong>
+          <div class="meta">${esc(x.role)}</div>
+          <div class="status ${esc(x.status)}">${esc(statusLabel[x.status])}</div>
+          <div class="meta">${x.reviewed_on?'Reviewed '+esc(x.reviewed_on):''}</div>
+          ${x.note?`<div class="note">${esc(x.note)}</div>`:''}
+        </div>${link(x.source,'Source')}
+      </div>`).join('')}</div>
+      <div class="cardfooter">${link(v.source,'Venue source')}${listed?pinLink(v)+mapLink(v)+diningActions(v):''}</div>
+    </article>`;
+  });
+  $('count').textContent=`${out.length} venue${out.length===1?'':'s'}`;
+}
+$('cards').innerHTML=out.join('')||(nearby.active?
+  '<div class="empty">No listed restaurants match here. Increase the radius, choose another city or reset filters.</div>':
+  '<div class="empty">No matches. Try a different search or filter.</div>')}
+$('nChefs').textContent=d.chefs.length;$('nVenues').textContent=new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id)).size;$('nChamp').textContent=d.chefs.filter(c=>c.tags.includes('TOC champion')).length;[...new Set(d.venues.map(v=>v.state))].sort((a,b)=>(stateNames[a]||a).localeCompare(stateNames[b]||b)).forEach(st=>$('state').add(new Option(stateNames[st]||st,st)));$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){category=b.dataset.cat;render()}});$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(b){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('chefHubFavorites',JSON.stringify([...saved]))}catch{}render();document.querySelector(`[data-save="${id}"]`)?.focus()}});$('asOf').textContent=d.as_of;const cities=[...new Set(d.venues.map(cityLabel))].sort();function cityOptions(){const st=$('state').value,old=$('city').value;$('city').innerHTML='<option value="">All cities</option>';cities.filter(c=>!st||c.endsWith(', '+st)).forEach(c=>$('city').add(new Option(c,c)));if([...$('city').options].some(o=>o.value===old))$('city').value=old;}cityOptions();const counts=new Map();[...new Set(d.affiliations.filter(a=>a.status==='listed').map(a=>a.venue_id))].forEach(id=>{const c=cityLabel(venues.get(id));counts.set(c,(counts.get(c)||0)+1)});$('destinations').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8).map(([c,n])=>`<button type="button" data-city="${esc(c)}" aria-pressed="false">${esc(c)}<small>${n} listed venue${n===1?'':'s'}</small></button>`).join('');$('destinations').addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b){nearby.reset();$('state').value='';cityOptions();$('city').value=b.dataset.city;$('status').value='listed';$('q').value='';category='All chefs';view='venues';render()}});$('q').addEventListener('input',render);$('state').addEventListener('change',()=>{cityOptions();render()});$('city').addEventListener('change',render);$('sort').addEventListener('change',render);$('status').addEventListener('change',()=>{
+ if (!['all','listed'].includes($('status').value)) { nearby.reset(); $('booking').value=''; dining.clear(); }
  render();
-});$('clear').onclick=()=>{dining.clear();$('booking').value='';$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
+});$('clear').onclick=()=>{nearby.reset();dining.clear();$('booking').value='';$('q').value='';$('state').value='';cityOptions();$('city').value='';$('status').value='all';$('sort').value='featured';category='All chefs';if(view!=='map')view='chefs';render()};
 $('mapFilters').onclick=()=>{
  mobileDirectory.expand(!$('directory').classList.contains('expanded'));
 };
