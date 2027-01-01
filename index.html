@@ -562,7 +562,7 @@ nav .eyebrow{margin-left:auto}
 }
 
 /* City illustrations use the same palette on the directory and the city page. */
-#guideLinks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:20px 0}
+#guideLinks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:20px 0}
 .on-map #guideLinks,.on-guide .hero{display:none}
 #guideLinks a,.guide-banner{
   display:flex;justify-content:space-between;align-items:center;overflow:hidden;
@@ -595,7 +595,13 @@ nav .eyebrow{margin-left:auto}
 #guideLinks a[href="#guide/miami"],#guideHub[data-city-guide="miami"] .guide-banner{
   background:linear-gradient(110deg,#def3ee,#9ed8ce)
 }
-#guideLinks a{padding:0 10px 0 14px;font:clamp(18px,1.55vw,22px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a[href="#guide/seattle"],#guideHub[data-city-guide="seattle"] .guide-banner{
+  background:linear-gradient(110deg,#e1efed,#a9c9d6)
+}
+#guideLinks a[href="#guide/portland"],#guideHub[data-city-guide="portland"] .guide-banner{
+  background:linear-gradient(110deg,#f2eedb,#bdceae)
+}
+#guideLinks a{padding:0 8px 0 12px;font:clamp(18px,1.4vw,21px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
 #guideLinks small,.guide-kicker,.guide-date small{
@@ -665,9 +671,9 @@ nav .eyebrow{margin-left:auto}
  #guideLinks .skyline{width:37%}
  #guideLinks b{display:none}
 }
-@media(min-width:761px) and (max-width:1199px){
+@media(min-width:761px) and (max-width:1319px){
  #guideLinks a{flex-direction:column;text-align:center;justify-content:center;gap:4px;padding:10px 3px 5px}
- #guideLinks .skyline{width:112px;margin:0}
+ #guideLinks .skyline{width:min(112px,100%);margin:0}
  #guideLinks small{display:none}
 }
 @media(max-width:1000px){
@@ -676,8 +682,8 @@ nav .eyebrow{margin-left:auto}
  .guide-actions{grid-column:2;justify-content:start}
 }
 @media(max-width:760px){
- #guideLinks{grid-template-columns:1fr .92fr 1.1fr 1.1fr .88fr;gap:clamp(3px,1vw,6px);margin:10px 0 14px}
- #guideLinks a{justify-content:center;text-align:center;padding:1px;min-height:44px;font-size:clamp(13px,3.85vw,18px);text-wrap:balance;border-radius:10px}
+ #guideLinks{gap:clamp(3px,1vw,6px);margin:8px 0 10px}
+ #guideLinks a{justify-content:center;text-align:center;padding:1px;min-height:44px;font-size:clamp(13px,3.1vw,18px);text-wrap:balance;border-radius:10px}
  #guideLinks .skyline,#guideLinks small,#guideLinks b{display:none}
  .guide-top a,#guideHub button:not(.trip-add){font-size:13px}
  .guide-banner{padding:18px 20px 12px;display:block;position:relative}
@@ -706,6 +712,10 @@ nav .eyebrow{margin-left:auto}
  .guide-grid{grid-template-columns:minmax(0,1fr)}
  .guide-grid .guide-table{grid-row:auto;grid-template-rows:auto;gap:8px}
 }
+@media(max-width:440px){
+ #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));margin:5px 0 8px}
+ #guideLinks a{font-size:clamp(14px,4vw,16px)}
+}
 @media(max-width:480px){
  .guide-banner{padding:16px 15px 12px}
  .guide-banner p{max-width:100%;font-size:13px}
@@ -731,6 +741,10 @@ nav .eyebrow{margin-left:auto}
  #cards .chef-card{gap:6px}
  #guideLinks{margin-block:5px 6px}
 }
+@media(max-width:440px) and (max-height:730px){
+ .hero h1{font-size:6.5vw;letter-spacing:-.4px;line-height:1.12}
+ .hero h1 br{display:none}
+}
 
 .dining-actions{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;flex-basis:100%}
 .reserve-link{display:inline-flex;align-items:center;justify-content:center;min-height:35px;padding:6px 13px;border-radius:22px;background:var(--green);color:#fffdf8;font-size:13px;font-weight:600;text-decoration:none}
@@ -746,8 +760,8 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.38</span></div><div class="eyebrow">Independent culinary directory</div>
-<a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef.<br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.39</span></div><div class="eyebrow">Independent culinary directory</div>
+<a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef. <br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
 <div id="newsTools"><span id="position"></span><button id="prevNews" aria-label="Previous headline">←</button><button id="toggleNews">Pause</button><button id="nextNews" aria-label="Next headline">→</button></div></div>
@@ -5315,6 +5329,309 @@ THIS SOFTWARE.
       "source": "https://www.gknyc.com/chef-gabriel-kreuther",
       "note": "",
       "featured": false
+    },
+    {
+      "id": "renee-erickson",
+      "name": "Renee Erickson",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seattle restaurateur and cookbook author",
+      "source": "https://www.reneeerickson.com/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2016,
+          "award": "James Beard · Best Chef, Northwest",
+          "source": "https://www.jamesbeard.org/stories/the-2016-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "ethan-stowell",
+      "name": "Ethan Stowell",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seattle chef behind Tavolàta",
+      "source": "https://www.farestart.org/events/guest-chef-night-12-19-24/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "shiro-kashiba",
+      "name": "Shiro Kashiba",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seattle sushi chef",
+      "source": "https://sushikashiba.com/story",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "rachel-yang",
+      "name": "Rachel Yang",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Joule chef and co-owner",
+      "source": "https://www.relayrestaurantgroup.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "seif-chirchi",
+      "name": "Seif Chirchi",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Joule chef and co-owner",
+      "source": "https://www.relayrestaurantgroup.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "melissa-miranda",
+      "name": "Melissa Miranda",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Filipino cooking at Musang",
+      "source": "https://www.musangseattle.com/our-story",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kristi-brown",
+      "name": "Kristi Brown",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seattle Soul at COMMUNION",
+      "source": "https://www.communionseattle.com/press-kit",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "mutsuko-soma",
+      "name": "Mutsuko Soma",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Handmade soba at Kamonegi",
+      "source": "https://www.kamonegiseattle.com/our-story",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "johnny-courtney",
+      "name": "Johnny Courtney",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Atoma chef and owner",
+      "source": "https://www.atomaseattle.com/team-member/johnny-courtney/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "james-huffman",
+      "name": "James Huffman",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Canlis executive chef",
+      "source": "https://canlis.com/questions/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "john-howie",
+      "name": "John Howie",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seattle-area steak and seafood chef",
+      "source": "https://seastarrestaurant.com/about-chef-howie/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jason-wilson",
+      "name": "Jason Wilson",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "The Lakehouse chef and proprietor",
+      "source": "https://thelakehousebellevue.com/bellevue-lincoln-square-the-lakehouse-about",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2010,
+          "award": "James Beard · Best Chef, Northwest",
+          "source": "https://archive.jamesbeard.org/blog/ask-chef-jason-wilson-where-should-we-eat-seattle"
+        }
+      ]
+    },
+    {
+      "id": "gabriel-rucker",
+      "name": "Gabriel Rucker",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Le Pigeon chef and co-owner",
+      "source": "https://inkwellmanagement.com/client/gabriel-rucker/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2013,
+          "award": "James Beard · Best Chef, Northwest",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-0"
+        }
+      ]
+    },
+    {
+      "id": "bonnie-morales",
+      "name": "Bonnie Morales",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Kachka chef and co-owner",
+      "source": "https://www.kachkapdx.com/about-us/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "nong-poonsukwattana",
+      "name": "Nong Poonsukwattana",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Portland’s Thai chicken and rice specialist",
+      "source": "https://www.starchefs.com/on-the-ground/nong-poonsukwattana",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "sarah-minnick",
+      "name": "Sarah Minnick",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Seasonal pizza at Lovely’s Fifty Fifty",
+      "source": "https://www.lovelys5050.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "earl-ninsom",
+      "name": "Earl Ninsom",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Thai tasting menus at Langbaan",
+      "source": "https://www.langbaanportland.com/team",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "peter-cho",
+      "name": "Peter Cho",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Korean cooking at Han Oak",
+      "source": "https://www.hanoakpdx.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "thomas-pisha-duffly",
+      "name": "Thomas Pisha-Duffly",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Indonesian cooking at Gado Gado",
+      "source": "https://www.aapifoodandwine.com/thomas-pisha-duffly",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tyler-malek",
+      "name": "Tyler Malek",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Salt & Straw co-founder",
+      "source": "https://saltandstraw.com/blogs/press/pdx-eater-young-guns-semi-finalist",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "art-smith",
+      "name": "Art Smith",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Southern cooking at Disney Springs",
+      "source": "https://www.homecominkitchen.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tetsuya-wakuda",
+      "name": "Tetsuya Wakuda",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "WAKUDA co-creator",
+      "source": "https://www.wakudajapanese.com/about-us/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "charlie-palmer",
+      "name": "Charlie Palmer",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "American chef and restaurateur",
+      "source": "https://www.charliepalmer.com/charlie/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "massimo-bottura",
+      "name": "Massimo Bottura",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Italian chef behind Torno Subito",
+      "source": "https://www.miamidesigndistrict.com/blog/entries/torno-subito-opens-a-new-chapter-in-the-miami-design-district/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "michael-cimarusti",
+      "name": "Michael Cimarusti",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Providence chef and co-owner",
+      "source": "https://providencela.com/team/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2019,
+          "award": "James Beard · Best Chef, West",
+          "source": "https://archive.jamesbeard.org/index.php/blog/the-2019-james-beard-award-winners"
+        }
+      ]
     }
   ],
   "venues": [
@@ -7841,6 +8158,11 @@ THIS SOFTWARE.
           "Family style",
           "Live fire"
         ]
+      },
+      "guide_note": {
+        "note": "Share a mix of smaller and larger plates. The menu is gluten-free and dairy-free, and a vegan menu is available on request.",
+        "source": "https://kannrestaurant.com/faqs",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -13128,6 +13450,11 @@ THIS SOFTWARE.
           "Airport dining",
           "Counter service"
         ]
+      },
+      "guide_note": {
+        "note": "This airport counter is past security in Concourse D at SeaTac. Check your departure gate before heading over.",
+        "source": "https://www.portseattle.org/blog/island-flavors-come-sea",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -15297,6 +15624,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Look for seasonal toppings on the blistered crusts at this downtown wood-fired pizzeria.",
+        "source": "https://www.seriouspieseattle.com/location/serious-pie-downtown-/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -15343,6 +15675,934 @@ THIS SOFTWARE.
       "guide_note": {
         "note": "Across from Bryant Park, look for the warm kugelhopf that recalls the chef’s Alsatian roots.",
         "source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/gabriel-kreuther",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "lioness",
+      "name": "Lioness",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://lionessseattle.com/about",
+      "location": {
+        "address": "7009 Greenwood Ave N, Seattle, WA 98103",
+        "source": "https://lionessseattle.com/contact",
+        "latitude": 47.67976,
+        "longitude": -122.355406,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/lioness-seattle",
+        "source": "https://www.opentable.com/r/lioness-seattle",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://lionessseattle.com/about",
+        "price_source": "https://www.opentable.com/r/lioness-seattle",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop for an Italian aperitif in Phinney Ridge or settle in for pasta and a glass of wine.",
+        "source": "https://www.opentable.com/r/lioness-seattle",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "tavolata-belltown",
+      "name": "Tavolàta Belltown",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://tavolata.com/restaurants/belltown-second-avenue-seattle",
+      "location": {
+        "address": "2323 2nd Ave, Seattle, WA 98121",
+        "source": "https://tavolata.com/restaurants/belltown-second-avenue-seattle",
+        "latitude": 47.614183,
+        "longitude": -122.34603,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/tavolata/reservations/create/search/",
+        "source": "https://tavolata.com/restaurants/belltown-second-avenue-seattle",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://tavolata.com/restaurants/belltown-second-avenue-seattle",
+        "price_source": "https://www.opentable.com/r/tavolata-belltown-seattle",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Take a seat at the big communal table for fresh pasta at the original Tavolàta.",
+        "source": "https://tavolata.com/restaurants/belltown-second-avenue-seattle",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "sushi-kashiba",
+      "name": "Sushi Kashiba",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://sushikashiba.com/",
+      "location": {
+        "address": "86 Pine St, Suite 1, Seattle, WA 98101",
+        "source": "https://sushikashiba.com/reservations",
+        "latitude": 47.609756,
+        "longitude": -122.341507,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/256168",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/256168",
+        "source": "https://sushikashiba.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://sushikashiba.com/menu",
+        "price_source": "https://www.opentable.com/restaurant/profile/256168",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "If the sushi counter is full, try the walk-in cocktail bar. It serves the full menu.",
+        "source": "https://sushikashiba.com/reservations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "joule",
+      "name": "Joule",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://www.relayrestaurantgroup.com/restaurants/joule/",
+      "location": {
+        "address": "3506 Stone Way N, Seattle, WA 98103",
+        "source": "https://www.relayrestaurantgroup.com/restaurants/joule/",
+        "latitude": 47.649706,
+        "longitude": -122.342407,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/148051",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/148051",
+        "source": "https://www.relayrestaurantgroup.com/restaurants/joule/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.relayrestaurantgroup.com/restaurants/joule/",
+        "price_source": "https://www.opentable.com/restaurant/profile/148051",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Korean",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Outdoor dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Ask for a table on the heated patio for Rachel Yang and Seif Chirchi’s take on a Korean steakhouse.",
+        "source": "https://www.relayrestaurantgroup.com/restaurants/joule/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "musang",
+      "name": "Musang",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://www.musangseattle.com/",
+      "location": {
+        "address": "2524 Beacon Ave S, Seattle, WA 98144",
+        "source": "https://www.musangseattle.com/",
+        "latitude": 47.580383,
+        "longitude": -122.313122,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/musang-seattle-reservations-seattle",
+        "source": "https://www.musangseattle.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/musang-seattle",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Filipino"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Head to Beacon Hill for the Filipino cooking that Melissa Miranda first shared at pop-up dinners.",
+        "source": "https://www.musangseattle.com/our-story",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "communion",
+      "name": "COMMUNION",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://www.communionseattle.com/",
+      "location": {
+        "address": "2350 E Union St, Seattle, WA 98122",
+        "source": "https://www.communionseattle.com/",
+        "latitude": 47.61308,
+        "longitude": -122.30124,
+        "precision": "venue",
+        "pin_source": "https://www.communionseattle.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/communion-restaurant-and-bar-reservations-seattle",
+        "source": "https://www.communionseattle.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/communion-restaurant-and-bar-seattle",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Soul food",
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Try Kristi Brown’s Seattle Soul cooking in the Central District, near Garfield High School.",
+        "source": "https://www.communionseattle.com/press-kit",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "kamonegi",
+      "name": "Kamonegi",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://www.kamonegiseattle.com/",
+      "location": {
+        "address": "1054 N 39th St, Seattle, WA 98103",
+        "source": "https://www.kamonegiseattle.com/hours-and-location",
+        "latitude": 47.654128,
+        "longitude": -122.344542,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/kamonegiseattle",
+        "source": "https://www.exploretock.com/kamonegiseattle",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.kamonegiseattle.com/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese"
+        ],
+        "experiences": [
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the handmade soba with seasonal tempura. The noodles contain wheat as well as buckwheat.",
+        "source": "https://www.kamonegiseattle.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "atoma",
+      "name": "Atoma",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://www.atomaseattle.com/",
+      "location": {
+        "address": "1411 N 45th St, Seattle, WA 98103",
+        "source": "https://www.atomaseattle.com/",
+        "latitude": 47.661327,
+        "longitude": -122.340444,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/atoma-seattle",
+        "source": "https://www.atomaseattle.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.opentable.com/r/atoma-seattle",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Start with a savory rosette cookie filled with farmer’s cheese and Walla Walla onion jam.",
+        "source": "https://www.atomaseattle.com/menus/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "canlis",
+      "name": "Canlis",
+      "city": "Seattle",
+      "state": "WA",
+      "source": "https://canlis.com/",
+      "location": {
+        "address": "2576 Aurora Ave N, Seattle, WA 98109",
+        "source": "https://canlis.com/",
+        "latitude": 47.643212,
+        "longitude": -122.347038,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/canlis/",
+        "source": "https://canlis.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://canlis.com/questions/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Pacific Northwest"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Allow two to three hours for dinner. Tell the team at the start if you have a show to catch.",
+        "source": "https://canlis.com/questions/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "john-howie-steak",
+      "name": "John Howie Steak",
+      "city": "Bellevue",
+      "state": "WA",
+      "source": "https://johnhowiesteak.com/",
+      "location": {
+        "address": "11111 NE 8th St, Suite 125, Bellevue, WA 98004",
+        "source": "https://johnhowiesteak.com/",
+        "latitude": 47.617303,
+        "longitude": -122.191971,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/seattle-wa/venues/john-howie-steak",
+        "source": "https://johnhowiesteak.com/reservations-catering/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://johnhowiesteak.com/",
+        "price_source": "https://www.opentable.com/r/john-howie-steak-bellevue?lang=en",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Cross Lake Washington to Bellevue for a choice of prime steaks and Wagyu.",
+        "source": "https://johnhowiesteak.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "lakehouse-bellevue",
+      "name": "The Lakehouse",
+      "city": "Bellevue",
+      "state": "WA",
+      "source": "https://thelakehousebellevue.com/",
+      "location": {
+        "address": "10455 NE 5th Pl, Bellevue, WA 98005",
+        "source": "https://thelakehousebellevue.com/",
+        "latitude": 47.614905,
+        "longitude": -122.200313,
+        "precision": "venue",
+        "pin_source": "https://thelakehousebellevue.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/thelakehouse/",
+        "source": "https://thelakehousebellevue.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://thelakehousebellevue.com/bellevue-lincoln-square-the-lakehouse-food-menu",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Pacific Northwest",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "For a Bellevue dinner, compare the rigatoni with beef ragù and the slow-cooked short rib.",
+        "source": "https://thelakehousebellevue.com/bellevue-lincoln-square-the-lakehouse-food-menu",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "le-pigeon",
+      "name": "Le Pigeon",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://www.lepigeon.com/",
+      "location": {
+        "address": "738 E Burnside St, Portland, OR 97214",
+        "source": "https://www.lepigeon.com/",
+        "latitude": 45.522748,
+        "longitude": -122.657822,
+        "precision": "venue",
+        "pin_source": "https://www.lepigeon.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/le-pigeon-reservations-portland",
+        "source": "https://www.lepigeon.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.lepigeon.com/faq-1-1",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "French",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "The bar doubles as a chef’s counter. Check the cancellation terms before you book the tasting menu.",
+        "source": "https://www.lepigeon.com/faq-1-1",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "kachka",
+      "name": "Kachka",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://www.kachkapdx.com/",
+      "location": {
+        "address": "960 SE 11th Ave, Portland, OR 97214",
+        "source": "https://www.kachkapdx.com/",
+        "latitude": 45.516039,
+        "longitude": -122.654584,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/explore/kachka/reservations/create/search/",
+        "source": "https://www.kachkapdx.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.kachkapdx.com/",
+        "price_source": "https://www.opentable.com/r/kachka-portland",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Eastern European"
+        ],
+        "experiences": [
+          "Happy hour"
+        ]
+      },
+      "guide_note": {
+        "note": "Compare the lunch and happy hour menus before choosing a time to meet on Southeast 11th Avenue.",
+        "source": "https://www.kachkapdx.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "nongs-ankeny",
+      "name": "Nong’s Khao Man Gai · Ankeny",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://khaomangai.com/pages/hours-locations",
+      "location": {
+        "address": "609 SE Ankeny St, Suite C, Portland, OR 97214",
+        "source": "https://khaomangai.com/pages/hours-locations",
+        "latitude": 45.522272,
+        "longitude": -122.65955,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$",
+        "source": "https://khaomangai.com/pages/menu",
+        "price_source": "https://order.online/store/-452842",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Thai"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Start with Thai chicken and rice served with Nong’s sauce, cucumber and soup. This is the Ankeny Street shop.",
+        "source": "https://khaomangai.com/pages/menu",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "lovelys-fifty-fifty",
+      "name": "Lovely’s Fifty Fifty",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://www.lovelys5050.com/about",
+      "location": {
+        "address": "4039 N Mississippi Ave, Portland, OR 97227",
+        "source": "https://pdx.eater.com/venue/893136/lovelys-fifty-fifty",
+        "latitude": 45.552723,
+        "longitude": -122.675775,
+        "precision": "venue",
+        "pin_source": "https://www.lovelys5050.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.lovelys5050.com/about",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Pizza"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose a pizza topped with Oregon produce and save room for the house-made ice cream.",
+        "source": "https://www.lovelys5050.com/about",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "langbaan",
+      "name": "Langbaan",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://www.langbaanportland.com/",
+      "location": {
+        "address": "1818 NW 23rd Pl, Portland, OR 97210",
+        "source": "https://www.langbaanportland.com/",
+        "latitude": 45.535718,
+        "longitude": -122.699664,
+        "precision": "venue",
+        "pin_source": "https://www.langbaanportland.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/290272",
+        "source": "https://www.langbaanportland.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.langbaanportland.com/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Thai"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Look at the current tasting menu to see how the kitchen pairs Thai cooking with Pacific Northwest ingredients.",
+        "source": "https://www.langbaanportland.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "han-oak",
+      "name": "Han Oak",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://www.hanoakpdx.com/",
+      "location": {
+        "address": "511 NE 24th Ave, Portland, OR 97232",
+        "source": "https://www.hanoakpdx.com/",
+        "latitude": 45.526629,
+        "longitude": -122.641523,
+        "precision": "venue",
+        "pin_source": "https://www.hanoakpdx.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/hanoakpdx/",
+        "source": "https://www.hanoakpdx.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.hanoakpdx.com/menu",
+        "price_source": "https://www.timeout.com/usa/restaurants/best-restaurants-in-portland",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Korean"
+        ],
+        "experiences": [
+          "Prix fixe"
+        ]
+      },
+      "guide_note": {
+        "note": "Check for tables 30 days ahead at 10 a.m. Portland time. The restaurant also holds a few seats for walk-ins.",
+        "source": "https://www.hanoakpdx.com/reservations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "gado-gado",
+      "name": "Gado Gado",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://www.gadogadopdx.com/",
+      "location": {
+        "address": "1801 NE Cesar E Chavez Blvd, Portland, OR 97212",
+        "source": "https://www.gadogadopdx.com/",
+        "latitude": 45.535957,
+        "longitude": -122.623285,
+        "precision": "venue",
+        "pin_source": "https://www.gadogadopdx.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1050448",
+        "source": "https://www.gadogadopdx.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1050448",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Indonesian"
+        ],
+        "experiences": [
+          "Family style"
+        ]
+      },
+      "guide_note": {
+        "note": "Order the family-style Rice Table to share a selection of curries and grilled dishes.",
+        "source": "https://www.opentable.com/restaurant/profile/1050448",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "salt-straw-alberta",
+      "name": "Salt & Straw · Alberta",
+      "city": "Portland",
+      "state": "OR",
+      "source": "https://saltandstraw.com/pages/alberta",
+      "location": {
+        "address": "2035 NE Alberta St, Portland, OR 97211",
+        "source": "https://saltandstraw.com/pages/alberta",
+        "latitude": 45.559129,
+        "longitude": -122.644471,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://saltandstraw.com/pages/alberta",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Ice cream"
+        ],
+        "experiences": [
+          "Counter service"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop for a scoop while you explore the Alberta Arts District. This shop is on Northeast Alberta Street.",
+        "source": "https://saltandstraw.com/pages/alberta",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "homecomin",
+      "name": "Chef Art Smith’s Homecomin’",
+      "city": "Orlando",
+      "state": "FL",
+      "source": "https://www.homecominkitchen.com/",
+      "location": {
+        "address": "1602 E Buena Vista Dr, Orlando, FL 32830",
+        "source": "https://www.homecominkitchen.com/",
+        "latitude": 28.370475,
+        "longitude": -81.518387,
+        "precision": "venue",
+        "pin_source": "https://www.homecominkitchen.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.homecominkitchen.com/",
+        "price_source": "https://disneyworld.disney.go.com/en_CA/dining/disney-springs/chef-art-smiths-homecomin/menus/dinner/",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      }
+    },
+    {
+      "id": "wakuda-vegas",
+      "name": "WAKUDA Las Vegas",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://wakudajapanese.com/location/wakuda-las-vegas/",
+      "location": {
+        "address": "3325 S Las Vegas Blvd, Las Vegas, NV 89109",
+        "source": "https://wakudajapanese.com/location/wakuda-las-vegas/",
+        "latitude": 36.121174,
+        "longitude": -115.169653,
+        "precision": "venue",
+        "pin_source": "https://www.venetianlasvegas.com/dining/restaurants/wakuda.html",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/wakudavenetian",
+        "source": "https://wakudajapanese.com/location/wakuda-las-vegas/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.venetianlasvegas.com/dining/restaurants/wakuda.html",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Omakase"
+        ]
+      },
+      "guide_note": {
+        "note": "Find the restaurant in the Palazzo lobby at The Venetian. Check separate arrangements for the omakase room.",
+        "source": "https://wakudajapanese.com/location/wakuda-las-vegas/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "charlie-palmer-iv",
+      "name": "Charlie Palmer Steak IV",
+      "city": "New York",
+      "state": "NY",
+      "source": "https://www.charliepalmersteak.com/charlie-palmer-steak-iv/",
+      "location": {
+        "address": "6 Times Square, New York, NY 10036",
+        "source": "https://www.charliepalmersteak.com/charlie-palmer-steak-iv/",
+        "latitude": 40.755556,
+        "longitude": -73.986389,
+        "precision": "venue",
+        "pin_source": "https://theknickerbocker.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/33133",
+        "source": "https://www.charliepalmersteak.com/charlie-palmer-steak-iv/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/33133",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Steakhouse",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Head to The Knickerbocker at Times Square for Charlie Palmer’s steakhouse.",
+        "source": "https://www.charliepalmersteak.com/charlie-palmer-steak-iv/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "torno-miami",
+      "name": "Torno Subito Miami",
+      "city": "Miami",
+      "state": "FL",
+      "source": "https://tornosubitomia.com/",
+      "location": {
+        "address": "191 NE 40th St, Miami, FL 33137",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/torno-subito-1206304",
+        "latitude": 25.813718,
+        "longitude": -80.191846,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/florida/miami/restaurant/torno-subito-1206304",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/miami-fl/venues/torno-subito",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/torno-subito-1206304",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/torno-subito-1206304",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the tortellini inspired by Massimo Bottura’s childhood at the new location inside The Moore.",
+        "source": "https://guide.michelin.com/us/en/florida/miami/restaurant/torno-subito-1206304",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "providence-la",
+      "name": "Providence",
+      "city": "Los Angeles",
+      "state": "CA",
+      "source": "https://providencela.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "5955 Melrose Ave, Los Angeles, CA 90038",
+        "source": "https://providencela.com/",
+        "latitude": 34.083576,
+        "longitude": -118.330183,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/providence",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/providence-los-angeles",
+        "source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/providence",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/providence",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Seafood"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Set aside the evening for Michael Cimarusti’s seafood tasting menu on Melrose Avenue.",
+        "source": "https://guide.michelin.com/us/en/california/us-los-angeles/restaurant/providence",
         "reviewed_on": "2027-01-01"
       }
     }
@@ -19087,6 +20347,256 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "renee-erickson",
+      "venue_id": "lioness",
+      "role": "Chef and co-owner",
+      "source": "https://www.reneeerickson.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ethan-stowell",
+      "venue_id": "tavolata-belltown",
+      "role": "Chef and restaurateur",
+      "source": "https://www.farestart.org/events/guest-chef-night-12-19-24/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "shiro-kashiba",
+      "venue_id": "sushi-kashiba",
+      "role": "Founder and sushi chef",
+      "source": "https://sushikashiba.com/story",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "rachel-yang",
+      "venue_id": "joule",
+      "role": "Chef and co-owner",
+      "source": "https://www.relayrestaurantgroup.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "seif-chirchi",
+      "venue_id": "joule",
+      "role": "Chef and co-owner",
+      "source": "https://www.relayrestaurantgroup.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "melissa-miranda",
+      "venue_id": "musang",
+      "role": "Chef and owner",
+      "source": "https://www.musangseattle.com/our-story",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "kristi-brown",
+      "venue_id": "communion",
+      "role": "Chef and owner",
+      "source": "https://www.communionseattle.com/press-kit",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "mutsuko-soma",
+      "venue_id": "kamonegi",
+      "role": "Chef and owner",
+      "source": "https://www.kamonegiseattle.com/our-story",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "johnny-courtney",
+      "venue_id": "atoma",
+      "role": "Chef and owner",
+      "source": "https://www.atomaseattle.com/team-member/johnny-courtney/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "james-huffman",
+      "venue_id": "canlis",
+      "role": "Executive chef",
+      "source": "https://canlis.com/questions/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "john-howie",
+      "venue_id": "john-howie-steak",
+      "role": "Chef and restaurateur",
+      "source": "https://seastarrestaurant.com/about-chef-howie/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jason-wilson",
+      "venue_id": "lakehouse-bellevue",
+      "role": "Chef and proprietor",
+      "source": "https://thelakehousebellevue.com/bellevue-lincoln-square-the-lakehouse-about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "gabriel-rucker",
+      "venue_id": "le-pigeon",
+      "role": "Chef and co-owner",
+      "source": "https://inkwellmanagement.com/client/gabriel-rucker/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "bonnie-morales",
+      "venue_id": "kachka",
+      "role": "Chef and co-owner",
+      "source": "https://www.kachkapdx.com/about-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "nong-poonsukwattana",
+      "venue_id": "nongs-ankeny",
+      "role": "Chef and founder",
+      "source": "https://www.starchefs.com/on-the-ground/nong-poonsukwattana",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "sarah-minnick",
+      "venue_id": "lovelys-fifty-fifty",
+      "role": "Chef and co-founder",
+      "source": "https://www.lovelys5050.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "earl-ninsom",
+      "venue_id": "langbaan",
+      "role": "Executive chef and owner",
+      "source": "https://www.langbaanportland.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "peter-cho",
+      "venue_id": "han-oak",
+      "role": "Chef",
+      "source": "https://www.hanoakpdx.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "thomas-pisha-duffly",
+      "venue_id": "gado-gado",
+      "role": "Chef and co-founder",
+      "source": "https://www.aapifoodandwine.com/thomas-pisha-duffly",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "tyler-malek",
+      "venue_id": "salt-straw-alberta",
+      "role": "Co-founder",
+      "source": "https://saltandstraw.com/blogs/press/pdx-eater-young-guns-semi-finalist",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "art-smith",
+      "venue_id": "homecomin",
+      "role": "Chef and owner",
+      "source": "https://www.homecominkitchen.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "tetsuya-wakuda",
+      "venue_id": "wakuda-vegas",
+      "role": "Chef partner",
+      "source": "https://www.wakudajapanese.com/about-us/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "charlie-palmer",
+      "venue_id": "charlie-palmer-iv",
+      "role": "Chef and restaurateur",
+      "source": "https://www.charliepalmer.com/charlie/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "massimo-bottura",
+      "venue_id": "torno-miami",
+      "role": "Chef concept",
+      "source": "https://www.miamidesigndistrict.com/blog/entries/torno-subito-opens-a-new-chapter-in-the-miami-design-district/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "michael-cimarusti",
+      "venue_id": "providence-la",
+      "role": "Chef and co-owner",
+      "source": "https://providencela.com/team/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
     }
   ],
   "portraits": {
@@ -20370,6 +21880,86 @@ THIS SOFTWARE.
       "title": "Gabriel Kreuther.jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "john-howie": {
+      "url": "https://live.staticflickr.com/1318/4608660323_e0e71ac13f_z.jpg",
+      "source": "https://www.flickr.com/photos/76261724@N00/4608660323/",
+      "credit": "Elliott P.",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Chef John Howie serving it up",
+      "changes": "John Howie serving a plate. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "jason-wilson": {
+      "url": "https://live.staticflickr.com/3516/3885427147_c661a51c79_z.jpg",
+      "source": "https://www.flickr.com/photos/93512023@N00/3885427147/",
+      "credit": "Jason Lam",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "10 Chef Jason Wilson of Crush Restaurant",
+      "changes": "Jason Wilson at work with the Crush team. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "gabriel-rucker": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Chef_Rucker_-_4321627484_%28cropped%29.jpg/500px-Chef_Rucker_-_4321627484_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Rucker_-_4321627484_(cropped).jpg",
+      "credit": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Chef Rucker - 4321627484 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "art-smith": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Art_Smith_%28chef%29.jpg/500px-Art_Smith_%28chef%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Art_Smith_(chef).jpg",
+      "credit": "Stefan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Art Smith (chef).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "tetsuya-wakuda": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Tetsuya_Wakuda.jpg/500px-Tetsuya_Wakuda.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tetsuya_Wakuda.jpg",
+      "credit": "Eva Rinaldi",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Tetsuya Wakuda.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "charlie-palmer": {
+      "url": "https://live.staticflickr.com/65535/48659274941_59efc0c890_z.jpg",
+      "source": "https://www.flickr.com/photos/7633518@N08/48659274941/",
+      "credit": "Sarah Stierch",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Chef Charlie Palmer",
+      "changes": "Charlie Palmer at the 2019 Paulée dinner at DeLoach Vineyards. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "massimo-bottura": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Massimo_Bottura_Rimini.jpg/500px-Massimo_Bottura_Rimini.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Massimo_Bottura_Rimini.jpg",
+      "credit": "Pietro Luca Cassarino",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Massimo Bottura Rimini.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "ree-drummond": {
+      "url": "https://live.staticflickr.com/2572/3965015334_d38d1f0dab_z.jpg",
+      "source": "https://www.flickr.com/photos/58819758@N00/3965015334/",
+      "credit": "Arnold Gatilao",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "The Closing Panel",
+      "changes": "Ree Drummond, left, with David Lebovitz and Elise Bauer. Full image as published on Flickr.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -20742,6 +22332,16 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "title": "2304841721",
         "changes": "Karen Akunowicz on the right with Tiffany Derry at Capital Food Fight 2026. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55651080810_01202b8469_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55651080810/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304861459",
+        "changes": "Karen Akunowicz cooking at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "tiffany-derry": [
@@ -20753,6 +22353,16 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "title": "2304850022",
         "changes": "Tiffany Derry on the right with Spike Mendelsohn at Capital Food Fight 2026. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55649670472_236baf1f07_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55649670472/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304852508",
+        "changes": "Tiffany Derry, second from left, with Karen Akunowicz, Eric Adjepong and Jen Carroll at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "amanda": [
@@ -20775,6 +22385,16 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "title": "2245413228",
         "changes": "Rocco DiSpirito on the left with Eric Adjepong at Capital Food Fight 2025. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55650786253_c78c8f7918_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55650786253/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304861441",
+        "changes": "Rocco DiSpirito, left, with Karen Akunowicz at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "eric": [
@@ -21026,6 +22646,16 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Daniel Boulud-ed.jpg",
         "changes": "Daniel Boulud. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/4027/4580705986_53caf71335_z.jpg",
+        "source": "https://www.flickr.com/photos/67132301@N00/4580705986/",
+        "credit": "djjewelz",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "Daniel Boulud and Daniel Humm Celebrating at the Eleven Madison Park",
+        "changes": "Daniel Boulud with Daniel Humm at Eleven Madison Park. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "emeril": [
@@ -21446,6 +23076,54 @@ THIS SOFTWARE.
         "changes": "Sean Sherman, left, with Crystal Wahpepah at the 2022 Tribal Youth Forum. Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "gabriel-rucker": [
+      {
+        "url": "https://live.staticflickr.com/2780/4321648466_db01394796_z.jpg",
+        "source": "https://www.flickr.com/photos/35034346243@N01/4321648466/",
+        "credit": "stu_spivack",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Chef Rucker",
+        "changes": "Gabriel Rucker in the kitchen in Portland. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "massimo-bottura": [
+      {
+        "url": "https://live.staticflickr.com/5572/30727692490_24c2842887_z.jpg",
+        "source": "https://www.flickr.com/photos/61919533@N06/30727692490/",
+        "credit": "Italy in US",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "World best chef Massimo Bottura at Villa Firenze - November 15, 2016",
+        "changes": "Massimo Bottura at Villa Firenze in November 2016. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "sean-brock": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sean_Brock_-_2013.jpg/500px-Sean_Brock_-_2013.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sean_Brock_-_2013.jpg",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Sean Brock - 2013.jpg",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
+      }
+    ],
+    "spike-mendelsohn": [
+      {
+        "url": "https://live.staticflickr.com/65535/55650855884_1d5e841e95_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55650855884/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304849993",
+        "changes": "Spike Mendelsohn, left, with Karen Akunowicz and Tommy McFly at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -21522,7 +23200,6 @@ THIS SOFTWARE.
     "meghan-gill": "https://www.mashed.com/592319/hells-kitchen-winner-meghan-gill-tells-all-about-the-show-exclusive-interview/",
     "ariel-fox": "https://www.mashed.com/889705/hells-kitchen-winner-ariel-fox-talks-judging-competitions-her-new-book-and-more-exclusive-interview/",
     "alex-belew": "https://www.mashed.com/1195516/whats-next-for-alex-belew-after-conquering-hells-kitchen-exclusive-interview/",
-    "ree-drummond": "https://www.foodnetwork.com/profiles/talent/ree-drummond",
     "whitney-miller": "https://whitneyscookies.co/pages/our-story",
     "jennifer-behm": "https://spotlightdelaware.org/2026/11/25/celebrity-chef-couple-creates-a-playground-of-coastal-cuisine-at-surf-siren-in-millville/",
     "luca-manfe": "https://dinnerwithluca.com/index.php/about/",
@@ -21559,7 +23236,25 @@ THIS SOFTWARE.
     "michael-beltran": "https://arietehospitality.com/executive-chef-owner/",
     "giorgio-rapicavoli": "https://eatinghousemiami.com/about/",
     "niven-patel": "https://www.gheeindiankitchen.com/about-us/",
-    "michael-pirolo": "https://macchialina.com/about"
+    "michael-pirolo": "https://macchialina.com/about",
+    "renee-erickson": "https://www.reneeerickson.com/",
+    "ethan-stowell": "https://www.farestart.org/events/guest-chef-night-12-19-24/",
+    "shiro-kashiba": "https://sushikashiba.com/story",
+    "rachel-yang": "https://www.ice.edu/about/alumni-profiles/rachel-yang",
+    "seif-chirchi": "https://www.relayrestaurantgroup.com/",
+    "melissa-miranda": "https://www.musangseattle.com/our-story",
+    "kristi-brown": "https://visitseattle.org/explore/seattle-localist/seattle-ambassadors/seattle-ambassador-chef-kristi-brown/",
+    "mutsuko-soma": "https://www.kamonegiseattle.com/our-story",
+    "johnny-courtney": "https://www.atomaseattle.com/team-member/johnny-courtney/",
+    "james-huffman": "https://canlis.com/media",
+    "bonnie-morales": "https://www.kachkapdx.com/about-us/",
+    "nong-poonsukwattana": "https://www.starchefs.com/on-the-ground/nong-poonsukwattana",
+    "sarah-minnick": "https://www.lovelys5050.com/about",
+    "earl-ninsom": "https://www.langbaanportland.com/team",
+    "peter-cho": "https://www.hanoakpdx.com/about",
+    "thomas-pisha-duffly": "https://www.aapifoodandwine.com/thomas-pisha-duffly",
+    "tyler-malek": "https://saltandstraw.com/pages/about",
+    "michael-cimarusti": "https://providencela.com/team/"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -21905,6 +23600,10 @@ THIS SOFTWARE.
     "Seattle, WA": [
       97.42,
       45.95
+    ],
+    "Bellevue, WA": [
+      100.18,
+      47.24
     ]
   },
   "news": [
@@ -24280,7 +25979,11 @@ const guides = (() => {
       intro:'Try the small plates on Fillmore, head to Chinatown for a banquet or join the pizza waitlist in North Beach.'}],
     ['miami',{city:'Miami',state:'FL',also:['Miami Beach, FL','Coral Gables, FL','Surfside, FL'],calendarLabel:'Miami area, FL',
       first:['la-trova','los-fuegos','ariete'],
-      intro:'Spend an evening in Little Havana or try live-fire cooking in Miami Beach. The guide also covers Coral Gables and Surfside.'}]
+      intro:'Spend an evening in Little Havana or try live-fire cooking in Miami Beach. The guide also covers Coral Gables and Surfside.'}],
+    ['seattle',{city:'Seattle',state:'WA',also:['Bellevue, WA','SeaTac, WA'],first:['sushi-kashiba','musang','joule'],
+      intro:'Try sushi at Pike Place Market, head to Beacon Hill for Filipino cooking or cross the lake for dinner in Bellevue. The SeaTac stop is past security.'}],
+    ['portland',{city:'Portland',state:'OR',first:['kann','nongs-ankeny','le-pigeon'],
+      intro:'Share Haitian dishes cooked over fire, pick up Thai chicken and rice on Ankeny Street or book a seat at the chef’s counter at Le Pigeon.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -24300,6 +26003,23 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      seattle: `
+      <path fill="#8fa9af" d="M117 133l80-36 38-9 35-33 16-3 14 10 20 27 42 15 58 26v14H117Z"/>
+      <path fill="#fcf7e8" d="M221 102l49-47 16-3 14 10 20 27-28-16 4 11-19-16-24 25 7-17Z"/>
+      <path d="M0 150v-31h20v-18h24v26h57V91h15V67h20v37h20V55l5-11h15l5 11v36h13V77h19v46h14V97h24v39h48v-21h22v14h42v-20h19v21h38v20Z"/>
+      <path stroke="#fbe6b3" stroke-width="3" d="M121 74v22m8-22v22m35-39v50m9-50v50m29-23v20m32 1v14m9-14v14"/>
+      <g fill="#1f403b"><path d="M69 42l2-39 3 39 22 6 12 3-13 4-9 9H57l-9-9-13-4 11-3Z"/>
+      <path fill="none" stroke="#1f403b" stroke-width="5" d="M58 61q15 30-9 83m36-83q-15 30 9 83M71 61v83"/>
+      <path stroke="#edba79" stroke-width="3" d="M51 54h41M60 59h23"/>
+      <path d="M0 149v-17h97v-19h14v10h33v-13h22v16h20v-19h25v15h44v10h31v17Zm286 0 15-15h23v-10h29v10h47l-10 15Zm-12 4h146v-4H274Z"/></g>`,
+      portland: `
+      <path fill="#8a9e93" d="M159 127l56-28 37-17 35-37 13 12 14 21 66 29 40 22v18H159Z"/>
+      <path fill="#fff8e9" d="M227 94l25-12 35-37 13 12 14 21 28 13-33-9-16-15 4 17-15-19-18 26 5-17Z"/>
+      <path d="M0 146v-35h24V79h23v41h12V98h15V55h15V41h10v14h12v49h14V76h24v29h20V89h25v28h32V95h22v27h28v-17h16v36Z"/>
+      <path stroke="#f9d097" stroke-width="3" d="M31 85v19m8-19v19m45-42v31m8-31v31m8-31v31m33-10v11m8-11v11"/>
+      <path fill="#203a31" d="M0 145v-10h26l10-17 10 17h47l12-28 14 28h22v10Zm329 0 18-38-8 3 13-28 14 28-9-3 17 33 14-30-9 3 16-37 17 37-10-3 18 35Z"/>
+      <g fill="none" stroke="#793f35"><path stroke-width="5" d="M0 125h420m-332 25V84h68v66m70 0V84h68v66M88 95h68m70 0h68"/>
+      <path stroke-width="2" d="M0 120l88-26 68 26 70-26 68 26 126-26M88 125l68-30v30l-68-30m138 30 68-30v30l-68-30M0 135h420"/></g>`,
       'san-francisco': `
       <path fill="#91ada7" d="M0 124Q64 69 129 112T238 93q42-27 90 3t92 16v39H0Z"/>
       <path d="M217 151v-39h21V84h13v22h11l10-76 10 76h11V78h19v39h19V64q0-15 9-22 10 7 10 22v59h9V77h16v24h23v36h22v14Z"/>

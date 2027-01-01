@@ -140,11 +140,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Check KG BBQ’s class dates and sold-out notices against the ticket pages. Review Nashville appearances as organizers announce dates.
 - Continue searching for reusable portraits for the 99 profiles with external photo links. Keep the eight unresolved chefs in monthly monitoring.
 
-## 25. San Francisco and Miami · v0.38 preview
+## 25. San Francisco and Miami · v0.38
 
 - Recheck Miami’s February and April appearances against the organizers’ schedules. Look for San Francisco dates and add them to the shared calendar when confirmed.
 - Revisit the waitlist at Tony’s Pizza Napoletana, booking options at Calico Fish House and menu pricing at Indígena by Owamni.
 - Look for commercially reusable portraits for the 111 profiles with external photo links. Keep the eight unresolved chefs in monthly monitoring.
+
+## 26. Seattle and Portland · v0.39 preview
+
+- Check the September 2027 Alaska cruise lineup and departure details. Look for Portland appearances from restaurant and festival organizers.
+- Confirm branch prices at Kamonegi, Lovely’s Fifty Fifty and Salt & Straw on Alberta. Check Disney Dining options at Homecomin’.
+- Continue the search for reusable photos for 128 chefs with external links. Leave the eight unresolved restaurant searches in monthly monitoring.
 
 ## Editorial and maintenance checklist
 
