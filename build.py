@@ -147,11 +147,11 @@ def attach_awards(chefs, venues, awards, as_of):
 def attach_profiles(chefs, results, social, as_of):
     people = {c["id"]: c for c in chefs}
     seen = set()
-    winners = set()
+    winners = {}
     for row in results:
         chef, show, season, result = (row[k] for k in ("chef_id", "show", "season", "result"))
         require(chef in people and show in ("Top Chef", "24 in 24", "The Final Table", "Chopped Champions",
-                                           "Hell’s Kitchen", "Top Chef Masters"),
+                                           "Hell’s Kitchen", "Top Chef Masters", "MasterChef"),
                 "Unknown chef or show")
         if show not in ("Top Chef", "24 in 24"):
             require(result == "winner", "Only championship wins are tracked for " + show)
@@ -161,8 +161,11 @@ def attach_profiles(chefs, results, social, as_of):
         require(key not in seen, "Multiple results in one season")
         seen.add(key)
         if result == "winner":
-            require((show, season) not in winners, "Multiple winners in one season")
-            winners.add((show, season))
+            # MasterChef US S15 (Dynamic Duos) crowned a two-person team.
+            final = show, season
+            limit = 2 if final == ("MasterChef", "15") else 1
+            winners[final] = winners.get(final, 0) + 1
+            require(winners[final] <= limit, "Multiple winners in one season")
         person = people[chef]
         tag = "Chopped Grand Champion" if show == "Chopped Champions" else show + " " + result
         if tag not in person["tags"]:
@@ -178,6 +181,19 @@ def attach_profiles(chefs, results, social, as_of):
         require(date.fromisoformat(row["reviewed_on"]) <= date.fromisoformat(as_of),
                 "Instagram review date after dataset revision")
         people[chef]["instagram"] = handle
+
+def attach_food_network(chefs, credits):
+    """One representative show per host or judge, separate from competition results."""
+    people = {c["id"]: c for c in chefs}
+    unique(credits, "chef_id")
+    for row in credits:
+        chef = people.get(row["chef_id"])
+        url = urlparse(row["source"])
+        require(chef and row["show"].strip(), "Invalid Food Network credit")
+        require(url.scheme == "https" and url.hostname in {"foodnetwork.com", "www.foodnetwork.com"},
+                "Expected a Food Network source")
+        chef["tags"].append("Food Network")
+        chef["food_network"] = dict(show=row["show"], source=row["source"])
 
 def updates(kind, chef_ids, as_of):
     rows = read(kind)
@@ -374,6 +390,7 @@ def main():
     awards = read("awards")
     results, social = read("results"), read("instagram")
     attach_profiles(chefs, results, social, meta["as_of"])
+    attach_food_network(chefs, read("food_network"))
     attach_chef_reviews(chefs, read("chef_reviews"), meta["as_of"])
     validate_dining_groups(chefs, affiliations)
     require(all(c["tags"] for c in chefs), "Each chef needs a category or competition result")
