@@ -1035,6 +1035,126 @@
       "title": "Todd English at James Beard Awards 2010.jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "bryce-gilmore": {
+      "url": "https://live.staticflickr.com/3915/14555747112_8ff0459532_z.jpg",
+      "source": "https://www.flickr.com/photos/110514648@N08/14555747112/",
+      "credit": "American Institute in Taiwan",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Chef Bryce Gilmore presents his special dish: Pork Belly Sliders.",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "kareem-el-ghayesh": {
+      "url": "https://live.staticflickr.com/65535/55649665140_cb609fc8c1_z.jpg",
+      "source": "https://www.flickr.com/photos/100836534@N04/55649665140/",
+      "credit": "Jay Godwin / LBJ Library",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "DIG15609-009 · Kareem El-Ghayesh",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "amir-hajimaleki": {
+      "url": "https://live.staticflickr.com/65535/55648260007_29bc795cd4_z.jpg",
+      "source": "https://www.flickr.com/photos/100836534@N04/55648260007/",
+      "credit": "Jay Godwin / LBJ Library",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "DIG15609-012 · Amir Hajimaleki",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "julia-sullivan": {
+      "url": "https://live.staticflickr.com/4511/36824730074_ca1a41965f_z.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/36824730074/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Julia Sullivan of Henrietta Red",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "andre-prince-jeffries": {
+      "url": "https://live.staticflickr.com/5059/5541043550_202cea4c81_z.jpg",
+      "source": "https://www.flickr.com/photos/60211531@N08/5541043550/",
+      "credit": "Glory Foods",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Willie Jemison and Ms. Andre Prince-Jeffries",
+      "changes": "André Prince Jeffries is on the right. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "paula-deen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Fleet_Week_New_York_City_2009_090521-N-DG679-144_%28cropped%29.jpg/500px-Fleet_Week_New_York_City_2009_090521-N-DG679-144_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fleet_Week_New_York_City_2009_090521-N-DG679-144_(cropped).jpg",
+      "credit": "Mass Communication Specialist 1st Class Toiete Jackson, U.S. Navy",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Fleet Week New York City 2009 090521-N-DG679-144 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "ludo-lefebvre": {
+      "url": "https://live.staticflickr.com/2791/4356854052_e351fa6df8_z.jpg",
+      "source": "https://www.flickr.com/photos/26025405@N00/4356854052/",
+      "credit": "Roberta Stardust",
+      "license": "CC BY-ND 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+      "title": "Ludo Lefebvre",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "suzanne-goin": {
+      "url": "https://live.staticflickr.com/9/74606574_1854f86b27_z.jpg",
+      "source": "https://www.flickr.com/photos/40954726@N00/74606574/",
+      "credit": "Curt Gibbs",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Suzanne Goin of AOC and Lucques Book Signing",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "mary-sue-milliken": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Mary_Sue_Milliken_Visits_University_of_West_London_2019_%28cropped%29.jpg/500px-Mary_Sue_Milliken_Visits_University_of_West_London_2019_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Sue_Milliken_Visits_University_of_West_London_2019_(cropped).jpg",
+      "credit": "U.S. Embassy London",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Mary Sue Milliken Visits University of West London 2019 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "thomas-mcnaughton": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Thomas_McNaughton_headshot_1_%28web_size%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Thomas_McNaughton_headshot_1_(web_size).jpg",
+      "credit": "Brizenter",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Thomas McNaughton headshot 1 (web size).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "gary-danko": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gary_Danko_Massachusetts.jpg/500px-Gary_Danko_Massachusetts.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gary_Danko_Massachusetts.jpg",
+      "credit": "Whoisjohngalt",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Gary Danko Massachusetts.jpg",
+      "changes": "Gary Danko is in the center. Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "masa-takayama": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2009-1227-MasaTakayama.jpg/500px-2009-1227-MasaTakayama.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2009-1227-MasaTakayama.jpg",
+      "credit": "Bobak Ha'Eri",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "2009-1227-MasaTakayama.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -2011,6 +2131,30 @@
         "changes": "José Andrés with the World Central Kitchen team in Deir al-Balah. Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "julia-sullivan": [
+      {
+        "url": "https://live.staticflickr.com/4447/36824729544_8936ef6db5_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/36824729544/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Julia Sullivan of Henrietta Red",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "ludo-lefebvre": [
+      {
+        "url": "https://live.staticflickr.com/4042/4501837691_74c38736f9_z.jpg",
+        "source": "https://www.flickr.com/photos/67132301@N00/4501837691/",
+        "credit": "djjewelz",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "Ludo at work at Ludobites 4.0",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -2104,6 +2248,14 @@
     "jessica-bosworth": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
     "jesse-rosenwald": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
     "jake-kelley": "https://www.alma.edu/news/from-the-lab-to-the-kitchen/",
-    "dook-chase": "https://louisianafoodandwinefestival.com/talent/edgar-dook-chase-iv/"
+    "dook-chase": "https://louisianafoodandwinefestival.com/talent/edgar-dook-chase-iv/",
+    "tyson-cole": "https://uchi.uchirestaurants.com/our-story/",
+    "edgar-rico": "https://www.nixtataqueria.com/about-team",
+    "fermin-nunez": "https://www.suerteatx.com/about/",
+    "reyna-vazquez": "https://www.veracruzallnatural.com/about",
+    "philip-krajeck": "https://www.fedguides.com/nashville-1-pros",
+    "ford-fry": "https://www.starchefs.com/profiles/ford-fry",
+    "arnold-myint": "https://www.bravotv.com/people/arnold-myint",
+    "daniel-humm": "https://www.elevenmadisonpark.com/team"
   }
 }

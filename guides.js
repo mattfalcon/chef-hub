@@ -15,7 +15,11 @@ const guides = (() => {
     ['los-angeles',{city:'Los Angeles',state:'CA',
       also:['Venice, CA','Studio City, CA','Playa del Rey, CA','Pacific Palisades, CA','Canoga Park, CA','Malibu, CA'],
       first:['osteria-mozza','goatla','ramen-hood'],
-      intro:'Start at Grand Central Market, share plates in the Arts District or head west for dinner by the beach. Events include nearby Malibu.'}]
+      intro:'Start at Grand Central Market, share plates in the Arts District or head west for dinner by the beach. Events include nearby Malibu.'}],
+    ['austin',{city:'Austin',state:'TX',first:['franklin-bbq','suerte-austin','uchi-austin'],
+      intro:'Get in line for brisket on East 11th, share suadero tacos on East 6th or sit down for omakase on South Lamar.'}],
+    ['nashville',{city:'Nashville',state:'TN',first:['princes-south','chauhan','henrietta-red'],
+      intro:'Pick your heat at Prince’s, stop for Indian cooking in the Gulch or spend an evening at a Germantown oyster bar.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -35,6 +39,22 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      austin: `
+      <path d="M0 148v-32h27V89h24v21h12V72h30v28h18v22h94V82h24v27h16V50l7-9 6-21 6 21 7 9v62h12V79h26v36h29V57h28v44h24V82h18v34h12v32Z"/>
+      <path stroke="#efc887" stroke-width="3" d="M70 79v28m8-28v28m8-28v28m165-52v48m7-62v62m7-48v48m80-80v55m7-55v55m7-55v55"/>
+      <g fill="#203a31">
+        <path d="M89 134v-27h28V91h15V78h-4v-5h5q1-23 19-29v-9h4V24h3v11h4v9q18 6 19 29h5v5h-4v13h15v16h28v27Z"/>
+        <path d="M0 126h420v26h-14q-28-32-56 0h-12q-28-32-56 0h-12q-28-32-56 0h-12q-28-32-56 0h-12q-28-32-56 0H66q-28-32-56 0H0Z"/>
+        <path d="M288 51q7-2 12 3l4-4 3 4q6-6 13-5-8 4-9 10l-7 4-7-4q-2-5-9-8zm32-24q8 0 11 4 4-6 11-5-9 4-11 11-3-7-11-10z"/>
+      </g>
+      <path stroke="#f3cc8b" stroke-width="3" d="M139 81v10m9-10v10m10-10v10m10-10v10m9-10v10m-61 21h86M0 130h420"/> `,
+      nashville: `
+      <path d="M0 149v-29h28V81h22v15h20V71h22v52h20V88h34v21h41V68h23v33h28V84h15v-9h21v29h22V66h23v37h26V86h22v28h22V94h15v28h16v27Z"/>
+      <path fill="#203a31" d="M106 135V70h9V39l7 5 7 15h22l7-15 7-5v31h9v65zM0 151v-37l38-20 38 20v11h18v26z"/>
+      <path stroke="#203a31" stroke-width="3" d="M118 45V10m44 35V10"/>
+      <path stroke="#e4b675" stroke-width="3" d="M118 73v43m44-43v43m-35-49h26m-26 9h26m-26 9h26m-26 9h26M12 119v17m12-17v17m13-17v17m13-17v17m13-17v17"/>
+      <path fill="none" stroke="#203a31" stroke-width="5" d="M174 135l43-29h63l43 29 31-24h34l32 24M85 136h335m-224 1v15m105-15v15m103-15v15"/>
+      <path fill="none" stroke="#203a31" stroke-width="3" d="M217 107v28l31-28 32 28v-28l-32 28zm137 4v24l17-24 17 24v-24"/> `,
       'las-vegas': `
       <path d="M0 150v-34h36V85l33-11v55h66V82l22 7v30h19V64h45v31h12V78h31v37h19V99h28v33h75V89h33v36h11v25Z"/>
       <g stroke="#203a31" fill="none">

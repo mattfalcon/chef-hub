@@ -30,6 +30,15 @@ class ReservationTests(TestCase):
             with self.subTest(url=invalid), self.assertRaises(ValueError):
                 self.attach(dict(provider="SpotOn", url=invalid))
 
+    def test_toast_tables_requires_a_branch_and_time_picker(self):
+        url = "https://tables.toasttab.com/restaurants/27374f46-767b-4591-b7d5-00867fd217e4/findTime"
+        self.attach(dict(provider="Toast Tables", url=url))
+        self.assertEqual(self.venues[0]["reservation"]["url"], url)
+        for invalid in (url.replace("tables.", "order."), url.replace("findTime", "checkout"),
+                        url.replace("27374f46", "search"), url + "?partySize=2"):
+            with self.subTest(url=invalid), self.assertRaises(ValueError):
+                self.attach(dict(provider="Toast Tables", url=invalid))
+
     def test_invalid_and_personalized_urls(self):
         for row in [dict(venue_id="missing"), dict(provider="Resy"), dict(source="http://example.org/"),
                     dict(reviewed_on="2027-01-01"), dict(url="https://www.opentable.com/"),

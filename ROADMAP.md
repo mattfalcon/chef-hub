@@ -128,11 +128,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Watch the Commodore Tavern & Terrace site for opening news. Add a public pin and reservations only after verifying service.
 - Seek a reusable portrait of Edgar “Dook” Chase IV and first portraits for existing profiles with external links. The monthly review continues to track eight unresolved chefs.
 
-## 23. Over 200 chefs · v0.36 preview
+## 23. Over 200 chefs · v0.36
 
 - Ten profiles bring the directory to 205 chefs. Washington, Virginia and West Hollywood, California join the destination list.
 - Check Darling’s brunch hours and the sushi counter and dining room prices at Sushi Nakazawa during the next menu review.
 - Keep looking for commercially reusable portraits for the 91 chefs with external photo links. The eight unresolved chefs remain in monthly monitoring.
+
+## 24. Austin and Nashville · v0.37 preview
+
+- Recheck Henrietta Red’s last service before April 2027. When service ends, update the affiliation, guide, reservation and map together.
+- Check KG BBQ’s class dates and sold-out notices against the ticket pages. Review Nashville appearances as organizers announce dates.
+- Continue searching for reusable portraits for the 99 profiles with external photo links. Keep the eight unresolved chefs in monthly monitoring.
 
 ## Editorial and maintenance checklist
 
