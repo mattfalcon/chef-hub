@@ -21,6 +21,7 @@ from xml.etree import ElementTree
 from build import DINING_GROUPS, ROOT, read
 
 DINING_TASKS = {
+    "lessons": ("Check cooking lessons", "Verify lesson links and look for public appearances or new restaurants."),
     "private": ("Check private dining", "Verify inquiries, membership and guest access."),
     "upcoming": ("Check opening", "Confirm an opening date, address and public service."),
     "events": ("Check appearances", "Confirm the next public date or a permanent kitchen."),

@@ -1,5 +1,5 @@
 /* City illustrations use the same palette on the directory and the city page. */
-#guideLinks{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin:20px 0}
+#guideLinks{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px;margin:20px 0}
 .on-map #guideLinks,.on-guide .hero{display:none}
 #guideLinks a,.guide-banner{
   display:flex;justify-content:space-between;align-items:center;overflow:hidden;
@@ -44,7 +44,7 @@
 #guideLinks a[href="#guide/philadelphia"],#guideHub[data-city-guide="philadelphia"] .guide-banner{
   background:linear-gradient(110deg,#f6e9df,#dbb7a3)
 }
-#guideLinks a{font:clamp(16px,1.5vw,21px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a{text-wrap:balance;font:clamp(16px,1.5vw,21px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
 #guideLinks small,.guide-kicker,.guide-date small{
@@ -66,7 +66,7 @@
 }
 .guide-top a:hover,.guide-calendar a:hover,.guide-chefs a:hover{text-decoration:underline}
 .guide-banner{padding:14px 3% 14px 4%;gap:16px}
-.guide-banner h1{font:normal clamp(48px,6vw,78px)/1.05 Georgia,serif;margin:6px 0 10px}
+.guide-banner h1{text-wrap:balance;font:normal clamp(48px,6vw,78px)/1.05 Georgia,serif;margin:6px 0 10px}
 .guide-banner p{font-size:16px;line-height:1.5;max-width:48ch}
 .guide-banner .skyline{max-height:226px}
 .guide-tools{border-bottom:1px solid #d6d4c8;margin:14px 0}
@@ -79,7 +79,7 @@
 #guideShare{flex-wrap:wrap;margin-bottom:14px;font-size:13px}
 #guideShare input{min-width:180px;flex:1}
 #guideHub select{font-size:14px;min-width:0;min-height:44px;width:100%}
-#guideHub #guideCity{width:auto;max-width:55%}
+#guideHub #guideCity{width:auto;max-width:calc(100% - 100px)}
 .guide-filters select{max-width:226px}
 #guideCount:not(:empty),.guide-caption{font-size:13px;color:#626954;margin:10px 0 16px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -111,7 +111,7 @@
 .guide-actions .source{font-size:14px}
 @media(min-width:761px){
  #guideLinks a{min-height:80px;flex-direction:column;text-align:center;justify-content:flex-end;gap:4px;padding:10px 2px 5px}
- #guideLinks .skyline{width:min(120px,9.3vw);margin:0}
+ #guideLinks .skyline{width:min(120px,100%);margin:0}
  #guideLinks small,#guideLinks b{display:none}
 }
 @media(max-width:1000px){
@@ -156,13 +156,27 @@
 #guideLinks a[href="#guide/atlanta"],#guideHub[data-city-guide="atlanta"] .guide-banner{
  background:linear-gradient(110deg,#f8ebda,#ecc19f)
 }
+#guideLinks a[href="#guide/dallas-fort-worth"],#guideHub[data-city-guide="dallas-fort-worth"] .guide-banner{
+ background:linear-gradient(110deg,#faebce,#e7af92)
+}
+#guideLinks a[href="#guide/denver"],#guideHub[data-city-guide="denver"] .guide-banner{
+ background:linear-gradient(110deg,#e9f4ed,#b8d3e0)
+}
+@media(max-width:1150px){
+ #guideLinks{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
 @media(max-width:960px){
- #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:6px 0}
+ #guideLinks{gap:4px;margin:6px 0}
  #guideLinks a{justify-content:center;min-height:44px;text-align:center;padding:1px;letter-spacing:-.25px;font-size:clamp(12px,3.65vw,18px)}
  #guideLinks .skyline{display:none}
 }
+@media(max-width:540px){
+ #guideLinks{gap:3px;grid-template-columns:repeat(20,minmax(0,1fr))}
+ #guideLinks a:nth-child(-n+10){grid-column:span 4}
+ #guideLinks a:nth-child(n+11){grid-column:span 5}
+ #guideLinks a{font-size:clamp(12px,3.45vw,18px)}
+}
 @media(max-width:370px){
- #guideLinks{gap:3px;grid-template-columns:1fr 1.14fr 1.08fr 1fr}
  #guideLinks a{letter-spacing:-.45px}
 }
 @media(max-width:480px){

@@ -1,0 +1,77 @@
+.passport-nav{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:14px;font-weight:600;color:#fff5da;text-decoration:none}
+.passport-nav:hover,.on-passport .passport-nav{text-decoration:underline;text-underline-offset:4px}
+.on-passport header{padding-bottom:16px}
+.on-passport nav{padding-bottom:0;border:none}
+.on-passport .hero{display:none}
+#passportHub{max-width:1170px;padding-top:10px}
+#passportHub .profile-back{margin:0}
+.passport-cover{margin:16px 0;padding:clamp(20px,4vw,44px);display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:24px 12px;border-radius:16px;outline:1px solid #d4bb8155;outline-offset:-8px;background:linear-gradient(120deg,#1f392d,#385844);color:#fff9ec}
+.passport-cover h1{font:normal clamp(32px,5vw,58px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:8px 0 0}
+.passport-kicker,.visit-top{text-transform:uppercase;letter-spacing:1.3px;font-weight:700;font-size:11px;color:#8a582b}
+.passport-cover .passport-kicker{color:#e2c590}
+.passport-totals{display:grid;grid-template-columns:repeat(4,1fr);width:100%;font-size:14px;border-top:1px solid #ffffff40;padding-top:18px}
+.passport-totals strong{display:block;color:#f2d6a6;font:normal 36px Georgia,serif}
+#newVisit,#visitDialog [type=submit]{background:#f2d6a6;color:var(--green);border:none;min-height:44px;padding:10px 18px;border-radius:30px;font-weight:700}
+.passport-help{font-size:14px;color:#586054;line-height:1.55;margin:0 0 20px}
+.visit-tools,.visit-footer,.visit-top,.visit-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.visit-tools input{flex:1;min-width:0}
+.visit-tools select{width:auto}
+#visitList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px;margin-top:20px}
+.visit-card,.passport-empty{padding:22px;border-radius:12px;background:#fffdf9;border:1px solid var(--line)}
+.visit-card{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+.visit-card h2,#visitDialog h2{font:normal 28px/1.16 Georgia,serif;margin:14px 0 5px}
+.visit-card p{white-space:pre-wrap;margin:12px 0 0}
+.visit-chefs{font-size:14px;color:var(--muted)}
+.visit-stars{color:#9a6422;letter-spacing:3px;margin-top:8px}
+.visit-stars span{color:#d6d1c8}
+.visit-top{padding-bottom:12px;border-bottom:1px dashed #d8c8af}
+.visit-top time{border:2px solid #54705d;border-radius:4px;padding:4px 7px;color:#395744;transform:rotate(-3deg);white-space:nowrap}
+.visit-footer{margin-top:auto;padding-top:16px}
+.visit-footer button,#visitDialog button:not([type=submit]),.log-visit,#guideHub button.log-visit{
+  border:0;background:none;text-decoration:underline;text-underline-offset:3px;
+  padding:4px 6px;min-height:36px;font-size:13px;font-weight:600;color:#385941
+}
+.log-visit.visited,#guideHub button.log-visit.visited{color:#8a582b}
+#visitDialog{border:1px solid #dfd6c5;border-radius:16px;background:#fffdf9;color:var(--ink);padding:0;width:min(450px,94vw);max-height:92dvh}
+#visitDialog::backdrop{background:#12271eb3}
+#visitDialog form{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding:clamp(14px,5vw,24px)}
+#visitDialog h2{margin:0}
+#visitDialog label,#visitDialog legend{font-size:14px;font-weight:600}
+#visitDialog :is(input:not([type=radio]),select,textarea),.visit-tools :is(input,select){
+ border:1px solid #cdcbbc;border-radius:8px;background:white;color:var(--ink);
+ font:inherit;font-size:16px;min-height:44px;padding:9px
+}
+#visitDialog :is(input:not([type=radio]),select,textarea){display:block;width:100%;min-width:0;margin-top:4px;font-weight:400;resize:vertical}
+#visitDialog fieldset{padding:0;margin:0;border:0;display:flex;align-items:center;min-width:0}
+#visitDialog fieldset label{position:relative;flex:0 1 44px;text-align:center;font-size:28px;line-height:44px;color:#aaa799}
+#visitDialog input[type=radio]{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+#visitDialog input:focus-visible+span{outline:2px solid var(--green)}
+#visitDialog .gold{color:#9a6422}
+#visitDialog small{color:var(--muted)}
+#visitDialog #removeVisit,#visitError{color:#963f2d}
+#visitError:empty{display:none}
+#cancelVisit{margin-left:auto}
+#visitDialog [type=submit]{color:white;background:var(--green)}
+@media(max-width:760px){
+ nav{gap:8px}
+ .passport-nav{margin-left:auto;font-size:13px}
+ .passport-nav svg{display:none}
+ .log-visit,#guideHub button.log-visit,.visit-footer button{min-height:44px}
+ .passport-totals{font-size:12px}
+ .passport-totals strong{font-size:30px}
+ .visit-tools{flex-wrap:wrap}
+ .visit-tools input{flex-basis:100%}
+ .visit-tools select{width:100%}
+ .visit-card{padding:16px}
+}
+@media(max-width:410px){
+ .passport-cover{gap:14px;margin-top:4px}
+ .passport-totals{grid-template-columns:auto auto auto auto;gap:6px;font-size:11px;padding-top:10px}
+ .passport-totals strong{font-size:25px}
+ .visit-tools{gap:6px}
+ .passport-help{font-size:13px;margin-bottom:12px}
+ .brand{font-size:22px}
+ .trip-nav{padding-inline:6px}
+ #tripCount{min-width:16px;font-size:11px}
+ #visitDialog [type=submit]{padding-inline:10px}
+}
