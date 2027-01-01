@@ -122,11 +122,17 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Prioritize licensed first portraits for the MasterChef champions with external photo links. Check for dated pop-ups from Jake Kelley and new Flavor Studio listings from Gerron Hurt.
 - Seven new street locations need more precise pins when venue coordinates become available. The existing monthly job continues to track the eight unresolved profiles.
 
-## 22. New restaurants and portraits · v0.35 preview
+## 22. New restaurants and portraits · v0.35
 
 - Fifteen profiles add 14 current stops, including three in New Orleans. Check access to the new LAX and SEA locations when the airport directories change.
 - Watch the Commodore Tavern & Terrace site for opening news. Add a public pin and reservations only after verifying service.
 - Seek a reusable portrait of Edgar “Dook” Chase IV and first portraits for existing profiles with external links. The monthly review continues to track eight unresolved chefs.
+
+## 23. Over 200 chefs · v0.36 preview
+
+- Ten profiles bring the directory to 205 chefs. Washington, Virginia and West Hollywood, California join the destination list.
+- Check Darling’s brunch hours and the sushi counter and dining room prices at Sushi Nakazawa during the next menu review.
+- Keep looking for commercially reusable portraits for the 91 chefs with external photo links. The eight unresolved chefs remain in monthly monitoring.
 
 ## Editorial and maintenance checklist
 

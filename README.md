@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.35 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.36 (development).
 
 ## Run locally
 
@@ -316,10 +316,18 @@ Select **Food Network** for 24 featured personalities. Choose a profile to follo
 
 The 180 profiles have 90 embedded lead portraits and 90 external photo links. The galleries contain 94 additional pictures. The directory covers 173 mapped venues in 77 destinations with 144 reservation links. See the [research notes and photo credits](research/2026-12-31-v034.md).
 
-## v0.35 development · New restaurants and portraits
+## v0.35 · New restaurants and portraits
 
 Explore [New Orleans](index.html#guide/new-orleans) through [Edgar “Dook” Chase IV](index.html#chef/dook-chase), [Leah Chase](index.html#chef/leah-chase) and [John Folse](index.html#chef/john-folse). Search for either Dook Chase or Edgar Chase IV. Leah’s profile preserves her historical role at Dooky Chase’s Restaurant. Bookings appear on the current listing.
 
 The 195 profiles include 104 lead portraits and 91 external photo links. With 98 gallery images, the directory displays 202 photos. There are 187 mapped dining stops and 153 reservation links across 79 destinations. Airport entries show the terminal or concourse. Confirm access before making travel plans.
 
 See the [restaurant sources, awards and image credits](research/2026-12-31-v035.md).
+
+## v0.36 development · 205 chefs
+
+Find [Aaron Franklin](index.html#chef/aaron-franklin) in Austin with the Barbecue filter, or [Michael Solomonov](index.html#chef/michael-solomonov) in Philadelphia with Israeli. The [New York guide](index.html#guide/new-york) adds Bungalow, Sushi Nakazawa and Benoit. The [Chicago guide](index.html#guide/chicago) adds The Publican.
+
+All ten new profiles have credited portraits and mapped restaurants. The directory now has 197 mapped stops, 162 reservation links and 81 destinations. There are 114 lead portraits, 98 gallery images and 91 external photo links.
+
+See the [restaurant sources, map precision, awards and portrait credits](research/2027-01-01-v036.md).
