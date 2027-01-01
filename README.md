@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.39 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.40 (development).
 
 ## Run locally
 
@@ -346,10 +346,18 @@ The [San Francisco guide](index.html#guide/san-francisco) covers 16 stops. Try t
 
 Chef Hub now has 250 chefs, 240 mapped restaurants, 200 reservation links and ten city guides. The 25 new profiles add 13 lead portraits, three gallery photos and 12 links to external photo pages. See the [restaurant sources, awards and photo credits](research/2027-01-01-v038.md).
 
-## v0.39 development · Seattle and Portland
+## v0.39 · Seattle and Portland
 
 The [Seattle guide](index.html#guide/seattle) covers 13 stops, including two in Bellevue and one past security at SeaTac. Try the **Airport dining** filter to find Sam Choy’s counter. The Events tab includes the September 2027 sailing of Chefs Making Waves.
 
 In the [Portland guide](index.html#guide/portland), explore nine restaurants from kann to Le Pigeon. Choose **Thai** to see Nong’s Khao Man Gai and Langbaan together. Add **Tasting menu** to narrow the list to Langbaan.
 
 The directory has 275 chefs, 264 mapped restaurants, 220 direct booking links and 12 guides. The photo collection now includes 147 lead photos and 111 gallery images. See the [restaurant sources, awards and photo credits](research/2027-01-01-v039.md).
+
+## v0.40 development · Boston and Philadelphia
+
+The [Boston guide](index.html#guide/boston) has 15 stops. Choose **Middle Eastern** to compare Oleana in Cambridge with Sarma in Somerville. The Events tab includes six winter classes with Ana Sortun and Andy Husbands. Check the class address before you go. The Smoke Shop hosts these classes at Assembly Row in Somerville, while the dining guide features the Seaport restaurant.
+
+Explore 13 stops in the [Philadelphia guide](index.html#guide/philadelphia), from Kalaya in Fishtown to Lark in Bala Cynwyd. Choose **Vegan** to see Vedge and both chef profiles. Saving the restaurant adds one stop to My Trips.
+
+The directory now includes 300 chefs, 285 mapped restaurants, 239 direct booking links and 14 guides. Eight new profile photos and 11 gallery images bring the collection to 277. See the [restaurant sources, appearances, awards and photo credits](research/2027-01-01-v040.md).

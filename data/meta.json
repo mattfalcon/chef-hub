@@ -1365,6 +1365,86 @@
       "title": "The Closing Panel",
       "changes": "Ree Drummond, left, with David Lebovitz and Elise Bauer. Full image as published on Flickr.",
       "full_frame": true
+    },
+    "jamie-bissonnette": {
+      "url": "https://live.staticflickr.com/8405/8702697734_2a7c96a15b_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8702697734/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Jamie Bissonnette's heirloom tomato salad_6009470923_l",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "jeremy-sewall": {
+      "url": "https://live.staticflickr.com/7300/8735318823_49ab6e8b03_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8735318823/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Jeremy Sewall",
+      "changes": "Jeremy Sewall in the kitchen. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "andy-husbands": {
+      "url": "https://live.staticflickr.com/8551/8702698020_8156cb4fbf_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/8702698020/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Andy Husbands prepares his Nacho Shrimp recipe_6009073008_l",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "tzurit-or": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tzurit_Or%2C_Founder_of_Tatte_Bakery_%26_Cafe.jpg/500px-Tzurit_Or%2C_Founder_of_Tatte_Bakery_%26_Cafe.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tzurit_Or,_Founder_of_Tatte_Bakery_%26_Cafe.jpg",
+      "credit": "Litalbr",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Tzurit Or, Founder of Tatte Bakery & Cafe.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "lydia-shire": {
+      "url": "https://live.staticflickr.com/65535/52868240859_62d26ff928_z.jpg",
+      "source": "https://www.flickr.com/photos/59832923@N02/52868240859/",
+      "credit": "Nile Hawver / The Huntington",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Lydia Shire",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "marc-vetri": {
+      "url": "https://live.staticflickr.com/2947/15438881066_2cb8c36354_z.jpg",
+      "source": "https://www.flickr.com/photos/63311602@N08/15438881066/",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "PAUL KAHAN | One Off Hospitality & MARC VETRI | Vetri FamilySMOKED SHORT RIBS I with Spicy Pickles",
+      "changes": "Marc Vetri with Paul Kahan at Taste Talks Chicago in 2014. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "rachael-ray": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rachael_Ray%2C_Red_Dress_Collection_2007.jpg/500px-Rachael_Ray%2C_Red_Dress_Collection_2007.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rachael_Ray,_Red_Dress_Collection_2007.jpg",
+      "credit": "The Heart Truth",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Rachael Ray, Red Dress Collection 2007.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "andrew-zimmern": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Andrew_Zimmern_and_Potash_twins%2C_Adeev_and_Ezra_-_34097876723_%28cropped%29.jpg/500px-Andrew_Zimmern_and_Potash_twins%2C_Adeev_and_Ezra_-_34097876723_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Andrew_Zimmern_and_Potash_twins,_Adeev_and_Ezra_-_34097876723_(cropped).jpg",
+      "credit": "Lou Stejskal",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Andrew Zimmern and Potash twins, Adeev and Ezra - 34097876723 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -1408,6 +1488,16 @@
         "license_url": "https://creativecommons.org/licenses/by/3.0/",
         "title": "10.12.12GeoffreyZakarianByLuigiNovi2.jpg",
         "changes": "Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/8399/8701575089_3c89bd22f8_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8701575089/",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Geoffrey Zakarian in action_5933266353_l",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "beverly-kim": [
@@ -1616,6 +1706,16 @@
         "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
         "title": "_KEA7972",
         "changes": "Carla Hall at an African Ancestry presentation. Full image resized for display.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/768/22010040560_5135ecc37e_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/22010040560/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Carla Hall on Stage with Andrew Zimmern and Jose Andres on Stage in 2013",
+        "changes": "Carla Hall with Andrew Zimmern and José Andrés. Full image as published on Flickr.",
         "full_frame": true
       }
     ],
@@ -2340,6 +2440,16 @@
         "title": "Celebrity Chef Duff Goldman at the 2014 Event",
         "changes": "Full image as published on Flickr.",
         "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/634/22010368028_c92bddd24e_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/22010368028/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chefs Duff Goldman and Christina Tosi Work their Pastry Magic at our 2014 Event",
+        "changes": "Duff Goldman with Christina Tosi at Capital Food Fight in 2014. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "christina-tosi": [
@@ -2497,6 +2607,100 @@
         "changes": "Spike Mendelsohn, left, with Karen Akunowicz and Tommy McFly at Capital Food Fight in Washington, DC, November 2026. Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "jamie-bissonnette": [
+      {
+        "url": "https://live.staticflickr.com/7309/8736381974_4b3d543777_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8736381974/",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Jamie Bissonnette breaking down pork ribs",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "lydia-shire": [
+      {
+        "url": "https://live.staticflickr.com/65535/52868456775_14d2accda6_z.jpg",
+        "source": "https://www.flickr.com/photos/59832923@N02/52868456775/",
+        "credit": "Nile Hawver / The Huntington",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Lydia Shire and Matt Newsom",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "andy-husbands": [
+      {
+        "url": "https://live.staticflickr.com/8261/8701575433_396a02f713_z.jpg",
+        "source": "https://www.flickr.com/photos/38102750@N06/8701575433/",
+        "credit": "Breville USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Andy Husband with the ribbon_5998633062_l",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "rachael-ray": [
+      {
+        "url": "https://live.staticflickr.com/7283/8736641469_a7af293a43_z.jpg",
+        "source": "https://www.flickr.com/photos/23349893@N08/8736641469/",
+        "credit": "Anna Hanks",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Rachael Ray Feedback Party, SXSW 2013",
+        "changes": "Rachael Ray at SXSW in 2013. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "andrew-zimmern": [
+      {
+        "url": "https://live.staticflickr.com/5769/21604609880_cd2a9c74ed_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/21604609880/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Andrew Zimmern Judges a Dish at the 2012 Competition",
+        "changes": "Andrew Zimmern judging Capital Food Fight in 2012. Full image as published on Flickr.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/55651081495_1dedb29dc9_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/55651081495/",
+        "credit": "Tasos Katopodis / Getty Images for Capital Food Fight",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "2304857052",
+        "changes": "Andrew Zimmern judging Capital Food Fight in 2026. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "paul-kahan": [
+      {
+        "url": "https://live.staticflickr.com/2950/15275219449_5a3e266255_z.jpg",
+        "source": "https://www.flickr.com/photos/63311602@N08/15275219449/",
+        "credit": "Lou Stejskal",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "PAUL KAHAN | One Off Hospitality & MARC VETRI | Vetri FamilySMOKED SHORT RIBS I with Spicy Pickles",
+        "changes": "Paul Kahan and Marc Vetri at Taste Talks Chicago in 2014. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "giada-de-laurentiis": [
+      {
+        "url": "https://live.staticflickr.com/5208/5322010875_7f539c60e5_z.jpg",
+        "source": "https://www.flickr.com/photos/49869980@N07/5322010875/",
+        "credit": "Colson Griffith / The Cosmopolitan of Las Vegas",
+        "license": "CC BY-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "title": "Giada De Laurentiis at The Cosmopolitan Grand Opening and New Year's Eve Celebration",
+        "changes": "Giada De Laurentiis in Las Vegas in 2010. Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -2627,6 +2831,23 @@
     "peter-cho": "https://www.hanoakpdx.com/about",
     "thomas-pisha-duffly": "https://www.aapifoodandwine.com/thomas-pisha-duffly",
     "tyler-malek": "https://saltandstraw.com/pages/about",
-    "michael-cimarusti": "https://providencela.com/team/"
+    "michael-cimarusti": "https://providencela.com/team/",
+    "joanne-chang": "https://www.flourbakery.com/about-us",
+    "jody-adams": "https://www.lapadronaboston.com/about",
+    "ana-sortun": "https://www.oleanarestaurant.com/new-page",
+    "cassie-piuma": "https://www.starchefs.com/profiles/cassie-piuma",
+    "douglass-williams": "https://www.douglasswilliamsboston.com/about",
+    "wei-fa-chen": "https://311boston.com/about",
+    "nok-suntaranon": "https://kalayaphilly.com/about",
+    "amanda-shulman": "https://guide.michelin.com/en/article/michelin-guide-ceremony/philadelphia-is-amanda-shulman-s-place",
+    "chad-williams": "https://guide.michelin.com/en/article/dining-out/chef-chad-williams-philadelphia",
+    "greg-vernick": "https://www.vernickfish.com/team-member/greg-vernick/",
+    "cristina-martinez": "https://www.visitphilly.com/things-to-do/food-drink/south-philly-barbacoa/",
+    "omar-tate": "https://guide.michelin.com/us/en/article/features/an-exciting-new-wave-of-black-chefs-in-the-u.s",
+    "cybille-st-aude-tate": "https://guide.michelin.com/us/en/article/features/an-exciting-new-wave-of-black-chefs-in-the-u.s",
+    "rich-landau": "https://www.vedgerestaurant.com/chefs",
+    "kate-jacoby": "https://www.vedgerestaurant.com/chefs",
+    "jesse-ito": "https://www.starchefs.com/profiles/jesse-ito",
+    "nicholas-bazik": "https://www.starchefs.com/on-the-ground/nicholas-bazik"
   }
 }
