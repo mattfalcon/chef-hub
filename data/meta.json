@@ -1,7 +1,8 @@
 {
   "as_of": "2026-12-31",
   "memorials": [
-    "floyd-cardoz"
+    "floyd-cardoz",
+    "leah-chase"
   ],
   "portraits": {
     "gordon": {
@@ -793,6 +794,146 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "title": "Duff Goldman",
       "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "john-folse": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/John_Folse.jpg/500px-John_Folse.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:John_Folse.jpg",
+      "credit": "Lance Cpl. Marcin Platek / U.S. Marine Corps",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "John Folse.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "leah-chase": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/LeahChaseAp08Crop.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:LeahChaseAp08Crop.jpg",
+      "credit": "Joyce N. Boghosian / White House",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "LeahChaseAp08Crop.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "spike-mendelsohn": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Spike_Mendelsohn.jpg/500px-Spike_Mendelsohn.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Spike_Mendelsohn.jpg",
+      "credit": "U.S. Department of State",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Spike Mendelsohn.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "nyesha-arrington": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Nyesha_Arrington_at_KALH_Honors_2026-3.jpg/500px-Nyesha_Arrington_at_KALH_Honors_2026-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nyesha_Arrington_at_KALH_Honors_2026-3.jpg",
+      "credit": "Kevin Paul",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Nyesha Arrington at KALH Honors 2026-3.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "roy-choi": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Roy_Choi_from_Koji_BBQ_%28cropped%29.jpg/500px-Roy_Choi_from_Koji_BBQ_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roy_Choi_from_Koji_BBQ_(cropped).jpg",
+      "credit": "Ann Larie Valentine aka sanfranannie",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Roy Choi from Koji BBQ (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "guy-savoy": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Guy_Savoy.jpg/500px-Guy_Savoy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Guy_Savoy.jpg",
+      "credit": "Laurence Mouton (MARdF)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Guy Savoy.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "roy-yamaguchi": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/US_Navy_040503-N-7391W-063_Celebrity_Chef_Roy_Yamaguchi_dishes_up_lunch_during_a_visit_to_the_Pearl_Harbor-based_guided_missile_frigate_USS_Crommelin_%28FFG_37%29.jpg/500px-thumbnail.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:US_Navy_040503-N-7391W-063_Celebrity_Chef_Roy_Yamaguchi_dishes_up_lunch_during_a_visit_to_the_Pearl_Harbor-based_guided_missile_frigate_USS_Crommelin_(FFG_37).jpg",
+      "credit": "Journalist 1st Class Jim Williams / U.S. Navy",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Roy Yamaguchi aboard USS Crommelin (2004)",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "sam-choy": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Sam_Choy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sam_Choy.jpg",
+      "credit": "Office of U.S. Representative Eni Faleomavaega",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Sam Choy.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "alice-waters": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Alice_Waters_2014_%28cropped%29.jpg/500px-Alice_Waters_2014_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alice_Waters_2014_(cropped).jpg",
+      "credit": "U.S. Embassy Berlin (usbotschaftberlin)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Alice Waters 2014 (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "dan-barber": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Dan_Barber_of_Blue_Hill.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dan_Barber_of_Blue_Hill.jpg",
+      "credit": "Lou Stejskal (loustejskal)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Dan Barber of Blue Hill.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "dominique-ansel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Dominique_Ansel_2014.jpg/500px-Dominique_Ansel_2014.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dominique_Ansel_2014.jpg",
+      "credit": "Nan Palmero",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Dominique Ansel 2014.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "jacques-torres": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Jacques_Torres_Valentine_Chocolates_%2854325543233%29_%28cropped%29.jpg/500px-Jacques_Torres_Valentine_Chocolates_%2854325543233%29_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques_Torres_Valentine_Chocolates_(54325543233)_(cropped).jpg",
+      "credit": "Marc A. Hermann / Metropolitan Transportation Authority",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Jacques Torres Valentine Chocolates (54325543233) (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "david-burke": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/David.Burke.1b.jpg/500px-David.Burke.1b.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:David.Burke.1b.jpg",
+      "credit": "Ekem",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "David.Burke.1b.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "graham-elliot": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Graham_Elliot_at_the_Fort_Irwin.jpg/500px-Graham_Elliot_at_the_Fort_Irwin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Graham_Elliot_at_the_Fort_Irwin.jpg",
+      "credit": "U.S. Army",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "title": "Graham Elliot at the Fort Irwin.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
     }
   },
@@ -1722,6 +1863,54 @@
         "changes": "Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "christina-tosi": [
+      {
+        "url": "https://live.staticflickr.com/634/22010368028_c92bddd24e_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/22010368028/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chefs Duff Goldman and Christina Tosi Work their Pastry Magic at our 2014 Event",
+        "changes": "Christina Tosi and Duff Goldman at Capital Food Fight. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "jeff-mauro": [
+      {
+        "url": "https://live.staticflickr.com/65535/54851767867_2fbebabc79_z.jpg",
+        "source": "https://www.flickr.com/photos/41431665@N07/54851767867/",
+        "credit": "COD Newsroom",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "Food Network Star Jeff Mauro Brings Flavor to COD Presents",
+        "changes": "Jeff Mauro at College of DuPage. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "tyler-florence": [
+      {
+        "url": "https://live.staticflickr.com/3506/3820856600_488fd99c54_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820856600/",
+        "credit": "Drew Altizer / SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Ribbon Cutting Ceremony",
+        "changes": "Tyler Florence, at right, at the SF Chefs ribbon cutting. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "jose-andres": [
+      {
+        "url": "https://live.staticflickr.com/65535/54720361314_c30a0398d7_z.jpg",
+        "source": "https://www.flickr.com/photos/202965276@N07/54720361314/",
+        "credit": "World Central Kitchen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "José Andrés with WCK team at Deir al-Balah Kitchen",
+        "changes": "José Andrés with the World Central Kitchen team in Deir al-Balah. Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -1814,6 +2003,7 @@
     "michael-leonard": "https://mastercheflivetour.com/all-stars",
     "jessica-bosworth": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
     "jesse-rosenwald": "https://www.nshoremag.com/faces-places/tewksburys-masterchef-winners-on-their-tv-wedding-and-whats-next/",
-    "jake-kelley": "https://www.alma.edu/news/from-the-lab-to-the-kitchen/"
+    "jake-kelley": "https://www.alma.edu/news/from-the-lab-to-the-kitchen/",
+    "dook-chase": "https://louisianafoodandwinefestival.com/talent/edgar-dook-chase-iv/"
   }
 }

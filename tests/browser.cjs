@@ -649,6 +649,11 @@ async function check(page) {
   assert.deepEqual((await names()).sort(), ['Alex Stupak','Bryan Voltaggio','Carlos Anthony']);
   await page.fill('#q', '@leeannewong');
   assert.deepEqual(await names(), ['Lee Anne Wong']);
+  for (const query of ['Dook Chase', 'Edgar Chase IV']) {
+    await page.fill('#q', query);
+    const chase = cards.filter({has:page.locator('[data-save="dook-chase"]')});
+    assert.equal(await chase.locator('.monogram').textContent(), 'EC');
+  }
   await page.fill('#q', 'Brooke Williamson');
   assert.ok(await cards.locator('.chip.runner').isVisible());
   assert.ok(await cards.locator('.chip.champ').filter({hasText:'Top Chef winner'}).isVisible());

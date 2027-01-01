@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.34 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.35 (development).
 
 ## Run locally
 
@@ -308,10 +308,18 @@ Start with [Tom Colicchio](index.html#chef/tom-colicchio), [Giada De Laurentiis]
 
 The directory has 156 profiles, 166 current venues and 139 reservation links. The 176 embedded photos include portraits for 83 people and 93 gallery images. See [sources, credits and map precision](research/2026-12-31-v033.md).
 
-## v0.34 development · MasterChef and Food Network
+## v0.34 · MasterChef and Food Network
 
 Select **MasterChef winners** to browse all 17 champions of the first 16 U.S. seasons. Each profile links its season stamp to the result. [Jessica Bosworth](index.html#chef/jessica-bosworth) and [Jesse Rosenwald](index.html#chef/jesse-rosenwald) won Dynamic Duos together. In [results.csv](data/results.csv), each has a separate row for season 15.
 
 Select **Food Network** for 24 featured personalities. Choose a profile to follow its show link, or search the directory by show name. Each row of [food_network.csv](data/food_network.csv) identifies one representative show and the network source. Plain text search also finds references in biographies. Keep competition results separate from these credits.
 
 The 180 profiles have 90 embedded lead portraits and 90 external photo links. The galleries contain 94 additional pictures. The directory covers 173 mapped venues in 77 destinations with 144 reservation links. See the [research notes and photo credits](research/2026-12-31-v034.md).
+
+## v0.35 development · New restaurants and portraits
+
+Explore [New Orleans](index.html#guide/new-orleans) through [Edgar “Dook” Chase IV](index.html#chef/dook-chase), [Leah Chase](index.html#chef/leah-chase) and [John Folse](index.html#chef/john-folse). Search for either Dook Chase or Edgar Chase IV. Leah’s profile preserves her historical role at Dooky Chase’s Restaurant. Bookings appear on the current listing.
+
+The 195 profiles include 104 lead portraits and 91 external photo links. With 98 gallery images, the directory displays 202 photos. There are 187 mapped dining stops and 153 reservation links across 79 destinations. Airport entries show the terminal or concourse. Confirm access before making travel plans.
+
+See the [restaurant sources, awards and image credits](research/2026-12-31-v035.md).
