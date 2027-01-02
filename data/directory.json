@@ -5759,6 +5759,337 @@
         "action": "Watch technique videos",
         "action_url": "https://jp.foundation/video/"
       }
+    },
+    {
+      "id": "william-bradley",
+      "name": "William Bradley",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Addison chef",
+      "source": "https://www.granddelmar.com/dine/addison/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tara-monsod",
+      "name": "Tara Monsod",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "ANIMAE executive chef",
+      "source": "https://www.animaesd.com/tara-monsod",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "travis-swikard",
+      "name": "Travis Swikard",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Callie chef and owner",
+      "source": "https://www.calliesd.com/team",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "roberto-alcocer",
+      "name": "Roberto Alcocer",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Valle executive chef",
+      "source": "https://www.valleoceanside.com/team-member/roberto-alcocer/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "eric-bost",
+      "name": "Eric Bost",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Jeune et Jolie executive chef",
+      "source": "https://www.jeune-jolie.com/about-jeune",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "brad-wise",
+      "name": "Brad Wise",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Trust chef and owner",
+      "source": "https://www.trustrestaurantsd.com/our-story",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "accursio-lota",
+      "name": "Accursio Lota",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Sicilian pasta chef",
+      "source": "https://www.coripasta.com/aboutus-1",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "davin-waite",
+      "name": "Davin Waite",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Wrench & Rodent co-founder",
+      "source": "https://www.seabasstropub.com/our-people",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jojo-ruiz",
+      "name": "JoJo Ruiz",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Lionfish executive chef",
+      "source": "https://www.lionfishsd.com/chef-jojo-ruiz/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "brian-redzikowski",
+      "name": "Brian Redzikowski",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Kettner Exchange chef",
+      "source": "https://www.kettnerexchange.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "soichi-kadoya",
+      "name": "Soichi Kadoya",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "San Diego omakase chef",
+      "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/soichi",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "ann-kim",
+      "name": "Ann Kim",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Pizzeria Lola founder",
+      "source": "https://www.pizzerialola.com/team-member/ann-kim/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2019,
+          "award": "James Beard · Best Chef, Midwest",
+          "source": "https://archive.jamesbeard.org/awards/search?categories%5BRestaurant+%26+Chef%5D=1&ranks%5BWinner%5D=1&year=2019"
+        }
+      ]
+    },
+    {
+      "id": "isaac-becker",
+      "name": "Isaac Becker",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "112 Eatery chef and owner",
+      "source": "https://www.112eatery.com/about",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2011,
+          "award": "James Beard · Best Chef, Midwest",
+          "source": "https://archive.jamesbeard.org/awards/search?categories%5BRestaurant+%26+Chef%5D=1&ranks%5BWinner%5D=1&year=2011"
+        }
+      ]
+    },
+    {
+      "id": "alex-roberts",
+      "name": "Alex Roberts",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Alma co-owner",
+      "source": "https://www.almampls.com/about/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2010,
+          "award": "James Beard · Best Chef, Midwest",
+          "source": "https://archive.jamesbeard.org/awards/search?categories%5BRestaurant+%26+Chef%5D=1&ranks%5BWinner%5D=1&year=2010"
+        }
+      ]
+    },
+    {
+      "id": "daniel-del-prado",
+      "name": "Daniel del Prado",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Martina founding chef",
+      "source": "https://www.martinarestaurant.com/chef-daniel-del-prado/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "yia-vang",
+      "name": "Yia Vang",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Vinai chef and owner",
+      "source": "https://www.vinaimn.com/about-vinai",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "christina-nguyen",
+      "name": "Christina Nguyen",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Hai Hai chef and co-owner",
+      "source": "https://www.stadiumchefseries.com/christina-nguyen",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2024,
+          "award": "James Beard · Best Chef, Midwest",
+          "source": "https://www.jamesbeard.org/stories/the-2024-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "diane-moua",
+      "name": "Diane Moua",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Diane’s Place chef and owner",
+      "source": "https://dianesplacemn.com/about/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "ann-ahmed",
+      "name": "Ann Ahmed",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Khâluna chef and owner",
+      "source": "https://www.chefannahmed.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "karyn-tomlinson",
+      "name": "Karyn Tomlinson",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Myriel chef and owner",
+      "source": "https://www.cordonbleu.edu/news/karyn-tomlinson-alumna-interview/en",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2025,
+          "award": "James Beard · Best Chef, Midwest",
+          "source": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "russell-klein",
+      "name": "Russell Klein",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Meritage chef and co-owner",
+      "source": "https://meritage-stpaul.com/team",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "facundo-defraia",
+      "name": "Facundo DeFraia",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Boludo founder",
+      "source": "https://www.boludo.com/historia-1",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "martin-yan",
+      "name": "Martin Yan",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Yan Can Cook host",
+      "source": "https://yancancook.com/home/my-story/",
+      "note": "Explore Martin Yan’s cooking demonstrations in the YanTube collection.",
+      "featured": false,
+      "review": {
+        "source": "https://yancancook.com/home/yantube/",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "lessons",
+        "action": "Watch YanTube",
+        "action_url": "https://yancancook.com/home/yantube/"
+      }
+    },
+    {
+      "id": "jamie-oliver",
+      "name": "Jamie Oliver",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "The Naked Chef host",
+      "source": "https://www.jamieoliver.com/jamies-world/about-jamie/",
+      "note": "Jamie teaches an online cooking class through YesChef. Check the provider for subscription details.",
+      "featured": false,
+      "review": {
+        "source": "https://www.jamieoliver.com/jamies-world/yeschef",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "lessons",
+        "action": "Explore cooking class",
+        "action_url": "https://www.jamieoliver.com/jamies-world/yeschef"
+      }
+    },
+    {
+      "id": "nigella-lawson",
+      "name": "Nigella Lawson",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Nigella Express author",
+      "source": "https://www.nigella.com/books",
+      "note": "Watch Nigella’s cooking videos for dishes to try at home.",
+      "featured": false,
+      "review": {
+        "source": "https://www.nigella.com/videos",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "lessons",
+        "action": "Watch recipe videos",
+        "action_url": "https://www.nigella.com/videos"
+      }
     }
   ],
   "venues": [
@@ -6383,6 +6714,11 @@
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Head to Park Hyatt Aviara in Carlsbad for Richard Blais’s steaks and seafood.",
+        "source": "https://parkhyattaviara.com/resort-dining/ember-and-rye/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -11105,6 +11441,11 @@
         "experiences": [
           "Airport dining"
         ]
+      },
+      "guide_note": {
+        "note": "Flying out of Terminal 1? Look near Gate 115 for Mexican cooking by Claudette Zepeda and Tony Hawk.",
+        "source": "https://www.san.org/shop-dine/?location=terminal-1&type=dine",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -15774,6 +16115,11 @@
           "Tasting menu",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Let the season guide your dinner with Gavin Kaysen’s tasting menu.",
+        "source": "https://demimpls.com/about/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -15808,6 +16154,11 @@
         "experiences": [
           "Brunch"
         ]
+      },
+      "guide_note": {
+        "note": "Look for bison and elk among the larger game cuts at this Indigenous restaurant.",
+        "source": "https://owamni.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -19521,6 +19872,901 @@
       "guide_note": {
         "note": "Look for Lorena García’s Latin American restaurant on Restaurant Row at The Venetian.",
         "source": "https://www.venetianlasvegas.com/dining/restaurants/chica.html",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "addison-sd",
+      "name": "Addison by William Bradley",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.granddelmar.com/dine/addison/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "3 Michelin Stars",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "5200 Grand Del Mar Way, San Diego, CA 92130",
+        "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/addison",
+        "latitude": 32.941725,
+        "longitude": -117.1992143,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/addison",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/15439",
+        "source": "https://www.opentable.com/restaurant/profile/15439",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/addison",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Californian",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Set aside the evening for William Bradley’s ten-course tasting menu at Fairmont Grand Del Mar.",
+        "source": "https://www.granddelmar.com/dine/addison/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "animae",
+      "name": "ANIMAE",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.animaesd.com/",
+      "location": {
+        "address": "969 Pacific Hwy, San Diego, CA 92101",
+        "source": "https://www.animaesd.com/tara-monsod",
+        "latitude": 32.7152353,
+        "longitude": -117.1705261,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1046074",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1046074",
+        "source": "https://www.opentable.com/restaurant/profile/1046074",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.animaesd.com/",
+        "price_source": "https://www.opentable.com/restaurant/profile/1046074",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Asian",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the influence of Tara Monsod’s Filipino American upbringing at this downtown wagyu steakhouse.",
+        "source": "https://www.animaesd.com/tara-monsod",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "callie-sd",
+      "name": "Callie",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.calliesd.com/",
+      "location": {
+        "address": "1195 Island Ave, San Diego, CA 92101",
+        "source": "https://guide.michelin.com/en/california/us-san-diego/restaurant/callie",
+        "latitude": 32.7103575,
+        "longitude": -117.1538654,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/california/us-san-diego/restaurant/callie",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/callie-restaurant-san-diego",
+        "source": "https://guide.michelin.com/en/california/us-san-diego/restaurant/callie",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://guide.michelin.com/en/california/us-san-diego/restaurant/callie",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mediterranean",
+          "Middle Eastern"
+        ],
+        "experiences": [
+          "Small plates"
+        ]
+      },
+      "guide_note": {
+        "note": "Order a few Mediterranean dishes for the table at Travis Swikard’s East Village restaurant.",
+        "source": "https://guide.michelin.com/en/california/us-san-diego/restaurant/callie",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "valle-oceanside",
+      "name": "Valle",
+      "city": "Oceanside",
+      "state": "CA",
+      "source": "https://www.valleoceanside.com/",
+      "location": {
+        "address": "222 N Pacific St, Oceanside, CA 92054",
+        "source": "https://www.valleoceanside.com/",
+        "latitude": 33.1946259,
+        "longitude": -117.3834476,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/gb/en/california/oceanside/restaurant/valle",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/valleoceanside",
+        "source": "https://www.valleoceanside.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/gb/en/california/oceanside/restaurant/valle",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Head north to Oceanside for Roberto Alcocer’s tasting menu inspired by Baja California’s wine country.",
+        "source": "https://guide.michelin.com/gb/en/california/oceanside/restaurant/valle",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "jeune-jolie",
+      "name": "Jeune et Jolie",
+      "city": "Carlsbad",
+      "state": "CA",
+      "source": "https://www.jeune-jolie.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "2659 State St, Carlsbad, CA 92008",
+        "source": "https://guide.michelin.com/us/en/california/carlsbad/restaurant/Jeune-et-Jolie",
+        "latitude": 33.1631027,
+        "longitude": -117.3516968,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/carlsbad/restaurant/Jeune-et-Jolie",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/jeune-et-jolie-san-diego",
+        "source": "https://www.jeune-jolie.com/about-jeune",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/california/carlsbad/restaurant/Jeune-et-Jolie",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "French",
+          "Californian"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Bar seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the à la carte bar menu if you’re walking in without a dining room reservation.",
+        "source": "https://www.jeune-jolie.com/about-jeune",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "trust-sd",
+      "name": "Trust",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.trustrestaurantsd.com/",
+      "location": {
+        "address": "3752 Park Blvd, San Diego, CA 92103",
+        "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/trust",
+        "latitude": 32.7467324,
+        "longitude": -117.1464981,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/trust",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/trust-restaurant",
+        "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/trust",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/trust",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Live fire",
+          "Outdoor dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Share dishes from the wood-fired grill on the patio at Brad Wise’s restaurant.",
+        "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/trust",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "cori-pasta",
+      "name": "Cori Pastificio Trattoria",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.coripasta.com/",
+      "location": {
+        "address": "2977 Upas St, San Diego, CA 92104",
+        "source": "https://www.opentable.com/restaurant/profile/1090012",
+        "latitude": 32.740935,
+        "longitude": -117.1297613,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1090012",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/cori-pastificio-trattoria-san-diego",
+        "source": "https://www.coripasta.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/1090012",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Come to North Park for handmade pasta rooted in Accursio Lota’s Sicilian childhood.",
+        "source": "https://www.coripasta.com/aboutus-1",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "wrench-rodent",
+      "name": "Wrench & Rodent Seabasstropub",
+      "city": "Oceanside",
+      "state": "CA",
+      "source": "https://www.seabasstropub.com/",
+      "location": {
+        "address": "1815 S Coast Hwy, Oceanside, CA 92054",
+        "source": "https://www.opentable.com/restaurant/profile/148147",
+        "latitude": 33.174535,
+        "longitude": -117.3618902,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/148147",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/148147",
+        "source": "https://www.opentable.com/restaurant/profile/148147",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/148147",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Sushi",
+          "Seafood",
+          "Japanese"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "For a seat with Davin Waite, look for the separately ticketed Waite & Sea dinners on select Tuesdays.",
+        "source": "https://www.allthingswaite.com/waiteandsea",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "lionfish-sd",
+      "name": "Lionfish",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.lionfishsd.com/",
+      "location": {
+        "address": "435 Fifth Ave, San Diego, CA 92101",
+        "source": "https://www.opentable.com/restaurant/profile/269602",
+        "latitude": 32.7099585,
+        "longitude": -117.1599136,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/269602",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/lionfish-restaurant-at-pendry-san-diego",
+        "source": "https://www.opentable.com/restaurant/profile/269602",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/269602",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Seafood",
+          "Sushi"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop in the Gaslamp Quarter for seafood at the Pendry hotel.",
+        "source": "https://www.lionfishsd.com/chef-jojo-ruiz/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "kettner",
+      "name": "Kettner Exchange",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.kettnerexchange.com/",
+      "location": {
+        "address": "2001 Kettner Blvd, San Diego, CA 92101",
+        "source": "https://www.opentable.com/restaurant/profile/145108",
+        "latitude": 32.7253639,
+        "longitude": -117.1697408,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/145108",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/kettner-exchange-san-diego",
+        "source": "https://www.kettnerexchange.com/reservations/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/145108",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Outdoor dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Ask about the open rooftop patio overlooking Little Italy.",
+        "source": "https://www.kettnerexchange.com/about/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "soichi",
+      "name": "Soichi",
+      "city": "San Diego",
+      "state": "CA",
+      "source": "https://www.soichisushi.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/guide-michelin-california"
+        }
+      ],
+      "location": {
+        "address": "2121 Adams Ave, San Diego, CA 92116",
+        "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/soichi",
+        "latitude": 32.762736,
+        "longitude": -117.141869,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/soichi",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/soichisushi",
+        "source": "https://www.soichisushi.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/soichi",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Reserve ahead for a personalized omakase experience with Chef Soichi.",
+        "source": "https://www.soichisushi.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "pizzeria-lola",
+      "name": "Pizzeria Lola",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://www.pizzerialola.com/",
+      "location": {
+        "address": "5557 Xerxes Ave S, Minneapolis, MN 55410",
+        "source": "https://www.opentable.com/restaurant/profile/486490",
+        "latitude": 44.9018078,
+        "longitude": -93.3184717,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/486490",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/pizzeria-lola-minneapolis",
+        "source": "https://www.pizzerialola.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/486490",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Pizza"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the wood-fired pizza at the neighborhood restaurant Ann Kim named after her dog.",
+        "source": "https://www.pizzerialola.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "112-eatery",
+      "name": "112 Eatery",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://www.112eatery.com/",
+      "location": {
+        "address": "112 N 3rd St, Minneapolis, MN 55401",
+        "source": "https://www.112eatery.com/about",
+        "latitude": 44.982227,
+        "longitude": -93.271466,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://www.112eatery.com/reservations",
+        "source": "https://www.112eatery.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/112-eatery-minneapolis",
+        "price_source": "https://www.112eatery.com/menu01",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the house steak tartare or the stringozzi with lamb sugo on the dinner menu.",
+        "source": "https://www.112eatery.com/menu01",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "alma-mpls",
+      "name": "Restaurant Alma",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://www.almampls.com/restaurant/",
+      "location": {
+        "address": "528 University Ave SE, Minneapolis, MN 55414",
+        "source": "https://www.almampls.com/about/",
+        "latitude": 44.984265,
+        "longitude": -93.248662,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/alma/",
+        "source": "https://www.almampls.com/restaurant/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.almampls.com/restaurant/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Prix fixe",
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose between the seasonal three-course dinner and the chef’s six-course tasting menu when you reserve.",
+        "source": "https://www.almampls.com/restaurant/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "martina",
+      "name": "Martina",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://www.martinarestaurant.com/",
+      "location": {
+        "address": "4312 Upton Ave S, Minneapolis, MN 55410",
+        "source": "https://www.opentable.com/restaurant/profile/1235200",
+        "latitude": 44.9242185,
+        "longitude": -93.3150888,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1235200",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/martina-minneapolis-2",
+        "source": "https://www.opentable.com/restaurant/profile/1235200",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.martinarestaurant.com/chef-daniel-del-prado/",
+        "price_source": "https://www.opentable.com/restaurant/profile/1235200",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Argentinian",
+          "Italian"
+        ],
+        "experiences": [
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose a weekend morning for brunch in Linden Hills. Dinner is also served throughout the week.",
+        "source": "https://www.martinarestaurant.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "vinai",
+      "name": "Vinai",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://www.vinaimn.com/",
+      "location": {
+        "address": "1300 NE 2nd St, Minneapolis, MN 55413",
+        "source": "https://www.opentable.com/restaurant/profile/1455988",
+        "latitude": 45.001129,
+        "longitude": -93.266419,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1455988",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1455988",
+        "source": "https://www.vinaimn.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.vinaimn.com/about-vinai",
+        "price_source": "https://www.opentable.com/restaurant/profile/1455988",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Hmong"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Explore Hmong cooking through Yia Vang’s tribute to his family and the refugee camp where he was born.",
+        "source": "https://www.vinaimn.com/about-vinai",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "hai-hai",
+      "name": "Hai Hai",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://www.haihaimpls.com/",
+      "location": {
+        "address": "2121 University Ave NE, Minneapolis, MN 55418",
+        "source": "https://www.opentable.com/restaurant/profile/1033801",
+        "latitude": 45.009852,
+        "longitude": -93.262747,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1033801",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1033801",
+        "source": "https://www.haihaimpls.com/reservations-2",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/1033801",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Southeast Asian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Start with a few Southeast Asian street food dishes to share in Northeast Minneapolis.",
+        "source": "https://www.haihaimpls.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "dianes-place",
+      "name": "Diane’s Place",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://dianesplacemn.com/",
+      "location": {
+        "address": "117 14th Ave NE, Minneapolis, MN 55413",
+        "source": "https://dianesplacemn.com/about/",
+        "latitude": 45.001719,
+        "longitude": -93.269504,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/minneapolis-mn/venues/dianes-place",
+        "source": "https://dianesplacemn.com/reservations/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://dianesplacemn.com/",
+        "price_source": "https://dianesplacemn.com/menu/dinner/",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Hmong",
+          "Bakery"
+        ],
+        "experiences": [
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for the mini scallion croissants with garlic butter on the dinner menu.",
+        "source": "https://dianesplacemn.com/menu/dinner/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "khaluna",
+      "name": "Khâluna",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://www.khaluna.com/",
+      "location": {
+        "address": "4000 Lyndale Ave S, Minneapolis, MN 55409",
+        "source": "https://www.opentable.com/restaurant/profile/1235971",
+        "latitude": 44.9301871,
+        "longitude": -93.2885633,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1235971",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/khaluna-minneapolis",
+        "source": "https://www.opentable.com/restaurant/profile/1235971",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/1235971",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Laotian"
+        ],
+        "experiences": [
+          "Polished casual",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Check the brunch menu for a daytime taste of Ann Ahmed’s Laotian cooking on Lyndale Avenue.",
+        "source": "https://www.khaluna.com/reserve",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "myriel",
+      "name": "Myriel",
+      "city": "Saint Paul",
+      "state": "MN",
+      "source": "https://www.myrielmn.com/",
+      "location": {
+        "address": "470 Cleveland Ave S, Saint Paul, MN 55105",
+        "source": "https://www.myrielmn.com/",
+        "latitude": 44.927421,
+        "longitude": -93.18729,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/myriel-saint-paul",
+        "source": "https://www.myrielmn.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://www.myrielmn.com/faq",
+        "price_source": "https://www.opentable.com/r/myriel-saint-paul",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu",
+          "Bar seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Reserve the tasting menu in advance. The bar takes walk-ins for à la carte dining.",
+        "source": "https://www.myrielmn.com/faq",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "meritage-stp",
+      "name": "Meritage",
+      "city": "Saint Paul",
+      "state": "MN",
+      "source": "https://meritage-stpaul.com/",
+      "location": {
+        "address": "410 Saint Peter St, Saint Paul, MN 55102",
+        "source": "https://meritage-stpaul.com/reservations",
+        "latitude": 44.946337,
+        "longitude": -93.096695,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Restaurant",
+        "url": "https://meritage-stpaul.com/reservations",
+        "source": "https://meritage-stpaul.com/reservations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.opentable.com/meritage-st-paul",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "French",
+          "Seafood"
+        ],
+        "experiences": [
+          "Oyster bar"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the oyster bar at this French brasserie in downtown Saint Paul.",
+        "source": "https://www.opentable.com/meritage-st-paul",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "boludo-38",
+      "name": "Boludo · El 38",
+      "city": "Minneapolis",
+      "state": "MN",
+      "source": "https://www.boludo.com/",
+      "location": {
+        "address": "8 W 38th St, Minneapolis, MN 55409",
+        "source": "https://www.boludo.com/historia-1",
+        "latitude": 44.934166,
+        "longitude": -93.278126,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://www.boludo.com/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Argentinian",
+          "Pizza"
+        ],
+        "experiences": [
+          "Takeout",
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Pick up empanadas or share a fugazzetta pizza with onions and Kalamata olives.",
+        "source": "https://www.boludo.com/menu",
         "reviewed_on": "2027-01-01"
       }
     }
@@ -24215,6 +25461,226 @@
       "note": "Left the kitchen in summer 2026.",
       "event_date": "",
       "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "william-bradley",
+      "venue_id": "addison-sd",
+      "role": "Chef",
+      "source": "https://www.granddelmar.com/dine/addison/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "tara-monsod",
+      "venue_id": "animae",
+      "role": "Executive chef",
+      "source": "https://www.animaesd.com/tara-monsod",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "travis-swikard",
+      "venue_id": "callie-sd",
+      "role": "Chef and owner",
+      "source": "https://www.calliesd.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "roberto-alcocer",
+      "venue_id": "valle-oceanside",
+      "role": "Executive chef",
+      "source": "https://www.valleoceanside.com/team-member/roberto-alcocer/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "eric-bost",
+      "venue_id": "jeune-jolie",
+      "role": "Executive chef",
+      "source": "https://www.jeune-jolie.com/about-jeune",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "brad-wise",
+      "venue_id": "trust-sd",
+      "role": "Chef and owner",
+      "source": "https://www.trustrestaurantsd.com/our-story",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "accursio-lota",
+      "venue_id": "cori-pasta",
+      "role": "Chef and owner",
+      "source": "https://www.coripasta.com/aboutus-1",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "davin-waite",
+      "venue_id": "wrench-rodent",
+      "role": "Executive chef and co-founder",
+      "source": "https://www.seabasstropub.com/our-people",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jojo-ruiz",
+      "venue_id": "lionfish-sd",
+      "role": "Executive chef and partner",
+      "source": "https://www.lionfishsd.com/chef-jojo-ruiz/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "brian-redzikowski",
+      "venue_id": "kettner",
+      "role": "Corporate executive chef",
+      "source": "https://www.kettnerexchange.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "soichi-kadoya",
+      "venue_id": "soichi",
+      "role": "Chef",
+      "source": "https://guide.michelin.com/us/en/california/us-san-diego/restaurant/soichi",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ann-kim",
+      "venue_id": "pizzeria-lola",
+      "role": "Founder",
+      "source": "https://www.pizzerialola.com/team-member/ann-kim/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "isaac-becker",
+      "venue_id": "112-eatery",
+      "role": "Executive chef and owner",
+      "source": "https://www.112eatery.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "alex-roberts",
+      "venue_id": "alma-mpls",
+      "role": "Co-owner",
+      "source": "https://www.almampls.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "daniel-del-prado",
+      "venue_id": "martina",
+      "role": "Founding chef",
+      "source": "https://www.martinarestaurant.com/chef-daniel-del-prado/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "yia-vang",
+      "venue_id": "vinai",
+      "role": "Executive chef and owner",
+      "source": "https://www.vinaimn.com/about-vinai",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "christina-nguyen",
+      "venue_id": "hai-hai",
+      "role": "Chef and co-owner",
+      "source": "https://www.stadiumchefseries.com/christina-nguyen",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "diane-moua",
+      "venue_id": "dianes-place",
+      "role": "Executive chef and owner",
+      "source": "https://dianesplacemn.com/about/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "ann-ahmed",
+      "venue_id": "khaluna",
+      "role": "Chef and owner",
+      "source": "https://www.chefannahmed.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "karyn-tomlinson",
+      "venue_id": "myriel",
+      "role": "Chef and owner",
+      "source": "https://www.cordonbleu.edu/news/karyn-tomlinson-alumna-interview/en",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "russell-klein",
+      "venue_id": "meritage-stp",
+      "role": "Chef and co-owner",
+      "source": "https://meritage-stpaul.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "facundo-defraia",
+      "venue_id": "boludo-38",
+      "role": "Founder",
+      "source": "https://www.boludo.com/historia-1",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
     }
   ],
   "portraits": {
@@ -25788,6 +27254,36 @@
       "title": "Jacques Pépin 2006.JPG",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "martin-yan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/MartinYan-YanCanCook_%28crop_2x3%29.jpg/500px-MartinYan-YanCanCook_%28crop_2x3%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MartinYan-YanCanCook_(crop_2x3).jpg",
+      "credit": "San Jose Library",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "MartinYan-YanCanCook (crop 2x3).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "jamie-oliver": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jamie_Oliver_%28cropped%29.jpg/500px-Jamie_Oliver_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jamie_Oliver_(cropped).jpg",
+      "credit": "Karl Gabor",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Jamie Oliver (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "nigella-lawson": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nigella_Lawson_4_in_2020.jpg/500px-Nigella_Lawson_4_in_2020.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nigella_Lawson_4_in_2020.jpg",
+      "credit": "British Library",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Nigella Lawson 4 in 2020.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -26006,6 +27502,16 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Capital Food Fight 2022",
         "changes": "Maneet Chauhan during a Capital Food Fight interview. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/52310497013_e3979fe0a6_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/52310497013/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Capital Food Fight 2022",
+        "changes": "Maneet Chauhan with Kristen Kish, Alysha Clark and Rocco DiSpirito at Capital Food Fight. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "stephanie": [
@@ -26416,6 +27922,16 @@
         "title": "Gordon Ramsay at the Fort Irwin.jpg",
         "changes": "Gordon Ramsay at Fort Irwin. Wikimedia Commons crop, resized for display.",
         "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gordon_Ramsay_%283x4_cropped%29.jpg/500px-Gordon_Ramsay_%283x4_cropped%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_(3x4_cropped).jpg",
+        "credit": "Dave Pullig",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Gordon Ramsay (3x4 cropped).jpg",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
       }
     ],
     "grant": [
@@ -26973,6 +28489,16 @@
         "title": "20221114-OSEC-CDP-0108",
         "changes": "Sean Sherman, left, with Crystal Wahpepah at the 2022 Tribal Youth Forum. Full image as published on Flickr.",
         "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/52500686108_0c179b0494_z.jpg",
+        "source": "https://www.flickr.com/photos/41284017@N08/52500686108/",
+        "credit": "Christophe D. Paul / USDA",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "20221114-OSEC-CDP-0218",
+        "changes": "Sean Sherman at a 2022 cooking demonstration. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "gabriel-rucker": [
@@ -27220,6 +28746,64 @@
         "changes": "Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "martin-yan": [
+      {
+        "url": "https://live.staticflickr.com/2550/3820792802_5eeff12e0d_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820792802/",
+        "credit": "SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Martin Yan Fires Up",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "jamie-oliver": [
+      {
+        "url": "https://live.staticflickr.com/3227/3025778449_220cc6308a_z.jpg",
+        "source": "https://www.flickr.com/photos/28836461@N00/3025778449/",
+        "credit": "really short",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Jamie Oliver in Union Square",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/1286/1343321255_5d43c9dd4a_z.jpg",
+        "source": "https://www.flickr.com/photos/53725815@N00/1343321255/",
+        "credit": "Nick Bramhall",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Jamie Oliver",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "nigella-lawson": [
+      {
+        "url": "https://live.staticflickr.com/8048/8141895704_38459080fb_z.jpg",
+        "source": "https://www.flickr.com/photos/48889038176@N01/8141895704/",
+        "credit": "Terry Madeley",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Nigella book signing",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "gavin-kaysen": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2019-0413-GavinKaysen-Demi.JPG/500px-2019-0413-GavinKaysen-Demi.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:2019-0413-GavinKaysen-Demi.JPG",
+        "credit": "Bobak Ha'Eri",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "title": "2019-0413-GavinKaysen-Demi.JPG",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -27404,7 +28988,29 @@
     "troy-guard": "https://www.tagrestaurantgroup.com/troy-guard",
     "paul-c-reilly": "https://www.copertadenver.com/team-member/paul-c-reilly/",
     "dana-rodriguez": "https://www.workandclassdenver.com/about",
-    "carolina-zubiate": "https://www.carolinazubiate.com/"
+    "carolina-zubiate": "https://www.carolinazubiate.com/",
+    "william-bradley": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/michelin-guide-three-star-addison-chef-william-bradley-california-san-diego",
+    "tara-monsod": "https://www.animaesd.com/tara-monsod",
+    "travis-swikard": "https://www.calliesd.com/team",
+    "roberto-alcocer": "https://www.valleoceanside.com/team-member/roberto-alcocer/",
+    "eric-bost": "https://www.jeune-jolie.com/about-jeune",
+    "brad-wise": "https://www.trustrestaurantsd.com/our-story",
+    "accursio-lota": "https://www.coripasta.com/aboutus-1",
+    "davin-waite": "https://www.seabasstropub.com/our-people",
+    "jojo-ruiz": "https://www.lionfishsd.com/chef-jojo-ruiz/",
+    "brian-redzikowski": "https://palmspringsfoodandwine.org/chef-brian-redzikowski/",
+    "soichi-kadoya": "https://sandiego.eater.com/2019/1/31/18204386/tadakoro-chef-sushi-bar-japanese-restaurant-soichi-adams-avenue",
+    "ann-kim": "https://www.pizzerialola.com/team-member/ann-kim/",
+    "isaac-becker": "https://www.mprnews.org/story/2011/06/01/bright-ideas-isaac-becker",
+    "alex-roberts": "https://www.almampls.com/about/",
+    "daniel-del-prado": "https://www.ddprestaurantgroup.com/about",
+    "yia-vang": "https://www.vinaimn.com/about-vinai",
+    "christina-nguyen": "https://www.stadiumchefseries.com/christina-nguyen",
+    "diane-moua": "https://dianesplacemn.com/about/",
+    "ann-ahmed": "https://www.chefannahmed.com/about",
+    "karyn-tomlinson": "https://www.cordonbleu.edu/news/karyn-tomlinson-alumna-interview/en",
+    "russell-klein": "https://www.meritage-stp.com/the-team",
+    "facundo-defraia": "https://artfulliving.com/facundo-de-fraia-boludo-interview/"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -27778,6 +29384,14 @@
     "Plano, TX": [
       483.89,
       434.28
+    ],
+    "Oceanside, CA": [
+      99.64,
+      385.53
+    ],
+    "Saint Paul, MN": [
+      544.45,
+      161.58
     ]
   },
   "city_centers": {
@@ -28152,6 +29766,14 @@
     "Plano, TX": {
       "latitude": 33.050769,
       "longitude": -96.747944
+    },
+    "Oceanside, CA": {
+      "latitude": 33.224601,
+      "longitude": -117.306291
+    },
+    "Saint Paul, MN": {
+      "latitude": 44.948901,
+      "longitude": -93.104063
     }
   },
   "news": [
@@ -28314,6 +29936,22 @@
       "start_utc": "20270101T160000Z"
     },
     {
+      "id": "waite-sea27-05",
+      "date": "2027-01-05",
+      "chef_ids": [
+        "davin-waite"
+      ],
+      "title": "Waite & Sea sushi dinner with Davin Waite",
+      "location": "Wrench & Rodent Seabasstropub, Oceanside, CA · 6 pm PT",
+      "source": "https://www.allthingswaite.com/waiteandsea",
+      "timezone": "America/Los_Angeles",
+      "destination": "Oceanside, CA",
+      "kind": "Dinner",
+      "start_time": "18:00",
+      "access": "Ticket required",
+      "start_utc": "20270106T020000Z"
+    },
+    {
       "id": "sofra-270107",
       "date": "2027-01-07",
       "chef_ids": [
@@ -28344,6 +29982,22 @@
       "start_time": "09:30",
       "access": "Sold out at review (Jan 1, 2027)",
       "start_utc": "20270110T153000Z"
+    },
+    {
+      "id": "waite-sea27-12",
+      "date": "2027-01-12",
+      "chef_ids": [
+        "davin-waite"
+      ],
+      "title": "Waite & Sea sushi dinner with Davin Waite",
+      "location": "Wrench & Rodent Seabasstropub, Oceanside, CA · 6 pm PT",
+      "source": "https://www.allthingswaite.com/waiteandsea",
+      "timezone": "America/Los_Angeles",
+      "destination": "Oceanside, CA",
+      "kind": "Dinner",
+      "start_time": "18:00",
+      "access": "Ticket required",
+      "start_utc": "20270113T020000Z"
     },
     {
       "id": "cayman-bbq27",
@@ -28392,6 +30046,22 @@
       "start_time": "09:30",
       "access": "Ticket required",
       "start_utc": "20270117T153000Z"
+    },
+    {
+      "id": "waite-sea27-19",
+      "date": "2027-01-19",
+      "chef_ids": [
+        "davin-waite"
+      ],
+      "title": "Waite & Sea sushi dinner with Davin Waite",
+      "location": "Wrench & Rodent Seabasstropub, Oceanside, CA · 6 pm PT",
+      "source": "https://www.allthingswaite.com/waiteandsea",
+      "timezone": "America/Los_Angeles",
+      "destination": "Oceanside, CA",
+      "kind": "Dinner",
+      "start_time": "18:00",
+      "access": "Ticket required",
+      "start_utc": "20270120T020000Z"
     },
     {
       "id": "united-bludorn27",

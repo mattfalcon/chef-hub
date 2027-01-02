@@ -40,7 +40,11 @@ const guides = (() => {
     ['dallas-fort-worth',{city:'Dallas',title:'Dallas–Fort Worth',state:'TX',also:['Fort Worth, TX','Farmers Branch, TX','Plano, TX'],first:['roots-table','tatsu-dallas','waters-fw'],
       intro:'Start with fried chicken in Farmers Branch, book a sushi counter in Dallas or head west to Fort Worth for seafood. Find dry-aged steaks in Plano, too.'}],
     ['denver',{city:'Denver',state:'CO',also:['Aurora, CO','Boulder, CO'],first:['fox-and-hen','wolfs-tailor','annette'],
-      intro:'Try breakfast in Highland, plan a tasting menu in Sunnyside or visit Stanley Marketplace in Aurora. Head to Boulder for a taste of northern Italy.'}]
+      intro:'Try breakfast in Highland, plan a tasting menu in Sunnyside or visit Stanley Marketplace in Aurora. Head to Boulder for a taste of northern Italy.'}],
+    ['san-diego',{city:'San Diego',state:'CA',also:['Carlsbad, CA','Oceanside, CA'],first:['animae','addison-sd','wrench-rodent'],
+      intro:'Try Filipino flavors downtown or settle in for a tasting menu at Addison. Heading up the coast? Stop in Carlsbad for French cooking or Oceanside for sushi.'}],
+    ['minneapolis',{city:'Minneapolis',state:'MN',also:['Saint Paul, MN'],first:['indigena','vinai','myriel'],
+      intro:'Explore Indigenous cooking at Indígena, share a Hmong meal at Vinai or cross the river to Saint Paul for a seat at Myriel’s bar.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -60,6 +64,26 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      'san-diego': `
+      <path fill="#c38261" d="M0 134v-30l29-10 58-5 93 40 99-31 73-20 68 4v52Z"/>
+      <path fill="#537579" d="M106 136v-36h20V77h20v20h11V65h25v47h15V77l12-15 12 15v17h18v-7h20v41h16V67h13V48h21v57h32V86h19v50Z"/>
+      <path fill="#283f46" d="M100 136v-22h34V90h17v29h19V84h23v44h15v-22h32V58h24v34h19v33h23v-23h15V88h25v48Z"/>
+      <path stroke="#fbe0a0" stroke-width="3" d="M246 66v34m8-34v34m42-44v41m7-41v41m-124-6v21m7-21v21"/>
+      <path fill="#467779" d="M0 130h420v21H0Z"/>
+      <path stroke="#f9d8a2" stroke-width="2" d="M15 138h38m60 4h109m28-5h48m36 7h48"/>
+      <path fill="none" stroke="#234739" stroke-width="6" d="M32 148Q65 80 49 40M94 146Q71 99 99 70M389 149q-23-48-7-96"/>
+      <path fill="#234739" d="M51 44Q17 10 0 48q25-11 46-3-29 0-36 37 17-20 39-34 10 21 10 37 14-21-4-39 27 5 37 16-4-33-37-23 17-21 28-20-21-8-32 17Q43 7 23 19Z
+      M99 72Q77 46 65 72q18-7 32 2-23 5-17 25l20-23q20 8 24 22 10-18-19-25 24-7 30 0-9-24-32-5l5-20q-13 4-9 24ZM382 54Q357 20 330 55q22-7 45-1-35 8-30 35l34-31q29 12 31 34 17-21-21-39 19-7 31-2-12-22-33-2 2-15 13-27-21 4-18 32Z"/>
+      <path fill="#fff6db" d="M123 131l32-48v48Zm36-36 12 36h-12Z"/><path fill="#813f30" d="M118 134h60l-11 7h-40Z"/>`,
+      minneapolis: `
+      <path fill="#709296" d="M25 136v-26h43V84h28v18h12V62h24v53h36V60h24v28h34V67h27V43h26v56h25V78h38v58Z"/>
+      <path fill="#304c58" d="M72 127v-17h38V89h20V67l8-7V44h12V33h7V14h3v19h8v11h11v16l9 7v49h22V36h34v75h27V83h30V58l17 10 18 23v34Z"/>
+      <path stroke="#f5d79e" stroke-width="3" d="M143 53v35m8-35v35m8-45v45m8-35v35m8-35v35m43-45v59m9-59v59m9-59v59m74-29v29m9-21v21"/>
+      <path fill="#285044" d="M0 132V92q11-17 33 0 21-40 47 5 18-5 26 21h211q8-24 23-14 3-38 35-19 25-21 45-4v51Z"/>
+      <path fill="#548490" d="M0 125h420v26H0Z"/>
+      <path fill="#bc8053" d="M0 138v-31h420v31h-17a24 18 0 0 0-48 0h-17a24 18 0 0 0-48 0h-17a24 18 0 0 0-48 0h-17a24 18 0 0 0-48 0h-17a24 18 0 0 0-48 0H78a24 18 0 0 0-48 0Z"/>
+      <path stroke="#f3d6a0" stroke-width="3" d="M0 108h420M25 144h60m20-4h78m47 5h54m14-6h52m8 6h27"/>
+      <path fill="#e0af78" d="M0 99h420v4H0Z"/>`,
       'dallas-fort-worth': `
       <path fill="#a57865" d="M0 146v-41h29V87h33v32h55V80h39v26h63V73h36v36h66V83h22v-8h10v8h26v30h41v33Z"/>
       <path fill="#2b4643" d="M79 145 84 54h7l6 91Zm62 0V90h33V42h4V30h30v12h4v76h21V87l15-24h16l-15 24v35h22V53h44v65h22V98h14v19h45v28Z"/>
@@ -328,7 +352,7 @@ const guides = (() => {
     hub.innerHTML=`<div class="guide-top"><a href="#">← Directory</a>
       <select id="guideCity" aria-label="Choose city guide">${[...cities].map(([id,g])=>
         `<option value="${id}"${id===slug?' selected':''}>${g.title || g.city}</option>`).join('')}</select></div>
-      <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state]} · City guide</div>
+      <div class="guide-banner"><div><div class="guide-kicker">${stateNames[city.state] || city.state} · City guide</div>
       <h1>${city.title || city.city}</h1><p>${city.intro}</p></div>${skyline(slug,'banner')}</div>
       <div class="guide-tools"><div id="guideTabs" role="group" aria-label="City guide views"></div>
         <button id="shareGuide" aria-expanded="false" aria-controls="guideShare">Share guide ↗</button></div>

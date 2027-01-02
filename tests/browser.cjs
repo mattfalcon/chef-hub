@@ -40,10 +40,16 @@ async function checkGuides(page) {
       ['philadelphia','Philadelphia, PA','Bala Cynwyd, PA'],
       ['washington-dc','Washington, DC'],['atlanta','Atlanta, GA','Decatur, GA','Norcross, GA'],
       ['dallas-fort-worth','Dallas, TX','Fort Worth, TX','Farmers Branch, TX','Plano, TX'],
-      ['denver','Denver, CO','Aurora, CO','Boulder, CO']]){
+      ['denver','Denver, CO','Aurora, CO','Boulder, CO'],
+      ['san-diego','San Diego, CA','Carlsbad, CA','Oceanside, CA'],
+      ['minneapolis','Minneapolis, MN','Saint Paul, MN']]){
     const places=new Set([place,...nearby]);
     await page.click('#guideLinks a[href="#guide/'+slug+'"]');
     await page.waitForSelector('#guideHub:not([hidden])');
+    const state=place.split(', ').at(-1);
+    const region=await page.locator('#state option[value="'+state+'"]').innerText();
+    assert.notEqual(region,state,'Missing full name for '+state);
+    assert.equal(await page.locator('.guide-kicker').textContent(),region+' · City guide');
     const venues=data.venues.filter(v=>places.has(locationOf(v)) && listed.some(a=>a.venue_id===v.id));
     assert.ok(venues.length>0);
     assert.ok(await page.locator('#guideHub .skyline path').count()>3,slug+' skyline');
@@ -101,6 +107,14 @@ async function checkGuides(page) {
   await page.waitForSelector('[data-table="annette"]');
   await page.selectOption('#guide-cuisine','Steakhouse');
   assert.deepEqual(await tables(),['guard-grace-denver']);
+  await page.selectOption('#guideCity','san-diego');
+  await page.waitForSelector('[data-table="valle-oceanside"]');
+  await page.selectOption('#guide-experience','Omakase');
+  assert.deepEqual(await tables(),['soichi']);
+  await page.selectOption('#guideCity','minneapolis');
+  await page.waitForSelector('[data-table="myriel"]');
+  await page.selectOption('#guide-cuisine','Hmong');
+  assert.deepEqual(await tables(),['dianes-place','vinai']);
   await page.selectOption('#guideCity','atlanta');
   await page.waitForSelector('[data-table="deer-and-dove"]');
   await page.selectOption('#guide-cuisine','Thai');
@@ -194,7 +208,7 @@ async function checkGuides(page) {
   await page.goto(url+'#guide/unknown');
   await page.waitForSelector('#directory:not([hidden])');
   assert.deepEqual(errors,[]);
-  console.log('All eighteen city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
+  console.log('All twenty city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
 }
 
 async function checkDining(page) {
@@ -314,8 +328,8 @@ async function checkMobile(page) {
   await page.goto(url);
   assert.ok(await page.isHidden('#showFilter'));
   const guides = page.locator('#guideLinks a');
-  assert.equal(await guides.count(),18);
-  for (const width of [370,390,441,760,761,960,961,1320,320]) {
+  assert.equal(await guides.count(),20);
+  for (const width of [360,370,390,441,540,541,760,761,960,961,1199,1200,1320,1480,1920,320]) {
     await page.setViewportSize({width,height:680});
     assert.ok(await guides.evaluateAll(links=>links.every(a=>
       a.scrollWidth<=a.clientWidth && a.getBoundingClientRect().height>=44)), 'City guide links at '+width);
