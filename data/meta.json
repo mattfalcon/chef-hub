@@ -1575,6 +1575,36 @@
       "title": "Jacques Pépin 2006.JPG",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "martin-yan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/MartinYan-YanCanCook_%28crop_2x3%29.jpg/500px-MartinYan-YanCanCook_%28crop_2x3%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MartinYan-YanCanCook_(crop_2x3).jpg",
+      "credit": "San Jose Library",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "MartinYan-YanCanCook (crop 2x3).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "jamie-oliver": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jamie_Oliver_%28cropped%29.jpg/500px-Jamie_Oliver_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jamie_Oliver_(cropped).jpg",
+      "credit": "Karl Gabor",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Jamie Oliver (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "nigella-lawson": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nigella_Lawson_4_in_2020.jpg/500px-Nigella_Lawson_4_in_2020.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nigella_Lawson_4_in_2020.jpg",
+      "credit": "British Library",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Nigella Lawson 4 in 2020.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -1780,15 +1810,27 @@
       "title": "Capital Food Fight 2022",
       "changes": "Kristen Kish on the right with Maneet Chauhan. Full image resized for display."
     },
-    "maneet": {
-      "url": "https://live.staticflickr.com/65535/52310027301_34f0372d2b_z.jpg",
-      "source": "https://www.flickr.com/photos/9470628@N07/52310027301/",
-      "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "title": "Capital Food Fight 2022",
-      "changes": "Maneet Chauhan during a Capital Food Fight interview. Full image resized for display."
-    },
+    "maneet": [
+      {
+        "url": "https://live.staticflickr.com/65535/52310027301_34f0372d2b_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/52310027301/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Capital Food Fight 2022",
+        "changes": "Maneet Chauhan during a Capital Food Fight interview. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/52310497013_e3979fe0a6_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/52310497013/",
+        "credit": "Paul Morigi / Getty Images for DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Capital Food Fight 2022",
+        "changes": "Maneet Chauhan with Kristen Kish, Alysha Clark and Rocco DiSpirito at Capital Food Fight. Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
     "stephanie": [
       {
         "url": "https://live.staticflickr.com/1688/24371427399_9f45f0b7b2_z.jpg",
@@ -2185,6 +2227,16 @@
         "title": "Gordon Ramsay at the Fort Irwin.jpg",
         "changes": "Gordon Ramsay at Fort Irwin. Wikimedia Commons crop, resized for display.",
         "notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gordon_Ramsay_%283x4_cropped%29.jpg/500px-Gordon_Ramsay_%283x4_cropped%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_(3x4_cropped).jpg",
+        "credit": "Dave Pullig",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Gordon Ramsay (3x4 cropped).jpg",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
       }
     ],
     "grant": [
@@ -2728,6 +2780,16 @@
         "title": "20221114-OSEC-CDP-0108",
         "changes": "Sean Sherman, left, with Crystal Wahpepah at the 2022 Tribal Youth Forum. Full image as published on Flickr.",
         "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/65535/52500686108_0c179b0494_z.jpg",
+        "source": "https://www.flickr.com/photos/41284017@N08/52500686108/",
+        "credit": "Christophe D. Paul / USDA",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "title": "20221114-OSEC-CDP-0218",
+        "changes": "Sean Sherman at a 2022 cooking demonstration. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "gabriel-rucker": [
@@ -2975,6 +3037,64 @@
         "changes": "Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "martin-yan": [
+      {
+        "url": "https://live.staticflickr.com/2550/3820792802_5eeff12e0d_z.jpg",
+        "source": "https://www.flickr.com/photos/41120469@N04/3820792802/",
+        "credit": "SF Chefs",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Martin Yan Fires Up",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "jamie-oliver": [
+      {
+        "url": "https://live.staticflickr.com/3227/3025778449_220cc6308a_z.jpg",
+        "source": "https://www.flickr.com/photos/28836461@N00/3025778449/",
+        "credit": "really short",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Jamie Oliver in Union Square",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/1286/1343321255_5d43c9dd4a_z.jpg",
+        "source": "https://www.flickr.com/photos/53725815@N00/1343321255/",
+        "credit": "Nick Bramhall",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Jamie Oliver",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "nigella-lawson": [
+      {
+        "url": "https://live.staticflickr.com/8048/8141895704_38459080fb_z.jpg",
+        "source": "https://www.flickr.com/photos/48889038176@N01/8141895704/",
+        "credit": "Terry Madeley",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Nigella book signing",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "gavin-kaysen": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2019-0413-GavinKaysen-Demi.JPG/500px-2019-0413-GavinKaysen-Demi.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:2019-0413-GavinKaysen-Demi.JPG",
+        "credit": "Bobak Ha'Eri",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "title": "2019-0413-GavinKaysen-Demi.JPG",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -3159,6 +3279,28 @@
     "troy-guard": "https://www.tagrestaurantgroup.com/troy-guard",
     "paul-c-reilly": "https://www.copertadenver.com/team-member/paul-c-reilly/",
     "dana-rodriguez": "https://www.workandclassdenver.com/about",
-    "carolina-zubiate": "https://www.carolinazubiate.com/"
+    "carolina-zubiate": "https://www.carolinazubiate.com/",
+    "william-bradley": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/michelin-guide-three-star-addison-chef-william-bradley-california-san-diego",
+    "tara-monsod": "https://www.animaesd.com/tara-monsod",
+    "travis-swikard": "https://www.calliesd.com/team",
+    "roberto-alcocer": "https://www.valleoceanside.com/team-member/roberto-alcocer/",
+    "eric-bost": "https://www.jeune-jolie.com/about-jeune",
+    "brad-wise": "https://www.trustrestaurantsd.com/our-story",
+    "accursio-lota": "https://www.coripasta.com/aboutus-1",
+    "davin-waite": "https://www.seabasstropub.com/our-people",
+    "jojo-ruiz": "https://www.lionfishsd.com/chef-jojo-ruiz/",
+    "brian-redzikowski": "https://palmspringsfoodandwine.org/chef-brian-redzikowski/",
+    "soichi-kadoya": "https://sandiego.eater.com/2019/1/31/18204386/tadakoro-chef-sushi-bar-japanese-restaurant-soichi-adams-avenue",
+    "ann-kim": "https://www.pizzerialola.com/team-member/ann-kim/",
+    "isaac-becker": "https://www.mprnews.org/story/2011/06/01/bright-ideas-isaac-becker",
+    "alex-roberts": "https://www.almampls.com/about/",
+    "daniel-del-prado": "https://www.ddprestaurantgroup.com/about",
+    "yia-vang": "https://www.vinaimn.com/about-vinai",
+    "christina-nguyen": "https://www.stadiumchefseries.com/christina-nguyen",
+    "diane-moua": "https://dianesplacemn.com/about/",
+    "ann-ahmed": "https://www.chefannahmed.com/about",
+    "karyn-tomlinson": "https://www.cordonbleu.edu/news/karyn-tomlinson-alumna-interview/en",
+    "russell-klein": "https://www.meritage-stp.com/the-team",
+    "facundo-defraia": "https://artfulliving.com/facundo-de-fraia-boludo-interview/"
   }
 }

@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.42 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.43 (development).
 
 ## Run locally
 
@@ -376,7 +376,7 @@ The [Washington, DC guide](index.html#guide/washington-dc) includes 16 restauran
 
 The directory has 325 chefs, 307 mapped restaurants, 261 reservation links and 16 city guides. The collection includes 163 lead photos and 129 gallery photos. See the [restaurant sources, appearances, awards and photo credits](research/2027-01-01-v041.md).
 
-## v0.42 development · My Dining Passport, Dallas–Fort Worth and Denver
+## v0.42 · My Dining Passport, Dallas–Fort Worth and Denver
 
 Open [My Dining Passport](index.html#passport) or choose **Log visit** on a restaurant, profile, map, city guide or personal trip. Choose the day you ate there. You can leave a private note, rate the meal from one to five stars and return later to edit or delete the visit. Search by chef, restaurant, city or note and sort by date or rating.
 
@@ -388,3 +388,9 @@ Open [My Dining Passport](index.html#passport) or choose **Log visit** on a rest
 The [Dallas–Fort Worth guide](index.html#guide/dallas-fort-worth) covers 18 restaurants in Dallas, Farmers Branch, Fort Worth and Plano. The [Denver guide](index.html#guide/denver) has 12 across Denver, Aurora and Boulder. The new Cooking lessons filter links to Ming Tsai’s show and Jacques Pépin’s video library.
 
 The directory now has 350 chefs, 329 mapped restaurants, 282 reservation links and 18 city guides. The [research and photo credits](research/2027-01-01-v042.md) cover the new listings, including five new lead portraits and six gallery photos. That brings the collection to 168 lead portraits and 135 gallery photos.
+
+## v0.43 development · San Diego and Minneapolis
+
+Each new guide has 13 restaurants, an interactive map and an events tab. The [San Diego guide](index.html#guide/san-diego) includes Carlsbad and Oceanside. The [Minneapolis guide](index.html#guide/minneapolis) includes Saint Paul. Look for Waite & Sea in the San Diego calendar on January 5, 12 and 19, 2027. Check the organizer for availability.
+
+The directory now covers 375 chefs, 351 mapped restaurants, 303 reservation links and 20 guides. Martin Yan, Jamie Oliver and Nigella Lawson join the Cooking lessons filter. Three lead portraits and eight additional photos bring the collection to 314 images. See the [sources and credits](research/2027-01-01-v043.md).

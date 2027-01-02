@@ -1,5 +1,5 @@
 /* City illustrations use the same palette on the directory and the city page. */
-#guideLinks{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px;margin:20px 0}
+#guideLinks{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:10px;margin:20px 0}
 .on-map #guideLinks,.on-guide .hero{display:none}
 #guideLinks a,.guide-banner{
   display:flex;justify-content:space-between;align-items:center;overflow:hidden;
@@ -162,19 +162,27 @@
 #guideLinks a[href="#guide/denver"],#guideHub[data-city-guide="denver"] .guide-banner{
  background:linear-gradient(110deg,#e9f4ed,#b8d3e0)
 }
-@media(max-width:1150px){
- #guideLinks{grid-template-columns:repeat(6,minmax(0,1fr))}
+#guideLinks a[href="#guide/san-diego"],#guideHub[data-city-guide="san-diego"] .guide-banner{
+ background:linear-gradient(110deg,#f8eed6,#f2c59e)
+}
+#guideLinks a[href="#guide/minneapolis"],#guideHub[data-city-guide="minneapolis"] .guide-banner{
+ background:linear-gradient(110deg,#edf3ef,#aecfdb)
 }
 @media(max-width:960px){
- #guideLinks{gap:4px;margin:6px 0}
+ #guideLinks{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:6px 0}
  #guideLinks a{justify-content:center;min-height:44px;text-align:center;padding:1px;letter-spacing:-.25px;font-size:clamp(12px,3.65vw,18px)}
  #guideLinks .skyline{display:none}
 }
+@media(min-width:541px){
+ #guideLinks a{container-type:inline-size}
+ #guideLinks a>span{font-size:min(1em,16.5cqi)}
+}
 @media(max-width:540px){
  #guideLinks{gap:3px;grid-template-columns:repeat(20,minmax(0,1fr))}
- #guideLinks a:nth-child(-n+10){grid-column:span 4}
- #guideLinks a:nth-child(n+11){grid-column:span 5}
- #guideLinks a{font-size:clamp(12px,3.45vw,18px)}
+ #guideLinks a{grid-column:span 4;font-size:clamp(12px,3.45vw,18px)}
+ /* Reserve extra columns for longer city names while keeping five guides per row. */
+ #guideLinks a:is([href$="/seattle"],[href$="/boston"],[href$="/atlanta"],[href$="/denver"]){grid-column:span 3}
+ #guideLinks a:is([href$="/philadelphia"],[href$="/washington-dc"],[href$="/dallas-fort-worth"],[href$="/minneapolis"]){grid-column:span 5}
 }
 @media(max-width:370px){
  #guideLinks a{letter-spacing:-.45px}

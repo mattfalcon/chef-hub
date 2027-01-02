@@ -1,4 +1,4 @@
-# Chef Hub priorities after v0.20
+# Chef Hub roadmap
 
 ## 1. Events and appearances · v0.14 released
 
@@ -165,12 +165,26 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Monitor the Washington, DC event calendar for public appearances. Recheck the Taste America dinner address and Miami Beach schedule before their event dates.
 - Review the 162 external photo pages for new commercial reuse options. Continue monthly monitoring of the eight unresolved restaurant searches.
 
-## 29. My Dining Passport, Dallas–Fort Worth and Denver · v0.42 preview
+## 29. My Dining Passport, Dallas–Fort Worth and Denver · v0.42
 
 - Test first visits, repeat meals and editing on iOS and Android. Consider a downloadable backup and restore option for people changing browsers.
 - Recheck the March 2 Taste America dinner with the James Beard Foundation. Monitor Denver for confirmed public appearances.
 - Follow up on the seven new street estimates, especially Knife in Plano. Look for comparable dinner prices at Knife, Revolver Taco Lounge, Far Out and CHICA Las Vegas.
 - Seek additional portraits that allow commercial reuse for the 182 profiles with external pages. Continue automated monitoring of the eight unresolved chefs.
+
+## 30. San Diego and Minneapolis · v0.43 preview
+
+- Recheck Waite & Sea availability before the January seatings. Look for Twin Cities events confirmed by the hosts.
+- Confirm dinner price bands at Boludo and Meritage. Check for more precise venue pins for the six new Census street estimates.
+- Look for commercially reusable portraits for the 204 profiles with external links. Keep the eight unresolved restaurant searches in monthly monitoring.
+
+## Feature ideas for discussion
+
+1. **Events during my trip**. Match the cities and dates in My Trips against the reviewed calendar. Show guest dinners, pop-ups and appearances with an Add to trip button. Show flexible dates separately.
+2. **Backup and restore**. Let people save their Passport, trips and favorite chefs to a file, preview the contents before importing and resolve duplicates. Keep private notes separate from public trip links.
+3. **Reservation reminders**. Track when each restaurant releases tables, show the time in the restaurant’s time zone and offer a calendar reminder. Only display a booking window with a source and review date.
+4. **Places I haven’t tried**. Use Passport history to filter nearby restaurants and highlight unvisited branches of favorite chefs. Keep the filter private when sharing.
+5. **Know before you go**. Add reviewed indicators for airport security, ticketed meals, walk-ins and counter seats. Include the policy source so travelers can confirm details.
 
 ## Editorial and maintenance checklist
 
