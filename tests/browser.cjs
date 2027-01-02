@@ -38,7 +38,9 @@ async function checkGuides(page) {
       ['seattle','Seattle, WA','Bellevue, WA','SeaTac, WA'],['portland','Portland, OR'],
       ['boston','Boston, MA','Cambridge, MA','Somerville, MA'],
       ['philadelphia','Philadelphia, PA','Bala Cynwyd, PA'],
-      ['washington-dc','Washington, DC'],['atlanta','Atlanta, GA','Decatur, GA','Norcross, GA']]){
+      ['washington-dc','Washington, DC'],['atlanta','Atlanta, GA','Decatur, GA','Norcross, GA'],
+      ['dallas-fort-worth','Dallas, TX','Fort Worth, TX','Farmers Branch, TX','Plano, TX'],
+      ['denver','Denver, CO','Aurora, CO','Boulder, CO']]){
     const places=new Set([place,...nearby]);
     await page.click('#guideLinks a[href="#guide/'+slug+'"]');
     await page.waitForSelector('#guideHub:not([hidden])');
@@ -91,6 +93,14 @@ async function checkGuides(page) {
   assert.ok(!(await tables()).includes('inn-little-washington'));
   await page.selectOption('#guide-cuisine','Indian');
   assert.deepEqual(await tables(),['rasika-penn']);
+  await page.selectOption('#guideCity','dallas-fort-worth');
+  await page.waitForSelector('[data-table="knife-plano"]');
+  await page.selectOption('#guide-cuisine','Japanese');
+  assert.deepEqual(await tables(),['tatsu-dallas','tei-an']);
+  await page.selectOption('#guideCity','denver');
+  await page.waitForSelector('[data-table="annette"]');
+  await page.selectOption('#guide-cuisine','Steakhouse');
+  assert.deepEqual(await tables(),['guard-grace-denver']);
   await page.selectOption('#guideCity','atlanta');
   await page.waitForSelector('[data-table="deer-and-dove"]');
   await page.selectOption('#guide-cuisine','Thai');
@@ -184,7 +194,7 @@ async function checkGuides(page) {
   await page.goto(url+'#guide/unknown');
   await page.waitForSelector('#directory:not([hidden])');
   assert.deepEqual(errors,[]);
-  console.log('All sixteen city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
+  console.log('All eighteen city guides, city switching, filters, maps, profiles, calendar, trips and event expiry passed.');
 }
 
 async function checkDining(page) {
@@ -304,7 +314,7 @@ async function checkMobile(page) {
   await page.goto(url);
   assert.ok(await page.isHidden('#showFilter'));
   const guides = page.locator('#guideLinks a');
-  assert.equal(await guides.count(),16);
+  assert.equal(await guides.count(),18);
   for (const width of [370,390,441,760,761,960,961,1320,320]) {
     await page.setViewportSize({width,height:680});
     assert.ok(await guides.evaluateAll(links=>links.every(a=>
@@ -386,7 +396,7 @@ async function checkDiningGroups(page) {
     assert.deepEqual(await ids(),expected.map(c=>c.id).sort());
     assert.equal(await cards.locator('.dining-group').count(),expected.length);
     assert.equal(await panel.locator('p').innerText(),info.description);
-    if(['private','events','hiatus'].includes(key)) {
+    if(['private','events','hiatus','lessons'].includes(key)) {
       const links=await cards.locator('.dining-action a').evaluateAll(nodes=>nodes.map(a=>a.href).sort());
       assert.deepEqual(links,expected.map(c=>c.review.action_url).filter(Boolean).sort());
       assert.equal(await cards.locator('.reserve-link, a[href^="#map/"]').count(),0);

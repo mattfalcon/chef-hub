@@ -13,6 +13,9 @@ body.on-profile .hero{display:none}
 .cardtop>div:nth-child(2){min-width:min-content}
 .cardtop h3,.profile-name{overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
 .cardtop h3 span,.profile-name span{white-space:nowrap}
+.cardtop>div:has(.long-word),.profile-hero>div:has(.long-word){container-type:inline-size;min-width:0}
+#cards .cardtop h3:has(.long-word){font-size:min(9.6cqi,22px)}
+.profile-name:has(.long-word){font-size:min(9.6cqi,58px)}
 .cardtop .save{flex:none;width:30px;height:36px;padding:0}
 .monogram{position:relative;overflow:hidden;text-decoration:none}
 .monogram[data-portrait="philip-tessier"] img{object-position:center top}
@@ -580,7 +583,7 @@ nav .eyebrow{margin-left:auto}
 }
 
 /* City illustrations use the same palette on the directory and the city page. */
-#guideLinks{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin:20px 0}
+#guideLinks{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px;margin:20px 0}
 .on-map #guideLinks,.on-guide .hero{display:none}
 #guideLinks a,.guide-banner{
   display:flex;justify-content:space-between;align-items:center;overflow:hidden;
@@ -625,7 +628,7 @@ nav .eyebrow{margin-left:auto}
 #guideLinks a[href="#guide/philadelphia"],#guideHub[data-city-guide="philadelphia"] .guide-banner{
   background:linear-gradient(110deg,#f6e9df,#dbb7a3)
 }
-#guideLinks a{font:clamp(16px,1.5vw,21px)/1.1 Georgia,serif;text-decoration:none}
+#guideLinks a{text-wrap:balance;font:clamp(16px,1.5vw,21px)/1.1 Georgia,serif;text-decoration:none}
 #guideLinks a:hover{box-shadow:0 0 0 1px #688571 inset}
 #guideLinks b{font:20px system-ui}
 #guideLinks small,.guide-kicker,.guide-date small{
@@ -647,7 +650,7 @@ nav .eyebrow{margin-left:auto}
 }
 .guide-top a:hover,.guide-calendar a:hover,.guide-chefs a:hover{text-decoration:underline}
 .guide-banner{padding:14px 3% 14px 4%;gap:16px}
-.guide-banner h1{font:normal clamp(48px,6vw,78px)/1.05 Georgia,serif;margin:6px 0 10px}
+.guide-banner h1{text-wrap:balance;font:normal clamp(48px,6vw,78px)/1.05 Georgia,serif;margin:6px 0 10px}
 .guide-banner p{font-size:16px;line-height:1.5;max-width:48ch}
 .guide-banner .skyline{max-height:226px}
 .guide-tools{border-bottom:1px solid #d6d4c8;margin:14px 0}
@@ -660,7 +663,7 @@ nav .eyebrow{margin-left:auto}
 #guideShare{flex-wrap:wrap;margin-bottom:14px;font-size:13px}
 #guideShare input{min-width:180px;flex:1}
 #guideHub select{font-size:14px;min-width:0;min-height:44px;width:100%}
-#guideHub #guideCity{width:auto;max-width:55%}
+#guideHub #guideCity{width:auto;max-width:calc(100% - 100px)}
 .guide-filters select{max-width:226px}
 #guideCount:not(:empty),.guide-caption{font-size:13px;color:#626954;margin:10px 0 16px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -692,7 +695,7 @@ nav .eyebrow{margin-left:auto}
 .guide-actions .source{font-size:14px}
 @media(min-width:761px){
  #guideLinks a{min-height:80px;flex-direction:column;text-align:center;justify-content:flex-end;gap:4px;padding:10px 2px 5px}
- #guideLinks .skyline{width:min(120px,9.3vw);margin:0}
+ #guideLinks .skyline{width:min(120px,100%);margin:0}
  #guideLinks small,#guideLinks b{display:none}
 }
 @media(max-width:1000px){
@@ -737,13 +740,27 @@ nav .eyebrow{margin-left:auto}
 #guideLinks a[href="#guide/atlanta"],#guideHub[data-city-guide="atlanta"] .guide-banner{
  background:linear-gradient(110deg,#f8ebda,#ecc19f)
 }
+#guideLinks a[href="#guide/dallas-fort-worth"],#guideHub[data-city-guide="dallas-fort-worth"] .guide-banner{
+ background:linear-gradient(110deg,#faebce,#e7af92)
+}
+#guideLinks a[href="#guide/denver"],#guideHub[data-city-guide="denver"] .guide-banner{
+ background:linear-gradient(110deg,#e9f4ed,#b8d3e0)
+}
+@media(max-width:1150px){
+ #guideLinks{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
 @media(max-width:960px){
- #guideLinks{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:6px 0}
+ #guideLinks{gap:4px;margin:6px 0}
  #guideLinks a{justify-content:center;min-height:44px;text-align:center;padding:1px;letter-spacing:-.25px;font-size:clamp(12px,3.65vw,18px)}
  #guideLinks .skyline{display:none}
 }
+@media(max-width:540px){
+ #guideLinks{gap:3px;grid-template-columns:repeat(20,minmax(0,1fr))}
+ #guideLinks a:nth-child(-n+10){grid-column:span 4}
+ #guideLinks a:nth-child(n+11){grid-column:span 5}
+ #guideLinks a{font-size:clamp(12px,3.45vw,18px)}
+}
 @media(max-width:370px){
- #guideLinks{gap:3px;grid-template-columns:1fr 1.14fr 1.08fr 1fr}
  #guideLinks a{letter-spacing:-.45px}
 }
 @media(max-width:480px){
@@ -821,6 +838,84 @@ nav .eyebrow{margin-left:auto}
  #nearToggle svg{display:none}
 }
 
+.passport-nav{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:14px;font-weight:600;color:#fff5da;text-decoration:none}
+.passport-nav:hover,.on-passport .passport-nav{text-decoration:underline;text-underline-offset:4px}
+.on-passport header{padding-bottom:16px}
+.on-passport nav{padding-bottom:0;border:none}
+.on-passport .hero{display:none}
+#passportHub{max-width:1170px;padding-top:10px}
+#passportHub .profile-back{margin:0}
+.passport-cover{margin:16px 0;padding:clamp(20px,4vw,44px);display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:24px 12px;border-radius:16px;outline:1px solid #d4bb8155;outline-offset:-8px;background:linear-gradient(120deg,#1f392d,#385844);color:#fff9ec}
+.passport-cover h1{font:normal clamp(32px,5vw,58px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:8px 0 0}
+.passport-kicker,.visit-top{text-transform:uppercase;letter-spacing:1.3px;font-weight:700;font-size:11px;color:#8a582b}
+.passport-cover .passport-kicker{color:#e2c590}
+.passport-totals{display:grid;grid-template-columns:repeat(4,1fr);width:100%;font-size:14px;border-top:1px solid #ffffff40;padding-top:18px}
+.passport-totals strong{display:block;color:#f2d6a6;font:normal 36px Georgia,serif}
+#newVisit,#visitDialog [type=submit]{background:#f2d6a6;color:var(--green);border:none;min-height:44px;padding:10px 18px;border-radius:30px;font-weight:700}
+.passport-help{font-size:14px;color:#586054;line-height:1.55;margin:0 0 20px}
+.visit-tools,.visit-footer,.visit-top,.visit-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.visit-tools input{flex:1;min-width:0}
+.visit-tools select{width:auto}
+#visitList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px;margin-top:20px}
+.visit-card,.passport-empty{padding:22px;border-radius:12px;background:#fffdf9;border:1px solid var(--line)}
+.visit-card{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+.visit-card h2,#visitDialog h2{font:normal 28px/1.16 Georgia,serif;margin:14px 0 5px}
+.visit-card p{white-space:pre-wrap;margin:12px 0 0}
+.visit-chefs{font-size:14px;color:var(--muted)}
+.visit-stars{color:#9a6422;letter-spacing:3px;margin-top:8px}
+.visit-stars span{color:#d6d1c8}
+.visit-top{padding-bottom:12px;border-bottom:1px dashed #d8c8af}
+.visit-top time{border:2px solid #54705d;border-radius:4px;padding:4px 7px;color:#395744;transform:rotate(-3deg);white-space:nowrap}
+.visit-footer{margin-top:auto;padding-top:16px}
+.visit-footer button,#visitDialog button:not([type=submit]),.log-visit,#guideHub button.log-visit{
+  border:0;background:none;text-decoration:underline;text-underline-offset:3px;
+  padding:4px 6px;min-height:36px;font-size:13px;font-weight:600;color:#385941
+}
+.log-visit.visited,#guideHub button.log-visit.visited{color:#8a582b}
+#visitDialog{border:1px solid #dfd6c5;border-radius:16px;background:#fffdf9;color:var(--ink);padding:0;width:min(450px,94vw);max-height:92dvh}
+#visitDialog::backdrop{background:#12271eb3}
+#visitDialog form{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding:clamp(14px,5vw,24px)}
+#visitDialog h2{margin:0}
+#visitDialog label,#visitDialog legend{font-size:14px;font-weight:600}
+#visitDialog :is(input:not([type=radio]),select,textarea),.visit-tools :is(input,select){
+ border:1px solid #cdcbbc;border-radius:8px;background:white;color:var(--ink);
+ font:inherit;font-size:16px;min-height:44px;padding:9px
+}
+#visitDialog :is(input:not([type=radio]),select,textarea){display:block;width:100%;min-width:0;margin-top:4px;font-weight:400;resize:vertical}
+#visitDialog fieldset{padding:0;margin:0;border:0;display:flex;align-items:center;min-width:0}
+#visitDialog fieldset label{position:relative;flex:0 1 44px;text-align:center;font-size:28px;line-height:44px;color:#aaa799}
+#visitDialog input[type=radio]{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+#visitDialog input:focus-visible+span{outline:2px solid var(--green)}
+#visitDialog .gold{color:#9a6422}
+#visitDialog small{color:var(--muted)}
+#visitDialog #removeVisit,#visitError{color:#963f2d}
+#visitError:empty{display:none}
+#cancelVisit{margin-left:auto}
+#visitDialog [type=submit]{color:white;background:var(--green)}
+@media(max-width:760px){
+ nav{gap:8px}
+ .passport-nav{margin-left:auto;font-size:13px}
+ .passport-nav svg{display:none}
+ .log-visit,#guideHub button.log-visit,.visit-footer button{min-height:44px}
+ .passport-totals{font-size:12px}
+ .passport-totals strong{font-size:30px}
+ .visit-tools{flex-wrap:wrap}
+ .visit-tools input{flex-basis:100%}
+ .visit-tools select{width:100%}
+ .visit-card{padding:16px}
+}
+@media(max-width:410px){
+ .passport-cover{gap:14px;margin-top:4px}
+ .passport-totals{grid-template-columns:auto auto auto auto;gap:6px;font-size:11px;padding-top:10px}
+ .passport-totals strong{font-size:25px}
+ .visit-tools{gap:6px}
+ .passport-help{font-size:13px;margin-bottom:12px}
+ .brand{font-size:22px}
+ .trip-nav{padding-inline:6px}
+ #tripCount{min-width:16px;font-size:11px}
+ #visitDialog [type=submit]{padding-inline:10px}
+}
+
 .dining-actions{display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap;flex-basis:100%}
 .reserve-link{display:inline-flex;align-items:center;justify-content:center;min-height:35px;padding:6px 13px;border-radius:22px;background:var(--green);color:#fffdf8;font-size:13px;font-weight:600;text-decoration:none}
 .reserve-link:hover{background:#385d46}
@@ -835,7 +930,8 @@ nav .eyebrow{margin-left:auto}
  #cards .venue-actions .dining-actions{margin-bottom:6px}
 }
 
-</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.41</span></div><div class="eyebrow">Independent culinary directory</div>
+</style></head><body><header><nav><div class="brand">chef<span style="color:#c7a46d">hub.</span><span class="version">V0.42</span></div><div class="eyebrow">Independent culinary directory</div>
+<a class="passport-nav" href="#passport" aria-label="My Dining Passport"><svg width="18" height="20" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="1" width="14" height="18" rx="2"/><circle cx="9" cy="8" r="3.5"/><path d="M5 15h8M9 5v6M6 8h6"/></svg>Passport</a>
 <a class="trip-nav" href="#trips"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8 7v14m8-14v14"/></svg>My Trips<span id="tripCount" hidden></span></a></nav><div class="hero"><div><div class="eyebrow">From the screen to the table</div><h1>Follow the chef. <br>Find the table.</h1><p>Explore the restaurants and public culinary projects behind your favorite chefs from Top Chef, Tournament of Champions and America’s Culinary Cup, plus celebrated local restaurateurs.</p></div><div class="stats"><div><strong id="nChefs"></strong><small>Curated chefs</small></div><div><strong id="nVenues"></strong><small>Listed venues</small></div><div><strong id="nChamp"></strong><small>TOC champions</small></div></div></div></header><main id="directory"><section class="update" id="updates" aria-label="Chef news and events">
 <div class="news-row"><span class="stamp">Chef news</span>
 <div id="headlines" aria-live="off"></div>
@@ -1001,6 +1097,8 @@ THIS SOFTWARE.
   </div>
 </main>
 <main id="guideHub" hidden aria-label="City guide"></main>
+<main id="passportHub" hidden aria-label="My Dining Passport"></main>
+<dialog id="visitDialog" aria-labelledby="visitHeading"></dialog>
 <main id="tripsHub" hidden aria-label="My Trips"></main>
 <dialog id="tripDialog" aria-labelledby="tripPrompt"></dialog>
 <div id="tripNotice" role="status"></div>
@@ -6441,6 +6539,330 @@ THIS SOFTWARE.
         "action": "View tour dates",
         "action_url": "https://barefootcontessa.com/events"
       }
+    },
+    {
+      "id": "dean-fearing",
+      "name": "Dean Fearing",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Southwestern cuisine pioneer",
+      "source": "https://www.fearingsrestaurant.com/about-us",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "teiichi-sakurai",
+      "name": "Teiichi Sakurai",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Tei-An founder",
+      "source": "https://www.tei-an.com/teiichi-sakurai/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "tatsuya-sekiguchi",
+      "name": "Tatsuya Sekiguchi",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Edomae sushi chef",
+      "source": "https://www.tatsu-dallas.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "david-uygur",
+      "name": "David Uygur",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Lucia chef and co-owner",
+      "source": "https://guide.michelin.com/en/article/people/dallas-texas-chefs-tatsu-lucia-fearings-stillwells-quarter-acre",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "regino-rojas",
+      "name": "Regino Rojas",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Revolver Taco Lounge founder",
+      "source": "https://revolvertacolounge.com/the-story/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "john-tesar",
+      "name": "John Tesar",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef Seattle and Charleston",
+      "source": "https://www.bravotv.com/people/john-tesar",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jon-bonnell",
+      "name": "Jon Bonnell",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Fort Worth seafood chef",
+      "source": "https://waterstexas.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "marcus-paslay",
+      "name": "Marcus Paslay",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Clay Pigeon chef and owner",
+      "source": "https://www.claypigeonfd.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "stephen-rogers",
+      "name": "Stephen Rogers",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Gemma chef and co-owner",
+      "source": "https://ahadallas.ejoinme.org/MyEvents/20152016DallasCotesduCoeur/ChefBios/ChefStephenRogers/tabid/698887/Default.aspx",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "toby-archibald",
+      "name": "Toby Archibald",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Quarter Acre chef and owner",
+      "source": "https://www.quarteracrerestaurant.com/team",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "misti-norris",
+      "name": "Misti Norris",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Far Out chef",
+      "source": "https://www.jamesbeard.org/events/taste-america-dallas",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "jennifer-jasinski",
+      "name": "Jennifer Jasinski",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Top Chef Masters alum",
+      "source": "https://www.bravotv.com/people/jennifer-jasinski",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2013,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-2"
+        }
+      ]
+    },
+    {
+      "id": "carrie-baird",
+      "name": "Carrie Baird",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef Colorado",
+      "source": "https://www.bravotv.com/people/carrie-baird",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "kelly-whitaker",
+      "name": "Kelly Whitaker",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "The Wolf’s Tailor chef",
+      "source": "https://guide.michelin.com/us/en/article/mindful-voices/how-the-wolf-s-tailor-is-redefining-the-colorado-tasting-menu",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "caroline-glover",
+      "name": "Caroline Glover",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Annette chef and owner",
+      "source": "https://www.annettescratchtotable.com/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2022,
+          "award": "James Beard · Best Chef, Mountain",
+          "source": "https://www.jamesbeard.org/stories/the-2022-james-beard-award-winners"
+        }
+      ]
+    },
+    {
+      "id": "alon-shaya",
+      "name": "Alon Shaya",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Safta founding chef",
+      "source": "https://www.eatwithsafta.com/alon-shaya",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2015,
+          "award": "James Beard · Best Chef, South",
+          "source": "https://archive.jamesbeard.org/blog/winner-recap-12"
+        }
+      ]
+    },
+    {
+      "id": "lachlan-mackinnon-patterson",
+      "name": "Lachlan Mackinnon-Patterson",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Frasca co-founder",
+      "source": "https://www.frascafoodandwine.com/team-member/lachlan-mackinnon-patterson/",
+      "note": "",
+      "featured": false,
+      "awards": [
+        {
+          "year": 2008,
+          "award": "James Beard · Best Chef, Southwest",
+          "source": "https://archive.jamesbeard.org/awards/search?categories%5BRestaurant+%26+Chef%5D=1&ranks%5BWinner%5D=1&year=2008"
+        }
+      ]
+    },
+    {
+      "id": "troy-guard",
+      "name": "Troy Guard",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "TAG Restaurant Group founder",
+      "source": "https://www.tagrestaurantgroup.com/troy-guard",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "paul-c-reilly",
+      "name": "Paul C. Reilly",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Coperta chef and co-owner",
+      "source": "https://www.copertadenver.com/team-member/paul-c-reilly/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "dana-rodriguez",
+      "name": "Dana Rodriguez",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Work & Class chef and co-owner",
+      "source": "https://www.workandclassdenver.com/about",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "carolina-zubiate",
+      "name": "Carolina Zubiate",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Brutø culinary director",
+      "source": "https://www.carolinazubiate.com/",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "lorena-garcia",
+      "name": "Lorena García",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Top Chef Masters alum",
+      "source": "https://www.bravotv.com/people/lorena-garcia",
+      "note": "",
+      "featured": false
+    },
+    {
+      "id": "byron-gomez",
+      "name": "Byron Gomez",
+      "tags": [
+        "Top Chef alum"
+      ],
+      "distinction": "Top Chef Portland",
+      "source": "https://www.bravotv.com/people/byron-gomez",
+      "note": "Offers classes and appearances. Contact the chef for dates.",
+      "featured": false,
+      "review": {
+        "source": "https://www.chefbyrongomez.com/contact-om",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "events",
+        "action": "Ask about classes",
+        "action_url": "https://www.chefbyrongomez.com/contact-om"
+      }
+    },
+    {
+      "id": "ming-tsai",
+      "name": "Ming Tsai",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Simply Ming host",
+      "source": "https://ming.com/about/",
+      "note": "Explore the Simply Ming episode collection for recipes and cooking demonstrations.",
+      "featured": false,
+      "review": {
+        "source": "https://ming.com/simplyming/",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "lessons",
+        "action": "Watch Simply Ming",
+        "action_url": "https://ming.com/simplyming/"
+      }
+    },
+    {
+      "id": "jacques-pepin",
+      "name": "Jacques Pépin",
+      "tags": [
+        "Culinary icon"
+      ],
+      "distinction": "Chef and culinary educator",
+      "source": "https://jp.foundation/about/jacques-pepin/",
+      "note": "Watch cooking lessons from the Jacques Pépin Foundation.",
+      "featured": false,
+      "review": {
+        "source": "https://jp.foundation/video/",
+        "reviewed_on": "2027-01-01",
+        "dining_group": "lessons",
+        "action": "Watch technique videos",
+        "action_url": "https://jp.foundation/video/"
+      }
     }
   ],
   "venues": [
@@ -6563,6 +6985,11 @@ THIS SOFTWARE.
         "experiences": [
           "Bar seating"
         ]
+      },
+      "guide_note": {
+        "note": "Visit Casey Thompson’s restaurant inside The Nobleman Hotel in Fort Worth.",
+        "source": "https://www.duchessatthenobleman.com/team-member/chef-casey-thompson/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -8079,6 +8506,11 @@ THIS SOFTWARE.
           "Happy hour",
           "Counter seating"
         ]
+      },
+      "guide_note": {
+        "note": "Check butcher shop hours separately when planning a visit to Boulder.",
+        "source": "https://www.blackbelly.com/home-boulder",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -8113,6 +8545,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Make this an Italian stop on a day trip to Boulder.",
+        "source": "https://www.morsoboulder.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -8357,6 +8794,11 @@ THIS SOFTWARE.
           "Polished casual",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Try Tim Love’s Western cooking at the Fort Worth bistro.",
+        "source": "https://www.lonesomedovefortworth.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -8687,6 +9129,11 @@ THIS SOFTWARE.
           "Casual dining",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Plan a Southern dinner in Farmers Branch around Tiffany Derry’s duck-fat fried chicken.",
+        "source": "https://www.rootssoutherntable.com/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -8721,6 +9168,11 @@ THIS SOFTWARE.
         "experiences": [
           "Casual dining"
         ]
+      },
+      "guide_note": {
+        "note": "Choose the Farmers Branch location for wood-fired Italian cooking.",
+        "source": "https://www.radiciwoodfiredgrill.com/farmers-branch",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -10682,6 +11134,11 @@ THIS SOFTWARE.
           "Polished casual",
           "Outdoor dining"
         ]
+      },
+      "guide_note": {
+        "note": "Head to Riverfront Boulevard for modern Chinese cooking in Dallas.",
+        "source": "https://www.opentable.com/restaurant/profile/1402141",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -11386,6 +11843,11 @@ THIS SOFTWARE.
           "Café",
           "Breakfast"
         ]
+      },
+      "guide_note": {
+        "note": "Start the day with breakfast inside Victory Social.",
+        "source": "https://www.victorysocialeatery.com/risethyme/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -12949,6 +13411,11 @@ THIS SOFTWARE.
         "experiences": [
           "Fine dining"
         ]
+      },
+      "guide_note": {
+        "note": "Choose steak or seafood at the downtown Fort Worth location.",
+        "source": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-fort-worth-tx/",
+        "reviewed_on": "2027-01-01"
       }
     },
     {
@@ -19269,6 +19736,897 @@ THIS SOFTWARE.
         "source": "https://www.theoptimistrestaurant.com/atlanta",
         "reviewed_on": "2027-01-01"
       }
+    },
+    {
+      "id": "fearings",
+      "name": "Fearing’s",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.fearingsrestaurant.com/",
+      "location": {
+        "address": "2121 McKinney Ave, Dallas, TX 75201",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/fearing-s",
+        "latitude": 32.7920978,
+        "longitude": -96.8034666,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/fearing-s",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/14941",
+        "source": "https://www.fearingsrestaurant.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/fearing-s",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Find Dean Fearing’s Southwestern cooking inside The Ritz-Carlton in Uptown Dallas.",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/fearing-s",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "tei-an",
+      "name": "Tei-An",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.tei-an.com/",
+      "location": {
+        "address": "1722 Routh St, Suite 110, Dallas, TX 75201",
+        "source": "https://guide.michelin.com/gb/en/texas/dallas_2954570/restaurant/tei-an",
+        "latitude": 32.7923042,
+        "longitude": -96.7953096,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/gb/en/texas/dallas_2954570/restaurant/tei-an",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1386199",
+        "source": "https://www.tei-an.com/location/tei-an/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/gb/en/texas/dallas_2954570/restaurant/tei-an",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese"
+        ],
+        "experiences": [
+          "Fine dining",
+          "Omakase"
+        ]
+      },
+      "guide_note": {
+        "note": "Come for the soba noodles or ask about booking an omakase dinner.",
+        "source": "https://www.tei-an.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "tatsu-dallas",
+      "name": "Tatsu Dallas",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.tatsu-dallas.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-texas-for-2026"
+        }
+      ],
+      "location": {
+        "address": "3309 Elm St, Suite 120, Dallas, TX 75226",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/tatsu-dallas",
+        "latitude": 32.7866332,
+        "longitude": -96.7773016,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/tatsu-dallas",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Tock",
+        "url": "https://www.exploretock.com/tatsudallas",
+        "source": "https://www.tatsu-dallas.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/tatsu-dallas",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Japanese",
+          "Sushi"
+        ],
+        "experiences": [
+          "Omakase",
+          "Counter seating"
+        ]
+      },
+      "guide_note": {
+        "note": "Book ahead for Edomae sushi served one course at a time in Deep Ellum.",
+        "source": "https://www.tatsu-dallas.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "lucia-dallas",
+      "name": "Lucia",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.luciadallas.com/",
+      "location": {
+        "address": "287 N Bishop Ave, Dallas, TX 75208",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/lucia-1209114",
+        "latitude": 32.7472783,
+        "longitude": -96.8282388,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/lucia-1209114",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/dallas-fort-worth-tx/venues/lucia",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/lucia-1209114",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/lucia-1209114",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for house-cured salumi and handmade pasta in the Bishop Arts District.",
+        "source": "https://www.luciadallas.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "revolver-main",
+      "name": "Revolver Taco Lounge · Main Street",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://revolvertacolounge.com/revolver-taco-lounge/",
+      "location": {
+        "address": "2701 Main St, Suite 120, Dallas, TX 75226",
+        "source": "https://revolvertacolounge.com/revolver-taco-lounge/",
+        "latitude": 32.783896,
+        "longitude": -96.78411,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://revolvertacolounge.com/revolver-taco-lounge/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mexican"
+        ],
+        "experiences": [
+          "Takeout"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose the Main Street counter for tacos to go. The restaurant on Elm Street is a separate stop.",
+        "source": "https://revolvertacolounge.com/revolver-taco-lounge/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "knife-plano",
+      "name": "Knife Steakhouse · Plano",
+      "city": "Plano",
+      "state": "TX",
+      "source": "https://knifeplano.com/",
+      "location": {
+        "address": "6121 W Park Blvd, Suite RS9, Plano, TX 75093",
+        "source": "https://knifeplano.com/",
+        "latitude": 33.027768,
+        "longitude": -96.833508,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/plano-tx/venues/knife-steakhouse-plano",
+        "source": "https://knifeplano.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://knifeplano.com/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Ask about the cuts aged in house at this Willow Bend steakhouse.",
+        "source": "https://knifeplano.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "waters-fw",
+      "name": "Waters",
+      "city": "Fort Worth",
+      "state": "TX",
+      "source": "https://waterstexas.com/",
+      "location": {
+        "address": "301 Main St, Fort Worth, TX 76102",
+        "source": "https://waterstexas.com/",
+        "latitude": 32.755753,
+        "longitude": -97.331885,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/waters-restaurant-fort-worth",
+        "source": "https://waterstexas.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://waterstexas.com/",
+        "price_source": "https://www.opentable.com/r/waters-restaurant-fort-worth",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Seafood",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Try Jon Bonnell’s seafood in downtown Fort Worth. The menu also includes steak.",
+        "source": "https://waterstexas.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "clay-pigeon",
+      "name": "Clay Pigeon Food & Drink",
+      "city": "Fort Worth",
+      "state": "TX",
+      "source": "https://www.claypigeonfd.com/",
+      "location": {
+        "address": "2731 White Settlement Rd, Fort Worth, TX 76107",
+        "source": "https://www.claypigeonfd.com/",
+        "latitude": 32.759025,
+        "longitude": -97.355161,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/dallas-fort-worth-tx/venues/clay-pigeon",
+        "source": "https://www.claypigeonfd.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/r/clay-pigeon-food-and-drink",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for complimentary valet parking on White Settlement Road.",
+        "source": "https://www.claypigeonfd.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "gemma-dallas",
+      "name": "Gemma",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.gemmadallas.com/",
+      "location": {
+        "address": "2323 N Henderson Ave, Suite 109, Dallas, TX 75206",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/gemma-1196492",
+        "latitude": 32.8135203,
+        "longitude": -96.7773479,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/gemma-1196492",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/gemma-dallas-reservations-knox-henderson",
+        "source": "https://www.gemmadallas.com/location/gemma/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/gemma-1196492",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Settle in on Henderson Avenue at the restaurant Stephen Rogers runs with his wife Allison Yoder.",
+        "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/gemma-1196492",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "quarter-acre",
+      "name": "Quarter Acre",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.quarteracrerestaurant.com/",
+      "location": {
+        "address": "2023 Greenville Ave, Suite 110, Dallas, TX 75206",
+        "source": "https://guide.michelin.com/en/texas/dallas_2954570/restaurant/quarter-acre",
+        "latitude": 32.8149292,
+        "longitude": -96.770158,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/texas/dallas_2954570/restaurant/quarter-acre",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1259206",
+        "source": "https://www.opentable.com/restaurant/profile/1259206",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/en/texas/dallas_2954570/restaurant/quarter-acre",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Check the valet schedule for Thursday through Saturday and review the credit card fee before booking.",
+        "source": "https://www.quarteracrerestaurant.com/reservations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "far-out",
+      "name": "Far Out",
+      "city": "Dallas",
+      "state": "TX",
+      "source": "https://www.faroutdallas.com/",
+      "location": {
+        "address": "1906 S Haskell Ave, Dallas, TX 75223",
+        "source": "https://www.faroutdallas.com/",
+        "latitude": 32.783245,
+        "longitude": -96.747854,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/dallas-fort-worth-tx/venues/far-out",
+        "source": "https://resy.com/cities/dallas-fort-worth-tx/venues/far-out",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://resy.com/cities/dallas-fort-worth-tx/venues/far-out",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American",
+          "Contemporary"
+        ],
+        "experiences": [
+          "Cocktails"
+        ]
+      },
+      "guide_note": {
+        "note": "Check kitchen hours before an early dinner. On some days the bar opens an hour before the kitchen.",
+        "source": "https://www.faroutdallas.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "rioja-denver",
+      "name": "Rioja",
+      "city": "Denver",
+      "state": "CO",
+      "source": "https://www.riojadenver.com/",
+      "location": {
+        "address": "1431 Larimer St, Denver, CO 80202",
+        "source": "https://www.opentable.com/restaurant/profile/3591",
+        "latitude": 39.7479464,
+        "longitude": -104.9994685,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/3591",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/3591",
+        "source": "https://www.riojadenver.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/3591",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Mediterranean"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Stop in Larimer Square for Jennifer Jasinski’s Mediterranean cooking.",
+        "source": "https://www.riojadenver.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "fox-and-hen",
+      "name": "Fox and The Hen",
+      "city": "Denver",
+      "state": "CO",
+      "source": "https://www.foxandthehen.com/",
+      "location": {
+        "address": "2257 W 32nd Ave, Denver, CO 80211",
+        "source": "https://www.opentable.com/restaurant/profile/1295047",
+        "latitude": 39.7622388,
+        "longitude": -105.0141794,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/1295047",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/1295047",
+        "source": "https://www.opentable.com/restaurant/profile/1295047",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.opentable.com/restaurant/profile/1295047",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American"
+        ],
+        "experiences": [
+          "Breakfast",
+          "Brunch"
+        ]
+      },
+      "guide_note": {
+        "note": "Try the Animal Style hash browns alongside your breakfast.",
+        "source": "https://www.foxandthehen.com/menu/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "wolfs-tailor",
+      "name": "The Wolf’s Tailor",
+      "city": "Denver",
+      "state": "CO",
+      "source": "https://www.thewolfstailor.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "2 Michelin Stars",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-colorado-for-2026-plus-the-state-s-key-dining-trends"
+        }
+      ],
+      "location": {
+        "address": "4058 Tejon St, Denver, CO 80211",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/the-wolf-s-tailor",
+        "latitude": 39.77277,
+        "longitude": -105.01088,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/the-wolf-s-tailor",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/the-wolfs-tailor-denver",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/the-wolf-s-tailor",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/the-wolf-s-tailor",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Ask how fermentation and preservation shape the tasting menu.",
+        "source": "https://guide.michelin.com/us/en/article/mindful-voices/how-the-wolf-s-tailor-is-redefining-the-colorado-tasting-menu",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "annette",
+      "name": "Annette",
+      "city": "Aurora",
+      "state": "CO",
+      "source": "https://www.annettescratchtotable.com/",
+      "location": {
+        "address": "2501 Dallas St, Aurora, CO 80010",
+        "source": "https://guide.michelin.com/en/colorado/aurora_1261489/restaurant/annette-1212468",
+        "latitude": 39.7527101,
+        "longitude": -104.8773459,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/colorado/aurora_1261489/restaurant/annette-1212468",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/annette-reservations-aurora",
+        "source": "https://www.annettescratchtotable.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://guide.michelin.com/en/colorado/aurora_1261489/restaurant/annette-1212468",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary",
+          "American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Head to Stanley Marketplace in Aurora for Caroline Glover’s wood-fired cooking.",
+        "source": "https://www.annettescratchtotable.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "safta",
+      "name": "Safta",
+      "city": "Denver",
+      "state": "CO",
+      "source": "https://www.eatwithsafta.com/",
+      "location": {
+        "address": "3330 Brighton Blvd, Suite 201, Denver, CO 80216",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/safta",
+        "latitude": 39.7687444,
+        "longitude": -104.9802092,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/safta",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/denver-co/venues/safta",
+        "source": "https://www.eatwithsafta.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/safta",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Israeli",
+          "Middle Eastern"
+        ],
+        "experiences": [
+          "Small plates"
+        ]
+      },
+      "guide_note": {
+        "note": "Share hummus at this Israeli restaurant in The Source Hotel.",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/safta",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "frasca",
+      "name": "Frasca Food and Wine",
+      "city": "Boulder",
+      "state": "CO",
+      "source": "https://www.frascafoodandwine.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-colorado-for-2026-plus-the-state-s-key-dining-trends"
+        }
+      ],
+      "location": {
+        "address": "1738 Pearl St, Boulder, CO 80302",
+        "source": "https://guide.michelin.com/en/colorado/boulder_1261512/restaurant/frasca-food-and-wine",
+        "latitude": 40.0193351,
+        "longitude": -105.2724941,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/en/colorado/boulder_1261512/restaurant/frasca-food-and-wine",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/frasca-food-and-wine",
+        "source": "https://www.frascafoodandwine.com/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/en/colorado/boulder_1261512/restaurant/frasca-food-and-wine",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Prix fixe",
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Explore the food of Friuli in northeastern Italy over a prix fixe dinner on Pearl Street.",
+        "source": "https://guide.michelin.com/en/colorado/boulder_1261512/restaurant/frasca-food-and-wine",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "guard-grace-denver",
+      "name": "Guard and Grace · Denver",
+      "city": "Denver",
+      "state": "CO",
+      "source": "https://www.guardandgrace.com/denver",
+      "location": {
+        "address": "1801 California St, Denver, CO 80202",
+        "source": "https://www.opentable.com/restaurant/profile/115339",
+        "latitude": 39.7475051,
+        "longitude": -104.989828,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/115339",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/115339",
+        "source": "https://www.opentable.com/restaurant/profile/115339",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/115339",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "American",
+          "Steakhouse"
+        ],
+        "experiences": [
+          "Fine dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Select the downtown Denver steakhouse on California Street when booking. There’s also a Houston location.",
+        "source": "https://www.guardandgrace.com/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "coperta",
+      "name": "Coperta",
+      "city": "Denver",
+      "state": "CO",
+      "source": "https://www.copertadenver.com/",
+      "location": {
+        "address": "400 E 20th Ave, Denver, CO 80205",
+        "source": "https://www.opentable.com/restaurant/profile/231220",
+        "latitude": 39.7474049,
+        "longitude": -104.9821102,
+        "precision": "venue",
+        "pin_source": "https://www.opentable.com/restaurant/profile/231220",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/restaurant/profile/231220",
+        "source": "https://www.opentable.com/restaurant/profile/231220",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$",
+        "source": "https://www.opentable.com/restaurant/profile/231220",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Italian"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for dishes from Rome and southern Italy on Paul Reilly’s menu.",
+        "source": "https://www.copertadenver.com/team-member/paul-c-reilly/",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "work-class-rino",
+      "name": "Work & Class · RiNo",
+      "city": "Denver",
+      "state": "CO",
+      "source": "https://www.workandclassdenver.com/",
+      "location": {
+        "address": "2500 Larimer St, Suite 101, Denver, CO 80205",
+        "source": "https://www.workandclassdenver.com/locations",
+        "latitude": 39.757621,
+        "longitude": -104.986434,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "Resy",
+        "url": "https://resy.com/cities/denver-co/venues/work-and-class",
+        "source": "https://www.workandclassdenver.com/locations",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$",
+        "source": "https://www.workandclassdenver.com/menus-rino",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Latin American",
+          "Southern"
+        ],
+        "experiences": [
+          "Casual dining"
+        ]
+      },
+      "guide_note": {
+        "note": "Choose RiNo for the Larimer Street location. The Englewood restaurant has its own menu.",
+        "source": "https://www.workandclassdenver.com/locations",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "bruto",
+      "name": "Brutø",
+      "city": "Denver",
+      "state": "CO",
+      "source": "https://www.brutodenver.com/",
+      "awards": [
+        {
+          "year": 2026,
+          "award": "1 Michelin Star",
+          "source": "https://guide.michelin.com/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-colorado-for-2026-plus-the-state-s-key-dining-trends"
+        }
+      ],
+      "location": {
+        "address": "1801 Blake St, Denver, CO 80202",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/bruto",
+        "latitude": 39.7527561,
+        "longitude": -104.9969767,
+        "precision": "venue",
+        "pin_source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/bruto",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "OpenTable",
+        "url": "https://www.opentable.com/r/bruto-denver",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/bruto",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "$$$$",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/bruto",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Contemporary"
+        ],
+        "experiences": [
+          "Tasting menu"
+        ]
+      },
+      "guide_note": {
+        "note": "Take a seat at the kitchen counter for a close look at each course as it comes together.",
+        "source": "https://guide.michelin.com/us/en/colorado/denver_1261491/restaurant/bruto",
+        "reviewed_on": "2027-01-01"
+      }
+    },
+    {
+      "id": "chica-vegas",
+      "name": "CHICA Las Vegas",
+      "city": "Las Vegas",
+      "state": "NV",
+      "source": "https://chicarestaurant.com/las-vegas/",
+      "location": {
+        "address": "3355 S Las Vegas Blvd, Suite 106, Las Vegas, NV 89109",
+        "source": "https://chicarestaurant.com/las-vegas/",
+        "latitude": 36.122595,
+        "longitude": -115.171159,
+        "precision": "street",
+        "pin_source": "https://geocoding.geo.census.gov/geocoder/",
+        "reviewed_on": "2027-01-01"
+      },
+      "reservation": {
+        "provider": "SevenRooms",
+        "url": "https://www.sevenrooms.com/reservations/chicavenetian",
+        "source": "https://chicarestaurant.com/our-locations/",
+        "reviewed_on": "2027-01-01"
+      },
+      "dining": {
+        "price": "",
+        "source": "https://chicarestaurant.com/las-vegas/",
+        "price_source": "",
+        "reviewed_on": "2027-01-01",
+        "cuisines": [
+          "Latin American"
+        ],
+        "experiences": [
+          "Polished casual"
+        ]
+      },
+      "guide_note": {
+        "note": "Look for Lorena García’s Latin American restaurant on Restaurant Row at The Venetian.",
+        "source": "https://www.venetianlasvegas.com/dining/restaurants/chica.html",
+        "reviewed_on": "2027-01-01"
+      }
     }
   ],
   "affiliations": [
@@ -23731,6 +25089,236 @@ THIS SOFTWARE.
       "note": "",
       "event_date": "",
       "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "dean-fearing",
+      "venue_id": "fearings",
+      "role": "Founder",
+      "source": "https://www.fearingsrestaurant.com/about-us",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "teiichi-sakurai",
+      "venue_id": "tei-an",
+      "role": "Founder",
+      "source": "https://www.tei-an.com/teiichi-sakurai/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "tatsuya-sekiguchi",
+      "venue_id": "tatsu-dallas",
+      "role": "Executive chef and owner",
+      "source": "https://www.tatsu-dallas.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "david-uygur",
+      "venue_id": "lucia-dallas",
+      "role": "Chef and co-owner",
+      "source": "https://guide.michelin.com/en/article/people/dallas-texas-chefs-tatsu-lucia-fearings-stillwells-quarter-acre",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "regino-rojas",
+      "venue_id": "revolver-main",
+      "role": "Chef and founder",
+      "source": "https://revolvertacolounge.com/the-story/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "john-tesar",
+      "venue_id": "knife-plano",
+      "role": "Founding chef",
+      "source": "https://knifeplano.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jon-bonnell",
+      "venue_id": "waters-fw",
+      "role": "Chef",
+      "source": "https://waterstexas.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "marcus-paslay",
+      "venue_id": "clay-pigeon",
+      "role": "Chef and owner",
+      "source": "https://www.claypigeonfd.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "stephen-rogers",
+      "venue_id": "gemma-dallas",
+      "role": "Chef and co-owner",
+      "source": "https://guide.michelin.com/us/en/texas/dallas_2954570/restaurant/gemma-1196492",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "toby-archibald",
+      "venue_id": "quarter-acre",
+      "role": "Chef and owner",
+      "source": "https://www.quarteracrerestaurant.com/team",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "misti-norris",
+      "venue_id": "far-out",
+      "role": "Chef",
+      "source": "https://www.jamesbeard.org/events/taste-america-dallas",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "jennifer-jasinski",
+      "venue_id": "rioja-denver",
+      "role": "Executive chef and co-owner",
+      "source": "https://www.riojadenver.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "carrie-baird",
+      "venue_id": "fox-and-hen",
+      "role": "Head chef",
+      "source": "https://www.foxandthehen.com/team-member/carrie-baird/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "kelly-whitaker",
+      "venue_id": "wolfs-tailor",
+      "role": "Executive chef",
+      "source": "https://guide.michelin.com/us/en/article/mindful-voices/how-the-wolf-s-tailor-is-redefining-the-colorado-tasting-menu",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "caroline-glover",
+      "venue_id": "annette",
+      "role": "Chef and owner",
+      "source": "https://www.annettescratchtotable.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "alon-shaya",
+      "venue_id": "safta",
+      "role": "Founding chef",
+      "source": "https://www.eatwithsafta.com/alon-shaya",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "lachlan-mackinnon-patterson",
+      "venue_id": "frasca",
+      "role": "Co-founder and partner",
+      "source": "https://www.frascafoodandwine.com/team-member/lachlan-mackinnon-patterson/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "troy-guard",
+      "venue_id": "guard-grace-denver",
+      "role": "Chef and owner",
+      "source": "https://www.tagrestaurantgroup.com/troy-guard",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "paul-c-reilly",
+      "venue_id": "coperta",
+      "role": "Chef and co-owner",
+      "source": "https://www.copertadenver.com/team-member/paul-c-reilly/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "dana-rodriguez",
+      "venue_id": "work-class-rino",
+      "role": "Chef and co-owner",
+      "source": "https://www.workandclassdenver.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "carolina-zubiate",
+      "venue_id": "bruto",
+      "role": "Culinary director",
+      "source": "https://www.carolinazubiate.com/",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "lorena-garcia",
+      "venue_id": "chica-vegas",
+      "role": "Chef",
+      "source": "https://chicarestaurant.com/about",
+      "status": "listed",
+      "note": "",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
+    },
+    {
+      "chef_id": "byron-gomez",
+      "venue_id": "bruto",
+      "role": "Former executive chef",
+      "source": "https://diningout.com/denver/this-week-in-denver-dining-nov3-2026",
+      "status": "former",
+      "note": "Left the kitchen in summer 2026.",
+      "event_date": "",
+      "reviewed_on": "2027-01-01"
     }
   ],
   "portraits": {
@@ -25254,6 +26842,56 @@ THIS SOFTWARE.
       "title": "MFF24 Ina Garten Grabowsky TTL 3492 (54135420705) (cropped).jpg",
       "changes": "Full image as published on Wikimedia Commons.",
       "full_frame": true
+    },
+    "john-tesar": {
+      "url": "https://live.staticflickr.com/4333/36029921470_af86eafa53_z.jpg",
+      "source": "https://www.flickr.com/photos/38874331@N00/36029921470/",
+      "credit": "David Hale  Smith",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "Josh Ozersky John Tesar",
+      "changes": "John Tesar with Josh Ozersky. Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "lorena-garcia": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chef_Lorena_Garcia_on_the_Today_Show_in_New_York_City_%E2%80%93_October_6%2C_2015_%2855346342433%29_%28cropped%29.jpg/500px-Chef_Lorena_Garcia_on_the_Today_Show_in_New_York_City_%E2%80%93_October_6%2C_2015_%2855346342433%29_%28cropped%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Lorena_Garcia_on_the_Today_Show_in_New_York_City_%E2%80%93_October_6,_2015_(55346342433)_(cropped).jpg",
+      "credit": "Anthony Quintano",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Chef Lorena Garcia on the Today Show in New York City – October 6, 2015 (55346342433) (cropped).jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "byron-gomez": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chef_Byron_close_up_shot.jpg/500px-Chef_Byron_close_up_shot.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chef_Byron_close_up_shot.jpg",
+      "credit": "Damn1234567",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Chef Byron close up shot.jpg",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
+    },
+    "ming-tsai": {
+      "url": "https://live.staticflickr.com/5580/14114566085_52a5fd33e0_z.jpg",
+      "source": "https://www.flickr.com/photos/38102750@N06/14114566085/",
+      "credit": "Breville USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Chef Ming Tsai",
+      "changes": "Full image as published on Flickr.",
+      "full_frame": true
+    },
+    "jacques-pepin": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Jacques_P%C3%A9pin_2006.JPG/500px-Jacques_P%C3%A9pin_2006.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques_P%C3%A9pin_2006.JPG",
+      "credit": "Appraiser (Szurdak&Pepin.JPG), derivative by AjaxSmack",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Jacques Pépin 2006.JPG",
+      "changes": "Full image as published on Wikimedia Commons.",
+      "full_frame": true
     }
   },
   "additional_portraits": {
@@ -25378,6 +27016,16 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "Celebrity Chef Judges Art Smith, Rick Bayless, and Duff Goldman",
         "changes": "Rick Bayless, center, judging Capital Food Fight with Art Smith and Duff Goldman. Full image resized for display."
+      },
+      {
+        "url": "https://live.staticflickr.com/3534/3728539756_c36a1a13d1_z.jpg",
+        "source": "https://www.flickr.com/photos/53609860@N00/3728539756/",
+        "credit": "Kirk Bravender",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chicago Green City Market Chef BBQ",
+        "changes": "Rick Bayless at Chicago Green City Market. Full image as published on Flickr.",
+        "full_frame": true
       }
     ],
     "rock-harper": [
@@ -25551,6 +27199,16 @@ THIS SOFTWARE.
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "title": "2183599215",
         "changes": "Carla Hall with Ris Lacoste and Kwame Onwuachi at Capital Food Fight in 2024. Full image as published on Flickr.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/603/22011257019_12b4ee05bb_z.jpg",
+        "source": "https://www.flickr.com/photos/9470628@N07/22011257019/",
+        "credit": "DC Central Kitchen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chefs Rick Bayless and Carla Hall Collaborate",
+        "changes": "Carla Hall with Rick Bayless at Capital Food Fight. Full image as published on Flickr.",
         "full_frame": true
       }
     ],
@@ -26620,6 +28278,52 @@ THIS SOFTWARE.
         "changes": "Tom Colicchio at Capital Food Fight in 2023. Full image as published on Flickr.",
         "full_frame": true
       }
+    ],
+    "ming-tsai": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ming_Tsai.jpg/500px-Ming_Tsai.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Ming_Tsai.jpg",
+        "credit": "NMGiovannucci",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "title": "Ming Tsai.jpg",
+        "changes": "Full image as published on Wikimedia Commons.",
+        "full_frame": true
+      },
+      {
+        "url": "https://live.staticflickr.com/6220/6258509624_5ff8d3bfe9_z.jpg",
+        "source": "https://www.flickr.com/photos/59832207@N04/6258509624/",
+        "credit": "DrivingtheNortheast",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "title": "Chef Ming Tsai",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "jacques-pepin": [
+      {
+        "url": "https://live.staticflickr.com/8347/8177002453_9f97e3fef1_z.jpg",
+        "source": "https://www.flickr.com/photos/27119975@N00/8177002453/",
+        "credit": "Edsel Little",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "title": "Fabulous Food Show - Jacques Pepin",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
+    ],
+    "lorena-garcia": [
+      {
+        "url": "https://live.staticflickr.com/65535/55345259202_d62782ebc6_z.jpg",
+        "source": "https://www.flickr.com/photos/22882274@N04/55345259202/",
+        "credit": "Anthony Quintano",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "title": "Chef Lorena Garcia Cooks with Hoda Kotb and Kathie Lee Gifford on the Today Show – October 6, 2015",
+        "changes": "Full image as published on Flickr.",
+        "full_frame": true
+      }
     ]
   },
   "photo_pages": {
@@ -26784,7 +28488,27 @@ THIS SOFTWARE.
     "ron-hsu": "https://www.lazybettyatl.com/about-us",
     "deborah-vantrece": "https://www.chefdeborahvantrece.com/about",
     "parnass-savang": "https://www.starchefs.com/profiles/parnass-savang",
-    "rod-lassiter": "https://www.jamesbeard.org/events/taste-america-atlanta"
+    "rod-lassiter": "https://www.jamesbeard.org/events/taste-america-atlanta",
+    "dean-fearing": "https://guide.michelin.com/en/article/people/dallas-texas-chefs-tatsu-lucia-fearings-stillwells-quarter-acre",
+    "teiichi-sakurai": "https://www.pbs.org/video/teiichi-sakurai-tei-an-mhtlv6/",
+    "tatsuya-sekiguchi": "https://guide.michelin.com/en/article/people/dallas-texas-chefs-tatsu-lucia-fearings-stillwells-quarter-acre",
+    "david-uygur": "https://guide.michelin.com/en/article/people/dallas-texas-chefs-tatsu-lucia-fearings-stillwells-quarter-acre",
+    "regino-rojas": "https://revolvertacolounge.com/the-story/",
+    "jon-bonnell": "https://www.bonnellsrestaurantgroup.com/about/",
+    "marcus-paslay": "https://www.csftw.edu/blog/podcast/marcus-paslay/",
+    "stephen-rogers": "https://ahadallas.ejoinme.org/MyEvents/20152016DallasCotesduCoeur/ChefBios/ChefStephenRogers/tabid/698887/Default.aspx",
+    "toby-archibald": "https://www.jamesbeard.org/events/taste-america-dallas",
+    "misti-norris": "https://www.jamesbeard.org/events/taste-america-dallas",
+    "jennifer-jasinski": "https://www.bravotv.com/people/jennifer-jasinski",
+    "carrie-baird": "https://www.foxandthehen.com/team-member/carrie-baird/",
+    "kelly-whitaker": "https://www.starchefs.com/profiles/kelly-whitaker",
+    "caroline-glover": "https://sentinelcolorado.com/orecent-headlines/james-beard-foundation-names-annette-chef-best-in-mountain-region/",
+    "alon-shaya": "https://www.eatwithsafta.com/alon-shaya",
+    "lachlan-mackinnon-patterson": "https://www.frascafoodandwine.com/team-member/lachlan-mackinnon-patterson/",
+    "troy-guard": "https://www.tagrestaurantgroup.com/troy-guard",
+    "paul-c-reilly": "https://www.copertadenver.com/team-member/paul-c-reilly/",
+    "dana-rodriguez": "https://www.workandclassdenver.com/about",
+    "carolina-zubiate": "https://www.carolinazubiate.com/"
   },
   "destinations": {
     "Aberdeen Township, NJ": [
@@ -27146,6 +28870,18 @@ THIS SOFTWARE.
     "Decatur, GA": [
       716.62,
       404.41
+    ],
+    "Aurora, CO": [
+      347.43,
+      274.99
+    ],
+    "Denver, CO": [
+      344.77,
+      273.55
+    ],
+    "Plano, TX": [
+      483.89,
+      434.28
     ]
   },
   "city_centers": {
@@ -27508,6 +29244,18 @@ THIS SOFTWARE.
     "Decatur, GA": {
       "latitude": 33.771067,
       "longitude": -84.295784
+    },
+    "Aurora, CO": {
+      "latitude": 39.709537,
+      "longitude": -104.720509
+    },
+    "Denver, CO": {
+      "latitude": 39.76185,
+      "longitude": -104.881105
+    },
+    "Plano, TX": {
+      "latitude": 33.050769,
+      "longitude": -96.747944
     }
   },
   "news": [
@@ -28318,6 +30066,23 @@ THIS SOFTWARE.
       "start_utc": "20270228T230000Z"
     },
     {
+      "id": "dallas-taste27",
+      "date": "2027-03-02",
+      "chef_ids": [
+        "misti-norris",
+        "toby-archibald"
+      ],
+      "title": "Taste America dinner with Misti Norris and Toby Archibald",
+      "location": "Far Out, 1906 S Haskell Ave, Dallas, TX · 6 pm CT",
+      "source": "https://www.jamesbeard.org/events/taste-america-dallas",
+      "timezone": "America/Chicago",
+      "destination": "Dallas, TX",
+      "kind": "Dinner",
+      "start_time": "18:00",
+      "access": "Ticket required",
+      "start_utc": "20270303T000000Z"
+    },
+    {
       "id": "ojai-opening27",
       "date": "2027-03-04",
       "chef_ids": [
@@ -28831,6 +30596,10 @@ THIS SOFTWARE.
     }
   ],
   "dining_groups": {
+    "lessons": {
+      "label": "Cooking lessons",
+      "description": "Learn from these chefs through their online cooking shows and technique videos."
+    },
     "private": {
       "label": "Private dining",
       "description": "Private chefs, catering and member dining. Check the profile for access rules or an inquiry form."
@@ -28903,7 +30672,7 @@ $('cards').addEventListener('error', e => {
   placeholder.textContent = avatar.textContent;
   avatar.replaceWith(placeholder);
 },true);
-const displayName = name => name.split(' ').map(word=>'<span>'+esc(word)+'</span>').join(' ');
+const displayName = name => name.split(' ').map(word=>(word.length>15?'<span class="long-word">':'<span>')+esc(word)+'</span>').join(' ');
 function chips(c, profile=false) {
   const results = c.results || [];
   const tags = c.tags.filter(t => t!=='Top Chef alum' || !results.some(r=>['Top Chef winner','Top Chef runner-up'].includes(r.tag)));
@@ -28942,7 +30711,7 @@ function reserveLink(v, detailed=false) {
     aria-label="${esc(info)}" title="${esc(info)}">${esc(detailed?label:'Reserve')} ↗</a>`;
 }
 function diningActions(v, detailed=false) {
-  return `<div class="dining-actions">${reserveLink(v,detailed)}${trips.venue(v)}</div>`;
+  return `<div class="dining-actions">${reserveLink(v,detailed)}${trips.venue(v)}${passport.button(v)}</div>`;
 }
 for (const name of [...new Set(d.venues.flatMap(v=>v.reservation?[v.reservation.provider]:[]))].sort()) {
   $('booking').add(new Option(name==='Restaurant'?'Restaurant site':name,name));
@@ -28952,7 +30721,7 @@ groupOptions.label = 'Chefs without a listed restaurant';
 $('status').append(groupOptions);
 const groupPanel = $('diningGroups');
 const groupInfo = {
-  unlisted: {label:'No listed restaurant',description:'Explore private dining, upcoming restaurants and events, or see who’s taking a break and which profiles need more research.'},
+  unlisted: {label:'No listed restaurant',description:'Explore private dining, upcoming restaurants, lessons and events, or see who’s taking a break and which profiles need more research.'},
   ...d.dining_groups
 };
 for (const [key,info] of Object.entries(groupInfo)) {
@@ -29041,6 +30810,172 @@ const dining = (() => {
   }
 
   return {fields,filter,info,clear(){for (const id of fields) $(id).value=''}};
+})();
+
+// A visit is a personal record, independent of the public trip catalog and trip links.
+const passport = (() => {
+  const key='chefHubPassport.v1', hub=$('passportHub'), dialog=$('visitDialog');
+  const people=new Map();
+  for(const a of d.affiliations) if(a.status==='listed'){
+    if(!people.has(a.venue_id)) people.set(a.venue_id,[]);
+    people.get(a.venue_id).push(a.chef_id);
+  }
+  const restaurants=[...people.keys()].map(id=>venues.get(id)).sort((a,b)=>a.name.localeCompare(b.name));
+  const isOpen=()=>location.hash==='#passport';
+  const today=()=>{
+    const now=new Date();
+    return [now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+  };
+  const validDay=date=>typeof date==='string' && /^\d{4}-\d{2}-\d{2}$/.test(date) &&
+    Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0,10)===date;
+  let visits=[], counts=new Map(), raw=null, blocked=false, origin='#';
+  function load(){
+    try {
+      raw=localStorage.getItem(key);
+      const rows=raw===null?[]:JSON.parse(raw);
+      if(!Array.isArray(rows) || !rows.every(v=>v && typeof v.venue==='string' &&
+        typeof v.name==='string' && typeof v.city==='string' && validDay(v.day) &&
+        Array.isArray(v.chefs) && v.chefs.every(c=>typeof c==='string') &&
+        Number.isInteger(v.rating) && v.rating>=0 && v.rating<=5 && typeof v.notes==='string')) throw new Error();
+      visits=rows;
+      blocked=false;
+    }catch{blocked=true}
+    sync();
+  }
+  function label(id){
+    const n=counts.get(id)||0;
+    return n ? '✓ Visited · '+n : 'Log visit';
+  }
+  function sync(){
+    counts=new Map();
+    for(const v of visits) counts.set(v.venue,(counts.get(v.venue)||0)+1);
+    for(const b of document.querySelectorAll('.log-visit[data-log-visit]')){
+      b.textContent=label(b.dataset.logVisit);
+      b.classList.toggle('visited',counts.has(b.dataset.logVisit));
+    }
+    if(isOpen() && !hub.hidden) draw();
+  }
+  function button(v){
+    if(!people.has(v.id)) return '';
+    return `<button class="log-visit${counts.has(v.id)?' visited':''}" data-log-visit="${esc(v.id)}"
+      aria-label="Log a visit to ${esc(v.name)}">${label(v.id)}</button>`;
+  }
+  const chefNames=v=>v.chefs.map(id=>chefs.get(id)?.name).filter(Boolean);
+  function list(){
+    const q=searchKey($('visitSearch').value.trim());
+    const rows=visits.map((v,i)=>({v,i})).filter(({v})=>
+      searchKey([v.name,v.city,...chefNames(v),v.notes].join(' ')).includes(q));
+    rows.sort((a,b)=>($('visitSort').value==='rating'?b.v.rating-a.v.rating:0) ||
+      b.v.day.localeCompare(a.v.day) || b.i-a.i);
+    $('visitList').innerHTML=rows.map(({v,i})=>`<article class="visit-card">
+      <div class="visit-top"><span>${esc(v.city)}</span><time datetime="${v.day}">${dateLabel(v.day)}</time></div>
+      <h2>${esc(v.name)}</h2>
+      <div class="visit-chefs">${esc(chefNames(v).join(' · '))}</div>
+      ${v.rating?`<div class="visit-stars" aria-label="${v.rating} out of 5 stars">${'★'.repeat(v.rating)}<span>${'★'.repeat(5-v.rating)}</span></div>`:''}
+      ${v.notes?`<p>${esc(v.notes)}</p>`:''}
+      <div class="visit-footer"><button data-edit-visit="${i}">Edit visit</button>
+        ${people.has(v.venue)?`<button data-log-visit="${esc(v.venue)}" class="repeat-visit">Log another visit</button>`:''}
+      </div></article>`).join('') || `<div class="passport-empty">${visits.length?'No matching visits. Try another restaurant, city, chef or note.':
+        'Your first stamp starts with a meal. Choose Log visit here or on a restaurant listing.'}</div>`;
+  }
+  function draw(){
+    hub.innerHTML=`<a class="profile-back" href="${esc(origin)}">← Back to browsing</a>
+      <section class="passport-cover">
+        <div><div class="passport-kicker">Chef Hub · Personal journal</div><h1>My Dining Passport</h1></div>
+        <button id="newVisit">+ Log visit</button>
+        <div class="passport-totals">${[[visits.length,'Visits'],[counts.size,'Restaurants'],
+          [new Set(visits.flatMap(v=>v.chefs)).size,'Chefs'],[new Set(visits.map(v=>v.city)).size,'Cities']]
+          .map(([n,t])=>`<div><strong>${n}</strong>${t}</div>`).join('')}</div>
+      </section>
+      <p class="passport-help">Chef totals use restaurant affiliations when you log a visit. Your visits, ratings and notes stay in this browser and out of shared trips.</p>
+      ${blocked?'<p role="alert">Your passport could not be read. Check browser storage before logging a visit.</p>':''}
+      <div class="visit-tools" ${visits.length?'':'hidden'}>
+        <input type="search" id="visitSearch" aria-label="Search visits" placeholder="Restaurant, chef, city or note">
+        <select id="visitSort" aria-label="Sort visits"><option value="recent">Most recent</option><option value="rating">Highest rated</option></select>
+      </div><div id="visitList"></div>`;
+    $('visitSearch').oninput=list;
+    $('visitSort').onchange=list;
+    list();
+  }
+  function editor(id,index){
+    const old=visits[index], snapshot=raw;
+    const v=venues.get(id);
+    const title=old?'Edit visit':'Log a visit';
+    dialog.innerHTML=`<form>
+      <div class="passport-kicker">My Dining Passport</div>
+      <h2 id="visitHeading">${title}</h2>
+      ${v||old?`<strong>${esc(old?.name??v.name)} · ${esc(old?.city??cityLabel(v))}</strong>`:
+        `<label>Restaurant<select id="visitPlace" required><option value="">Choose a restaurant</option>
+        ${restaurants.map(r=>`<option value="${esc(r.id)}">${esc(r.name)} · ${esc(cityLabel(r))}</option>`).join('')}</select></label>`}
+      <label>Visit date<input id="visitDate" type="date" required min="0001-01-01" max="${today()}" value="${old?.day||today()}"></label>
+      <fieldset><legend>Rating (optional)</legend>
+        ${[1,2,3,4,5].map(n=>`<label><input type="radio" name="rating" value="${n}" aria-label="${n} stars" ${old?.rating===n?'checked':''}><span aria-hidden="true">★</span></label>`).join('')}
+        <button type="button" id="unrate">Clear</button>
+      </fieldset>
+      <label>Notes (optional)<textarea id="visitNotes" rows="3" maxlength="2000" placeholder="What would you order again?">${esc(old?.notes)}</textarea></label>
+      <small>Saved only in this browser. Clearing site data removes your visits.</small>
+      <div role="alert" id="visitError"></div>
+      <div class="visit-actions">${old?'<button type="button" id="removeVisit">Delete</button>':''}
+        <button type="button" id="cancelVisit">Cancel</button><button type="submit">Save visit</button></div>
+      </form>`;
+    const form=dialog.querySelector('form');
+    const paint=()=>form.querySelectorAll('[name=rating]').forEach(r=>r.nextElementSibling.classList.toggle('gold',Number(r.value)<=Number(form.elements.rating.value)));
+    form.onchange=paint;
+    $('unrate').onclick=()=>{for(const r of form.querySelectorAll('[name=rating]')) r.checked=false;paint()};
+    paint();
+    $('cancelVisit').onclick=()=>dialog.close();
+    function save(rows){
+      try{
+        if(blocked) throw new Error();
+        if(localStorage.getItem(key)!==snapshot){
+          $('visitError').textContent='Your passport changed in another tab. Cancel and reopen this visit.';
+          load();
+          return;
+        }
+        const next=JSON.stringify(rows);
+        localStorage.setItem(key,next);
+        raw=next;
+      }catch{
+        $('visitError').textContent='Visit not saved. Check browser storage and available space.';
+        return;
+      }
+      visits=rows;
+      dialog.close();
+      sync();
+    }
+    if(old) $('removeVisit').onclick=()=>{
+      if(confirm('Delete this visit to '+old.name+' and its notes?')) save(visits.filter((_,i)=>i!==index));
+    };
+    form.onsubmit=e=>{
+      e.preventDefault();
+      const day=$('visitDate').value;
+      if(!validDay(day)||day>today()) return;
+      const place=v||venues.get($('visitPlace')?.value);
+      const record=old||{venue:place.id,name:place.name,city:cityLabel(place),chefs:people.get(place.id)};
+      const entry={...record,day,rating:Number(form.elements.rating.value),notes:$('visitNotes').value.trim()};
+      save(old?visits.map((item,i)=>i===index?entry:item):[...visits,entry]);
+    };
+    dialog.showModal();
+  }
+  function route(){
+    if(dialog.open) dialog.close();
+    hub.hidden=!isOpen();
+    document.body.classList.toggle('on-passport',isOpen());
+    if(hub.hidden){hub.replaceChildren();return false}
+    $('directory').hidden=$('profile').hidden=$('eventsHub').hidden=true;
+    document.body.classList.remove('on-profile','on-events','on-map');
+    document.title='My Dining Passport — Chef Hub';
+    draw();
+    return true;
+  }
+  document.addEventListener('click',e=>{
+    if(e.target.closest('.passport-nav')&&!isOpen()) origin=location.hash||'#';
+    const btn=e.target.closest('[data-log-visit],[data-edit-visit],#newVisit');
+    if(btn) editor(btn.dataset.logVisit,Number(btn.dataset.editVisit));
+  });
+  window.addEventListener('storage',e=>{if(e.key===key || e.key===null) load()});
+  load();
+  return {button,route,isOpen};
 })();
 
 // Only catalog keys cross the sharing boundary. Names and planned visits stay local.
@@ -29198,7 +31133,7 @@ const trips = (() => {
       <h3>${esc(row.title)}</h3>${v?dining.info(v):''}<p>${esc(row.people.join(' · '))}</p>
       <p class="stop-location">${esc(v?v.location?.address||row.place:e.location)}</p>
       ${e && e.date.length!==10?`<p>${dateLabel(e.date)} · Check dates with the host.</p>`:''}
-      <div class="trip-actions">${v?reserveLink(v,true)+link(v.source,'Venue source')+mapLink(v):link(e.source,'Organizer details')}</div></div>
+      <div class="trip-actions">${v?reserveLink(v,true)+link(v.source,'Venue source')+mapLink(v)+(shared?'':passport.button(v)):link(e.source,'Organizer details')}</div></div>
       <div class="stop-controls">${v && !shared?`<label>Visit date<input type="date" data-visit="${s.key}" value="${esc(s.day||'')}"></label>`:''}${controls}</div>
     </article>`;
   }
@@ -30205,7 +32140,11 @@ const guides = (() => {
     ['washington-dc',{city:'Washington',title:'Washington, DC',state:'DC',first:['dogon','the-dabney','rasika-penn'],
       intro:'Start on the Southwest waterfront at Dōgon, try a wood-fired dinner in Blagden Alley or head to Penn Quarter for Indian cooking.'}],
     ['atlanta',{city:'Atlanta',state:'GA',also:['Decatur, GA','Norcross, GA'],first:['gun','talat-market','lazy-betty'],
-      intro:'Meet the cooks at your table at Gunshow, try Thai dishes in Summerhill or plan a tasting menu in Midtown. Explore Decatur and Norcross, too.'}]
+      intro:'Meet the cooks at your table at Gunshow, try Thai dishes in Summerhill or plan a tasting menu in Midtown. Explore Decatur and Norcross, too.'}],
+    ['dallas-fort-worth',{city:'Dallas',title:'Dallas–Fort Worth',state:'TX',also:['Fort Worth, TX','Farmers Branch, TX','Plano, TX'],first:['roots-table','tatsu-dallas','waters-fw'],
+      intro:'Start with fried chicken in Farmers Branch, book a sushi counter in Dallas or head west to Fort Worth for seafood. Find dry-aged steaks in Plano, too.'}],
+    ['denver',{city:'Denver',state:'CO',also:['Aurora, CO','Boulder, CO'],first:['fox-and-hen','wolfs-tailor','annette'],
+      intro:'Try breakfast in Highland, plan a tasting menu in Sunnyside or visit Stanley Marketplace in Aurora. Head to Boulder for a taste of northern Italy.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -30225,6 +32164,21 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      'dallas-fort-worth': `
+      <path fill="#a57865" d="M0 146v-41h29V87h33v32h55V80h39v26h63V73h36v36h66V83h22v-8h10v8h26v30h41v33Z"/>
+      <path fill="#2b4643" d="M79 145 84 54h7l6 91Zm62 0V90h33V42h4V30h30v12h4v76h21V87l15-24h16l-15 24v35h22V53h44v65h22V98h14v19h45v28Z"/>
+      <path fill="none" stroke="#a2c5a1" stroke-width="3" d="M179 115V42h4v-8h21v8h4v73m68-4V58h34v53"/>
+      <circle cx="87" cy="50" r="26" fill="#314c4b"/>
+      <path stroke="#f5cf8a" stroke-width="2" fill="none" d="M65 39h44M62 50h50M65 61h44M87 25v50m0-50q-33 25 0 50 33-25 0-50Z"/>
+      <path fill="#21372e" d="M0 151v-19h47v-15h17v15h60v-26h59v19h75v-16h40v17h79v-7h43v32Z"/>
+      <path fill="none" stroke="#f0c992" stroke-width="3" d="M0 136h145M16 135Q73 41 130 135M73 88v47m-23 0v-37m46 37V98m99-26v35m93-40v29m10-29v29"/>`,
+      denver: `
+      <path fill="#768c95" d="M0 105 86 50l35 18 60-55 58 58 32-21 30 27 50-34 69 54v44H0Z"/>
+      <path fill="#fff7e7" d="m136 54 45-41 41 41-34-18-7 12-12-10Zm183 11 32-22 29 23-26-11-8 9-3-6ZM60 67l26-17 24 13-24-4Z"/>
+      <path fill="#50666d" d="M0 116 114 77l55 25 89-30 42 11 65-15 55 28v48H0Z"/>
+      <path fill="#34464b" d="M0 145v-25h64V92h24v11h17V79h39v51h21V69h33v41h15V52h34v66h17V82q0-30 25-30h13v77h28V98h23v18h38v9h29v20Z"/>
+      <path stroke="#ecc28c" stroke-width="3" d="M114 89v29m10-29v29m10-29v29m40-40v28m10-28v28m37-46v48m8-48v48m9-48v48m33-27h23m-23 9h23m-23 9h23m-23 9h23"/>
+      <path fill="#223f38" d="M0 151v-14h21l13-48 13 48h10l9-23 9 23h56v-16h63v8h21v-15h33v14h48v-12h20v21h42l13-49 14 49h10l8-24 10 24h17v14Z"/>`,
       'washington-dc': `
       <path fill="#79949a" d="M0 145v-25h25v-16h28v16h23v-7h51v13h18v-20h49v18h136v-16h27v12h38v-13h25v38Z"/>
       <path fill="#f8e6be" d="M90 137 94 32l7-15 7 15 4 105Z"/>
@@ -30617,7 +32571,7 @@ if(view==='chefs'){
     const [first,...more]=a.filter(x=>x.status!=='former').sort((x,y)=>Number(y.status==='listed')-Number(x.status==='listed'));
     const former=a.filter(x=>x.status==='former');
     const privateDining=c.review?.dining_group==='private';
-    const acceptsInquiries=privateDining || c.review?.dining_group==='events';
+    const acceptsInquiries=privateDining || ['events','lessons'].includes(c.review?.dining_group);
     const inquiry=acceptsInquiries && c.review.action_url ? `<span class="dining-action">${link(c.review.action_url,c.review.action)}</span>` : '';
     const research=c.note?`<p class="note research">${esc(c.note)}${inquiry}</p>`:'';
     const start=appearance && !privateDining ? appearance+inquiry : research;
@@ -30724,8 +32678,9 @@ $('profile').addEventListener('click', e => {
 });
 function showProfile(){
  if (preview.open) preview.close();
+ const passportOpen=passport.route();
  const tripOpen=trips.route();
- if (guides.route() || tripOpen) return;
+ if (guides.route() || tripOpen || passportOpen) return;
  const calendar = eventCalendar.isOpen();
  $('eventsHub').hidden=!calendar;
  document.body.classList.toggle('on-events',calendar);
@@ -30816,7 +32771,7 @@ $('directory').addEventListener('click',e=>{
 window.addEventListener('hashchange',()=>{
  showProfile();
  if(!$('guideHub').hidden){guides.restore();return}
- if(trips.isOpen()){window.scrollTo(0,0);return}
+ if(trips.isOpen() || passport.isOpen()){window.scrollTo(0,0);return}
  if(eventCalendar.isOpen()){
   eventCalendar.restore();
   return;

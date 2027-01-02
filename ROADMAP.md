@@ -158,12 +158,19 @@ The Events view includes a calendar, trip date filters, destination groups, even
 - Look for Philadelphia appearances that name a directory chef. Confirm prices for Sarma and Tatte Back Bay and check the two dining formats at Royal Sushi & Izakaya separately.
 - Prioritize reusable portraits for the 145 chefs with external photo links. Keep the eight unresolved restaurant searches in monthly monitoring.
 
-## 28. Near Me, Washington, DC and Atlanta · v0.41 preview
+## 28. Near Me, Washington, DC and Atlanta · v0.41
 
 - On the deployed HTTPS site, try device location and the city picker on iOS and Android. Test with location permission denied and with approximate location enabled.
 - Confirm a comparable dinner price range at Southern National. Recheck the street estimates at Gravitas, C. Ellet’s and Kevin Rathbun Steak against venue pins when available.
 - Monitor the Washington, DC event calendar for public appearances. Recheck the Taste America dinner address and Miami Beach schedule before their event dates.
 - Review the 162 external photo pages for new commercial reuse options. Continue monthly monitoring of the eight unresolved restaurant searches.
+
+## 29. My Dining Passport, Dallas–Fort Worth and Denver · v0.42 preview
+
+- Test first visits, repeat meals and editing on iOS and Android. Consider a downloadable backup and restore option for people changing browsers.
+- Recheck the March 2 Taste America dinner with the James Beard Foundation. Monitor Denver for confirmed public appearances.
+- Follow up on the seven new street estimates, especially Knife in Plano. Look for comparable dinner prices at Knife, Revolver Taco Lounge, Far Out and CHICA Las Vegas.
+- Seek additional portraits that allow commercial reuse for the 182 profiles with external pages. Continue automated monitoring of the eight unresolved chefs.
 
 ## Editorial and maintenance checklist
 

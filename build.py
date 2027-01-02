@@ -323,6 +323,7 @@ def attach_guide_notes(venues, affiliations, rows, as_of):
 
 
 DINING_GROUPS = {
+    "lessons": dict(label="Cooking lessons", description="Learn from these chefs through their online cooking shows and technique videos."),
     "private": dict(label="Private dining", description="Private chefs, catering and member dining. Check the profile for access rules or an inquiry form."),
     "upcoming": dict(label="Upcoming restaurants", description="A permanent restaurant has been announced. Confirm the opening date before visiting."),
     "events": dict(label="Events only", description="Our listings cover guest dinners, pop-ups and appearances. Check the calendar for current dates."),
@@ -432,7 +433,8 @@ def main():
     payload = json.dumps(d, ensure_ascii=False, indent=2)
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     for name in ("updates.js", "events.js", "events.css", "mobile.js", "mobile.css",
-                 "trips.js", "trips.css", "dining.js", "dining.css", "nearby.js", "nearby.css", "guides.js", "guides.css"):
+                 "trips.js", "trips.css", "dining.js", "dining.css", "nearby.js", "nearby.css",
+                 "passport.js", "passport.css", "guides.js", "guides.css"):
         marker = f"__{name}__"
         require(template.count(marker) == 1, f"Expected one {marker}")
         template = template.replace(marker, (ROOT / name).read_text(encoding="utf-8"))

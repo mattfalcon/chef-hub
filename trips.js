@@ -153,7 +153,7 @@ const trips = (() => {
       <h3>${esc(row.title)}</h3>${v?dining.info(v):''}<p>${esc(row.people.join(' · '))}</p>
       <p class="stop-location">${esc(v?v.location?.address||row.place:e.location)}</p>
       ${e && e.date.length!==10?`<p>${dateLabel(e.date)} · Check dates with the host.</p>`:''}
-      <div class="trip-actions">${v?reserveLink(v,true)+link(v.source,'Venue source')+mapLink(v):link(e.source,'Organizer details')}</div></div>
+      <div class="trip-actions">${v?reserveLink(v,true)+link(v.source,'Venue source')+mapLink(v)+(shared?'':passport.button(v)):link(e.source,'Organizer details')}</div></div>
       <div class="stop-controls">${v && !shared?`<label>Visit date<input type="date" data-visit="${s.key}" value="${esc(s.day||'')}"></label>`:''}${controls}</div>
     </article>`;
   }

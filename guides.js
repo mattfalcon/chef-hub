@@ -36,7 +36,11 @@ const guides = (() => {
     ['washington-dc',{city:'Washington',title:'Washington, DC',state:'DC',first:['dogon','the-dabney','rasika-penn'],
       intro:'Start on the Southwest waterfront at Dōgon, try a wood-fired dinner in Blagden Alley or head to Penn Quarter for Indian cooking.'}],
     ['atlanta',{city:'Atlanta',state:'GA',also:['Decatur, GA','Norcross, GA'],first:['gun','talat-market','lazy-betty'],
-      intro:'Meet the cooks at your table at Gunshow, try Thai dishes in Summerhill or plan a tasting menu in Midtown. Explore Decatur and Norcross, too.'}]
+      intro:'Meet the cooks at your table at Gunshow, try Thai dishes in Summerhill or plan a tasting menu in Midtown. Explore Decatur and Norcross, too.'}],
+    ['dallas-fort-worth',{city:'Dallas',title:'Dallas–Fort Worth',state:'TX',also:['Fort Worth, TX','Farmers Branch, TX','Plano, TX'],first:['roots-table','tatsu-dallas','waters-fw'],
+      intro:'Start with fried chicken in Farmers Branch, book a sushi counter in Dallas or head west to Fort Worth for seafood. Find dry-aged steaks in Plano, too.'}],
+    ['denver',{city:'Denver',state:'CO',also:['Aurora, CO','Boulder, CO'],first:['fox-and-hen','wolfs-tailor','annette'],
+      intro:'Try breakfast in Highland, plan a tasting menu in Sunnyside or visit Stanley Marketplace in Aurora. Head to Boulder for a taste of northern Italy.'}]
   ]);
   const base = slug => '#guide/'+slug;
   const people = new Map();
@@ -56,6 +60,21 @@ const guides = (() => {
   // Original skyline silhouettes shared by the directory and guide banners.
   function skyline(slug,context='card') {
     const towers = {
+      'dallas-fort-worth': `
+      <path fill="#a57865" d="M0 146v-41h29V87h33v32h55V80h39v26h63V73h36v36h66V83h22v-8h10v8h26v30h41v33Z"/>
+      <path fill="#2b4643" d="M79 145 84 54h7l6 91Zm62 0V90h33V42h4V30h30v12h4v76h21V87l15-24h16l-15 24v35h22V53h44v65h22V98h14v19h45v28Z"/>
+      <path fill="none" stroke="#a2c5a1" stroke-width="3" d="M179 115V42h4v-8h21v8h4v73m68-4V58h34v53"/>
+      <circle cx="87" cy="50" r="26" fill="#314c4b"/>
+      <path stroke="#f5cf8a" stroke-width="2" fill="none" d="M65 39h44M62 50h50M65 61h44M87 25v50m0-50q-33 25 0 50 33-25 0-50Z"/>
+      <path fill="#21372e" d="M0 151v-19h47v-15h17v15h60v-26h59v19h75v-16h40v17h79v-7h43v32Z"/>
+      <path fill="none" stroke="#f0c992" stroke-width="3" d="M0 136h145M16 135Q73 41 130 135M73 88v47m-23 0v-37m46 37V98m99-26v35m93-40v29m10-29v29"/>`,
+      denver: `
+      <path fill="#768c95" d="M0 105 86 50l35 18 60-55 58 58 32-21 30 27 50-34 69 54v44H0Z"/>
+      <path fill="#fff7e7" d="m136 54 45-41 41 41-34-18-7 12-12-10Zm183 11 32-22 29 23-26-11-8 9-3-6ZM60 67l26-17 24 13-24-4Z"/>
+      <path fill="#50666d" d="M0 116 114 77l55 25 89-30 42 11 65-15 55 28v48H0Z"/>
+      <path fill="#34464b" d="M0 145v-25h64V92h24v11h17V79h39v51h21V69h33v41h15V52h34v66h17V82q0-30 25-30h13v77h28V98h23v18h38v9h29v20Z"/>
+      <path stroke="#ecc28c" stroke-width="3" d="M114 89v29m10-29v29m10-29v29m40-40v28m10-28v28m37-46v48m8-48v48m9-48v48m33-27h23m-23 9h23m-23 9h23m-23 9h23"/>
+      <path fill="#223f38" d="M0 151v-14h21l13-48 13 48h10l9-23 9 23h56v-16h63v8h21v-15h33v14h48v-12h20v21h42l13-49 14 49h10l8-24 10 24h17v14Z"/>`,
       'washington-dc': `
       <path fill="#79949a" d="M0 145v-25h25v-16h28v16h23v-7h51v13h18v-20h49v18h136v-16h27v12h38v-13h25v38Z"/>
       <path fill="#f8e6be" d="M90 137 94 32l7-15 7 15 4 105Z"/>

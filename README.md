@@ -1,6 +1,6 @@
 # Chef Hub
 
-Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.41 (development).
+Independent curated directory of celebrity chefs and public restaurant affiliations. Version 0.42 (development).
 
 ## Run locally
 
@@ -23,6 +23,7 @@ npm install --prefix .cache/qa --no-save playwright@1.61.1
 NODE_PATH=.cache/qa/node_modules node tests/browser.cjs
 NODE_PATH=.cache/qa/node_modules node tests/trips.cjs
 NODE_PATH=.cache/qa/node_modules node tests/nearby.cjs
+NODE_PATH=.cache/qa/node_modules node tests/passport.cjs
 ```
 
 The test opens the generated file in a fresh browser. To check a served build against the same local dataset, append its URL, for example `http://localhost:8000/`. It checks page startup, filters, favorites, responsive layouts, every profile and the affiliation links. It blocks Wikimedia and Flickr images to test the initials fallback and substitutes a local response for the street map iframe to check each marker without repeated tile requests. Run the optional online check with `NODE_PATH=.cache/qa/node_modules node tests/portraits.cjs` to load each real photo and verify its profile credits and license links. The tests compare link targets with the directory data and do not verify restaurant operations.
@@ -363,7 +364,7 @@ Explore 13 stops in the [Philadelphia guide](index.html#guide/philadelphia), fro
 
 The directory now includes 300 chefs, 285 mapped restaurants, 239 direct booking links and 14 guides. Eight new profile photos and 11 gallery images bring the collection to 277. See the [restaurant sources, appearances, awards and photo credits](research/2027-01-01-v040.md).
 
-## v0.41 development · Near Me, Washington, DC and Atlanta
+## v0.41 · Near Me, Washington, DC and Atlanta
 
 Choose **Near Me** in the directory, then select **Use my location** or pick one of 90 cities. Nearby restaurants appear closest first. Start with 10 miles or choose 1, 5, 25, 50 or 100 miles. Use the cuisine, price, booking and chef filters to narrow the list. Switch to the map to explore destinations or to chefs to see the closest matching branch first.
 
@@ -374,3 +375,16 @@ Choose **Near Me** in the directory, then select **Use my location** or pick one
 The [Washington, DC guide](index.html#guide/washington-dc) includes 16 restaurants in the District. The [Atlanta guide](index.html#guide/atlanta) includes 14 stops across Atlanta, Decatur and Norcross. The Events tab lists a March 2027 dinner at Some Luck with Talat Market’s chefs.
 
 The directory has 325 chefs, 307 mapped restaurants, 261 reservation links and 16 city guides. The collection includes 163 lead photos and 129 gallery photos. See the [restaurant sources, appearances, awards and photo credits](research/2027-01-01-v041.md).
+
+## v0.42 development · My Dining Passport, Dallas–Fort Worth and Denver
+
+Open [My Dining Passport](index.html#passport) or choose **Log visit** on a restaurant, profile, map, city guide or personal trip. Choose the day you ate there. You can leave a private note, rate the meal from one to five stars and return later to edit or delete the visit. Search by chef, restaurant, city or note and sort by date or rating.
+
+- Every visit counts. Restaurant branches, chefs and cities each count once. A meal at Jūn counts for one restaurant and two chefs. The app records the listed chef affiliations at the time you log the visit. These are not historical staffing records.
+- Planning a stop in My Trips has no effect on the Passport. Shared trip links and calendar downloads exclude the visit journal.
+- The [Passport](passport.js) stores entries under `chefHubPassport.v1` in this browser’s local storage. Anyone using this browser profile can see them. Clearing site data removes them. Preview and public site entries are separate. There is no account or cross-device sync.
+- The [Passport browser tests](tests/passport.cjs) exercise repeat visits, date limits, controls, sharing and storage failures. Pass a served URL to exercise conflicts between browser tabs.
+
+The [Dallas–Fort Worth guide](index.html#guide/dallas-fort-worth) covers 18 restaurants in Dallas, Farmers Branch, Fort Worth and Plano. The [Denver guide](index.html#guide/denver) has 12 across Denver, Aurora and Boulder. The new Cooking lessons filter links to Ming Tsai’s show and Jacques Pépin’s video library.
+
+The directory now has 350 chefs, 329 mapped restaurants, 282 reservation links and 18 city guides. The [research and photo credits](research/2027-01-01-v042.md) cover the new listings, including five new lead portraits and six gallery photos. That brings the collection to 168 lead portraits and 135 gallery photos.
